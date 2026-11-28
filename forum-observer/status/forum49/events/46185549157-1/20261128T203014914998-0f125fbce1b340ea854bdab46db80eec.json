@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46185549157",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46185549157",
+  "updated_at": "2026-11-28T20:30:14.914998+00:00",
+  "error": null,
+  "valid_materials": 102,
+  "valid_authors": 102,
+  "successful_post_opens": 655,
+  "article_details": {
+    "featured": {
+      "queued": 198,
+      "attempted": 198,
+      "opened": 198,
+      "extracted": 198,
+      "completed": 198
+    },
+    "ordinary": {
+      "queued": 643,
+      "attempted": 458,
+      "opened": 457,
+      "extracted": 457,
+      "completed": 457
+    }
+  },
+  "article_texts_extracted": 655,
+  "article_details_completed": 655,
+  "last_verified_post": {
+    "author": "君可见",
+    "url": "https://49217.com/#/corpusdetail?id=43068500&type=3",
+    "verified_at": "2026-11-28T20:30:13.751201+00:00",
+    "text_length": 101,
+    "text_sha256": "bb464d5c4626e554efb1d8f0914d91750cd80dedea81072726a2a837da7adb36"
+  },
+  "last_attempted_post": {
+    "author": "陌浮生",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43068498&type=3",
+    "attempt_index": 656
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-28T20:23:13.953620+00:00",
+      "featured_queued": 198,
+      "featured_attempted": 198,
+      "featured_completed": 198
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 655,
+  "stage": "detail: 陌浮生 333肖火爆，长期跟踪，不错",
+  "progress_updated_at": "2026-11-28T20:30:14.335806+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
