@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46185549157",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46185549157",
+  "updated_at": "2026-11-28T20:22:45.564716+00:00",
+  "error": null,
+  "valid_materials": 28,
+  "valid_authors": 28,
+  "successful_post_opens": 156,
+  "article_details": {
+    "featured": {
+      "queued": 198,
+      "attempted": 157,
+      "opened": 156,
+      "extracted": 156,
+      "completed": 156
+    },
+    "ordinary": {
+      "queued": 643,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 156,
+  "article_details_completed": 156,
+  "last_verified_post": {
+    "author": "清风霁月",
+    "url": "https://49217.com/#/corpusdetail?id=43068323&type=3",
+    "verified_at": "2026-11-28T20:22:45.150015+00:00",
+    "text_length": 167,
+    "text_sha256": "dbfdcba212c677538823a9a69968f28f8a9ba0f0044c923327ef5d6958e4e8d1"
+  },
+  "last_attempted_post": {
+    "author": "海很蓝",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43068318&type=3",
+    "attempt_index": 157
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 156,
+  "stage": "detail: 海很蓝 七肖中特",
+  "progress_updated_at": "2026-11-28T20:22:45.315026+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
