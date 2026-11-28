@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46186374425",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46186374425",
+  "updated_at": "2026-11-28T20:31:05.207623+00:00",
+  "error": null,
+  "valid_materials": 29,
+  "valid_authors": 29,
+  "successful_post_opens": 212,
+  "article_details": {
+    "featured": {
+      "queued": 32,
+      "attempted": 32,
+      "opened": 32,
+      "extracted": 32,
+      "completed": 32
+    },
+    "ordinary": {
+      "queued": 353,
+      "attempted": 181,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    }
+  },
+  "article_texts_extracted": 212,
+  "article_details_completed": 212,
+  "last_verified_post": {
+    "author": "风月斟酒",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11360002&type=3",
+    "verified_at": "2026-11-28T20:31:04.080674+00:00",
+    "text_length": 237,
+    "text_sha256": "f00fa7d8d039449affc587bd24016157bb8eea6e947da98616039c155b829910"
+  },
+  "last_attempted_post": {
+    "author": "月中仙女",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11360000&type=3",
+    "attempt_index": 213
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-28T20:28:26.594971+00:00",
+      "featured_queued": 32,
+      "featured_attempted": 32,
+      "featured_completed": 32
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 212,
+  "stage": "detail: 月中仙女 333期六肖期期准",
+  "progress_updated_at": "2026-11-28T20:31:04.576907+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
