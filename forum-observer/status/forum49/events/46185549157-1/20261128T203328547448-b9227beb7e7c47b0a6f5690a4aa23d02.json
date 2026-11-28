@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46185549157",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46185549157",
+  "updated_at": "2026-11-28T20:33:28.547448+00:00",
+  "error": null,
+  "valid_materials": 119,
+  "valid_authors": 119,
+  "successful_post_opens": 818,
+  "article_details": {
+    "featured": {
+      "queued": 198,
+      "attempted": 198,
+      "opened": 198,
+      "extracted": 198,
+      "completed": 198
+    },
+    "ordinary": {
+      "queued": 643,
+      "attempted": 621,
+      "opened": 620,
+      "extracted": 620,
+      "completed": 620
+    }
+  },
+  "article_texts_extracted": 818,
+  "article_details_completed": 818,
+  "last_verified_post": {
+    "author": "一舞清欢",
+    "url": "https://49217.com/#/corpusdetail?id=43068113&type=3",
+    "verified_at": "2026-11-28T20:33:26.925928+00:00",
+    "text_length": 72,
+    "text_sha256": "de622935aee3742b78b06c200aa1d1043337d24ebd2ae22b16596247258ab1b9"
+  },
+  "last_attempted_post": {
+    "author": "世上那有真情在",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43068123&type=3",
+    "attempt_index": 819
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-28T20:23:13.953620+00:00",
+      "featured_queued": 198,
+      "featured_attempted": 198,
+      "featured_completed": 198
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 818,
+  "stage": "detail: 世上那有真情在 333",
+  "progress_updated_at": "2026-11-28T20:33:27.638315+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
