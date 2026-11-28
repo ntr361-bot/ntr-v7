@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46185549157",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46185549157",
+  "updated_at": "2026-11-28T20:28:06.250514+00:00",
+  "error": null,
+  "valid_materials": 80,
+  "valid_authors": 80,
+  "successful_post_opens": 535,
+  "article_details": {
+    "featured": {
+      "queued": 198,
+      "attempted": 198,
+      "opened": 198,
+      "extracted": 198,
+      "completed": 198
+    },
+    "ordinary": {
+      "queued": 643,
+      "attempted": 338,
+      "opened": 337,
+      "extracted": 337,
+      "completed": 337
+    }
+  },
+  "article_texts_extracted": 535,
+  "article_details_completed": 535,
+  "last_verified_post": {
+    "author": "听风暖",
+    "url": "https://49217.com/#/corpusdetail?id=43068925&type=3",
+    "verified_at": "2026-11-28T20:28:05.570436+00:00",
+    "text_length": 237,
+    "text_sha256": "e367ef2ebd56dabdc4f00d3a715228e171649bf09595f0d04c1d8e41061b1c17"
+  },
+  "last_attempted_post": {
+    "author": "愤怒的香蕉",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43068908&type=3",
+    "attempt_index": 536
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-28T20:23:13.953620+00:00",
+      "featured_queued": 198,
+      "featured_attempted": 198,
+      "featured_completed": 198
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 535,
+  "stage": "detail: 愤怒的香蕉 333期二中二三中二",
+  "progress_updated_at": "2026-11-28T20:28:06.043374+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
