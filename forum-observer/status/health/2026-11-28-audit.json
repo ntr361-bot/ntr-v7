@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-11-29T05:51:33.404693+08:00",
+  "updated_at": "2026-11-29T05:51:33.404693+08:00",
+  "issue": "2026332",
+  "mode": "audit",
+  "state": "attention",
+  "probes": {},
+  "archive_audit": {
+    "118": {
+      "state": "frozen_verified",
+      "report_present": true,
+      "digest_verified": true
+    },
+    "49": {
+      "state": "frozen_verified",
+      "report_present": true,
+      "digest_verified": true
+    }
+  },
+  "settlement_audit": {
+    "state": "verified",
+    "issue": "2026332",
+    "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46193012369",
+    "verified_models": [
+      "forum-observer",
+      "forum49",
+      "v65-50",
+      "v65-100",
+      "v65-all",
+      "v65-auto",
+      "v7",
+      "v7-auto",
+      "special-rule",
+      "comprehensive",
+      "ensemble"
+    ],
+    "settled_count": 11,
+    "expected_count": 11,
+    "ledger_sync": "verified",
+    "pending": {},
+    "historical_findings": {
+      "v65-50": {
+        "2026233": "formal_snapshot_missing_or_ambiguous",
+        "2026234": "formal_snapshot_missing_or_ambiguous",
+        "2026235": "formal_snapshot_missing_or_ambiguous",
+        "2026236": "formal_snapshot_missing_or_ambiguous",
+        "2026237": "formal_snapshot_missing_or_ambiguous",
+        "2026238": "formal_snapshot_missing_or_ambiguous",
+        "2026239": "formal_snapshot_missing_or_ambiguous",
+        "2026240": "formal_snapshot_missing_or_ambiguous",
+        "2026241": "formal_snapshot_missing_or_ambiguous",
+        "2026242": "formal_snapshot_missing_or_ambiguous",
+        "2026243": "formal_snapshot_missing_or_ambiguous",
+        "2026244": "formal_snapshot_missing_or_ambiguous",
+        "2026245": "formal_snapshot_missing_or_ambiguous",
+        "2026246": "formal_snapshot_missing_or_ambiguous",
+        "2026247": "formal_snapshot_missing_or_ambiguous",
+        "2026248": "formal_snapshot_missing_or_ambiguous",
+        "2026249": "formal_snapshot_missing_or_ambiguous",
+        "2026250": "formal_snapshot_missing_or_ambiguous",
+        "2026251": "formal_snapshot_missing_or_ambiguous",
+        "2026252": "formal_snapshot_missing_or_ambiguous",
+        "2026253": "formal_snapshot_missing_or_ambiguous",
+        "2026254": "formal_snapshot_missing_or_ambiguous",
+        "2026255": "formal_snapshot_missing_or_ambiguous",
+        "2026256": "formal_snapshot_missing_or_ambiguous",
+        "2026257": "formal_snapshot_missing_or_ambiguous",
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "v65-100": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "v65-all": {
+        "2026233": "formal_snapshot_missing_or_ambiguous",
+        "2026234": "formal_snapshot_missing_or_ambiguous",
+        "2026235": "formal_snapshot_missing_or_ambiguous",
+        "2026236": "formal_snapshot_missing_or_ambiguous",
+        "2026237": "formal_snapshot_missing_or_ambiguous",
+        "2026238": "formal_snapshot_missing_or_ambiguous",
+        "2026239": "formal_snapshot_missing_or_ambiguous",
+        "2026240": "formal_snapshot_missing_or_ambiguous",
+        "2026241": "formal_snapshot_missing_or_ambiguous",
+        "2026242": "formal_snapshot_missing_or_ambiguous",
+        "2026243": "formal_snapshot_missing_or_ambiguous",
+        "2026244": "formal_snapshot_missing_or_ambiguous",
+        "2026245": "formal_snapshot_missing_or_ambiguous",
+        "2026246": "formal_snapshot_missing_or_ambiguous",
+        "2026247": "formal_snapshot_missing_or_ambiguous",
+        "2026248": "formal_snapshot_missing_or_ambiguous",
+        "2026249": "formal_snapshot_missing_or_ambiguous",
+        "2026250": "formal_snapshot_missing_or_ambiguous",
+        "2026251": "formal_snapshot_missing_or_ambiguous",
+        "2026252": "formal_snapshot_missing_or_ambiguous",
+        "2026253": "formal_snapshot_missing_or_ambiguous",
+        "2026254": "formal_snapshot_missing_or_ambiguous",
+        "2026255": "formal_snapshot_missing_or_ambiguous",
+        "2026256": "formal_snapshot_missing_or_ambiguous",
+        "2026257": "formal_snapshot_missing_or_ambiguous",
+        "2026258": "formal_snapshot_missing_or_ambiguous",
+        "2026259": "formal_snapshot_missing_or_ambiguous",
+        "2026260": "formal_snapshot_missing_or_ambiguous",
+        "2026261": "formal_snapshot_missing_or_ambiguous",
+        "2026262": "formal_snapshot_missing_or_ambiguous",
+        "2026263": "formal_snapshot_missing_or_ambiguous",
+        "2026264": "formal_snapshot_missing_or_ambiguous",
+        "2026265": "formal_snapshot_missing_or_ambiguous",
+        "2026266": "formal_snapshot_missing_or_ambiguous",
+        "2026267": "formal_snapshot_missing_or_ambiguous",
+        "2026268": "formal_snapshot_missing_or_ambiguous",
+        "2026269": "formal_snapshot_missing_or_ambiguous",
+        "2026270": "formal_snapshot_missing_or_ambiguous",
+        "2026271": "formal_snapshot_missing_or_ambiguous",
+        "2026272": "formal_snapshot_missing_or_ambiguous",
+        "2026273": "formal_snapshot_missing_or_ambiguous",
+        "2026274": "formal_snapshot_missing_or_ambiguous",
+        "2026275": "formal_snapshot_missing_or_ambiguous",
+        "2026276": "formal_snapshot_missing_or_ambiguous",
+        "2026277": "formal_snapshot_missing_or_ambiguous",
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "v65-auto": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "v7": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "v7-auto": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "special-rule": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "comprehensive": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "ensemble": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "forum-observer": {
+        "2026282": "snapshot_missing",
+        "2026283": "snapshot_missing",
+        "2026284": "snapshot_missing",
+        "2026318": "snapshot_missing",
+        "2026325": "snapshot_missing",
+        "2026326": "snapshot_missing",
+        "2026327": "snapshot_missing",
+        "2026331": "snapshot_missing",
+        "2026333": "snapshot_missing"
+      },
+      "forum49": {
+        "2026316": "snapshot_missing",
+        "2026318": "snapshot_missing",
+        "2026319": "snapshot_missing",
+        "2026322": "snapshot_missing",
+        "2026325": "snapshot_missing",
+        "2026327": "snapshot_missing",
+        "2026329": "snapshot_missing",
+        "2026331": "snapshot_missing",
+        "2026333": "snapshot_missing"
+      }
+    }
+  },
+  "last_30_manual_operations": {
+    "scope": "last_30_ledger_manual_dispatches; success=parent_verified_committed_evidence",
+    "sample_size": 12,
+    "completed": 12,
+    "verified": 6,
+    "failed_or_cancelled": 6,
+    "in_progress": 0,
+    "verified_rate_pct": 50.0,
+    "mean_completed_minutes": 17.2,
+    "by_target": {
+      "both": {
+        "total": 11,
+        "verified": 6
+      },
+      "49": {
+        "total": 1,
+        "verified": 0
+      }
+    },
+    "sample_complete": false,
+    "by_model": {
+      "118": {
+        "requested": 11,
+        "started": 9,
+        "unmatched": 2,
+        "collection_attempts": 7,
+        "effective_collections": 5,
+        "archived_reports": 5,
+        "startup_rate_pct": 81.8,
+        "effective_collection_rate_pct": 71.4,
+        "report_archive_rate_pct": 71.4
+      },
+      "49": {
+        "requested": 12,
+        "started": 11,
+        "unmatched": 1,
+        "collection_attempts": 8,
+        "effective_collections": 6,
+        "archived_reports": 6,
+        "startup_rate_pct": 91.7,
+        "effective_collection_rate_pct": 75.0,
+        "report_archive_rate_pct": 75.0
+      }
+    }
+  },
+  "recovery_dispatches": [],
+  "seven_issue_review": {
+    "schema_version": 1,
+    "issue": "2026332",
+    "updated_at": "2026-11-28T21:51:47.305580+00:00",
+    "issues": {
+      "2026332": {
+        "beijing_date": "2026-11-28",
+        "models": {
+          "118": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "frozen": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              46144343950,
+              46089996323,
+              46069331102
+            ],
+            "verified_runs": [
+              46144343950,
+              46089996323,
+              46069331102
+            ],
+            "failures": [],
+            "manual_requests": 1
+          },
+          "49": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "frozen": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              46144379431,
+              46089992870
+            ],
+            "verified_runs": [
+              46144379431,
+              46089992870,
+              46071378228,
+              46070515084
+            ],
+            "failures": [],
+            "manual_requests": 2
+          }
+        },
+        "recovery_dispatches": []
+      }
+    },
+    "models": {
+      "118": {
+        "observed_issues": 1,
+        "milestones": {
+          "started": 1,
+          "collected": 1,
+          "draft_saved": 1,
+          "frozen": 1,
+          "settled": 1,
+          "synced": 1
+        },
+        "rates_pct": {
+          "started": 100.0,
+          "collected": 100.0,
+          "draft_saved": 100.0,
+          "frozen": 100.0,
+          "settled": 100.0,
+          "synced": 100.0
+        },
+        "manual_requests": 1
+      },
+      "49": {
+        "observed_issues": 1,
+        "milestones": {
+          "started": 1,
+          "collected": 1,
+          "draft_saved": 1,
+          "frozen": 1,
+          "settled": 1,
+          "synced": 1
+        },
+        "rates_pct": {
+          "started": 100.0,
+          "collected": 100.0,
+          "draft_saved": 100.0,
+          "frozen": 100.0,
+          "settled": 100.0,
+          "synced": 100.0
+        },
+        "manual_requests": 2
+      }
+    },
+    "expected_beijing_dates": [
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28"
+    ],
+    "recovery_dispatches": 0,
+    "passed": false
+  },
+  "current_check_findings": [
+    "manual_verified_rate_below_80_pct"
+  ],
+  "findings": [
+    "manual_verified_rate_below_80_pct"
+  ],
+  "notes": "Probe only checks HTTP shell, not actual DOM parsing; reliability counts only completed verified parent workflows. Scheduled runs may dispatch existing guarded recovery workflows."
+}
