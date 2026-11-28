@@ -1,47 +1,63 @@
 {
   "schema_version": 2,
   "issue": "2026333",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46186374425",
   "attempt": 1,
   "event": "schedule",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46186374425",
-  "updated_at": "2026-11-28T20:27:54.443417+00:00",
+  "updated_at": "2026-11-28T20:28:57.857575+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 12,
+  "valid_authors": 12,
+  "successful_post_opens": 74,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 32,
+      "attempted": 32,
+      "opened": 32,
+      "extracted": 32,
+      "completed": 32
     },
     "ordinary": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 353,
+      "attempted": 43,
+      "opened": 42,
+      "extracted": 42,
+      "completed": 42
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 74,
+  "article_details_completed": 74,
+  "last_verified_post": {
+    "author": "黄腾达",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11360136&type=3",
+    "verified_at": "2026-11-28T20:28:57.117163+00:00",
+    "text_length": 141,
+    "text_sha256": "0af57fbb2c2e6adb7d874f1c3c0aa802da45fd609905f72b7df55d22a358e742"
+  },
+  "last_attempted_post": {
+    "author": "黄袍加身法律",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11360135&type=3",
+    "attempt_index": 75
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-11-28T20:28:26.594971+00:00",
+      "featured_queued": 32,
+      "featured_attempted": 32,
+      "featured_completed": 32
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 67",
-  "progress_updated_at": "2026-11-28T20:27:54.133534+00:00",
+  "raw_count": 74,
+  "stage": "detail: 黄袍加身法律 333期双波中特",
+  "progress_updated_at": "2026-11-28T20:28:57.391198+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
