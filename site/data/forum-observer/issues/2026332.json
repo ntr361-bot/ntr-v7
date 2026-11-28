@@ -82,5 +82,17 @@
   "quality_status": "meets_minimum_samples",
   "valid_materials": 95,
   "minimum_valid_materials": 25,
-  "settlement": null
+  "settlement": {
+    "issue": "2026332",
+    "actual": "马",
+    "actual_source": "smart-ledger:/api/results",
+    "drawn_at": "2026-11-28T21:35:30+08:00",
+    "snapshot_digest": "a86e72c3716db502f6fa9f6ce95c0713fa0f7f9c5510da472754ca3330297be2",
+    "snapshot_at": "2026-11-28T12:32:19.069141+00:00",
+    "rank": 12,
+    "top1_hit": false,
+    "top3_hit": false,
+    "top6_hit": false,
+    "classification": "experimental_unverified_leaderboard"
+  }
 }
