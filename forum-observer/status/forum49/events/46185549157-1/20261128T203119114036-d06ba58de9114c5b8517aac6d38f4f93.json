@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46185549157",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46185549157",
+  "updated_at": "2026-11-28T20:31:19.114036+00:00",
+  "error": null,
+  "valid_materials": 106,
+  "valid_authors": 106,
+  "successful_post_opens": 712,
+  "article_details": {
+    "featured": {
+      "queued": 198,
+      "attempted": 198,
+      "opened": 198,
+      "extracted": 198,
+      "completed": 198
+    },
+    "ordinary": {
+      "queued": 643,
+      "attempted": 514,
+      "opened": 514,
+      "extracted": 514,
+      "completed": 514
+    }
+  },
+  "article_texts_extracted": 712,
+  "article_details_completed": 712,
+  "last_verified_post": {
+    "author": "小温柔",
+    "url": "https://49217.com/#/corpusdetail?id=43068348&type=3",
+    "verified_at": "2026-11-28T20:31:18.629483+00:00",
+    "text_length": 110,
+    "text_sha256": "d447ff320cd6b5f05814aaa636f2fa5126ae41996e91f4f3bd460cddb65e753d"
+  },
+  "last_attempted_post": {
+    "author": "小温柔",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43068348&type=3",
+    "attempt_index": 712
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-28T20:23:13.953620+00:00",
+      "featured_queued": 198,
+      "featured_attempted": 198,
+      "featured_completed": 198
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 712,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-11-28T20:31:18.934153+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
