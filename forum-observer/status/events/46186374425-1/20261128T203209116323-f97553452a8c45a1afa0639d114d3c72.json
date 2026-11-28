@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46186374425",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46186374425",
+  "updated_at": "2026-11-28T20:32:09.116323+00:00",
+  "error": null,
+  "valid_materials": 39,
+  "valid_authors": 39,
+  "successful_post_opens": 273,
+  "article_details": {
+    "featured": {
+      "queued": 32,
+      "attempted": 32,
+      "opened": 32,
+      "extracted": 32,
+      "completed": 32
+    },
+    "ordinary": {
+      "queued": 353,
+      "attempted": 241,
+      "opened": 241,
+      "extracted": 241,
+      "completed": 241
+    }
+  },
+  "article_texts_extracted": 273,
+  "article_details_completed": 273,
+  "last_verified_post": {
+    "author": "星星点灯",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11359841&type=3",
+    "verified_at": "2026-11-28T20:32:08.648904+00:00",
+    "text_length": 51,
+    "text_sha256": "0ec04fdd13646ea86697fb722b5676c49b0f21cedd86c11a152c0cc4179b2d80"
+  },
+  "last_attempted_post": {
+    "author": "星星点灯",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11359841&type=3",
+    "attempt_index": 273
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-28T20:28:26.594971+00:00",
+      "featured_queued": 32,
+      "featured_attempted": 32,
+      "featured_completed": 32
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 273,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-11-28T20:32:08.925113+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
