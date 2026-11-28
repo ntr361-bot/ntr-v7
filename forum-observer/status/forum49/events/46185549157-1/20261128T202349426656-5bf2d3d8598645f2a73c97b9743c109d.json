@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46185549157",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46185549157",
+  "updated_at": "2026-11-28T20:23:49.426656+00:00",
+  "error": null,
+  "valid_materials": 44,
+  "valid_authors": 44,
+  "successful_post_opens": 245,
+  "article_details": {
+    "featured": {
+      "queued": 198,
+      "attempted": 198,
+      "opened": 198,
+      "extracted": 198,
+      "completed": 198
+    },
+    "ordinary": {
+      "queued": 643,
+      "attempted": 48,
+      "opened": 47,
+      "extracted": 47,
+      "completed": 47
+    }
+  },
+  "article_texts_extracted": 245,
+  "article_details_completed": 245,
+  "last_verified_post": {
+    "author": "普宁来食茶",
+    "url": "https://49217.com/#/corpusdetail?id=43069460&type=3",
+    "verified_at": "2026-11-28T20:23:48.815818+00:00",
+    "text_length": 282,
+    "text_sha256": "c44e4b53b260a69288f2a3ec9f2c41075952686fd612918af6fffc138e6c9613"
+  },
+  "last_attempted_post": {
+    "author": "光头强杀肖",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43069456&type=3",
+    "attempt_index": 246
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-28T20:23:13.953620+00:00",
+      "featured_queued": 198,
+      "featured_attempted": 198,
+      "featured_completed": 198
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 245,
+  "stage": "detail: 光头强杀肖 无敌六肖",
+  "progress_updated_at": "2026-11-28T20:23:49.055705+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
