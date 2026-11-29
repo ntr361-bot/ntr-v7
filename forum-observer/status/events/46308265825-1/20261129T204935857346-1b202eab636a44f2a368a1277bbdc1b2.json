@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46308265825",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46308265825",
+  "updated_at": "2026-11-29T20:49:35.857346+00:00",
+  "error": null,
+  "valid_materials": 30,
+  "valid_authors": 30,
+  "successful_post_opens": 177,
+  "article_details": {
+    "featured": {
+      "queued": 32,
+      "attempted": 32,
+      "opened": 32,
+      "extracted": 32,
+      "completed": 32
+    },
+    "ordinary": {
+      "queued": 350,
+      "attempted": 146,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    }
+  },
+  "article_texts_extracted": 177,
+  "article_details_completed": 177,
+  "last_verified_post": {
+    "author": "氧宜多硅藻泥",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366717&type=3",
+    "verified_at": "2026-11-29T20:49:35.488421+00:00",
+    "text_length": 3396,
+    "text_sha256": "30ccabce3f47aa074d21facfef959278dad8f51428801d42b6736e6e434ede02"
+  },
+  "last_attempted_post": {
+    "author": "姐就不淑女",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366504&type=3",
+    "attempt_index": 178
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:51.952016+00:00",
+      "featured_queued": 32,
+      "featured_attempted": 32,
+      "featured_completed": 32
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 177,
+  "stage": "detail: 姐就不淑女 自用记录勿参",
+  "progress_updated_at": "2026-11-29T20:49:35.798454+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
