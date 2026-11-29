@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261015097",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261015097",
+  "updated_at": "2026-11-29T12:16:03.870401+00:00",
+  "error": null,
+  "valid_materials": 30,
+  "valid_authors": 30,
+  "successful_post_opens": 137,
+  "article_details": {
+    "featured": {
+      "queued": 56,
+      "attempted": 56,
+      "opened": 56,
+      "extracted": 56,
+      "completed": 56
+    },
+    "ordinary": {
+      "queued": 453,
+      "attempted": 81,
+      "opened": 81,
+      "extracted": 81,
+      "completed": 81
+    }
+  },
+  "article_texts_extracted": 137,
+  "article_details_completed": 137,
+  "last_verified_post": {
+    "author": "弓虽哥欠",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11363506&type=3",
+    "verified_at": "2026-11-29T12:16:03.697745+00:00",
+    "text_length": 31,
+    "text_sha256": "40cad104a627d61500c4859205c9786c6c552807fea73d413e3cafff36dc62fb"
+  },
+  "last_attempted_post": {
+    "author": "弓虽哥欠",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11363506&type=3",
+    "attempt_index": 137
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:15:10.793677+00:00",
+      "featured_queued": 56,
+      "featured_attempted": 56,
+      "featured_completed": 56
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 137,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-11-29T12:16:03.832412+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
