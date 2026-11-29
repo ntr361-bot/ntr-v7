@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261019602",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261019602",
+  "updated_at": "2026-11-29T12:27:33.664203+00:00",
+  "error": null,
+  "valid_materials": 142,
+  "valid_authors": 142,
+  "successful_post_opens": 610,
+  "article_details": {
+    "featured": {
+      "queued": 128,
+      "attempted": 128,
+      "opened": 128,
+      "extracted": 128,
+      "completed": 128
+    },
+    "ordinary": {
+      "queued": 767,
+      "attempted": 482,
+      "opened": 482,
+      "extracted": 480,
+      "completed": 482
+    }
+  },
+  "article_texts_extracted": 608,
+  "article_details_completed": 610,
+  "last_verified_post": {
+    "author": "就问你稳不稳",
+    "url": "https://49217.com/#/corpusdetail?id=43073973&type=3",
+    "verified_at": "2026-11-29T12:27:33.067288+00:00",
+    "text_length": 103,
+    "text_sha256": "4f0b6279fbdbc5bfa045cfca884da411ac1ddc83723eefdbc0f3fce10dbce9c4"
+  },
+  "last_attempted_post": {
+    "author": "就问你稳不稳",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43073973&type=3",
+    "attempt_index": 610
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:19:15.823755+00:00",
+      "featured_queued": 128,
+      "featured_attempted": 128,
+      "featured_completed": 128
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 608,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-11-29T12:27:33.490729+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 2
+  },
+  "coverage_label": null
+}
