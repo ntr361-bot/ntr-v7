@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261019602",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261019602",
+  "updated_at": "2026-11-29T12:20:09.691378+00:00",
+  "error": null,
+  "valid_materials": 51,
+  "valid_authors": 51,
+  "successful_post_opens": 198,
+  "article_details": {
+    "featured": {
+      "queued": 128,
+      "attempted": 128,
+      "opened": 128,
+      "extracted": 128,
+      "completed": 128
+    },
+    "ordinary": {
+      "queued": 767,
+      "attempted": 71,
+      "opened": 70,
+      "extracted": 70,
+      "completed": 70
+    }
+  },
+  "article_texts_extracted": 198,
+  "article_details_completed": 198,
+  "last_verified_post": {
+    "author": "又欠欢",
+    "url": "https://49217.com/#/corpusdetail?id=43076239&type=3",
+    "verified_at": "2026-11-29T12:20:09.362936+00:00",
+    "text_length": 690,
+    "text_sha256": "7901f66a630df547f390ba066b1c7ac3e4baaaa165c3393f17a6b0bb79483e3a"
+  },
+  "last_attempted_post": {
+    "author": "赢爆巡",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43076235&type=3",
+    "attempt_index": 199
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:19:15.823755+00:00",
+      "featured_queued": 128,
+      "featured_attempted": 128,
+      "featured_completed": 128
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 198,
+  "stage": "detail: 赢爆巡 七肖中特",
+  "progress_updated_at": "2026-11-29T12:20:09.639981+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
