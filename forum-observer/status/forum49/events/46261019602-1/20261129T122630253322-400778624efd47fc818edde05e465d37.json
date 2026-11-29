@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261019602",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261019602",
+  "updated_at": "2026-11-29T12:26:30.253322+00:00",
+  "error": null,
+  "valid_materials": 133,
+  "valid_authors": 133,
+  "successful_post_opens": 563,
+  "article_details": {
+    "featured": {
+      "queued": 128,
+      "attempted": 128,
+      "opened": 128,
+      "extracted": 128,
+      "completed": 128
+    },
+    "ordinary": {
+      "queued": 767,
+      "attempted": 436,
+      "opened": 435,
+      "extracted": 433,
+      "completed": 435
+    }
+  },
+  "article_texts_extracted": 561,
+  "article_details_completed": 563,
+  "last_verified_post": {
+    "author": "昊昊呀",
+    "url": "https://49217.com/#/corpusdetail?id=43074222&type=3",
+    "verified_at": "2026-11-29T12:26:28.602223+00:00",
+    "text_length": 54,
+    "text_sha256": "9e349fc4aec0d649b946eb9d11f1475737ef8fab117b72401c9b336128e11237"
+  },
+  "last_attempted_post": {
+    "author": "出家人不打诳语",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43074286&type=3",
+    "attempt_index": 564
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:19:15.823755+00:00",
+      "featured_queued": 128,
+      "featured_attempted": 128,
+      "featured_completed": 128
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 561,
+  "stage": "detail: 出家人不打诳语 专业杀尾",
+  "progress_updated_at": "2026-11-29T12:26:29.386870+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 2
+  },
+  "coverage_label": null
+}
