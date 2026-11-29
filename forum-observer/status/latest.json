@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "46308265825",
   "attempt": 1,
   "event": "schedule",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46308265825",
-  "updated_at": "2026-11-29T20:51:43.261732+00:00",
+  "updated_at": "2026-11-29T20:52:36.879657+00:00",
   "error": null,
-  "valid_materials": 47,
-  "valid_authors": 47,
-  "successful_post_opens": 325,
+  "valid_materials": 53,
+  "valid_authors": 53,
+  "successful_post_opens": 382,
   "article_details": {
     "featured": {
       "queued": 32,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 350,
-      "attempted": 293,
-      "opened": 293,
-      "extracted": 293,
-      "completed": 293
+      "attempted": 350,
+      "opened": 350,
+      "extracted": 350,
+      "completed": 350
     }
   },
-  "article_texts_extracted": 325,
-  "article_details_completed": 325,
+  "article_texts_extracted": 382,
+  "article_details_completed": 382,
   "last_verified_post": {
-    "author": "幸运星星",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366262&type=3",
-    "verified_at": "2026-11-29T20:51:42.900328+00:00",
-    "text_length": 862,
-    "text_sha256": "ea5b7976c237ffb510f70a1db38de7889e343c9271d975bf640406de00ee8ced"
+    "author": "头条号",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "verified_at": "2026-11-29T20:52:35.566805+00:00",
+    "text_length": 724,
+    "text_sha256": "04f01704bd04579a7cba517f70acf5075d9836a4376e27afc7c94360e401a6fe"
   },
   "last_attempted_post": {
-    "author": "幸运星星",
+    "author": "头条号",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366262&type=3",
-    "attempt_index": 325
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "attempt_index": 382
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 325,
-  "stage": "detail_complete",
-  "progress_updated_at": "2026-11-29T20:51:43.091128+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 382,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-29T20:52:36.294439+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
