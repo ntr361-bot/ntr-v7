@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "issue": "2026332",
-  "attempts": 5,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46193012369",
-  "checked_at": "2026-11-28T21:44:44.448386+00:00",
-  "last_settlement_at": "2026-11-28T21:20:46.193104+00:00",
+  "issue": "2026333",
+  "attempts": 1,
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46312235548",
+  "checked_at": "2026-11-29T21:28:58.482271+00:00",
+  "last_settlement_at": "2026-11-29T21:28:58.482271+00:00",
   "draw_confirmed": true,
   "expected_count": 11,
   "settled_count": 11,
@@ -13,89 +13,89 @@
       "id": "v65-50",
       "label": "50期",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "v65-100",
       "label": "100期",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "v65-all",
       "label": "全部历史",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "v65-auto",
       "label": "自动学习V6.5",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "v7",
       "label": "整合V7",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "special-rule",
       "label": "特别规律",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "ensemble",
       "label": "集成预测",
       "state": "settled",
-      "actual": "马",
-      "special_number": "13"
+      "actual": "鼠",
+      "special_number": "43"
     },
     {
       "id": "forum-observer",
       "label": "118论坛模型",
       "state": "settled",
-      "digest": "a86e72c3716db502f6fa9f6ce95c0713fa0f7f9c5510da472754ca3330297be2",
-      "actual": "马",
-      "rank": 12,
-      "top6_hit": false,
+      "digest": "0bf1f169abab2369577836329ead236c73c3474155b4a7a95d83fa84173c6358",
+      "actual": "鼠",
+      "rank": 5,
+      "top6_hit": true,
       "author_statistics": "settled"
     },
     {
       "id": "forum49",
       "label": "49论坛模型",
       "state": "settled",
-      "digest": "0108c8ff491579d6d8c45f0fbc697e8086bb17db79a0da94b4a4cac67d8ac8a8",
-      "actual": "马",
-      "rank": 12,
-      "top6_hit": false,
+      "digest": "31fdcb7e20c7ad3d30ad76cb0f702bce76938eb433ceffee264d8bd5f4dabb7f",
+      "actual": "鼠",
+      "rank": 6,
+      "top6_hit": true,
       "author_statistics": "settled"
     }
   ],
   "new_forum_settlements": {
-    "forum-observer": 0,
-    "forum49": 0
+    "forum-observer": 1,
+    "forum49": 1
   },
   "historical_findings": {
     "v65-50": {
@@ -204,7 +204,7 @@
       "2026326": "snapshot_missing",
       "2026327": "snapshot_missing",
       "2026331": "snapshot_missing",
-      "2026333": "snapshot_missing"
+      "2026334": "snapshot_missing"
     },
     "forum49": {
       "2026316": "snapshot_missing",
@@ -215,25 +215,10 @@
       "2026327": "snapshot_missing",
       "2026329": "snapshot_missing",
       "2026331": "snapshot_missing",
-      "2026333": "snapshot_missing"
+      "2026334": "snapshot_missing"
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-50",
-      "v65-100",
-      "v65-all",
-      "v65-auto",
-      "v7",
-      "v7-auto",
-      "special-rule",
-      "comprehensive",
-      "ensemble"
-    ],
-    "checked_at": "2026-11-28T21:44:48.551356+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
