@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:47:32.118918+00:00",
+  "error": null,
+  "valid_materials": 37,
+  "valid_authors": 37,
+  "successful_post_opens": 228,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 186,
+      "opened": 186,
+      "extracted": 186,
+      "completed": 186
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 43,
+      "opened": 42,
+      "extracted": 42,
+      "completed": 42
+    }
+  },
+  "article_texts_extracted": 228,
+  "article_details_completed": 228,
+  "last_verified_post": {
+    "author": "初心方得",
+    "url": "https://49217.com/#/corpusdetail?id=43077851&type=3",
+    "verified_at": "2026-11-29T20:47:31.902815+00:00",
+    "text_length": 4,
+    "text_sha256": "e9f2292da61219c781612cf2888c36c985aae59facbd84f53061f0ba6ccf37a3"
+  },
+  "last_attempted_post": {
+    "author": "码夫一拳",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077853&type=3",
+    "attempt_index": 229
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:04.217888+00:00",
+      "featured_queued": 186,
+      "featured_attempted": 186,
+      "featured_completed": 186
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 228,
+  "stage": "detail: 码夫一拳 开4条金都选不到，特别号码。真是时运",
+  "progress_updated_at": "2026-11-29T20:47:32.066943+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
