@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "report_published",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:58:34.127079+00:00",
+  "error": null,
+  "valid_materials": 113,
+  "valid_authors": 113,
+  "successful_post_opens": 964,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 186,
+      "opened": 186,
+      "extracted": 186,
+      "completed": 186
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 778,
+      "opened": 778,
+      "extracted": 778,
+      "completed": 778
+    }
+  },
+  "article_texts_extracted": 964,
+  "article_details_completed": 964,
+  "last_verified_post": {
+    "author": "夏已季末",
+    "url": "https://49217.com/#/corpusdetail?id=43076538&type=3",
+    "verified_at": "2026-11-29T20:58:24.228664+00:00",
+    "text_length": 826,
+    "text_sha256": "24a4c04d8e07b88f4726a2452f21e5745ffe32f1c004786b75d63d25ca5744c0"
+  },
+  "last_attempted_post": {
+    "author": "夏已季末",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43076538&type=3",
+    "attempt_index": 964
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:04.217888+00:00",
+      "featured_queued": 186,
+      "featured_attempted": 186,
+      "featured_completed": 186
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 964,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-29T20:58:25.357935+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": false,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
+}
