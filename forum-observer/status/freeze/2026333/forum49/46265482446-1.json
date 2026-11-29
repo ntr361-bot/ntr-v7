@@ -1,0 +1,23 @@
+{
+  "issue": "2026333",
+  "model": "forum49",
+  "phase": "manual",
+  "run_id": "46265482446",
+  "run_attempt": 1,
+  "failures": [
+    "HTTP Error 404: Not Found",
+    "HTTP Error 404: Not Found",
+    "HTTP Error 404: Not Found"
+  ],
+  "snapshot_path": "forum-observer/forum49/issues/2026333/snapshot.json",
+  "ledger_sync": "ledger_readback_failed",
+  "retry_count": 0,
+  "source": "manual",
+  "report_generated_at": "2026-11-29T12:34:46.906057+00:00",
+  "report_sha256": "db2b53d8a5155d45d4a02faf77c65e61c3786e1e020b9f192c79dce5d7a9ecf4",
+  "frozen_by_run_id": "46265482446",
+  "frozen_at": "2026-11-29T21:04:20.624725+08:00",
+  "digest": "31fdcb7e20c7ad3d30ad76cb0f702bce76938eb433ceffee264d8bd5f4dabb7f",
+  "frozen_report_sha256": "c6de2c7e07f0162a0e4ee8dcda44b0b4dc43a36d0a76ddc10328481e1c288195",
+  "ledger_retry_count": 2
+}
