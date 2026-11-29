@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261015097",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261015097",
+  "updated_at": "2026-11-29T12:20:19.091768+00:00",
+  "error": null,
+  "valid_materials": 68,
+  "valid_authors": 68,
+  "successful_post_opens": 390,
+  "article_details": {
+    "featured": {
+      "queued": 56,
+      "attempted": 56,
+      "opened": 56,
+      "extracted": 56,
+      "completed": 56
+    },
+    "ordinary": {
+      "queued": 453,
+      "attempted": 335,
+      "opened": 334,
+      "extracted": 334,
+      "completed": 334
+    }
+  },
+  "article_texts_extracted": 390,
+  "article_details_completed": 390,
+  "last_verified_post": {
+    "author": "梦蝶语",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11359890&type=3",
+    "verified_at": "2026-11-29T12:20:17.632792+00:00",
+    "text_length": 247,
+    "text_sha256": "c23d0144e77d0694d455e99d0e30e3e0cb09f15432ec99b1d9765dcde0715ebd"
+  },
+  "last_attempted_post": {
+    "author": "山楂味的诗",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11359889&type=3",
+    "attempt_index": 391
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:15:10.793677+00:00",
+      "featured_queued": 56,
+      "featured_attempted": 56,
+      "featured_completed": 56
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 390,
+  "stage": "detail: 山楂味的诗 333期：合数，兄弟们，要致富就冲呀",
+  "progress_updated_at": "2026-11-29T12:20:18.264778+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
