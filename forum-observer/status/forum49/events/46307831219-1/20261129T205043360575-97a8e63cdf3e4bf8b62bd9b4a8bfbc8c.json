@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:50:43.360575+00:00",
+  "error": null,
+  "valid_materials": 58,
+  "valid_authors": 58,
+  "successful_post_opens": 486,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 186,
+      "opened": 186,
+      "extracted": 186,
+      "completed": 186
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 301,
+      "opened": 300,
+      "extracted": 300,
+      "completed": 300
+    }
+  },
+  "article_texts_extracted": 486,
+  "article_details_completed": 486,
+  "last_verified_post": {
+    "author": "夜阑卧听风吹雨",
+    "url": "https://49217.com/#/corpusdetail?id=43077399&type=3",
+    "verified_at": "2026-11-29T20:50:42.811227+00:00",
+    "text_length": 294,
+    "text_sha256": "84e9b1ed697064b434460694eb78cb5b5d84ecd8ead728194630fdbc8191dab7"
+  },
+  "last_attempted_post": {
+    "author": "某月某日",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077398&type=3",
+    "attempt_index": 487
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:04.217888+00:00",
+      "featured_queued": 186,
+      "featured_attempted": 186,
+      "featured_completed": 186
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 486,
+  "stage": "detail: 某月某日 334期：《四肖至一码》 发财之道！",
+  "progress_updated_at": "2026-11-29T20:50:43.090956+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
