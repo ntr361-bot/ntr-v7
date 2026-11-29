@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:56:01.746613+00:00",
+  "error": null,
+  "valid_materials": 96,
+  "valid_authors": 96,
+  "successful_post_opens": 831,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 186,
+      "opened": 186,
+      "extracted": 186,
+      "completed": 186
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 646,
+      "opened": 645,
+      "extracted": 645,
+      "completed": 645
+    }
+  },
+  "article_texts_extracted": 831,
+  "article_details_completed": 831,
+  "last_verified_post": {
+    "author": "彩乐半生",
+    "url": "https://49217.com/#/corpusdetail?id=43076836&type=3",
+    "verified_at": "2026-11-29T20:56:00.802060+00:00",
+    "text_length": 303,
+    "text_sha256": "61fc98a4cd2c019cf25622bc2a2be5246c82dfecca482f12c216e3dba437c13f"
+  },
+  "last_attempted_post": {
+    "author": "江晚吟",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43076835&type=3",
+    "attempt_index": 832
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:04.217888+00:00",
+      "featured_queued": 186,
+      "featured_attempted": 186,
+      "featured_completed": 186
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 831,
+  "stage": "detail: 江晚吟 334期:单双必中",
+  "progress_updated_at": "2026-11-29T20:56:01.280653+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
