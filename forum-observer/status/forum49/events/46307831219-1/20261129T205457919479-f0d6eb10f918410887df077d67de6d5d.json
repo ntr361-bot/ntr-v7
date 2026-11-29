@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:54:57.919479+00:00",
+  "error": null,
+  "valid_materials": 89,
+  "valid_authors": 89,
+  "successful_post_opens": 767,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 186,
+      "opened": 186,
+      "extracted": 186,
+      "completed": 186
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 581,
+      "opened": 581,
+      "extracted": 581,
+      "completed": 581
+    }
+  },
+  "article_texts_extracted": 767,
+  "article_details_completed": 767,
+  "last_verified_post": {
+    "author": "冷辰雪",
+    "url": "https://49217.com/#/corpusdetail?id=43077052&type=3",
+    "verified_at": "2026-11-29T20:54:57.501499+00:00",
+    "text_length": 44,
+    "text_sha256": "2b367ec12d2a0aee2d3dd3a8ff8d40e95bf610e8dc3735e961d57bc9be93e1ab"
+  },
+  "last_attempted_post": {
+    "author": "冷辰雪",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077052&type=3",
+    "attempt_index": 767
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:04.217888+00:00",
+      "featured_queued": 186,
+      "featured_attempted": 186,
+      "featured_completed": 186
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 767,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-11-29T20:54:57.727586+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
