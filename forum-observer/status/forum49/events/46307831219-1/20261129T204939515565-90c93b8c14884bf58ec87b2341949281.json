@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:49:39.515565+00:00",
+  "error": null,
+  "valid_materials": 53,
+  "valid_authors": 53,
+  "successful_post_opens": 405,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 186,
+      "opened": 186,
+      "extracted": 186,
+      "completed": 186
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 220,
+      "opened": 219,
+      "extracted": 219,
+      "completed": 219
+    }
+  },
+  "article_texts_extracted": 405,
+  "article_details_completed": 405,
+  "last_verified_post": {
+    "author": "赚钱找六合",
+    "url": "https://49217.com/#/corpusdetail?id=43077417&type=3",
+    "verified_at": "2026-11-29T20:49:38.945448+00:00",
+    "text_length": 99,
+    "text_sha256": "937734f05a8c2ce89ba2b69d5c56a88a9a379997700196facd71d555c777f242"
+  },
+  "last_attempted_post": {
+    "author": "千意万元",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077508&type=3",
+    "attempt_index": 406
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:04.217888+00:00",
+      "featured_queued": 186,
+      "featured_attempted": 186,
+      "featured_completed": 186
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 405,
+  "stage": "detail: 千意万元 自留杀一肖",
+  "progress_updated_at": "2026-11-29T20:49:39.192625+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
