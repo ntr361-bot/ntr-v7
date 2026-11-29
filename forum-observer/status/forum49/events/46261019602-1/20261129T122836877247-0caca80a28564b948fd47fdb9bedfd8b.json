@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261019602",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261019602",
+  "updated_at": "2026-11-29T12:28:36.877247+00:00",
+  "error": null,
+  "valid_materials": 151,
+  "valid_authors": 151,
+  "successful_post_opens": 654,
+  "article_details": {
+    "featured": {
+      "queued": 128,
+      "attempted": 128,
+      "opened": 128,
+      "extracted": 128,
+      "completed": 128
+    },
+    "ordinary": {
+      "queued": 767,
+      "attempted": 527,
+      "opened": 526,
+      "extracted": 523,
+      "completed": 526
+    }
+  },
+  "article_texts_extracted": 651,
+  "article_details_completed": 654,
+  "last_verified_post": {
+    "author": "小课堂",
+    "url": "https://49217.com/#/corpusdetail?id=43073364&type=3",
+    "verified_at": "2026-11-29T12:28:35.530019+00:00",
+    "text_length": 1116,
+    "text_sha256": "0712069f418a59836a19097adfc5d9b04225709addbd4af192ab6c45f2e7805c"
+  },
+  "last_attempted_post": {
+    "author": "截湖了",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43073529&type=3",
+    "attempt_index": 655
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:19:15.823755+00:00",
+      "featured_queued": 128,
+      "featured_attempted": 128,
+      "featured_completed": 128
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 651,
+  "stage": "detail: 截湖了 即兴发挥",
+  "progress_updated_at": "2026-11-29T12:28:36.457097+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 3
+  },
+  "coverage_label": null
+}
