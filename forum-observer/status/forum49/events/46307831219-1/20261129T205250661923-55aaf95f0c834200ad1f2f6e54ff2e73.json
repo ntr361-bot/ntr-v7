@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:52:50.661923+00:00",
+  "error": null,
+  "valid_materials": 72,
+  "valid_authors": 72,
+  "successful_post_opens": 634,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 186,
+      "opened": 186,
+      "extracted": 186,
+      "completed": 186
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 449,
+      "opened": 448,
+      "extracted": 448,
+      "completed": 448
+    }
+  },
+  "article_texts_extracted": 634,
+  "article_details_completed": 634,
+  "last_verified_post": {
+    "author": "满桃花",
+    "url": "https://49217.com/#/corpusdetail?id=43077115&type=3",
+    "verified_at": "2026-11-29T20:52:50.090161+00:00",
+    "text_length": 51,
+    "text_sha256": "8d13a4bf6c2f7023170d18567ee649878c447facb1827003baa15a281d0ace6b"
+  },
+  "last_attempted_post": {
+    "author": "成琪儿",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077112&type=3",
+    "attempt_index": 635
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:04.217888+00:00",
+      "featured_queued": 186,
+      "featured_attempted": 186,
+      "featured_completed": 186
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 634,
+  "stage": "detail: 成琪儿 一波，姐妹们，靠它好过靠男人",
+  "progress_updated_at": "2026-11-29T20:52:50.474639+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
