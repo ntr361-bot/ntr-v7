@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:46:27.456625+00:00",
+  "error": null,
+  "valid_materials": 22,
+  "valid_authors": 22,
+  "successful_post_opens": 124,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 125,
+      "opened": 124,
+      "extracted": 124,
+      "completed": 124
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 124,
+  "article_details_completed": 124,
+  "last_verified_post": {
+    "author": "好运佳",
+    "url": "https://49217.com/#/corpusdetail?id=43076794&type=3",
+    "verified_at": "2026-11-29T20:46:26.856678+00:00",
+    "text_length": 265,
+    "text_sha256": "ac59e434a0b075308d52013872a89896c56a10f1af6965da35fe8331bfde8968"
+  },
+  "last_attempted_post": {
+    "author": "勤奋的毛毛姐",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43076612&type=3",
+    "attempt_index": 125
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 124,
+  "stage": "detail: 勤奋的毛毛姐 334期杀一肖6肖中特",
+  "progress_updated_at": "2026-11-29T20:46:26.933625+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
