@@ -1,47 +1,63 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46308265825",
   "attempt": 1,
   "event": "schedule",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46308265825",
-  "updated_at": "2026-11-29T20:47:28.421936+00:00",
+  "updated_at": "2026-11-29T20:48:32.254481+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 20,
+  "valid_authors": 20,
+  "successful_post_opens": 92,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 32,
+      "attempted": 32,
+      "opened": 32,
+      "extracted": 32,
+      "completed": 32
     },
     "ordinary": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 350,
+      "attempted": 61,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 92,
+  "article_details_completed": 92,
+  "last_verified_post": {
+    "author": "叶落知秋",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366931&type=3",
+    "verified_at": "2026-11-29T20:48:31.505249+00:00",
+    "text_length": 52,
+    "text_sha256": "f3271ea5a873309878341858b9602ce999769cc3f6886e395b54dbc34d3a616f"
+  },
+  "last_attempted_post": {
+    "author": "花容月貌",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366930&type=3",
+    "attempt_index": 93
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:51.952016+00:00",
+      "featured_queued": 32,
+      "featured_attempted": 32,
+      "featured_completed": 32
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 71",
-  "progress_updated_at": "2026-11-29T20:47:28.317234+00:00",
+  "raw_count": 92,
+  "stage": "detail: 花容月貌 334期：四肖中特",
+  "progress_updated_at": "2026-11-29T20:48:31.721930+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
