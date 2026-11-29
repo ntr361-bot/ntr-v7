@@ -1,0 +1,3686 @@
+{
+  "issue": "2026333",
+  "fetched_at": "2026-11-29T12:34:46.906057+00:00",
+  "ranking": [
+    {
+      "rank": 1,
+      "zodiac": "鸡",
+      "score": 16.521356
+    },
+    {
+      "rank": 2,
+      "zodiac": "虎",
+      "score": 15.811364
+    },
+    {
+      "rank": 3,
+      "zodiac": "龙",
+      "score": 15.719733
+    },
+    {
+      "rank": 4,
+      "zodiac": "猪",
+      "score": 15.678896
+    },
+    {
+      "rank": 5,
+      "zodiac": "狗",
+      "score": 15.362482
+    },
+    {
+      "rank": 6,
+      "zodiac": "鼠",
+      "score": 14.784452
+    },
+    {
+      "rank": 7,
+      "zodiac": "兔",
+      "score": 14.744228
+    },
+    {
+      "rank": 8,
+      "zodiac": "蛇",
+      "score": 14.545491
+    },
+    {
+      "rank": 9,
+      "zodiac": "羊",
+      "score": 13.347763
+    },
+    {
+      "rank": 10,
+      "zodiac": "牛",
+      "score": 13.299387
+    },
+    {
+      "rank": 11,
+      "zodiac": "猴",
+      "score": 12.406602
+    },
+    {
+      "rank": 12,
+      "zodiac": "马",
+      "score": 8.778247
+    }
+  ],
+  "top1": [
+    "鸡"
+  ],
+  "top3": [
+    "鸡",
+    "虎",
+    "龙"
+  ],
+  "top6": [
+    "鸡",
+    "虎",
+    "龙",
+    "猪",
+    "狗",
+    "鼠"
+  ],
+  "valid_materials": 171,
+  "scoring_rule_version": "2026-11-06-one-author-9-8-7-6-priority-v10",
+  "scoring_rules": {
+    "minimum_recommendation_zodiacs": 6,
+    "kill_zodiac_vote": "remaining_zodiacs",
+    "kill_numbers_as_zodiacs": false,
+    "numbers_as_whole_zodiacs": false,
+    "explicit_zodiac_evidence": true,
+    "weight_per_material": 1,
+    "max_materials_per_author_per_issue": 1,
+    "independent_text_audit": true,
+    "named_group_plus_two": "same_article_verified_six_plus_two",
+    "colour_group_two_of_three": "same_article_verified_three_colour_legend_two_chosen",
+    "result_placeholder_is_not_uncertainty": true,
+    "kill_zodiac_max_count": 6,
+    "one_author_play_priority": "nine_eight_seven_six_other_recommendation_then_valid_kill",
+    "same_priority_tiebreak": "earliest_source_published_at_then_stable_source_identity",
+    "uncertain_materials": "excluded",
+    "other_issue_or_drawn_result_line": "excluded_for_all_rows",
+    "author_ratio": null
+  },
+  "material_counts": {
+    "recommend": 100,
+    "kill_zodiac": 71
+  },
+  "classification": "experimental_unverified_leaderboard",
+  "minimum_valid_materials": 25,
+  "quality_status": "meets_minimum_samples",
+  "collection_status": "ready_observation",
+  "evidence_refs": [
+    {
+      "author": "梦游天神",
+      "url": "https://49217.com/#/corpusdetail?id=43068402&type=3"
+    },
+    {
+      "author": "杨过去",
+      "url": "https://49217.com/#/corpusdetail?id=43074302&type=3"
+    },
+    {
+      "author": "主五六",
+      "url": "https://49217.com/#/corpusdetail?id=43073498&type=3"
+    },
+    {
+      "author": "缘姑娘",
+      "url": "https://49217.com/#/corpusdetail?id=43073271&type=3"
+    },
+    {
+      "author": "九万字耶",
+      "url": "https://49217.com/#/corpusdetail?id=43073084&type=3"
+    },
+    {
+      "author": "吸金大法",
+      "url": "https://49217.com/#/corpusdetail?id=43074920&type=3"
+    },
+    {
+      "author": "泉州打工人",
+      "url": "https://49217.com/#/corpusdetail?id=43068204&type=3"
+    },
+    {
+      "author": "九次拒绝王阿姨",
+      "url": "https://49217.com/#/corpusdetail?id=43074095&type=3"
+    },
+    {
+      "author": "好运佳",
+      "url": "https://49217.com/#/corpusdetail?id=43068258&type=3"
+    },
+    {
+      "author": "墨羽尘曦",
+      "url": "https://49217.com/#/corpusdetail?id=43074042&type=3"
+    },
+    {
+      "author": "不吐不快",
+      "url": "https://49217.com/#/corpusdetail?id=43068747&type=3"
+    },
+    {
+      "author": "冰美式一大杯",
+      "url": "https://49217.com/#/corpusdetail?id=43068263&type=3"
+    },
+    {
+      "author": "数据研究华哥",
+      "url": "https://49217.com/#/corpusdetail?id=43076286&type=3"
+    },
+    {
+      "author": "迷迷风",
+      "url": "https://49217.com/#/corpusdetail?id=43068343&type=3"
+    },
+    {
+      "author": "小鸡不尿尿",
+      "url": "https://49217.com/#/corpusdetail?id=43068197&type=3"
+    },
+    {
+      "author": "郭哥心水",
+      "url": "https://49217.com/#/corpusdetail?id=43072950&type=3"
+    },
+    {
+      "author": "乐享天下啊",
+      "url": "https://49217.com/#/corpusdetail?id=43068459&type=3"
+    },
+    {
+      "author": "海边捡石头",
+      "url": "https://49217.com/#/corpusdetail?id=43073467&type=3"
+    },
+    {
+      "author": "肯定中的",
+      "url": "https://49217.com/#/corpusdetail?id=43068219&type=3"
+    },
+    {
+      "author": "万利聚归",
+      "url": "https://49217.com/#/corpusdetail?id=43068780&type=3"
+    },
+    {
+      "author": "半颗糖的忧伤",
+      "url": "https://49217.com/#/corpusdetail?id=43068294&type=3"
+    },
+    {
+      "author": "六合皇子",
+      "url": "https://49217.com/#/corpusdetail?id=43075697&type=3"
+    },
+    {
+      "author": "细腻透亮",
+      "url": "https://49217.com/#/corpusdetail?id=43076005&type=3"
+    },
+    {
+      "author": "因为梦想所以折腾",
+      "url": "https://49217.com/#/corpusdetail?id=43068434&type=3"
+    },
+    {
+      "author": "陈龙稳小号",
+      "url": "https://49217.com/#/corpusdetail?id=43068372&type=3"
+    },
+    {
+      "author": "南安啊狗大",
+      "url": "https://49217.com/#/corpusdetail?id=43068295&type=3"
+    },
+    {
+      "author": "无敌小妹",
+      "url": "https://49217.com/#/corpusdetail?id=43068392&type=3"
+    },
+    {
+      "author": "稳中之稳",
+      "url": "https://49217.com/#/corpusdetail?id=43069467&type=3"
+    },
+    {
+      "author": "稳中之稳",
+      "url": "https://49217.com/#/corpusdetail?id=43069533&type=3"
+    },
+    {
+      "author": "稳中之稳",
+      "url": "https://49217.com/#/corpusdetail?id=43069597&type=3"
+    },
+    {
+      "author": "福神到",
+      "url": "https://49217.com/#/corpusdetail?id=43068125&type=3"
+    },
+    {
+      "author": "勤奋的毛毛姐",
+      "url": "https://49217.com/#/corpusdetail?id=43068248&type=3"
+    },
+    {
+      "author": "广东壹码神",
+      "url": "https://49217.com/#/corpusdetail?id=43070488&type=3"
+    },
+    {
+      "author": "广东壹码神",
+      "url": "https://49217.com/#/corpusdetail?id=43070489&type=3"
+    },
+    {
+      "author": "那就逆天而行吧",
+      "url": "https://49217.com/#/corpusdetail?id=43068793&type=3"
+    },
+    {
+      "author": "广州增压器",
+      "url": "https://49217.com/#/corpusdetail?id=43068364&type=3"
+    },
+    {
+      "author": "每天一波",
+      "url": "https://49217.com/#/corpusdetail?id=43075704&type=3"
+    },
+    {
+      "author": "穿人字拖的表",
+      "url": "https://49217.com/#/corpusdetail?id=43075671&type=3"
+    },
+    {
+      "author": "勇哥是我",
+      "url": "https://49217.com/#/corpusdetail?id=43075687&type=3"
+    },
+    {
+      "author": "伟哥围特",
+      "url": "https://49217.com/#/corpusdetail?id=43068260&type=3"
+    },
+    {
+      "author": "勇哥是我",
+      "url": "https://49217.com/#/corpusdetail?id=43075653&type=3"
+    },
+    {
+      "author": "勇哥是我",
+      "url": "https://49217.com/#/corpusdetail?id=43075637&type=3"
+    },
+    {
+      "author": "长期跟综必种",
+      "url": "https://49217.com/#/corpusdetail?id=43075627&type=3"
+    },
+    {
+      "author": "超级学问",
+      "url": "https://49217.com/#/corpusdetail?id=43068338&type=3"
+    },
+    {
+      "author": "弱水万千只取一瓢",
+      "url": "https://49217.com/#/corpusdetail?id=43068486&type=3"
+    },
+    {
+      "author": "超大啊",
+      "url": "https://49217.com/#/corpusdetail?id=43068389&type=3"
+    },
+    {
+      "author": "黄瓜心水",
+      "url": "https://49217.com/#/corpusdetail?id=43068119&type=3"
+    },
+    {
+      "author": "黄瓜心水",
+      "url": "https://49217.com/#/corpusdetail?id=43070485&type=3"
+    },
+    {
+      "author": "蝴蝶醉酒",
+      "url": "https://49217.com/#/corpusdetail?id=43068510&type=3"
+    },
+    {
+      "author": "超大啊",
+      "url": "https://49217.com/#/corpusdetail?id=43068625&type=3"
+    },
+    {
+      "author": "弱水万千只取一瓢",
+      "url": "https://49217.com/#/corpusdetail?id=43074446&type=3"
+    },
+    {
+      "author": "勤奋的毛毛姐",
+      "url": "https://49217.com/#/corpusdetail?id=43068333&type=3"
+    },
+    {
+      "author": "东西贵",
+      "url": "https://49217.com/#/corpusdetail?id=43068473&type=3"
+    },
+    {
+      "author": "爱算码的路遥",
+      "url": "https://49217.com/#/corpusdetail?id=43068298&type=3"
+    },
+    {
+      "author": "爱算码的路遥",
+      "url": "https://49217.com/#/corpusdetail?id=43068251&type=3"
+    },
+    {
+      "author": "原创作品",
+      "url": "https://49217.com/#/corpusdetail?id=43068885&type=3"
+    },
+    {
+      "author": "敢赌敢博",
+      "url": "https://49217.com/#/corpusdetail?id=43068611&type=3"
+    },
+    {
+      "author": "随风大哥哥",
+      "url": "https://49217.com/#/corpusdetail?id=43068699&type=3"
+    },
+    {
+      "author": "南海观世音",
+      "url": "https://49217.com/#/corpusdetail?id=43074793&type=3"
+    },
+    {
+      "author": "唯品会特卖",
+      "url": "https://49217.com/#/corpusdetail?id=43074707&type=3"
+    },
+    {
+      "author": "南海观世音",
+      "url": "https://49217.com/#/corpusdetail?id=43074771&type=3"
+    },
+    {
+      "author": "欧阳修手机",
+      "url": "https://49217.com/#/corpusdetail?id=43074511&type=3"
+    },
+    {
+      "author": "欧阳修手机",
+      "url": "https://49217.com/#/corpusdetail?id=43074617&type=3"
+    },
+    {
+      "author": "欧阳修手机",
+      "url": "https://49217.com/#/corpusdetail?id=43074527&type=3"
+    },
+    {
+      "author": "东方神起",
+      "url": "https://49217.com/#/corpusdetail?id=43074037&type=3"
+    },
+    {
+      "author": "东方神起",
+      "url": "https://49217.com/#/corpusdetail?id=43074301&type=3"
+    },
+    {
+      "author": "我的任性你不懂",
+      "url": "https://49217.com/#/corpusdetail?id=43074263&type=3"
+    },
+    {
+      "author": "我的任性你不懂",
+      "url": "https://49217.com/#/corpusdetail?id=43074293&type=3"
+    },
+    {
+      "author": "沙场湫点兵",
+      "url": "https://49217.com/#/corpusdetail?id=43074163&type=3"
+    },
+    {
+      "author": "沙场湫点兵",
+      "url": "https://49217.com/#/corpusdetail?id=43074257&type=3"
+    },
+    {
+      "author": "树大招风",
+      "url": "https://49217.com/#/corpusdetail?id=43074142&type=3"
+    },
+    {
+      "author": "树大招风",
+      "url": "https://49217.com/#/corpusdetail?id=43074244&type=3"
+    },
+    {
+      "author": "祖师爺",
+      "url": "https://49217.com/#/corpusdetail?id=43073122&type=3"
+    },
+    {
+      "author": "祖师爺",
+      "url": "https://49217.com/#/corpusdetail?id=43074243&type=3"
+    },
+    {
+      "author": "绝无神",
+      "url": "https://49217.com/#/corpusdetail?id=43074165&type=3"
+    },
+    {
+      "author": "绝无神",
+      "url": "https://49217.com/#/corpusdetail?id=43074235&type=3"
+    },
+    {
+      "author": "浅月流歌",
+      "url": "https://49217.com/#/corpusdetail?id=43074041&type=3"
+    },
+    {
+      "author": "浅月流歌",
+      "url": "https://49217.com/#/corpusdetail?id=43074232&type=3"
+    },
+    {
+      "author": "农夫山泉有点淡",
+      "url": "https://49217.com/#/corpusdetail?id=43069347&type=3"
+    },
+    {
+      "author": "肖奥马市",
+      "url": "https://49217.com/#/corpusdetail?id=43068210&type=3"
+    },
+    {
+      "author": "天生马仙小",
+      "url": "https://49217.com/#/corpusdetail?id=43068508&type=3"
+    },
+    {
+      "author": "策马奔驰",
+      "url": "https://49217.com/#/corpusdetail?id=43068117&type=3"
+    },
+    {
+      "author": "葡萄不兔皮",
+      "url": "https://49217.com/#/corpusdetail?id=43074213&type=3"
+    },
+    {
+      "author": "春风十三里",
+      "url": "https://49217.com/#/corpusdetail?id=43074124&type=3"
+    },
+    {
+      "author": "迪丽热巴",
+      "url": "https://49217.com/#/corpusdetail?id=43074050&type=3"
+    },
+    {
+      "author": "迪丽热巴",
+      "url": "https://49217.com/#/corpusdetail?id=43074214&type=3"
+    },
+    {
+      "author": "墨羽尘曦",
+      "url": "https://49217.com/#/corpusdetail?id=43074212&type=3"
+    },
+    {
+      "author": "玛丽莲梦兔",
+      "url": "https://49217.com/#/corpusdetail?id=43074204&type=3"
+    },
+    {
+      "author": "天盛长歌",
+      "url": "https://49217.com/#/corpusdetail?id=43074137&type=3"
+    },
+    {
+      "author": "至尊天下",
+      "url": "https://49217.com/#/corpusdetail?id=43074136&type=3"
+    },
+    {
+      "author": "巍巍中华",
+      "url": "https://49217.com/#/corpusdetail?id=43074134&type=3"
+    },
+    {
+      "author": "猛琥出山",
+      "url": "https://49217.com/#/corpusdetail?id=43074127&type=3"
+    },
+    {
+      "author": "好运一点通",
+      "url": "https://49217.com/#/corpusdetail?id=43074125&type=3"
+    },
+    {
+      "author": "炽羽金尊",
+      "url": "https://49217.com/#/corpusdetail?id=43074123&type=3"
+    },
+    {
+      "author": "一飞冲天",
+      "url": "https://49217.com/#/corpusdetail?id=43074122&type=3"
+    },
+    {
+      "author": "谁是谁的主角",
+      "url": "https://49217.com/#/corpusdetail?id=43074121&type=3"
+    },
+    {
+      "author": "皇阿玛",
+      "url": "https://49217.com/#/corpusdetail?id=43074119&type=3"
+    },
+    {
+      "author": "奥巴码",
+      "url": "https://49217.com/#/corpusdetail?id=43074118&type=3"
+    },
+    {
+      "author": "第七次",
+      "url": "https://49217.com/#/corpusdetail?id=43074113&type=3"
+    },
+    {
+      "author": "乱舞春秋",
+      "url": "https://49217.com/#/corpusdetail?id=43074090&type=3"
+    },
+    {
+      "author": "一码疯子",
+      "url": "https://49217.com/#/corpusdetail?id=43068366&type=3"
+    },
+    {
+      "author": "横财富",
+      "url": "https://49217.com/#/corpusdetail?id=43074089&type=3"
+    },
+    {
+      "author": "月下无限阿莲",
+      "url": "https://49217.com/#/corpusdetail?id=43074083&type=3"
+    },
+    {
+      "author": "榜一大哥",
+      "url": "https://49217.com/#/corpusdetail?id=43074081&type=3"
+    },
+    {
+      "author": "风起长林",
+      "url": "https://49217.com/#/corpusdetail?id=43074078&type=3"
+    },
+    {
+      "author": "赌神通天",
+      "url": "https://49217.com/#/corpusdetail?id=43074076&type=3"
+    },
+    {
+      "author": "淡述昔日情",
+      "url": "https://49217.com/#/corpusdetail?id=43074075&type=3"
+    },
+    {
+      "author": "如意特码",
+      "url": "https://49217.com/#/corpusdetail?id=43074051&type=3"
+    },
+    {
+      "author": "八码神探",
+      "url": "https://49217.com/#/corpusdetail?id=43074049&type=3"
+    },
+    {
+      "author": "三十二分钟",
+      "url": "https://49217.com/#/corpusdetail?id=43074047&type=3"
+    },
+    {
+      "author": "剑九皇",
+      "url": "https://49217.com/#/corpusdetail?id=43074044&type=3"
+    },
+    {
+      "author": "诸葛村夫",
+      "url": "https://49217.com/#/corpusdetail?id=43074040&type=3"
+    },
+    {
+      "author": "南巷清风",
+      "url": "https://49217.com/#/corpusdetail?id=43074035&type=3"
+    },
+    {
+      "author": "芳心纵火范",
+      "url": "https://49217.com/#/corpusdetail?id=43074033&type=3"
+    },
+    {
+      "author": "顶级特码",
+      "url": "https://49217.com/#/corpusdetail?id=43074032&type=3"
+    },
+    {
+      "author": "醉插美人荫",
+      "url": "https://49217.com/#/corpusdetail?id=43074031&type=3"
+    },
+    {
+      "author": "百达翡丽",
+      "url": "https://49217.com/#/corpusdetail?id=43074029&type=3"
+    },
+    {
+      "author": "大无间道",
+      "url": "https://49217.com/#/corpusdetail?id=43074003&type=3"
+    },
+    {
+      "author": "精准消杀",
+      "url": "https://49217.com/#/corpusdetail?id=43073780&type=3"
+    },
+    {
+      "author": "青不年小号",
+      "url": "https://49217.com/#/corpusdetail?id=43073760&type=3"
+    },
+    {
+      "author": "泰荷技术总监",
+      "url": "https://49217.com/#/corpusdetail?id=43073875&type=3"
+    },
+    {
+      "author": "精准消杀",
+      "url": "https://49217.com/#/corpusdetail?id=43073773&type=3"
+    },
+    {
+      "author": "肖奥马市",
+      "url": "https://49217.com/#/corpusdetail?id=43068259&type=3"
+    },
+    {
+      "author": "劲宝精选",
+      "url": "https://49217.com/#/corpusdetail?id=43068286&type=3"
+    },
+    {
+      "author": "一介尘客",
+      "url": "https://49217.com/#/corpusdetail?id=43068733&type=3"
+    },
+    {
+      "author": "东西贵",
+      "url": "https://49217.com/#/corpusdetail?id=43068386&type=3"
+    },
+    {
+      "author": "四十二度的酒",
+      "url": "https://49217.com/#/corpusdetail?id=43068229&type=3"
+    },
+    {
+      "author": "沐湘源",
+      "url": "https://49217.com/#/corpusdetail?id=43073289&type=3"
+    },
+    {
+      "author": "随处蹦哒哒",
+      "url": "https://49217.com/#/corpusdetail?id=43076367&type=3"
+    },
+    {
+      "author": "羊洋炀",
+      "url": "https://49217.com/#/corpusdetail?id=43076337&type=3"
+    },
+    {
+      "author": "爆開齣",
+      "url": "https://49217.com/#/corpusdetail?id=43076341&type=3"
+    },
+    {
+      "author": "旺旺马神",
+      "url": "https://49217.com/#/corpusdetail?id=43069289&type=3"
+    },
+    {
+      "author": "六合简单化",
+      "url": "https://49217.com/#/corpusdetail?id=43073080&type=3"
+    },
+    {
+      "author": "神奇的酸萝卜",
+      "url": "https://49217.com/#/corpusdetail?id=43076338&type=3"
+    },
+    {
+      "author": "请自觉打赏包赢",
+      "url": "https://49217.com/#/corpusdetail?id=43076335&type=3"
+    },
+    {
+      "author": "阿兴在澳狗头上爆扣",
+      "url": "https://49217.com/#/corpusdetail?id=43074969&type=3"
+    },
+    {
+      "author": "宝莉兰",
+      "url": "https://49217.com/#/corpusdetail?id=43076336&type=3"
+    },
+    {
+      "author": "烛九阴",
+      "url": "https://49217.com/#/corpusdetail?id=43076339&type=3"
+    },
+    {
+      "author": "鲨鱼肌",
+      "url": "https://49217.com/#/corpusdetail?id=43076330&type=3"
+    },
+    {
+      "author": "中码去泡妞",
+      "url": "https://49217.com/#/corpusdetail?id=43075955&type=3"
+    },
+    {
+      "author": "盈运启川",
+      "url": "https://49217.com/#/corpusdetail?id=43076261&type=3"
+    },
+    {
+      "author": "单吊仔",
+      "url": "https://49217.com/#/corpusdetail?id=43076331&type=3"
+    },
+    {
+      "author": "旺仔旺旺碎冰冰",
+      "url": "https://49217.com/#/corpusdetail?id=43076329&type=3"
+    },
+    {
+      "author": "稳大中必胜",
+      "url": "https://49217.com/#/corpusdetail?id=43076334&type=3"
+    },
+    {
+      "author": "我要成为万元富",
+      "url": "https://49217.com/#/corpusdetail?id=43076332&type=3"
+    },
+    {
+      "author": "精研六",
+      "url": "https://49217.com/#/corpusdetail?id=43076333&type=3"
+    },
+    {
+      "author": "稳大中必胜",
+      "url": "https://49217.com/#/corpusdetail?id=43076327&type=3"
+    },
+    {
+      "author": "小豆豆发发发",
+      "url": "https://49217.com/#/corpusdetail?id=43076304&type=3"
+    },
+    {
+      "author": "六叔公定关照",
+      "url": "https://49217.com/#/corpusdetail?id=43076328&type=3"
+    },
+    {
+      "author": "雷澳天",
+      "url": "https://49217.com/#/corpusdetail?id=43076326&type=3"
+    },
+    {
+      "author": "胡远宏",
+      "url": "https://49217.com/#/corpusdetail?id=43076302&type=3"
+    },
+    {
+      "author": "旺之来",
+      "url": "https://49217.com/#/corpusdetail?id=43076299&type=3"
+    },
+    {
+      "author": "美丽修行在个人",
+      "url": "https://49217.com/#/corpusdetail?id=43076325&type=3"
+    },
+    {
+      "author": "晚风仔",
+      "url": "https://49217.com/#/corpusdetail?id=43076297&type=3"
+    },
+    {
+      "author": "化国先生",
+      "url": "https://49217.com/#/corpusdetail?id=43076301&type=3"
+    },
+    {
+      "author": "风情淡雅",
+      "url": "https://49217.com/#/corpusdetail?id=43068688&type=3"
+    },
+    {
+      "author": "小小迷妹",
+      "url": "https://49217.com/#/corpusdetail?id=43076324&type=3"
+    },
+    {
+      "author": "莫问对错",
+      "url": "https://49217.com/#/corpusdetail?id=43076305&type=3"
+    },
+    {
+      "author": "稳大中必胜",
+      "url": "https://49217.com/#/corpusdetail?id=43076303&type=3"
+    },
+    {
+      "author": "雷澳天",
+      "url": "https://49217.com/#/corpusdetail?id=43076296&type=3"
+    },
+    {
+      "author": "再创佳绩",
+      "url": "https://49217.com/#/corpusdetail?id=43076300&type=3"
+    },
+    {
+      "author": "港澳杨哥",
+      "url": "https://49217.com/#/corpusdetail?id=43076295&type=3"
+    },
+    {
+      "author": "英雄三肖",
+      "url": "https://49217.com/#/corpusdetail?id=43076287&type=3"
+    },
+    {
+      "author": "天机卒",
+      "url": "https://49217.com/#/corpusdetail?id=43076288&type=3"
+    },
+    {
+      "author": "招八方来财好运",
+      "url": "https://49217.com/#/corpusdetail?id=43076291&type=3"
+    },
+    {
+      "author": "码上寻特",
+      "url": "https://49217.com/#/corpusdetail?id=43068615&type=3"
+    },
+    {
+      "author": "买马小生",
+      "url": "https://49217.com/#/corpusdetail?id=43076292&type=3"
+    },
+    {
+      "author": "好好未来",
+      "url": "https://49217.com/#/corpusdetail?id=43076267&type=3"
+    },
+    {
+      "author": "南宁古天乐",
+      "url": "https://49217.com/#/corpusdetail?id=43076268&type=3"
+    },
+    {
+      "author": "依旧沐沐沐",
+      "url": "https://49217.com/#/corpusdetail?id=43076293&type=3"
+    },
+    {
+      "author": "旺之来",
+      "url": "https://49217.com/#/corpusdetail?id=43076294&type=3"
+    },
+    {
+      "author": "大神不是我",
+      "url": "https://49217.com/#/corpusdetail?id=43076262&type=3"
+    },
+    {
+      "author": "想你湿",
+      "url": "https://49217.com/#/corpusdetail?id=43076269&type=3"
+    },
+    {
+      "author": "莫问对错",
+      "url": "https://49217.com/#/corpusdetail?id=43076270&type=3"
+    },
+    {
+      "author": "祝大家都好运",
+      "url": "https://49217.com/#/corpusdetail?id=43076290&type=3"
+    },
+    {
+      "author": "神域武士",
+      "url": "https://49217.com/#/corpusdetail?id=43076289&type=3"
+    },
+    {
+      "author": "期期中最大特",
+      "url": "https://49217.com/#/corpusdetail?id=43076285&type=3"
+    },
+    {
+      "author": "好料搬运工",
+      "url": "https://49217.com/#/corpusdetail?id=43068385&type=3"
+    },
+    {
+      "author": "青龙好汉",
+      "url": "https://49217.com/#/corpusdetail?id=43068374&type=3"
+    },
+    {
+      "author": "谁能知道我",
+      "url": "https://49217.com/#/corpusdetail?id=43070497&type=3"
+    },
+    {
+      "author": "峯再起时",
+      "url": "https://49217.com/#/corpusdetail?id=43076260&type=3"
+    },
+    {
+      "author": "祝大家都好运",
+      "url": "https://49217.com/#/corpusdetail?id=43076266&type=3"
+    },
+    {
+      "author": "广西糖都淩冲",
+      "url": "https://49217.com/#/corpusdetail?id=43076265&type=3"
+    },
+    {
+      "author": "有两手",
+      "url": "https://49217.com/#/corpusdetail?id=43076259&type=3"
+    },
+    {
+      "author": "天天发财喝奶茶",
+      "url": "https://49217.com/#/corpusdetail?id=43076264&type=3"
+    },
+    {
+      "author": "脚踏星河",
+      "url": "https://49217.com/#/corpusdetail?id=43076257&type=3"
+    },
+    {
+      "author": "末代隐官",
+      "url": "https://49217.com/#/corpusdetail?id=43076244&type=3"
+    },
+    {
+      "author": "靓仔挂牌",
+      "url": "https://49217.com/#/corpusdetail?id=43076246&type=3"
+    },
+    {
+      "author": "漺子座",
+      "url": "https://49217.com/#/corpusdetail?id=43076245&type=3"
+    },
+    {
+      "author": "开饭来啦",
+      "url": "https://49217.com/#/corpusdetail?id=43069596&type=3"
+    },
+    {
+      "author": "在玩剁手",
+      "url": "https://49217.com/#/corpusdetail?id=43076243&type=3"
+    },
+    {
+      "author": "小星神",
+      "url": "https://49217.com/#/corpusdetail?id=43076242&type=3"
+    },
+    {
+      "author": "一夜无情",
+      "url": "https://49217.com/#/corpusdetail?id=43076236&type=3"
+    },
+    {
+      "author": "姐要天天中特码",
+      "url": "https://49217.com/#/corpusdetail?id=43076237&type=3"
+    },
+    {
+      "author": "九龙难得糊涂",
+      "url": "https://49217.com/#/corpusdetail?id=43076240&type=3"
+    },
+    {
+      "author": "一直错",
+      "url": "https://49217.com/#/corpusdetail?id=43076241&type=3"
+    },
+    {
+      "author": "莫问对错",
+      "url": "https://49217.com/#/corpusdetail?id=43076238&type=3"
+    },
+    {
+      "author": "又欠欢",
+      "url": "https://49217.com/#/corpusdetail?id=43076239&type=3"
+    },
+    {
+      "author": "赢爆巡",
+      "url": "https://49217.com/#/corpusdetail?id=43076235&type=3"
+    },
+    {
+      "author": "我要步步高升",
+      "url": "https://49217.com/#/corpusdetail?id=43076207&type=3"
+    },
+    {
+      "author": "封存永久记忆",
+      "url": "https://49217.com/#/corpusdetail?id=43076212&type=3"
+    },
+    {
+      "author": "铁海无崖",
+      "url": "https://49217.com/#/corpusdetail?id=43076204&type=3"
+    },
+    {
+      "author": "精通输码人",
+      "url": "https://49217.com/#/corpusdetail?id=43076209&type=3"
+    },
+    {
+      "author": "赌徒天天买",
+      "url": "https://49217.com/#/corpusdetail?id=43076205&type=3"
+    },
+    {
+      "author": "陈楠楠",
+      "url": "https://49217.com/#/corpusdetail?id=43076206&type=3"
+    },
+    {
+      "author": "出家人不打诳语",
+      "url": "https://49217.com/#/corpusdetail?id=43075493&type=3"
+    },
+    {
+      "author": "壹碼梭",
+      "url": "https://49217.com/#/corpusdetail?id=43076211&type=3"
+    },
+    {
+      "author": "魔王杀戮",
+      "url": "https://49217.com/#/corpusdetail?id=43076200&type=3"
+    },
+    {
+      "author": "珍惜吧",
+      "url": "https://49217.com/#/corpusdetail?id=43076203&type=3"
+    },
+    {
+      "author": "能不能中奖吧",
+      "url": "https://49217.com/#/corpusdetail?id=43068221&type=3"
+    },
+    {
+      "author": "小胖大哥",
+      "url": "https://49217.com/#/corpusdetail?id=43076199&type=3"
+    },
+    {
+      "author": "统一六国",
+      "url": "https://49217.com/#/corpusdetail?id=43076202&type=3"
+    },
+    {
+      "author": "大戳摆到篱笆跟",
+      "url": "https://49217.com/#/corpusdetail?id=43076173&type=3"
+    },
+    {
+      "author": "落日余晖下",
+      "url": "https://49217.com/#/corpusdetail?id=43076208&type=3"
+    },
+    {
+      "author": "靠你发财了",
+      "url": "https://49217.com/#/corpusdetail?id=43076210&type=3"
+    },
+    {
+      "author": "风落人间一叶秋",
+      "url": "https://49217.com/#/corpusdetail?id=43076130&type=3"
+    },
+    {
+      "author": "我系大赢家",
+      "url": "https://49217.com/#/corpusdetail?id=43076177&type=3"
+    },
+    {
+      "author": "潮汕张公子呀",
+      "url": "https://49217.com/#/corpusdetail?id=43076117&type=3"
+    },
+    {
+      "author": "寒风六合",
+      "url": "https://49217.com/#/corpusdetail?id=43068240&type=3"
+    },
+    {
+      "author": "起名困难户",
+      "url": "https://49217.com/#/corpusdetail?id=43076132&type=3"
+    },
+    {
+      "author": "吿訴莪人間蒳裏値嘚",
+      "url": "https://49217.com/#/corpusdetail?id=43076119&type=3"
+    },
+    {
+      "author": "郑它个亿",
+      "url": "https://49217.com/#/corpusdetail?id=43076131&type=3"
+    },
+    {
+      "author": "坚狠守",
+      "url": "https://49217.com/#/corpusdetail?id=43076174&type=3"
+    },
+    {
+      "author": "跟澳狗对着干",
+      "url": "https://49217.com/#/corpusdetail?id=43076172&type=3"
+    },
+    {
+      "author": "富贵吉祥来财",
+      "url": "https://49217.com/#/corpusdetail?id=43076179&type=3"
+    },
+    {
+      "author": "明月夜深深",
+      "url": "https://49217.com/#/corpusdetail?id=43076142&type=3"
+    },
+    {
+      "author": "阿源源",
+      "url": "https://49217.com/#/corpusdetail?id=43076178&type=3"
+    },
+    {
+      "author": "秋山远",
+      "url": "https://49217.com/#/corpusdetail?id=43076176&type=3"
+    },
+    {
+      "author": "山沟沟一枝花",
+      "url": "https://49217.com/#/corpusdetail?id=43069367&type=3"
+    },
+    {
+      "author": "平特一肖之无敌",
+      "url": "https://49217.com/#/corpusdetail?id=43076118&type=3"
+    },
+    {
+      "author": "一码中特不是期期有",
+      "url": "https://49217.com/#/corpusdetail?id=43074618&type=3"
+    },
+    {
+      "author": "彩坛剑客",
+      "url": "https://49217.com/#/corpusdetail?id=43069137&type=3"
+    },
+    {
+      "author": "爆富夜",
+      "url": "https://49217.com/#/corpusdetail?id=43076175&type=3"
+    },
+    {
+      "author": "捞米煲",
+      "url": "https://49217.com/#/corpusdetail?id=43076059&type=3"
+    },
+    {
+      "author": "发财平特一肖",
+      "url": "https://49217.com/#/corpusdetail?id=43069390&type=3"
+    },
+    {
+      "author": "找点零花钱",
+      "url": "https://49217.com/#/corpusdetail?id=43076143&type=3"
+    },
+    {
+      "author": "神算大神",
+      "url": "https://49217.com/#/corpusdetail?id=43076171&type=3"
+    },
+    {
+      "author": "朱砂澳狗",
+      "url": "https://49217.com/#/corpusdetail?id=43069382&type=3"
+    },
+    {
+      "author": "码上寻特",
+      "url": "https://49217.com/#/corpusdetail?id=43068648&type=3"
+    },
+    {
+      "author": "特串星王",
+      "url": "https://49217.com/#/corpusdetail?id=43069420&type=3"
+    },
+    {
+      "author": "鱼生请多指教",
+      "url": "https://49217.com/#/corpusdetail?id=43076120&type=3"
+    },
+    {
+      "author": "亿路谋财",
+      "url": "https://49217.com/#/corpusdetail?id=43076108&type=3"
+    },
+    {
+      "author": "平肖王小小燕",
+      "url": "https://49217.com/#/corpusdetail?id=43076109&type=3"
+    },
+    {
+      "author": "一派亿世界",
+      "url": "https://49217.com/#/corpusdetail?id=43076116&type=3"
+    },
+    {
+      "author": "逍遥码神发发发",
+      "url": "https://49217.com/#/corpusdetail?id=43076101&type=3"
+    },
+    {
+      "author": "凭实力赢钱",
+      "url": "https://49217.com/#/corpusdetail?id=43068214&type=3"
+    },
+    {
+      "author": "小龙很想中",
+      "url": "https://49217.com/#/corpusdetail?id=43076102&type=3"
+    },
+    {
+      "author": "虎威平特",
+      "url": "https://49217.com/#/corpusdetail?id=43076100&type=3"
+    },
+    {
+      "author": "溜圈呢",
+      "url": "https://49217.com/#/corpusdetail?id=43076058&type=3"
+    },
+    {
+      "author": "纛龙社君",
+      "url": "https://49217.com/#/corpusdetail?id=43076066&type=3"
+    },
+    {
+      "author": "赚钱找六合",
+      "url": "https://49217.com/#/corpusdetail?id=43076068&type=3"
+    },
+    {
+      "author": "金主任",
+      "url": "https://49217.com/#/corpusdetail?id=43076067&type=3"
+    },
+    {
+      "author": "风月无边",
+      "url": "https://49217.com/#/corpusdetail?id=43068120&type=3"
+    },
+    {
+      "author": "捞到米",
+      "url": "https://49217.com/#/corpusdetail?id=43076055&type=3"
+    },
+    {
+      "author": "大佬爷",
+      "url": "https://49217.com/#/corpusdetail?id=43068118&type=3"
+    },
+    {
+      "author": "边渡有次子",
+      "url": "https://49217.com/#/corpusdetail?id=43076057&type=3"
+    },
+    {
+      "author": "輸過敗過何曾怕過",
+      "url": "https://49217.com/#/corpusdetail?id=43076056&type=3"
+    },
+    {
+      "author": "臻義打输出",
+      "url": "https://49217.com/#/corpusdetail?id=43076046&type=3"
+    },
+    {
+      "author": "一天中特",
+      "url": "https://49217.com/#/corpusdetail?id=43076039&type=3"
+    },
+    {
+      "author": "赣在澳门",
+      "url": "https://49217.com/#/corpusdetail?id=43076004&type=3"
+    },
+    {
+      "author": "可来得",
+      "url": "https://49217.com/#/corpusdetail?id=43076003&type=3"
+    },
+    {
+      "author": "风舞九天",
+      "url": "https://49217.com/#/corpusdetail?id=43068116&type=3"
+    },
+    {
+      "author": "爱买平特肖",
+      "url": "https://49217.com/#/corpusdetail?id=43076045&type=3"
+    },
+    {
+      "author": "輸過敗過何曾怕過",
+      "url": "https://49217.com/#/corpusdetail?id=43076043&type=3"
+    },
+    {
+      "author": "一生安好",
+      "url": "https://49217.com/#/corpusdetail?id=43068147&type=3"
+    },
+    {
+      "author": "无名小妖",
+      "url": "https://49217.com/#/corpusdetail?id=43075998&type=3"
+    },
+    {
+      "author": "稳住心态别浪",
+      "url": "https://49217.com/#/corpusdetail?id=43068887&type=3"
+    },
+    {
+      "author": "清风似我",
+      "url": "https://49217.com/#/corpusdetail?id=43075996&type=3"
+    },
+    {
+      "author": "再也不吃醋鱼了",
+      "url": "https://49217.com/#/corpusdetail?id=43075988&type=3"
+    },
+    {
+      "author": "小城哥哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075989&type=3"
+    },
+    {
+      "author": "溧浮的雪",
+      "url": "https://49217.com/#/corpusdetail?id=43075981&type=3"
+    },
+    {
+      "author": "小区物业",
+      "url": "https://49217.com/#/corpusdetail?id=43075940&type=3"
+    },
+    {
+      "author": "发财哥一马定江山",
+      "url": "https://49217.com/#/corpusdetail?id=43075941&type=3"
+    },
+    {
+      "author": "六人一口拉拉",
+      "url": "https://49217.com/#/corpusdetail?id=43075980&type=3"
+    },
+    {
+      "author": "乐园的神",
+      "url": "https://49217.com/#/corpusdetail?id=43075953&type=3"
+    },
+    {
+      "author": "开心杀一肖",
+      "url": "https://49217.com/#/corpusdetail?id=43075942&type=3"
+    },
+    {
+      "author": "我也是你",
+      "url": "https://49217.com/#/corpusdetail?id=43075964&type=3"
+    },
+    {
+      "author": "稳稳的才硬",
+      "url": "https://49217.com/#/corpusdetail?id=43075943&type=3"
+    },
+    {
+      "author": "今晚必中丫",
+      "url": "https://49217.com/#/corpusdetail?id=43069084&type=3"
+    },
+    {
+      "author": "胡老板三肖",
+      "url": "https://49217.com/#/corpusdetail?id=43075963&type=3"
+    },
+    {
+      "author": "欧尚总裁",
+      "url": "https://49217.com/#/corpusdetail?id=43075956&type=3"
+    },
+    {
+      "author": "闭关修炼一",
+      "url": "https://49217.com/#/corpusdetail?id=43075952&type=3"
+    },
+    {
+      "author": "浙去浙远",
+      "url": "https://49217.com/#/corpusdetail?id=43075954&type=3"
+    },
+    {
+      "author": "凤天米多多",
+      "url": "https://49217.com/#/corpusdetail?id=43075932&type=3"
+    },
+    {
+      "author": "初心未眠",
+      "url": "https://49217.com/#/corpusdetail?id=43075925&type=3"
+    },
+    {
+      "author": "康少爷们",
+      "url": "https://49217.com/#/corpusdetail?id=43075883&type=3"
+    },
+    {
+      "author": "张寒风",
+      "url": "https://49217.com/#/corpusdetail?id=43075927&type=3"
+    },
+    {
+      "author": "遮天荒",
+      "url": "https://49217.com/#/corpusdetail?id=43071393&type=3"
+    },
+    {
+      "author": "下雨天的第一杯",
+      "url": "https://49217.com/#/corpusdetail?id=43075933&type=3"
+    },
+    {
+      "author": "牛奶雪花",
+      "url": "https://49217.com/#/corpusdetail?id=43075876&type=3"
+    },
+    {
+      "author": "万金哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075926&type=3"
+    },
+    {
+      "author": "一切都在无言中",
+      "url": "https://49217.com/#/corpusdetail?id=43075870&type=3"
+    },
+    {
+      "author": "落木萧萧下",
+      "url": "https://49217.com/#/corpusdetail?id=43075871&type=3"
+    },
+    {
+      "author": "见多识广的大表哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075875&type=3"
+    },
+    {
+      "author": "野蛮小可爱",
+      "url": "https://49217.com/#/corpusdetail?id=43075848&type=3"
+    },
+    {
+      "author": "云飞沈",
+      "url": "https://49217.com/#/corpusdetail?id=43075863&type=3"
+    },
+    {
+      "author": "穿人字拖的表",
+      "url": "https://49217.com/#/corpusdetail?id=43075862&type=3"
+    },
+    {
+      "author": "塔寨村雨馨",
+      "url": "https://49217.com/#/corpusdetail?id=43075866&type=3"
+    },
+    {
+      "author": "勇哥是我",
+      "url": "https://49217.com/#/corpusdetail?id=43075847&type=3"
+    },
+    {
+      "author": "云飞沈",
+      "url": "https://49217.com/#/corpusdetail?id=43075844&type=3"
+    },
+    {
+      "author": "盘前降赔率",
+      "url": "https://49217.com/#/corpusdetail?id=43075846&type=3"
+    },
+    {
+      "author": "星辰子",
+      "url": "https://49217.com/#/corpusdetail?id=43075845&type=3"
+    },
+    {
+      "author": "依然雄风",
+      "url": "https://49217.com/#/corpusdetail?id=43075841&type=3"
+    },
+    {
+      "author": "口渴可乐",
+      "url": "https://49217.com/#/corpusdetail?id=43075833&type=3"
+    },
+    {
+      "author": "随缘起势",
+      "url": "https://49217.com/#/corpusdetail?id=43075834&type=3"
+    },
+    {
+      "author": "从明天开始连胜",
+      "url": "https://49217.com/#/corpusdetail?id=43075831&type=3"
+    },
+    {
+      "author": "黎明中的花朵",
+      "url": "https://49217.com/#/corpusdetail?id=43075832&type=3"
+    },
+    {
+      "author": "星际黑洞",
+      "url": "https://49217.com/#/corpusdetail?id=43075830&type=3"
+    },
+    {
+      "author": "倾一叶知秋",
+      "url": "https://49217.com/#/corpusdetail?id=43075821&type=3"
+    },
+    {
+      "author": "疯狂大神",
+      "url": "https://49217.com/#/corpusdetail?id=43075820&type=3"
+    },
+    {
+      "author": "兜兜转转兜",
+      "url": "https://49217.com/#/corpusdetail?id=43068586&type=3"
+    },
+    {
+      "author": "技术为负小菜鸡",
+      "url": "https://49217.com/#/corpusdetail?id=43075822&type=3"
+    },
+    {
+      "author": "只信自己",
+      "url": "https://49217.com/#/corpusdetail?id=43073152&type=3"
+    },
+    {
+      "author": "勇哥是我",
+      "url": "https://49217.com/#/corpusdetail?id=43075812&type=3"
+    },
+    {
+      "author": "雷锋他弟雷管",
+      "url": "https://49217.com/#/corpusdetail?id=43075805&type=3"
+    },
+    {
+      "author": "鲁支大浪",
+      "url": "https://49217.com/#/corpusdetail?id=43075806&type=3"
+    },
+    {
+      "author": "星际黑洞",
+      "url": "https://49217.com/#/corpusdetail?id=43075800&type=3"
+    },
+    {
+      "author": "好运旺子",
+      "url": "https://49217.com/#/corpusdetail?id=43075799&type=3"
+    },
+    {
+      "author": "成功者加",
+      "url": "https://49217.com/#/corpusdetail?id=43075798&type=3"
+    },
+    {
+      "author": "我出料你赚钱",
+      "url": "https://49217.com/#/corpusdetail?id=43075793&type=3"
+    },
+    {
+      "author": "勇哥是我",
+      "url": "https://49217.com/#/corpusdetail?id=43075791&type=3"
+    },
+    {
+      "author": "广西特色",
+      "url": "https://49217.com/#/corpusdetail?id=43075778&type=3"
+    },
+    {
+      "author": "电报机",
+      "url": "https://49217.com/#/corpusdetail?id=43075784&type=3"
+    },
+    {
+      "author": "胜意随风吹",
+      "url": "https://49217.com/#/corpusdetail?id=43075790&type=3"
+    },
+    {
+      "author": "太阳太大",
+      "url": "https://49217.com/#/corpusdetail?id=43075792&type=3"
+    },
+    {
+      "author": "太阳太大",
+      "url": "https://49217.com/#/corpusdetail?id=43075772&type=3"
+    },
+    {
+      "author": "单眼撩",
+      "url": "https://49217.com/#/corpusdetail?id=43075766&type=3"
+    },
+    {
+      "author": "小楼青春一夜雨",
+      "url": "https://49217.com/#/corpusdetail?id=43075767&type=3"
+    },
+    {
+      "author": "李龙云",
+      "url": "https://49217.com/#/corpusdetail?id=43075769&type=3"
+    },
+    {
+      "author": "梁帅帅",
+      "url": "https://49217.com/#/corpusdetail?id=43075768&type=3"
+    },
+    {
+      "author": "沉木解",
+      "url": "https://49217.com/#/corpusdetail?id=43075761&type=3"
+    },
+    {
+      "author": "沉木解",
+      "url": "https://49217.com/#/corpusdetail?id=43075760&type=3"
+    },
+    {
+      "author": "帮主稳中求赢",
+      "url": "https://49217.com/#/corpusdetail?id=43075762&type=3"
+    },
+    {
+      "author": "小四叶",
+      "url": "https://49217.com/#/corpusdetail?id=43069127&type=3"
+    },
+    {
+      "author": "小甜橙",
+      "url": "https://49217.com/#/corpusdetail?id=43075750&type=3"
+    },
+    {
+      "author": "星际黑洞",
+      "url": "https://49217.com/#/corpusdetail?id=43075749&type=3"
+    },
+    {
+      "author": "財運享通",
+      "url": "https://49217.com/#/corpusdetail?id=43075748&type=3"
+    },
+    {
+      "author": "顾哥绝杀",
+      "url": "https://49217.com/#/corpusdetail?id=43075740&type=3"
+    },
+    {
+      "author": "飞出太阳系",
+      "url": "https://49217.com/#/corpusdetail?id=43075739&type=3"
+    },
+    {
+      "author": "赵云云",
+      "url": "https://49217.com/#/corpusdetail?id=43075735&type=3"
+    },
+    {
+      "author": "一个一个老好人",
+      "url": "https://49217.com/#/corpusdetail?id=43075738&type=3"
+    },
+    {
+      "author": "说一声感谢",
+      "url": "https://49217.com/#/corpusdetail?id=43075737&type=3"
+    },
+    {
+      "author": "杀神星",
+      "url": "https://49217.com/#/corpusdetail?id=43075734&type=3"
+    },
+    {
+      "author": "星际黑洞",
+      "url": "https://49217.com/#/corpusdetail?id=43075736&type=3"
+    },
+    {
+      "author": "常驻会所刘大哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075732&type=3"
+    },
+    {
+      "author": "星际黑洞",
+      "url": "https://49217.com/#/corpusdetail?id=43075731&type=3"
+    },
+    {
+      "author": "星际黑洞",
+      "url": "https://49217.com/#/corpusdetail?id=43075733&type=3"
+    },
+    {
+      "author": "兔子大大",
+      "url": "https://49217.com/#/corpusdetail?id=43075730&type=3"
+    },
+    {
+      "author": "立马有前途",
+      "url": "https://49217.com/#/corpusdetail?id=43075729&type=3"
+    },
+    {
+      "author": "你好树先生",
+      "url": "https://49217.com/#/corpusdetail?id=43075715&type=3"
+    },
+    {
+      "author": "赣相缘",
+      "url": "https://49217.com/#/corpusdetail?id=43075728&type=3"
+    },
+    {
+      "author": "低调低调哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075716&type=3"
+    },
+    {
+      "author": "财捌捌",
+      "url": "https://49217.com/#/corpusdetail?id=43075726&type=3"
+    },
+    {
+      "author": "永恒的恒",
+      "url": "https://49217.com/#/corpusdetail?id=43075727&type=3"
+    },
+    {
+      "author": "搜看料参考一下",
+      "url": "https://49217.com/#/corpusdetail?id=43068558&type=3"
+    },
+    {
+      "author": "三湖六合",
+      "url": "https://49217.com/#/corpusdetail?id=43074961&type=3"
+    },
+    {
+      "author": "喝多了贼猛",
+      "url": "https://49217.com/#/corpusdetail?id=43075470&type=3"
+    },
+    {
+      "author": "日夜兼程二",
+      "url": "https://49217.com/#/corpusdetail?id=43075696&type=3"
+    },
+    {
+      "author": "大波叔叔",
+      "url": "https://49217.com/#/corpusdetail?id=43075717&type=3"
+    },
+    {
+      "author": "一切随缘好",
+      "url": "https://49217.com/#/corpusdetail?id=43075567&type=3"
+    },
+    {
+      "author": "赣相缘",
+      "url": "https://49217.com/#/corpusdetail?id=43075725&type=3"
+    },
+    {
+      "author": "适者生存物竞天择",
+      "url": "https://49217.com/#/corpusdetail?id=43075680&type=3"
+    },
+    {
+      "author": "六合皇子",
+      "url": "https://49217.com/#/corpusdetail?id=43075673&type=3"
+    },
+    {
+      "author": "大表哥买特",
+      "url": "https://49217.com/#/corpusdetail?id=43075688&type=3"
+    },
+    {
+      "author": "贵义李",
+      "url": "https://49217.com/#/corpusdetail?id=43075672&type=3"
+    },
+    {
+      "author": "搵六叔公关照",
+      "url": "https://49217.com/#/corpusdetail?id=43075670&type=3"
+    },
+    {
+      "author": "港澳金融分析师",
+      "url": "https://49217.com/#/corpusdetail?id=43075689&type=3"
+    },
+    {
+      "author": "那年我不善言辞",
+      "url": "https://49217.com/#/corpusdetail?id=43075643&type=3"
+    },
+    {
+      "author": "勾多石更",
+      "url": "https://49217.com/#/corpusdetail?id=43068283&type=3"
+    },
+    {
+      "author": "小许小许玩六合",
+      "url": "https://49217.com/#/corpusdetail?id=43075641&type=3"
+    },
+    {
+      "author": "小房子选澳",
+      "url": "https://49217.com/#/corpusdetail?id=43075663&type=3"
+    },
+    {
+      "author": "平肖王小小燕",
+      "url": "https://49217.com/#/corpusdetail?id=43075662&type=3"
+    },
+    {
+      "author": "旭梦龙",
+      "url": "https://49217.com/#/corpusdetail?id=43075661&type=3"
+    },
+    {
+      "author": "寒烟秋月",
+      "url": "https://49217.com/#/corpusdetail?id=43075664&type=3"
+    },
+    {
+      "author": "小房子选澳",
+      "url": "https://49217.com/#/corpusdetail?id=43075642&type=3"
+    },
+    {
+      "author": "小豆豆发发发",
+      "url": "https://49217.com/#/corpusdetail?id=43074526&type=3"
+    },
+    {
+      "author": "喵喵发财",
+      "url": "https://49217.com/#/corpusdetail?id=43075651&type=3"
+    },
+    {
+      "author": "杀无敌",
+      "url": "https://49217.com/#/corpusdetail?id=43075636&type=3"
+    },
+    {
+      "author": "小豆豆发发发",
+      "url": "https://49217.com/#/corpusdetail?id=43074804&type=3"
+    },
+    {
+      "author": "小豆豆发发发",
+      "url": "https://49217.com/#/corpusdetail?id=43074570&type=3"
+    },
+    {
+      "author": "龙戏虾",
+      "url": "https://49217.com/#/corpusdetail?id=43075635&type=3"
+    },
+    {
+      "author": "每日三肖请看主页",
+      "url": "https://49217.com/#/corpusdetail?id=43075633&type=3"
+    },
+    {
+      "author": "廖哥澳彩",
+      "url": "https://49217.com/#/corpusdetail?id=43075632&type=3"
+    },
+    {
+      "author": "喜欢骚",
+      "url": "https://49217.com/#/corpusdetail?id=43075615&type=3"
+    },
+    {
+      "author": "抽根烟压压惊",
+      "url": "https://49217.com/#/corpusdetail?id=43075604&type=3"
+    },
+    {
+      "author": "隔壁旺财",
+      "url": "https://49217.com/#/corpusdetail?id=43075582&type=3"
+    },
+    {
+      "author": "曾大仙算码",
+      "url": "https://49217.com/#/corpusdetail?id=43075566&type=3"
+    },
+    {
+      "author": "星夜騎士",
+      "url": "https://49217.com/#/corpusdetail?id=43075568&type=3"
+    },
+    {
+      "author": "每天都这样嘛",
+      "url": "https://49217.com/#/corpusdetail?id=43075517&type=3"
+    },
+    {
+      "author": "澳通行证",
+      "url": "https://49217.com/#/corpusdetail?id=43068311&type=3"
+    },
+    {
+      "author": "六叔六月八",
+      "url": "https://49217.com/#/corpusdetail?id=43075554&type=3"
+    },
+    {
+      "author": "一部手机游天下",
+      "url": "https://49217.com/#/corpusdetail?id=43075538&type=3"
+    },
+    {
+      "author": "多吃饭少睡觉",
+      "url": "https://49217.com/#/corpusdetail?id=43075539&type=3"
+    },
+    {
+      "author": "星夜騎士",
+      "url": "https://49217.com/#/corpusdetail?id=43075553&type=3"
+    },
+    {
+      "author": "生菜有道",
+      "url": "https://49217.com/#/corpusdetail?id=43075516&type=3"
+    },
+    {
+      "author": "苍师的活",
+      "url": "https://49217.com/#/corpusdetail?id=43075515&type=3"
+    },
+    {
+      "author": "晚风不声张",
+      "url": "https://49217.com/#/corpusdetail?id=43075514&type=3"
+    },
+    {
+      "author": "马钱包",
+      "url": "https://49217.com/#/corpusdetail?id=43075495&type=3"
+    },
+    {
+      "author": "南寕四肖大王",
+      "url": "https://49217.com/#/corpusdetail?id=43075476&type=3"
+    },
+    {
+      "author": "丢狗送回民工",
+      "url": "https://49217.com/#/corpusdetail?id=43075479&type=3"
+    },
+    {
+      "author": "丢狗送回民工",
+      "url": "https://49217.com/#/corpusdetail?id=43075494&type=3"
+    },
+    {
+      "author": "好的不小号",
+      "url": "https://49217.com/#/corpusdetail?id=43075477&type=3"
+    },
+    {
+      "author": "六合阿志",
+      "url": "https://49217.com/#/corpusdetail?id=43075478&type=3"
+    },
+    {
+      "author": "禁猫鱼",
+      "url": "https://49217.com/#/corpusdetail?id=43075475&type=3"
+    },
+    {
+      "author": "江江江江江江江江江江江",
+      "url": "https://49217.com/#/corpusdetail?id=43075474&type=3"
+    },
+    {
+      "author": "标签权哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075473&type=3"
+    },
+    {
+      "author": "六眼神君",
+      "url": "https://49217.com/#/corpusdetail?id=43075471&type=3"
+    },
+    {
+      "author": "有有有有呀",
+      "url": "https://49217.com/#/corpusdetail?id=43075469&type=3"
+    },
+    {
+      "author": "神仙难倒",
+      "url": "https://49217.com/#/corpusdetail?id=43075468&type=3"
+    },
+    {
+      "author": "凤舞红雪",
+      "url": "https://49217.com/#/corpusdetail?id=43075466&type=3"
+    },
+    {
+      "author": "释然吖",
+      "url": "https://49217.com/#/corpusdetail?id=43075464&type=3"
+    },
+    {
+      "author": "余地方",
+      "url": "https://49217.com/#/corpusdetail?id=43075463&type=3"
+    },
+    {
+      "author": "释然吖",
+      "url": "https://49217.com/#/corpusdetail?id=43075452&type=3"
+    },
+    {
+      "author": "哦哦拍",
+      "url": "https://49217.com/#/corpusdetail?id=43075462&type=3"
+    },
+    {
+      "author": "所香披米",
+      "url": "https://49217.com/#/corpusdetail?id=43068530&type=3"
+    },
+    {
+      "author": "福建辉哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075435&type=3"
+    },
+    {
+      "author": "一路相钱",
+      "url": "https://49217.com/#/corpusdetail?id=43075430&type=3"
+    },
+    {
+      "author": "明天开猫",
+      "url": "https://49217.com/#/corpusdetail?id=43075431&type=3"
+    },
+    {
+      "author": "贵州第一深情的",
+      "url": "https://49217.com/#/corpusdetail?id=43075432&type=3"
+    },
+    {
+      "author": "地表最强蜗牛",
+      "url": "https://49217.com/#/corpusdetail?id=43075433&type=3"
+    },
+    {
+      "author": "魑魅魍魉魍魉",
+      "url": "https://49217.com/#/corpusdetail?id=43075434&type=3"
+    },
+    {
+      "author": "赌王周润发叔叔",
+      "url": "https://49217.com/#/corpusdetail?id=43075427&type=3"
+    },
+    {
+      "author": "时来运转耶",
+      "url": "https://49217.com/#/corpusdetail?id=43075412&type=3"
+    },
+    {
+      "author": "鸿运加满",
+      "url": "https://49217.com/#/corpusdetail?id=43075414&type=3"
+    },
+    {
+      "author": "广西大掌柜",
+      "url": "https://49217.com/#/corpusdetail?id=43075411&type=3"
+    },
+    {
+      "author": "泉州第壹炮",
+      "url": "https://49217.com/#/corpusdetail?id=43075426&type=3"
+    },
+    {
+      "author": "贵州第一深情的",
+      "url": "https://49217.com/#/corpusdetail?id=43075428&type=3"
+    },
+    {
+      "author": "全仓梭哈只赢不输",
+      "url": "https://49217.com/#/corpusdetail?id=43075415&type=3"
+    },
+    {
+      "author": "广州东",
+      "url": "https://49217.com/#/corpusdetail?id=43075382&type=3"
+    },
+    {
+      "author": "错过的烟火",
+      "url": "https://49217.com/#/corpusdetail?id=43075403&type=3"
+    },
+    {
+      "author": "错过的烟火",
+      "url": "https://49217.com/#/corpusdetail?id=43075381&type=3"
+    },
+    {
+      "author": "向钱走总会过去的",
+      "url": "https://49217.com/#/corpusdetail?id=43075364&type=3"
+    },
+    {
+      "author": "冒牌内部",
+      "url": "https://49217.com/#/corpusdetail?id=43075362&type=3"
+    },
+    {
+      "author": "错过的烟火",
+      "url": "https://49217.com/#/corpusdetail?id=43075363&type=3"
+    },
+    {
+      "author": "错过的烟火",
+      "url": "https://49217.com/#/corpusdetail?id=43075343&type=3"
+    },
+    {
+      "author": "天天出彩",
+      "url": "https://49217.com/#/corpusdetail?id=43075326&type=3"
+    },
+    {
+      "author": "小说亏家",
+      "url": "https://49217.com/#/corpusdetail?id=43075342&type=3"
+    },
+    {
+      "author": "执念头",
+      "url": "https://49217.com/#/corpusdetail?id=43075344&type=3"
+    },
+    {
+      "author": "错过的烟火",
+      "url": "https://49217.com/#/corpusdetail?id=43075325&type=3"
+    },
+    {
+      "author": "长征将",
+      "url": "https://49217.com/#/corpusdetail?id=43075311&type=3"
+    },
+    {
+      "author": "人生中第一场",
+      "url": "https://49217.com/#/corpusdetail?id=43069453&type=3"
+    },
+    {
+      "author": "争取稳赢",
+      "url": "https://49217.com/#/corpusdetail?id=43075276&type=3"
+    },
+    {
+      "author": "不是大仙",
+      "url": "https://49217.com/#/corpusdetail?id=43075264&type=3"
+    },
+    {
+      "author": "天天在线看",
+      "url": "https://49217.com/#/corpusdetail?id=43075263&type=3"
+    },
+    {
+      "author": "超级大肥佬",
+      "url": "https://49217.com/#/corpusdetail?id=43073843&type=3"
+    },
+    {
+      "author": "左路左路",
+      "url": "https://49217.com/#/corpusdetail?id=43075242&type=3"
+    },
+    {
+      "author": "六扇门",
+      "url": "https://49217.com/#/corpusdetail?id=43075087&type=3"
+    },
+    {
+      "author": "不爱吃大饼一",
+      "url": "https://49217.com/#/corpusdetail?id=43075213&type=3"
+    },
+    {
+      "author": "马佬哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075228&type=3"
+    },
+    {
+      "author": "六合天尊",
+      "url": "https://49217.com/#/corpusdetail?id=43075212&type=3"
+    },
+    {
+      "author": "轩哥想当亿元户",
+      "url": "https://49217.com/#/corpusdetail?id=43075210&type=3"
+    },
+    {
+      "author": "轩雅阁主",
+      "url": "https://49217.com/#/corpusdetail?id=43075211&type=3"
+    },
+    {
+      "author": "文文爱你",
+      "url": "https://49217.com/#/corpusdetail?id=43075066&type=3"
+    },
+    {
+      "author": "年底大回血",
+      "url": "https://49217.com/#/corpusdetail?id=43075086&type=3"
+    },
+    {
+      "author": "财神爷呀呀呀",
+      "url": "https://49217.com/#/corpusdetail?id=43075144&type=3"
+    },
+    {
+      "author": "千千寻",
+      "url": "https://49217.com/#/corpusdetail?id=43075169&type=3"
+    },
+    {
+      "author": "文文爱你",
+      "url": "https://49217.com/#/corpusdetail?id=43075088&type=3"
+    },
+    {
+      "author": "轻松赚钱",
+      "url": "https://49217.com/#/corpusdetail?id=43075190&type=3"
+    },
+    {
+      "author": "马佬哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075067&type=3"
+    },
+    {
+      "author": "四九兄弟",
+      "url": "https://49217.com/#/corpusdetail?id=43075143&type=3"
+    },
+    {
+      "author": "马佬哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075127&type=3"
+    },
+    {
+      "author": "閤阁阁",
+      "url": "https://49217.com/#/corpusdetail?id=43068461&type=3"
+    },
+    {
+      "author": "澳之星",
+      "url": "https://49217.com/#/corpusdetail?id=43075145&type=3"
+    },
+    {
+      "author": "刹澳苟",
+      "url": "https://49217.com/#/corpusdetail?id=43075038&type=3"
+    },
+    {
+      "author": "白白白兔",
+      "url": "https://49217.com/#/corpusdetail?id=43068453&type=3"
+    },
+    {
+      "author": "特邀一嘉宾",
+      "url": "https://49217.com/#/corpusdetail?id=43075018&type=3"
+    },
+    {
+      "author": "五十八度半",
+      "url": "https://49217.com/#/corpusdetail?id=43075055&type=3"
+    },
+    {
+      "author": "好运旺子",
+      "url": "https://49217.com/#/corpusdetail?id=43075025&type=3"
+    },
+    {
+      "author": "好运旺子",
+      "url": "https://49217.com/#/corpusdetail?id=43075011&type=3"
+    },
+    {
+      "author": "剑道有心",
+      "url": "https://49217.com/#/corpusdetail?id=43075056&type=3"
+    },
+    {
+      "author": "时来运转耶",
+      "url": "https://49217.com/#/corpusdetail?id=43075010&type=3"
+    },
+    {
+      "author": "渴死的鱼啊",
+      "url": "https://49217.com/#/corpusdetail?id=43075017&type=3"
+    },
+    {
+      "author": "文文爱你",
+      "url": "https://49217.com/#/corpusdetail?id=43075037&type=3"
+    },
+    {
+      "author": "随遇而安鸭",
+      "url": "https://49217.com/#/corpusdetail?id=43069961&type=3"
+    },
+    {
+      "author": "马佬哥",
+      "url": "https://49217.com/#/corpusdetail?id=43075009&type=3"
+    },
+    {
+      "author": "幽兰拿铁你真坑",
+      "url": "https://49217.com/#/corpusdetail?id=43074999&type=3"
+    },
+    {
+      "author": "琴之谷",
+      "url": "https://49217.com/#/corpusdetail?id=43074991&type=3"
+    },
+    {
+      "author": "任编辑",
+      "url": "https://49217.com/#/corpusdetail?id=43074990&type=3"
+    },
+    {
+      "author": "有心无力吐槽",
+      "url": "https://49217.com/#/corpusdetail?id=43074971&type=3"
+    },
+    {
+      "author": "晚睡晚起",
+      "url": "https://49217.com/#/corpusdetail?id=43074975&type=3"
+    },
+    {
+      "author": "高高高兴兴兴",
+      "url": "https://49217.com/#/corpusdetail?id=43074967&type=3"
+    },
+    {
+      "author": "萌小苡",
+      "url": "https://49217.com/#/corpusdetail?id=43074966&type=3"
+    },
+    {
+      "author": "海纳百床",
+      "url": "https://49217.com/#/corpusdetail?id=43068189&type=3"
+    },
+    {
+      "author": "张张公子",
+      "url": "https://49217.com/#/corpusdetail?id=43074962&type=3"
+    },
+    {
+      "author": "拯救众生",
+      "url": "https://49217.com/#/corpusdetail?id=43072213&type=3"
+    },
+    {
+      "author": "冷魂墨子",
+      "url": "https://49217.com/#/corpusdetail?id=43074960&type=3"
+    },
+    {
+      "author": "红红火火财神爷",
+      "url": "https://49217.com/#/corpusdetail?id=43074956&type=3"
+    },
+    {
+      "author": "煲烂饭",
+      "url": "https://49217.com/#/corpusdetail?id=43074958&type=3"
+    },
+    {
+      "author": "三湖六合",
+      "url": "https://49217.com/#/corpusdetail?id=43074957&type=3"
+    },
+    {
+      "author": "三湖六合",
+      "url": "https://49217.com/#/corpusdetail?id=43074955&type=3"
+    },
+    {
+      "author": "韩金龙",
+      "url": "https://49217.com/#/corpusdetail?id=43074919&type=3"
+    },
+    {
+      "author": "开心就好吧哈",
+      "url": "https://49217.com/#/corpusdetail?id=43074921&type=3"
+    },
+    {
+      "author": "撑伞伞",
+      "url": "https://49217.com/#/corpusdetail?id=43074937&type=3"
+    },
+    {
+      "author": "蒙中一码",
+      "url": "https://49217.com/#/corpusdetail?id=43074954&type=3"
+    },
+    {
+      "author": "姚哥中大奖",
+      "url": "https://49217.com/#/corpusdetail?id=43074938&type=3"
+    },
+    {
+      "author": "三湖六合",
+      "url": "https://49217.com/#/corpusdetail?id=43074953&type=3"
+    },
+    {
+      "author": "港澳宁财神大迷弟",
+      "url": "https://49217.com/#/corpusdetail?id=43074922&type=3"
+    },
+    {
+      "author": "你是我唯一的",
+      "url": "https://49217.com/#/corpusdetail?id=43074884&type=3"
+    },
+    {
+      "author": "大幸运星星",
+      "url": "https://49217.com/#/corpusdetail?id=43074866&type=3"
+    },
+    {
+      "author": "何大海新中彩票",
+      "url": "https://49217.com/#/corpusdetail?id=43074881&type=3"
+    },
+    {
+      "author": "暗号好",
+      "url": "https://49217.com/#/corpusdetail?id=43074865&type=3"
+    },
+    {
+      "author": "大麦麦",
+      "url": "https://49217.com/#/corpusdetail?id=43074883&type=3"
+    },
+    {
+      "author": "回忆那伤",
+      "url": "https://49217.com/#/corpusdetail?id=43074868&type=3"
+    },
+    {
+      "author": "至尊连中爆料",
+      "url": "https://49217.com/#/corpusdetail?id=43071010&type=3"
+    },
+    {
+      "author": "麻贵凡",
+      "url": "https://49217.com/#/corpusdetail?id=43074864&type=3"
+    },
+    {
+      "author": "我要戒赌",
+      "url": "https://49217.com/#/corpusdetail?id=43074863&type=3"
+    },
+    {
+      "author": "香澳捡漏王",
+      "url": "https://49217.com/#/corpusdetail?id=43074862&type=3"
+    },
+    {
+      "author": "每日三肖请看主页",
+      "url": "https://49217.com/#/corpusdetail?id=43074861&type=3"
+    },
+    {
+      "author": "随风大哥哥",
+      "url": "https://49217.com/#/corpusdetail?id=43074829&type=3"
+    },
+    {
+      "author": "暴富彤彤",
+      "url": "https://49217.com/#/corpusdetail?id=43074860&type=3"
+    },
+    {
+      "author": "锦川纳裕",
+      "url": "https://49217.com/#/corpusdetail?id=43068153&type=3"
+    },
+    {
+      "author": "自己把握",
+      "url": "https://49217.com/#/corpusdetail?id=43074859&type=3"
+    },
+    {
+      "author": "吉祥物米卡拉",
+      "url": "https://49217.com/#/corpusdetail?id=43074857&type=3"
+    },
+    {
+      "author": "我不管",
+      "url": "https://49217.com/#/corpusdetail?id=43074858&type=3"
+    },
+    {
+      "author": "自由如海风",
+      "url": "https://49217.com/#/corpusdetail?id=43074854&type=3"
+    },
+    {
+      "author": "波波中奖",
+      "url": "https://49217.com/#/corpusdetail?id=43074845&type=3"
+    },
+    {
+      "author": "六肖迷",
+      "url": "https://49217.com/#/corpusdetail?id=43068723&type=3"
+    },
+    {
+      "author": "传世天下二",
+      "url": "https://49217.com/#/corpusdetail?id=43074835&type=3"
+    },
+    {
+      "author": "随风大哥哥",
+      "url": "https://49217.com/#/corpusdetail?id=43074832&type=3"
+    },
+    {
+      "author": "六合君子",
+      "url": "https://49217.com/#/corpusdetail?id=43074828&type=3"
+    },
+    {
+      "author": "财运腾达",
+      "url": "https://49217.com/#/corpusdetail?id=43074825&type=3"
+    },
+    {
+      "author": "嘟拉嘟嘴",
+      "url": "https://49217.com/#/corpusdetail?id=43074802&type=3"
+    },
+    {
+      "author": "澳门霸道总裁",
+      "url": "https://49217.com/#/corpusdetail?id=43074809&type=3"
+    },
+    {
+      "author": "致富小迷弟",
+      "url": "https://49217.com/#/corpusdetail?id=43074810&type=3"
+    },
+    {
+      "author": "时来运转耶",
+      "url": "https://49217.com/#/corpusdetail?id=43074816&type=3"
+    },
+    {
+      "author": "愛我別膩",
+      "url": "https://49217.com/#/corpusdetail?id=43068524&type=3"
+    },
+    {
+      "author": "星期八八八八八",
+      "url": "https://49217.com/#/corpusdetail?id=43074803&type=3"
+    },
+    {
+      "author": "神鹰传奇",
+      "url": "https://49217.com/#/corpusdetail?id=43074464&type=3"
+    },
+    {
+      "author": "跟我吃肉",
+      "url": "https://49217.com/#/corpusdetail?id=43074750&type=3"
+    },
+    {
+      "author": "大神爆码",
+      "url": "https://49217.com/#/corpusdetail?id=43074642&type=3"
+    },
+    {
+      "author": "赣相缘",
+      "url": "https://49217.com/#/corpusdetail?id=43074770&type=3"
+    },
+    {
+      "author": "爆爆炸头",
+      "url": "https://49217.com/#/corpusdetail?id=43074752&type=3"
+    },
+    {
+      "author": "牛犊军",
+      "url": "https://49217.com/#/corpusdetail?id=43074736&type=3"
+    },
+    {
+      "author": "沉睡的小鱼儿",
+      "url": "https://49217.com/#/corpusdetail?id=43068577&type=3"
+    },
+    {
+      "author": "云程万里",
+      "url": "https://49217.com/#/corpusdetail?id=43074388&type=3"
+    },
+    {
+      "author": "胜者能胜",
+      "url": "https://49217.com/#/corpusdetail?id=43074546&type=3"
+    },
+    {
+      "author": "港澳牛总",
+      "url": "https://49217.com/#/corpusdetail?id=43074445&type=3"
+    },
+    {
+      "author": "星期八八八八八",
+      "url": "https://49217.com/#/corpusdetail?id=43074504&type=3"
+    },
+    {
+      "author": "神来一笔",
+      "url": "https://49217.com/#/corpusdetail?id=43071531&type=3"
+    },
+    {
+      "author": "妖魔佛",
+      "url": "https://49217.com/#/corpusdetail?id=43074422&type=3"
+    },
+    {
+      "author": "星期八八八八八",
+      "url": "https://49217.com/#/corpusdetail?id=43074387&type=3"
+    },
+    {
+      "author": "潮州表",
+      "url": "https://49217.com/#/corpusdetail?id=43074442&type=3"
+    },
+    {
+      "author": "神级吴某某",
+      "url": "https://49217.com/#/corpusdetail?id=43074437&type=3"
+    },
+    {
+      "author": "小童子杀庄七肖",
+      "url": "https://49217.com/#/corpusdetail?id=43074423&type=3"
+    },
+    {
+      "author": "八姨娘",
+      "url": "https://49217.com/#/corpusdetail?id=43074449&type=3"
+    },
+    {
+      "author": "中了中中还中中",
+      "url": "https://49217.com/#/corpusdetail?id=43074444&type=3"
+    },
+    {
+      "author": "马到功陳",
+      "url": "https://49217.com/#/corpusdetail?id=43074592&type=3"
+    },
+    {
+      "author": "花枪王",
+      "url": "https://49217.com/#/corpusdetail?id=43074616&type=3"
+    },
+    {
+      "author": "福建虎姐",
+      "url": "https://49217.com/#/corpusdetail?id=43074436&type=3"
+    },
+    {
+      "author": "杰尼尼龟",
+      "url": "https://49217.com/#/corpusdetail?id=43074510&type=3"
+    },
+    {
+      "author": "幹祢木佬机柏",
+      "url": "https://49217.com/#/corpusdetail?id=43074547&type=3"
+    },
+    {
+      "author": "刘哥嗨",
+      "url": "https://49217.com/#/corpusdetail?id=43074606&type=3"
+    },
+    {
+      "author": "向三爺",
+      "url": "https://49217.com/#/corpusdetail?id=43074443&type=3"
+    },
+    {
+      "author": "昊昊呀",
+      "url": "https://49217.com/#/corpusdetail?id=43074386&type=3"
+    },
+    {
+      "author": "中了中中还中中",
+      "url": "https://49217.com/#/corpusdetail?id=43074234&type=3"
+    },
+    {
+      "author": "贰柒壹叁",
+      "url": "https://49217.com/#/corpusdetail?id=43074333&type=3"
+    },
+    {
+      "author": "港澳周润发",
+      "url": "https://49217.com/#/corpusdetail?id=43074381&type=3"
+    },
+    {
+      "author": "小柿子呀",
+      "url": "https://49217.com/#/corpusdetail?id=43074357&type=3"
+    },
+    {
+      "author": "向天再借五蚊鸡",
+      "url": "https://49217.com/#/corpusdetail?id=43074332&type=3"
+    },
+    {
+      "author": "港澳牛总",
+      "url": "https://49217.com/#/corpusdetail?id=43074370&type=3"
+    },
+    {
+      "author": "昊昊呀",
+      "url": "https://49217.com/#/corpusdetail?id=43074222&type=3"
+    },
+    {
+      "author": "出家人不打诳语",
+      "url": "https://49217.com/#/corpusdetail?id=43074286&type=3"
+    },
+    {
+      "author": "出家人不打诳语",
+      "url": "https://49217.com/#/corpusdetail?id=43074371&type=3"
+    },
+    {
+      "author": "雨中吻",
+      "url": "https://49217.com/#/corpusdetail?id=43074233&type=3"
+    },
+    {
+      "author": "港澳周润发",
+      "url": "https://49217.com/#/corpusdetail?id=43074376&type=3"
+    },
+    {
+      "author": "星期八八八八八",
+      "url": "https://49217.com/#/corpusdetail?id=43074384&type=3"
+    },
+    {
+      "author": "昊昊呀",
+      "url": "https://49217.com/#/corpusdetail?id=43074303&type=3"
+    },
+    {
+      "author": "澳霸码",
+      "url": "https://49217.com/#/corpusdetail?id=43074262&type=3"
+    },
+    {
+      "author": "赢越人生",
+      "url": "https://49217.com/#/corpusdetail?id=43074347&type=3"
+    },
+    {
+      "author": "道非常道",
+      "url": "https://49217.com/#/corpusdetail?id=43074331&type=3"
+    },
+    {
+      "author": "六合徐",
+      "url": "https://49217.com/#/corpusdetail?id=43074223&type=3"
+    },
+    {
+      "author": "胖哥明",
+      "url": "https://49217.com/#/corpusdetail?id=43074294&type=3"
+    },
+    {
+      "author": "小小徐你",
+      "url": "https://49217.com/#/corpusdetail?id=43074152&type=3"
+    },
+    {
+      "author": "羽哥多大",
+      "url": "https://49217.com/#/corpusdetail?id=43074126&type=3"
+    },
+    {
+      "author": "昊昊呀",
+      "url": "https://49217.com/#/corpusdetail?id=43074153&type=3"
+    },
+    {
+      "author": "那湾表",
+      "url": "https://49217.com/#/corpusdetail?id=43074164&type=3"
+    },
+    {
+      "author": "新九点零三",
+      "url": "https://49217.com/#/corpusdetail?id=43074193&type=3"
+    },
+    {
+      "author": "北北跳",
+      "url": "https://49217.com/#/corpusdetail?id=43068617&type=3"
+    },
+    {
+      "author": "大考拉",
+      "url": "https://49217.com/#/corpusdetail?id=43074120&type=3"
+    },
+    {
+      "author": "狗剩杀庄",
+      "url": "https://49217.com/#/corpusdetail?id=43074205&type=3"
+    },
+    {
+      "author": "南非九哥",
+      "url": "https://49217.com/#/corpusdetail?id=43074135&type=3"
+    },
+    {
+      "author": "清楚了吗",
+      "url": "https://49217.com/#/corpusdetail?id=43074194&type=3"
+    },
+    {
+      "author": "像这样的人",
+      "url": "https://49217.com/#/corpusdetail?id=43074117&type=3"
+    },
+    {
+      "author": "情谊佳人",
+      "url": "https://49217.com/#/corpusdetail?id=43074112&type=3"
+    },
+    {
+      "author": "小白白白啊",
+      "url": "https://49217.com/#/corpusdetail?id=43074114&type=3"
+    },
+    {
+      "author": "秋葵子",
+      "url": "https://49217.com/#/corpusdetail?id=43074174&type=3"
+    },
+    {
+      "author": "港澳取款密码",
+      "url": "https://49217.com/#/corpusdetail?id=43074175&type=3"
+    },
+    {
+      "author": "玛丽莲梦兔",
+      "url": "https://49217.com/#/corpusdetail?id=43073123&type=3"
+    },
+    {
+      "author": "一支刺",
+      "url": "https://49217.com/#/corpusdetail?id=43074034&type=3"
+    },
+    {
+      "author": "期期期期好运来",
+      "url": "https://49217.com/#/corpusdetail?id=43074077&type=3"
+    },
+    {
+      "author": "小吴先生壹号",
+      "url": "https://49217.com/#/corpusdetail?id=43074048&type=3"
+    },
+    {
+      "author": "刘忙兔",
+      "url": "https://49217.com/#/corpusdetail?id=43074030&type=3"
+    },
+    {
+      "author": "阿仁哟",
+      "url": "https://49217.com/#/corpusdetail?id=43074045&type=3"
+    },
+    {
+      "author": "下次俭",
+      "url": "https://49217.com/#/corpusdetail?id=43074046&type=3"
+    },
+    {
+      "author": "静静叙",
+      "url": "https://49217.com/#/corpusdetail?id=43074079&type=3"
+    },
+    {
+      "author": "潮州表",
+      "url": "https://49217.com/#/corpusdetail?id=43074080&type=3"
+    },
+    {
+      "author": "郑他一个亿徐",
+      "url": "https://49217.com/#/corpusdetail?id=43074007&type=3"
+    },
+    {
+      "author": "多少个十年之约",
+      "url": "https://49217.com/#/corpusdetail?id=43074082&type=3"
+    },
+    {
+      "author": "期期期期好运来",
+      "url": "https://49217.com/#/corpusdetail?id=43074074&type=3"
+    },
+    {
+      "author": "成佑家安",
+      "url": "https://49217.com/#/corpusdetail?id=43074036&type=3"
+    },
+    {
+      "author": "期期期期好运来",
+      "url": "https://49217.com/#/corpusdetail?id=43074088&type=3"
+    },
+    {
+      "author": "鑫盛和",
+      "url": "https://49217.com/#/corpusdetail?id=43074039&type=3"
+    },
+    {
+      "author": "笑哈哈福禄寿",
+      "url": "https://49217.com/#/corpusdetail?id=43068950&type=3"
+    },
+    {
+      "author": "郑他一个亿徐",
+      "url": "https://49217.com/#/corpusdetail?id=43074006&type=3"
+    },
+    {
+      "author": "落凤池",
+      "url": "https://49217.com/#/corpusdetail?id=43074005&type=3"
+    },
+    {
+      "author": "乌龙出山",
+      "url": "https://49217.com/#/corpusdetail?id=43074004&type=3"
+    },
+    {
+      "author": "叮当米",
+      "url": "https://49217.com/#/corpusdetail?id=43073941&type=3"
+    },
+    {
+      "author": "就问你稳不稳",
+      "url": "https://49217.com/#/corpusdetail?id=43073973&type=3"
+    },
+    {
+      "author": "泅泅泅",
+      "url": "https://49217.com/#/corpusdetail?id=43068101&type=3"
+    },
+    {
+      "author": "我是雷锋",
+      "url": "https://49217.com/#/corpusdetail?id=43068601&type=3"
+    },
+    {
+      "author": "土豆炖马铃薯",
+      "url": "https://49217.com/#/corpusdetail?id=43073910&type=3"
+    },
+    {
+      "author": "志哥解盘",
+      "url": "https://49217.com/#/corpusdetail?id=43073940&type=3"
+    },
+    {
+      "author": "锦茶舒舒",
+      "url": "https://49217.com/#/corpusdetail?id=43073939&type=3"
+    },
+    {
+      "author": "水蝴蝶",
+      "url": "https://49217.com/#/corpusdetail?id=43073893&type=3"
+    },
+    {
+      "author": "龙马呀",
+      "url": "https://49217.com/#/corpusdetail?id=43073892&type=3"
+    },
+    {
+      "author": "小石头老师",
+      "url": "https://49217.com/#/corpusdetail?id=43073874&type=3"
+    },
+    {
+      "author": "梅花露",
+      "url": "https://49217.com/#/corpusdetail?id=43073810&type=3"
+    },
+    {
+      "author": "大号小号的",
+      "url": "https://49217.com/#/corpusdetail?id=43073772&type=3"
+    },
+    {
+      "author": "橘子味的吐司",
+      "url": "https://49217.com/#/corpusdetail?id=43073768&type=3"
+    },
+    {
+      "author": "肥仔星",
+      "url": "https://49217.com/#/corpusdetail?id=43073884&type=3"
+    },
+    {
+      "author": "大象鼻子长",
+      "url": "https://49217.com/#/corpusdetail?id=43073885&type=3"
+    },
+    {
+      "author": "半生悟",
+      "url": "https://49217.com/#/corpusdetail?id=43073841&type=3"
+    },
+    {
+      "author": "聪明的晚风",
+      "url": "https://49217.com/#/corpusdetail?id=43073800&type=3"
+    },
+    {
+      "author": "很想很想",
+      "url": "https://49217.com/#/corpusdetail?id=43073851&type=3"
+    },
+    {
+      "author": "无敌鷄佬",
+      "url": "https://49217.com/#/corpusdetail?id=43073767&type=3"
+    },
+    {
+      "author": "永旺值钱",
+      "url": "https://49217.com/#/corpusdetail?id=43068108&type=3"
+    },
+    {
+      "author": "随缘码",
+      "url": "https://49217.com/#/corpusdetail?id=43073844&type=3"
+    },
+    {
+      "author": "含笑拿下",
+      "url": "https://49217.com/#/corpusdetail?id=43073779&type=3"
+    },
+    {
+      "author": "凌雲九宵上",
+      "url": "https://49217.com/#/corpusdetail?id=43073713&type=3"
+    },
+    {
+      "author": "半生皆是遗憾",
+      "url": "https://49217.com/#/corpusdetail?id=43073722&type=3"
+    },
+    {
+      "author": "向着阳光",
+      "url": "https://49217.com/#/corpusdetail?id=43073712&type=3"
+    },
+    {
+      "author": "大神到来了",
+      "url": "https://49217.com/#/corpusdetail?id=43073659&type=3"
+    },
+    {
+      "author": "陳二十四",
+      "url": "https://49217.com/#/corpusdetail?id=43073660&type=3"
+    },
+    {
+      "author": "鬼谷纵横",
+      "url": "https://49217.com/#/corpusdetail?id=43073658&type=3"
+    },
+    {
+      "author": "天桥鸡店妈咪",
+      "url": "https://49217.com/#/corpusdetail?id=43073591&type=3"
+    },
+    {
+      "author": "叼虫小鸡",
+      "url": "https://49217.com/#/corpusdetail?id=43073568&type=3"
+    },
+    {
+      "author": "清风伏月",
+      "url": "https://49217.com/#/corpusdetail?id=43072844&type=3"
+    },
+    {
+      "author": "可乐王子小梁",
+      "url": "https://49217.com/#/corpusdetail?id=43073593&type=3"
+    },
+    {
+      "author": "生哥哎呀",
+      "url": "https://49217.com/#/corpusdetail?id=43073589&type=3"
+    },
+    {
+      "author": "山水竹林",
+      "url": "https://49217.com/#/corpusdetail?id=43073565&type=3"
+    },
+    {
+      "author": "压力太大",
+      "url": "https://49217.com/#/corpusdetail?id=43068661&type=3"
+    },
+    {
+      "author": "骑猪上天",
+      "url": "https://49217.com/#/corpusdetail?id=43073540&type=3"
+    },
+    {
+      "author": "重肖再来",
+      "url": "https://49217.com/#/corpusdetail?id=43073534&type=3"
+    },
+    {
+      "author": "琳姐姐",
+      "url": "https://49217.com/#/corpusdetail?id=43073542&type=3"
+    },
+    {
+      "author": "肖无痕",
+      "url": "https://49217.com/#/corpusdetail?id=43073541&type=3"
+    },
+    {
+      "author": "高州消费第一",
+      "url": "https://49217.com/#/corpusdetail?id=43068681&type=3"
+    },
+    {
+      "author": "锋锋爱平特",
+      "url": "https://49217.com/#/corpusdetail?id=43073533&type=3"
+    },
+    {
+      "author": "海南边",
+      "url": "https://49217.com/#/corpusdetail?id=43073531&type=3"
+    },
+    {
+      "author": "鲸鱼晶晶",
+      "url": "https://49217.com/#/corpusdetail?id=43073532&type=3"
+    },
+    {
+      "author": "顶尖九肖",
+      "url": "https://49217.com/#/corpusdetail?id=43073530&type=3"
+    },
+    {
+      "author": "小课堂",
+      "url": "https://49217.com/#/corpusdetail?id=43073364&type=3"
+    },
+    {
+      "author": "截湖了",
+      "url": "https://49217.com/#/corpusdetail?id=43073529&type=3"
+    },
+    {
+      "author": "不容小觑",
+      "url": "https://49217.com/#/corpusdetail?id=43069107&type=3"
+    },
+    {
+      "author": "今天吃了吗",
+      "url": "https://49217.com/#/corpusdetail?id=43073528&type=3"
+    },
+    {
+      "author": "码夫一拳",
+      "url": "https://49217.com/#/corpusdetail?id=43073522&type=3"
+    },
+    {
+      "author": "图海寻准",
+      "url": "https://49217.com/#/corpusdetail?id=43073525&type=3"
+    },
+    {
+      "author": "阿神哥",
+      "url": "https://49217.com/#/corpusdetail?id=43073527&type=3"
+    },
+    {
+      "author": "小火慢炖的粥",
+      "url": "https://49217.com/#/corpusdetail?id=43073523&type=3"
+    },
+    {
+      "author": "主攻九肖平特",
+      "url": "https://49217.com/#/corpusdetail?id=43073524&type=3"
+    },
+    {
+      "author": "生哥哎呀",
+      "url": "https://49217.com/#/corpusdetail?id=43073526&type=3"
+    },
+    {
+      "author": "一场春暖",
+      "url": "https://49217.com/#/corpusdetail?id=43073521&type=3"
+    },
+    {
+      "author": "空山心雨",
+      "url": "https://49217.com/#/corpusdetail?id=43073520&type=3"
+    },
+    {
+      "author": "千里落花风",
+      "url": "https://49217.com/#/corpusdetail?id=43073519&type=3"
+    },
+    {
+      "author": "只爲守護妳",
+      "url": "https://49217.com/#/corpusdetail?id=43073518&type=3"
+    },
+    {
+      "author": "时当月色",
+      "url": "https://49217.com/#/corpusdetail?id=43073517&type=3"
+    },
+    {
+      "author": "潇烟暮雨",
+      "url": "https://49217.com/#/corpusdetail?id=43073516&type=3"
+    },
+    {
+      "author": "一望几重烟水",
+      "url": "https://49217.com/#/corpusdetail?id=43073515&type=3"
+    },
+    {
+      "author": "天天出彩",
+      "url": "https://49217.com/#/corpusdetail?id=43073509&type=3"
+    },
+    {
+      "author": "风浒涟漪",
+      "url": "https://49217.com/#/corpusdetail?id=43073514&type=3"
+    },
+    {
+      "author": "淡看云卷云舒",
+      "url": "https://49217.com/#/corpusdetail?id=43073513&type=3"
+    },
+    {
+      "author": "你为谁妩媚",
+      "url": "https://49217.com/#/corpusdetail?id=43073512&type=3"
+    },
+    {
+      "author": "沉鱼一梦",
+      "url": "https://49217.com/#/corpusdetail?id=43073511&type=3"
+    },
+    {
+      "author": "幽梦紫曦",
+      "url": "https://49217.com/#/corpusdetail?id=43073510&type=3"
+    },
+    {
+      "author": "孟了个野",
+      "url": "https://49217.com/#/corpusdetail?id=43073508&type=3"
+    },
+    {
+      "author": "倾听雨落",
+      "url": "https://49217.com/#/corpusdetail?id=43073507&type=3"
+    },
+    {
+      "author": "简约而简单",
+      "url": "https://49217.com/#/corpusdetail?id=43073505&type=3"
+    },
+    {
+      "author": "逆风方向",
+      "url": "https://49217.com/#/corpusdetail?id=43073506&type=3"
+    },
+    {
+      "author": "满能人生",
+      "url": "https://49217.com/#/corpusdetail?id=43073495&type=3"
+    },
+    {
+      "author": "叶清风",
+      "url": "https://49217.com/#/corpusdetail?id=43073372&type=3"
+    },
+    {
+      "author": "鈥中取栗",
+      "url": "https://49217.com/#/corpusdetail?id=43073483&type=3"
+    },
+    {
+      "author": "添好运",
+      "url": "https://49217.com/#/corpusdetail?id=43073491&type=3"
+    },
+    {
+      "author": "老衲法号秃驴",
+      "url": "https://49217.com/#/corpusdetail?id=43073504&type=3"
+    },
+    {
+      "author": "江畔南风起",
+      "url": "https://49217.com/#/corpusdetail?id=43073503&type=3"
+    },
+    {
+      "author": "五十度灰",
+      "url": "https://49217.com/#/corpusdetail?id=43073502&type=3"
+    },
+    {
+      "author": "浅黛梨妆",
+      "url": "https://49217.com/#/corpusdetail?id=43073501&type=3"
+    },
+    {
+      "author": "傲娇小野猫",
+      "url": "https://49217.com/#/corpusdetail?id=43073500&type=3"
+    },
+    {
+      "author": "键盘书生",
+      "url": "https://49217.com/#/corpusdetail?id=43073499&type=3"
+    },
+    {
+      "author": "逆天飞翔",
+      "url": "https://49217.com/#/corpusdetail?id=43073497&type=3"
+    },
+    {
+      "author": "心锁了雾",
+      "url": "https://49217.com/#/corpusdetail?id=43073496&type=3"
+    },
+    {
+      "author": "大化不争",
+      "url": "https://49217.com/#/corpusdetail?id=43073494&type=3"
+    },
+    {
+      "author": "掌权者",
+      "url": "https://49217.com/#/corpusdetail?id=43073493&type=3"
+    },
+    {
+      "author": "偷心少年",
+      "url": "https://49217.com/#/corpusdetail?id=43073492&type=3"
+    },
+    {
+      "author": "朝雾初",
+      "url": "https://49217.com/#/corpusdetail?id=43073490&type=3"
+    },
+    {
+      "author": "寂寞红酒",
+      "url": "https://49217.com/#/corpusdetail?id=43073489&type=3"
+    },
+    {
+      "author": "梦醉红颜",
+      "url": "https://49217.com/#/corpusdetail?id=43073487&type=3"
+    },
+    {
+      "author": "血色微光",
+      "url": "https://49217.com/#/corpusdetail?id=43073486&type=3"
+    },
+    {
+      "author": "桃花散漫",
+      "url": "https://49217.com/#/corpusdetail?id=43073485&type=3"
+    },
+    {
+      "author": "寂寞成影",
+      "url": "https://49217.com/#/corpusdetail?id=43073484&type=3"
+    },
+    {
+      "author": "薄情的红唇",
+      "url": "https://49217.com/#/corpusdetail?id=43073482&type=3"
+    },
+    {
+      "author": "清酒桃花",
+      "url": "https://49217.com/#/corpusdetail?id=43073481&type=3"
+    },
+    {
+      "author": "饮惯烈酒",
+      "url": "https://49217.com/#/corpusdetail?id=43073480&type=3"
+    },
+    {
+      "author": "比你帅",
+      "url": "https://49217.com/#/corpusdetail?id=43073479&type=3"
+    },
+    {
+      "author": "月影至尊",
+      "url": "https://49217.com/#/corpusdetail?id=43073478&type=3"
+    },
+    {
+      "author": "斗尊强者",
+      "url": "https://49217.com/#/corpusdetail?id=43068744&type=3"
+    },
+    {
+      "author": "澳六合王",
+      "url": "https://49217.com/#/corpusdetail?id=43073462&type=3"
+    },
+    {
+      "author": "和尚爱尼姑",
+      "url": "https://49217.com/#/corpusdetail?id=43073477&type=3"
+    },
+    {
+      "author": "半島舊夢",
+      "url": "https://49217.com/#/corpusdetail?id=43073476&type=3"
+    },
+    {
+      "author": "温山软水",
+      "url": "https://49217.com/#/corpusdetail?id=43073475&type=3"
+    },
+    {
+      "author": "立场简单",
+      "url": "https://49217.com/#/corpusdetail?id=43073474&type=3"
+    },
+    {
+      "author": "我性空山",
+      "url": "https://49217.com/#/corpusdetail?id=43073473&type=3"
+    },
+    {
+      "author": "南同学",
+      "url": "https://49217.com/#/corpusdetail?id=43073472&type=3"
+    },
+    {
+      "author": "梦幻的心爱",
+      "url": "https://49217.com/#/corpusdetail?id=43073471&type=3"
+    },
+    {
+      "author": "秋风别来",
+      "url": "https://49217.com/#/corpusdetail?id=43073470&type=3"
+    },
+    {
+      "author": "九八野马",
+      "url": "https://49217.com/#/corpusdetail?id=43073469&type=3"
+    },
+    {
+      "author": "梦荧光笔",
+      "url": "https://49217.com/#/corpusdetail?id=43073468&type=3"
+    },
+    {
+      "author": "野的像风",
+      "url": "https://49217.com/#/corpusdetail?id=43073466&type=3"
+    },
+    {
+      "author": "醉生忧愁",
+      "url": "https://49217.com/#/corpusdetail?id=43073465&type=3"
+    },
+    {
+      "author": "孤独比酒暖",
+      "url": "https://49217.com/#/corpusdetail?id=43073464&type=3"
+    },
+    {
+      "author": "树红树绿",
+      "url": "https://49217.com/#/corpusdetail?id=43073463&type=3"
+    },
+    {
+      "author": "感动是毒",
+      "url": "https://49217.com/#/corpusdetail?id=43073461&type=3"
+    },
+    {
+      "author": "指尖凝香",
+      "url": "https://49217.com/#/corpusdetail?id=43073460&type=3"
+    },
+    {
+      "author": "我把我灌醉",
+      "url": "https://49217.com/#/corpusdetail?id=43073459&type=3"
+    },
+    {
+      "author": "快递哥哥",
+      "url": "https://49217.com/#/corpusdetail?id=43073458&type=3"
+    },
+    {
+      "author": "之后醉了",
+      "url": "https://49217.com/#/corpusdetail?id=43073457&type=3"
+    },
+    {
+      "author": "温柔风撩人",
+      "url": "https://49217.com/#/corpusdetail?id=43073456&type=3"
+    },
+    {
+      "author": "心事痕迹",
+      "url": "https://49217.com/#/corpusdetail?id=43073455&type=3"
+    },
+    {
+      "author": "醉梦天涯",
+      "url": "https://49217.com/#/corpusdetail?id=43073446&type=3"
+    },
+    {
+      "author": "倾城月",
+      "url": "https://49217.com/#/corpusdetail?id=43073454&type=3"
+    },
+    {
+      "author": "伤口撒把盐",
+      "url": "https://49217.com/#/corpusdetail?id=43073453&type=3"
+    },
+    {
+      "author": "影子的影子",
+      "url": "https://49217.com/#/corpusdetail?id=43073452&type=3"
+    },
+    {
+      "author": "孤者傲凡",
+      "url": "https://49217.com/#/corpusdetail?id=43073451&type=3"
+    },
+    {
+      "author": "夏水流萤",
+      "url": "https://49217.com/#/corpusdetail?id=43073449&type=3"
+    },
+    {
+      "author": "忆当年看今朝",
+      "url": "https://49217.com/#/corpusdetail?id=43073448&type=3"
+    },
+    {
+      "author": "明净日夜",
+      "url": "https://49217.com/#/corpusdetail?id=43073447&type=3"
+    },
+    {
+      "author": "依风雨晴",
+      "url": "https://49217.com/#/corpusdetail?id=43073445&type=3"
+    },
+    {
+      "author": "朦胧时间",
+      "url": "https://49217.com/#/corpusdetail?id=43073443&type=3"
+    },
+    {
+      "author": "风软一江水",
+      "url": "https://49217.com/#/corpusdetail?id=43073441&type=3"
+    },
+    {
+      "author": "枝摆给我中",
+      "url": "https://49217.com/#/corpusdetail?id=43073314&type=3"
+    },
+    {
+      "author": "借酒劲吻你",
+      "url": "https://49217.com/#/corpusdetail?id=43073440&type=3"
+    },
+    {
+      "author": "来碗泪流满面",
+      "url": "https://49217.com/#/corpusdetail?id=43073439&type=3"
+    },
+    {
+      "author": "逆天轩辕子",
+      "url": "https://49217.com/#/corpusdetail?id=43073438&type=3"
+    },
+    {
+      "author": "巷陌繁花",
+      "url": "https://49217.com/#/corpusdetail?id=43073437&type=3"
+    },
+    {
+      "author": "眼泪也成诗",
+      "url": "https://49217.com/#/corpusdetail?id=43073436&type=3"
+    },
+    {
+      "author": "薄荷音少年",
+      "url": "https://49217.com/#/corpusdetail?id=43073435&type=3"
+    },
+    {
+      "author": "日青良月",
+      "url": "https://49217.com/#/corpusdetail?id=43073434&type=3"
+    },
+    {
+      "author": "紧拥背影",
+      "url": "https://49217.com/#/corpusdetail?id=43073433&type=3"
+    },
+    {
+      "author": "远山浅",
+      "url": "https://49217.com/#/corpusdetail?id=43073432&type=3"
+    },
+    {
+      "author": "眉上风止",
+      "url": "https://49217.com/#/corpusdetail?id=43073431&type=3"
+    },
+    {
+      "author": "妹子跟我走",
+      "url": "https://49217.com/#/corpusdetail?id=43073430&type=3"
+    },
+    {
+      "author": "无戏配角",
+      "url": "https://49217.com/#/corpusdetail?id=43073429&type=3"
+    },
+    {
+      "author": "爱不释手",
+      "url": "https://49217.com/#/corpusdetail?id=43073428&type=3"
+    },
+    {
+      "author": "全球焦點",
+      "url": "https://49217.com/#/corpusdetail?id=43073427&type=3"
+    },
+    {
+      "author": "哖少輕狂",
+      "url": "https://49217.com/#/corpusdetail?id=43073426&type=3"
+    },
+    {
+      "author": "尽揽少女心",
+      "url": "https://49217.com/#/corpusdetail?id=43073425&type=3"
+    },
+    {
+      "author": "與我無關",
+      "url": "https://49217.com/#/corpusdetail?id=43073424&type=3"
+    },
+    {
+      "author": "抽象情绪",
+      "url": "https://49217.com/#/corpusdetail?id=43073422&type=3"
+    },
+    {
+      "author": "淡水深流",
+      "url": "https://49217.com/#/corpusdetail?id=43073421&type=3"
+    },
+    {
+      "author": "青山常有雾",
+      "url": "https://49217.com/#/corpusdetail?id=43073420&type=3"
+    },
+    {
+      "author": "冷月长空",
+      "url": "https://49217.com/#/corpusdetail?id=43073419&type=3"
+    },
+    {
+      "author": "凝望流年",
+      "url": "https://49217.com/#/corpusdetail?id=43073418&type=3"
+    },
+    {
+      "author": "初心不负",
+      "url": "https://49217.com/#/corpusdetail?id=43073417&type=3"
+    },
+    {
+      "author": "眼睛有光",
+      "url": "https://49217.com/#/corpusdetail?id=43073416&type=3"
+    },
+    {
+      "author": "烟火色",
+      "url": "https://49217.com/#/corpusdetail?id=43073415&type=3"
+    },
+    {
+      "author": "梦中美人",
+      "url": "https://49217.com/#/corpusdetail?id=43073414&type=3"
+    },
+    {
+      "author": "阿一森",
+      "url": "https://49217.com/#/corpusdetail?id=43073380&type=3"
+    },
+    {
+      "author": "致富捷径",
+      "url": "https://49217.com/#/corpusdetail?id=43073407&type=3"
+    },
+    {
+      "author": "华山论彩",
+      "url": "https://49217.com/#/corpusdetail?id=43070330&type=3"
+    },
+    {
+      "author": "个性人士",
+      "url": "https://49217.com/#/corpusdetail?id=43073412&type=3"
+    },
+    {
+      "author": "沉睡月亮",
+      "url": "https://49217.com/#/corpusdetail?id=43073411&type=3"
+    },
+    {
+      "author": "今朝醉者",
+      "url": "https://49217.com/#/corpusdetail?id=43073410&type=3"
+    },
+    {
+      "author": "轻春的碎月",
+      "url": "https://49217.com/#/corpusdetail?id=43073409&type=3"
+    },
+    {
+      "author": "九点钟的你",
+      "url": "https://49217.com/#/corpusdetail?id=43073408&type=3"
+    },
+    {
+      "author": "手心的海",
+      "url": "https://49217.com/#/corpusdetail?id=43073406&type=3"
+    },
+    {
+      "author": "手指上旳煙味",
+      "url": "https://49217.com/#/corpusdetail?id=43073405&type=3"
+    },
+    {
+      "author": "风灵的角笛",
+      "url": "https://49217.com/#/corpusdetail?id=43073404&type=3"
+    },
+    {
+      "author": "野性不改",
+      "url": "https://49217.com/#/corpusdetail?id=43073403&type=3"
+    },
+    {
+      "author": "长虹饮涧",
+      "url": "https://49217.com/#/corpusdetail?id=43073402&type=3"
+    },
+    {
+      "author": "寂寞悟空",
+      "url": "https://49217.com/#/corpusdetail?id=43073401&type=3"
+    },
+    {
+      "author": "菩提树下叶撕阳",
+      "url": "https://49217.com/#/corpusdetail?id=43073400&type=3"
+    },
+    {
+      "author": "十拿九吻",
+      "url": "https://49217.com/#/corpusdetail?id=43073399&type=3"
+    },
+    {
+      "author": "伯人心贤",
+      "url": "https://49217.com/#/corpusdetail?id=43073398&type=3"
+    },
+    {
+      "author": "浪子情深",
+      "url": "https://49217.com/#/corpusdetail?id=43073396&type=3"
+    },
+    {
+      "author": "海未深",
+      "url": "https://49217.com/#/corpusdetail?id=43073395&type=3"
+    },
+    {
+      "author": "夏日天浅蓝",
+      "url": "https://49217.com/#/corpusdetail?id=43073394&type=3"
+    },
+    {
+      "author": "捧出一束阳光",
+      "url": "https://49217.com/#/corpusdetail?id=43073393&type=3"
+    },
+    {
+      "author": "换个角度",
+      "url": "https://49217.com/#/corpusdetail?id=43073392&type=3"
+    },
+    {
+      "author": "天如海",
+      "url": "https://49217.com/#/corpusdetail?id=43073391&type=3"
+    },
+    {
+      "author": "晨光如昨",
+      "url": "https://49217.com/#/corpusdetail?id=43073390&type=3"
+    },
+    {
+      "author": "梦好沉",
+      "url": "https://49217.com/#/corpusdetail?id=43073389&type=3"
+    },
+    {
+      "author": "轻雾山林",
+      "url": "https://49217.com/#/corpusdetail?id=43073388&type=3"
+    },
+    {
+      "author": "山高云阔",
+      "url": "https://49217.com/#/corpusdetail?id=43073387&type=3"
+    },
+    {
+      "author": "还如梦归",
+      "url": "https://49217.com/#/corpusdetail?id=43073386&type=3"
+    },
+    {
+      "author": "隐匿在梦境",
+      "url": "https://49217.com/#/corpusdetail?id=43073385&type=3"
+    },
+    {
+      "author": "梦太阳",
+      "url": "https://49217.com/#/corpusdetail?id=43073384&type=3"
+    },
+    {
+      "author": "一向等待嘚",
+      "url": "https://49217.com/#/corpusdetail?id=43073383&type=3"
+    },
+    {
+      "author": "一场玩笑",
+      "url": "https://49217.com/#/corpusdetail?id=43073382&type=3"
+    },
+    {
+      "author": "初雪未霁",
+      "url": "https://49217.com/#/corpusdetail?id=43073381&type=3"
+    },
+    {
+      "author": "莽苍踏雪行",
+      "url": "https://49217.com/#/corpusdetail?id=43073379&type=3"
+    },
+    {
+      "author": "悲画扇",
+      "url": "https://49217.com/#/corpusdetail?id=43073378&type=3"
+    },
+    {
+      "author": "甜嗲嗲",
+      "url": "https://49217.com/#/corpusdetail?id=43073377&type=3"
+    },
+    {
+      "author": "堕落死灵",
+      "url": "https://49217.com/#/corpusdetail?id=43073376&type=3"
+    },
+    {
+      "author": "动物变迁",
+      "url": "https://49217.com/#/corpusdetail?id=43073375&type=3"
+    },
+    {
+      "author": "深居梦",
+      "url": "https://49217.com/#/corpusdetail?id=43073374&type=3"
+    },
+    {
+      "author": "吟墨香",
+      "url": "https://49217.com/#/corpusdetail?id=43073373&type=3"
+    },
+    {
+      "author": "仓满予安",
+      "url": "https://49217.com/#/corpusdetail?id=43073355&type=3"
+    },
+    {
+      "author": "乱买都中了",
+      "url": "https://49217.com/#/corpusdetail?id=43073357&type=3"
+    },
+    {
+      "author": "卿烟寒",
+      "url": "https://49217.com/#/corpusdetail?id=43073371&type=3"
+    },
+    {
+      "author": "澳门星爷",
+      "url": "https://49217.com/#/corpusdetail?id=43073356&type=3"
+    },
+    {
+      "author": "买的大中的大",
+      "url": "https://49217.com/#/corpusdetail?id=43073362&type=3"
+    },
+    {
+      "author": "保佑翻个身",
+      "url": "https://49217.com/#/corpusdetail?id=43073351&type=3"
+    },
+    {
+      "author": "华山论彩",
+      "url": "https://49217.com/#/corpusdetail?id=43070315&type=3"
+    },
+    {
+      "author": "专研澳门六合",
+      "url": "https://49217.com/#/corpusdetail?id=43073358&type=3"
+    },
+    {
+      "author": "九叔心水",
+      "url": "https://49217.com/#/corpusdetail?id=43073353&type=3"
+    },
+    {
+      "author": "飞皇成功",
+      "url": "https://49217.com/#/corpusdetail?id=43073354&type=3"
+    },
+    {
+      "author": "幻莫成烟",
+      "url": "https://49217.com/#/corpusdetail?id=43073370&type=3"
+    },
+    {
+      "author": "离恨悠悠",
+      "url": "https://49217.com/#/corpusdetail?id=43073369&type=3"
+    },
+    {
+      "author": "小喵酱",
+      "url": "https://49217.com/#/corpusdetail?id=43073368&type=3"
+    },
+    {
+      "author": "北葵向南",
+      "url": "https://49217.com/#/corpusdetail?id=43073367&type=3"
+    },
+    {
+      "author": "荒城絶戀",
+      "url": "https://49217.com/#/corpusdetail?id=43073366&type=3"
+    },
+    {
+      "author": "等三年",
+      "url": "https://49217.com/#/corpusdetail?id=43073365&type=3"
+    },
+    {
+      "author": "旧容颜",
+      "url": "https://49217.com/#/corpusdetail?id=43073363&type=3"
+    },
+    {
+      "author": "顾南一",
+      "url": "https://49217.com/#/corpusdetail?id=43073361&type=3"
+    },
+    {
+      "author": "失心骚年",
+      "url": "https://49217.com/#/corpusdetail?id=43073360&type=3"
+    },
+    {
+      "author": "有钳任性",
+      "url": "https://49217.com/#/corpusdetail?id=43073359&type=3"
+    },
+    {
+      "author": "细语凝香",
+      "url": "https://49217.com/#/corpusdetail?id=43073352&type=3"
+    },
+    {
+      "author": "挽情深",
+      "url": "https://49217.com/#/corpusdetail?id=43073350&type=3"
+    },
+    {
+      "author": "金色说",
+      "url": "https://49217.com/#/corpusdetail?id=43073349&type=3"
+    },
+    {
+      "author": "花若熙",
+      "url": "https://49217.com/#/corpusdetail?id=43073348&type=3"
+    },
+    {
+      "author": "华商汇三肖",
+      "url": "https://49217.com/#/corpusdetail?id=43073342&type=3"
+    },
+    {
+      "author": "艺可在线分享",
+      "url": "https://49217.com/#/corpusdetail?id=43073339&type=3"
+    },
+    {
+      "author": "微笑美眉",
+      "url": "https://49217.com/#/corpusdetail?id=43073343&type=3"
+    },
+    {
+      "author": "吸金大法",
+      "url": "https://49217.com/#/corpusdetail?id=43073322&type=3"
+    },
+    {
+      "author": "粟小爷",
+      "url": "https://49217.com/#/corpusdetail?id=43073347&type=3"
+    },
+    {
+      "author": "单纯娃娃",
+      "url": "https://49217.com/#/corpusdetail?id=43073346&type=3"
+    },
+    {
+      "author": "春风十里柔情",
+      "url": "https://49217.com/#/corpusdetail?id=43073345&type=3"
+    },
+    {
+      "author": "幽沁儿",
+      "url": "https://49217.com/#/corpusdetail?id=43073344&type=3"
+    },
+    {
+      "author": "猫尾娘",
+      "url": "https://49217.com/#/corpusdetail?id=43073341&type=3"
+    },
+    {
+      "author": "硬妹儿",
+      "url": "https://49217.com/#/corpusdetail?id=43073340&type=3"
+    },
+    {
+      "author": "憾清线",
+      "url": "https://49217.com/#/corpusdetail?id=43073338&type=3"
+    },
+    {
+      "author": "笨笨蜜蜜",
+      "url": "https://49217.com/#/corpusdetail?id=43073337&type=3"
+    },
+    {
+      "author": "灵韵飞五",
+      "url": "https://49217.com/#/corpusdetail?id=43073336&type=3"
+    },
+    {
+      "author": "月光易缠",
+      "url": "https://49217.com/#/corpusdetail?id=43073335&type=3"
+    },
+    {
+      "author": "意薄荷红",
+      "url": "https://49217.com/#/corpusdetail?id=43073334&type=3"
+    },
+    {
+      "author": "越淡呢",
+      "url": "https://49217.com/#/corpusdetail?id=43073333&type=3"
+    },
+    {
+      "author": "空格晴",
+      "url": "https://49217.com/#/corpusdetail?id=43073332&type=3"
+    },
+    {
+      "author": "冷画屏",
+      "url": "https://49217.com/#/corpusdetail?id=43073331&type=3"
+    },
+    {
+      "author": "飛絮殘雪",
+      "url": "https://49217.com/#/corpusdetail?id=43073330&type=3"
+    },
+    {
+      "author": "一川绿风",
+      "url": "https://49217.com/#/corpusdetail?id=43073329&type=3"
+    },
+    {
+      "author": "旅清风",
+      "url": "https://49217.com/#/corpusdetail?id=43073328&type=3"
+    },
+    {
+      "author": "粪小豆",
+      "url": "https://49217.com/#/corpusdetail?id=43073327&type=3"
+    },
+    {
+      "author": "凌霜傲穴",
+      "url": "https://49217.com/#/corpusdetail?id=43073326&type=3"
+    },
+    {
+      "author": "寄遥梦",
+      "url": "https://49217.com/#/corpusdetail?id=43073325&type=3"
+    },
+    {
+      "author": "假快樂",
+      "url": "https://49217.com/#/corpusdetail?id=43073324&type=3"
+    },
+    {
+      "author": "纵横甲",
+      "url": "https://49217.com/#/corpusdetail?id=43073323&type=3"
+    },
+    {
+      "author": "鬓惊秋",
+      "url": "https://49217.com/#/corpusdetail?id=43073321&type=3"
+    },
+    {
+      "author": "香蕉不叫",
+      "url": "https://49217.com/#/corpusdetail?id=43073320&type=3"
+    },
+    {
+      "author": "灵韵飞舞",
+      "url": "https://49217.com/#/corpusdetail?id=43073319&type=3"
+    },
+    {
+      "author": "无敌少年",
+      "url": "https://49217.com/#/corpusdetail?id=43073310&type=3"
+    },
+    {
+      "author": "氧宜多硅藻泥",
+      "url": "https://49217.com/#/corpusdetail?id=43073308&type=3"
+    },
+    {
+      "author": "天天赢庄家的米",
+      "url": "https://49217.com/#/corpusdetail?id=43073317&type=3"
+    },
+    {
+      "author": "蝶舞沧海",
+      "url": "https://49217.com/#/corpusdetail?id=43073318&type=3"
+    },
+    {
+      "author": "悔旧日",
+      "url": "https://49217.com/#/corpusdetail?id=43073316&type=3"
+    },
+    {
+      "author": "小相思",
+      "url": "https://49217.com/#/corpusdetail?id=43073315&type=3"
+    },
+    {
+      "author": "嗲嗲妹",
+      "url": "https://49217.com/#/corpusdetail?id=43073313&type=3"
+    },
+    {
+      "author": "苏筱冷",
+      "url": "https://49217.com/#/corpusdetail?id=43073312&type=3"
+    },
+    {
+      "author": "乖囧猫",
+      "url": "https://49217.com/#/corpusdetail?id=43073311&type=3"
+    },
+    {
+      "author": "诗意仙女",
+      "url": "https://49217.com/#/corpusdetail?id=43073309&type=3"
+    },
+    {
+      "author": "独单心事",
+      "url": "https://49217.com/#/corpusdetail?id=43073307&type=3"
+    },
+    {
+      "author": "辣条萌主",
+      "url": "https://49217.com/#/corpusdetail?id=43073306&type=3"
+    },
+    {
+      "author": "守护花眸",
+      "url": "https://49217.com/#/corpusdetail?id=43073305&type=3"
+    },
+    {
+      "author": "枝上眠",
+      "url": "https://49217.com/#/corpusdetail?id=43073304&type=3"
+    },
+    {
+      "author": "尛豆芽",
+      "url": "https://49217.com/#/corpusdetail?id=43073303&type=3"
+    },
+    {
+      "author": "只只植",
+      "url": "https://49217.com/#/corpusdetail?id=43073296&type=3"
+    },
+    {
+      "author": "朵猫猫",
+      "url": "https://49217.com/#/corpusdetail?id=43073302&type=3"
+    },
+    {
+      "author": "天下六仔",
+      "url": "https://49217.com/#/corpusdetail?id=43073294&type=3"
+    },
+    {
+      "author": "叶清风",
+      "url": "https://49217.com/#/corpusdetail?id=43073291&type=3"
+    },
+    {
+      "author": "天下六仔",
+      "url": "https://49217.com/#/corpusdetail?id=43073284&type=3"
+    },
+    {
+      "author": "沐湘源",
+      "url": "https://49217.com/#/corpusdetail?id=43073282&type=3"
+    },
+    {
+      "author": "天之码王",
+      "url": "https://49217.com/#/corpusdetail?id=43073299&type=3"
+    },
+    {
+      "author": "游离者",
+      "url": "https://49217.com/#/corpusdetail?id=43073301&type=3"
+    },
+    {
+      "author": "嗟梦心海",
+      "url": "https://49217.com/#/corpusdetail?id=43073300&type=3"
+    },
+    {
+      "author": "冰凝泪烛",
+      "url": "https://49217.com/#/corpusdetail?id=43073298&type=3"
+    },
+    {
+      "author": "我是二货",
+      "url": "https://49217.com/#/corpusdetail?id=43073297&type=3"
+    },
+    {
+      "author": "骚气蓬勃",
+      "url": "https://49217.com/#/corpusdetail?id=43073295&type=3"
+    },
+    {
+      "author": "蔓烟雨",
+      "url": "https://49217.com/#/corpusdetail?id=43073293&type=3"
+    },
+    {
+      "author": "哽咽的月光",
+      "url": "https://49217.com/#/corpusdetail?id=43073292&type=3"
+    },
+    {
+      "author": "离城梦",
+      "url": "https://49217.com/#/corpusdetail?id=43073290&type=3"
+    },
+    {
+      "author": "依莫相随",
+      "url": "https://49217.com/#/corpusdetail?id=43073288&type=3"
+    },
+    {
+      "author": "诛笑靥",
+      "url": "https://49217.com/#/corpusdetail?id=43073287&type=3"
+    },
+    {
+      "author": "那缕阳光",
+      "url": "https://49217.com/#/corpusdetail?id=43073286&type=3"
+    },
+    {
+      "author": "呆傻萌",
+      "url": "https://49217.com/#/corpusdetail?id=43073285&type=3"
+    }
+  ],
+  "freeze_provenance": {
+    "source": "manual",
+    "run_id": "46265482446",
+    "run_attempt": 1,
+    "report_generated_at": "2026-11-29T12:34:46.906057+00:00",
+    "report_sha256": "db2b53d8a5155d45d4a02faf77c65e61c3786e1e020b9f192c79dce5d7a9ecf4"
+  },
+  "frozen_at": "2026-11-29T21:04:20.624725+08:00",
+  "digest": "31fdcb7e20c7ad3d30ad76cb0f702bce76938eb433ceffee264d8bd5f4dabb7f"
+}

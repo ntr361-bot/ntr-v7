@@ -23,13 +23,24 @@
     "狗",
     "鼠"
   ],
-  "frozen": false,
-  "prediction_top3": [],
-  "prediction_top6": [],
-  "snapshot_digest": null,
-  "freeze_quality_status": null,
-  "freeze_minimum_valid_materials": null,
+  "frozen": true,
+  "prediction_top3": [
+    "鸡",
+    "虎",
+    "龙"
+  ],
+  "prediction_top6": [
+    "鸡",
+    "虎",
+    "龙",
+    "猪",
+    "狗",
+    "鼠"
+  ],
+  "snapshot_digest": "31fdcb7e20c7ad3d30ad76cb0f702bce76938eb433ceffee264d8bd5f4dabb7f",
+  "freeze_quality_status": "meets_minimum_samples",
+  "freeze_minimum_valid_materials": 25,
   "settlement": null,
-  "settled_count": 30,
+  "settled_count": 31,
   "note": "preview fields are unverified observations; only prediction fields are immutable experimental snapshots"
 }
