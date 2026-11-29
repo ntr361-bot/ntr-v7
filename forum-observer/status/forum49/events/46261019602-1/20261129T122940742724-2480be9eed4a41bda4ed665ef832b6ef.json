@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261019602",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261019602",
+  "updated_at": "2026-11-29T12:29:40.742724+00:00",
+  "error": null,
+  "valid_materials": 152,
+  "valid_authors": 152,
+  "successful_post_opens": 698,
+  "article_details": {
+    "featured": {
+      "queued": 128,
+      "attempted": 128,
+      "opened": 128,
+      "extracted": 128,
+      "completed": 128
+    },
+    "ordinary": {
+      "queued": 767,
+      "attempted": 570,
+      "opened": 570,
+      "extracted": 567,
+      "completed": 570
+    }
+  },
+  "article_texts_extracted": 695,
+  "article_details_completed": 698,
+  "last_verified_post": {
+    "author": "梦醉红颜",
+    "url": "https://49217.com/#/corpusdetail?id=43073487&type=3",
+    "verified_at": "2026-11-29T12:29:39.894750+00:00",
+    "text_length": 108,
+    "text_sha256": "d7b05b4b8b1fbc5fcc04c03e52ecc1a6577e0debd01c3ec20fea36cee55a9ea7"
+  },
+  "last_attempted_post": {
+    "author": "梦醉红颜",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43073487&type=3",
+    "attempt_index": 698
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:19:15.823755+00:00",
+      "featured_queued": 128,
+      "featured_attempted": 128,
+      "featured_completed": 128
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 695,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-11-29T12:29:40.350008+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 3
+  },
+  "coverage_label": null
+}
