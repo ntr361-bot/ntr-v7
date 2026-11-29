@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261019602",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261019602",
+  "updated_at": "2026-11-29T12:18:03.397905+00:00",
+  "error": null,
+  "valid_materials": 0,
+  "valid_authors": 0,
+  "successful_post_opens": 13,
+  "article_details": {
+    "featured": {
+      "queued": 128,
+      "attempted": 14,
+      "opened": 13,
+      "extracted": 13,
+      "completed": 13
+    },
+    "ordinary": {
+      "queued": 767,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 13,
+  "article_details_completed": 13,
+  "last_verified_post": {
+    "author": "数据研究华哥",
+    "url": "https://49217.com/#/corpusdetail?id=43076286&type=3",
+    "verified_at": "2026-11-29T12:18:03.299777+00:00",
+    "text_length": 876,
+    "text_sha256": "c4e38003de51b34e3b7512328d77e58a267be1815390b6bff8285570f1016d0a"
+  },
+  "last_attempted_post": {
+    "author": "迷迷风",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43068343&type=3",
+    "attempt_index": 14
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 13,
+  "stage": "detail: 迷迷风 333期：绝杀①尾 轰动全球",
+  "progress_updated_at": "2026-11-29T12:18:03.316727+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
