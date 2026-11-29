@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46307831219",
   "attempt": 1,
   "event": "schedule",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
-  "updated_at": "2026-11-29T20:44:19.617935+00:00",
+  "updated_at": "2026-11-29T20:45:23.496652+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 2,
+  "valid_authors": 2,
+  "successful_post_opens": 8,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 186,
+      "attempted": 9,
+      "opened": 8,
+      "extracted": 8,
+      "completed": 8
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 778,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 8,
+  "article_details_completed": 8,
+  "last_verified_post": {
+    "author": "财神码客",
+    "url": "https://49217.com/#/corpusdetail?id=43076562&type=3",
+    "verified_at": "2026-11-29T20:45:23.306590+00:00",
+    "text_length": 457,
+    "text_sha256": "50a91454136d1679c1a4336314b626fe197ca6bb729757833a18a62bf852f8d3"
+  },
+  "last_attempted_post": {
+    "author": "南安啊狗大",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43076820&type=3",
+    "attempt_index": 9
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 166",
-  "progress_updated_at": "2026-11-29T20:44:19.180472+00:00",
+  "raw_count": 8,
+  "stage": "detail: 南安啊狗大 继续🀄️🀄️🀄️🀄️！！！--不用关注任何人！平台点搜索-就能找到要看的人的料",
+  "progress_updated_at": "2026-11-29T20:45:23.315249+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
