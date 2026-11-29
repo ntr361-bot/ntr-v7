@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261015097",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261015097",
+  "updated_at": "2026-11-29T12:21:23.106064+00:00",
+  "error": null,
+  "valid_materials": 76,
+  "valid_authors": 76,
+  "successful_post_opens": 445,
+  "article_details": {
+    "featured": {
+      "queued": 56,
+      "attempted": 56,
+      "opened": 56,
+      "extracted": 56,
+      "completed": 56
+    },
+    "ordinary": {
+      "queued": 453,
+      "attempted": 390,
+      "opened": 389,
+      "extracted": 389,
+      "completed": 389
+    }
+  },
+  "article_texts_extracted": 445,
+  "article_details_completed": 445,
+  "last_verified_post": {
+    "author": "天下无庄",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11359775&type=3",
+    "verified_at": "2026-11-29T12:21:22.299967+00:00",
+    "text_length": 102,
+    "text_sha256": "09455b83ca17ed0a38e30bd46188b430f348b0b79155dd7a821e800c4e45e39b"
+  },
+  "last_attempted_post": {
+    "author": "赢赢天下",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11359774&type=3",
+    "attempt_index": 446
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:15:10.793677+00:00",
+      "featured_queued": 56,
+      "featured_attempted": 56,
+      "featured_completed": 56
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 445,
+  "stage": "detail: 赢赢天下 333期五肖中特",
+  "progress_updated_at": "2026-11-29T12:21:23.025331+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
