@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "46307831219",
   "attempt": 1,
   "event": "schedule",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
-  "updated_at": "2026-11-29T20:58:09.428828+00:00",
+  "updated_at": "2026-11-29T20:58:26.368635+00:00",
   "error": null,
-  "valid_materials": 111,
-  "valid_authors": 111,
-  "successful_post_opens": 950,
+  "valid_materials": 113,
+  "valid_authors": 113,
+  "successful_post_opens": 964,
   "article_details": {
     "featured": {
       "queued": 186,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 778,
-      "attempted": 765,
-      "opened": 764,
-      "extracted": 764,
-      "completed": 764
+      "attempted": 778,
+      "opened": 778,
+      "extracted": 778,
+      "completed": 778
     }
   },
-  "article_texts_extracted": 950,
-  "article_details_completed": 950,
+  "article_texts_extracted": 964,
+  "article_details_completed": 964,
   "last_verified_post": {
-    "author": "千堆雪",
-    "url": "https://49217.com/#/corpusdetail?id=43076580&type=3",
-    "verified_at": "2026-11-29T20:58:08.350493+00:00",
-    "text_length": 43,
-    "text_sha256": "14ae270873b6c7abb9e94e5742785ab11eef111bd39a30bb2447ec9ae823f9f4"
+    "author": "夏已季末",
+    "url": "https://49217.com/#/corpusdetail?id=43076538&type=3",
+    "verified_at": "2026-11-29T20:58:24.228664+00:00",
+    "text_length": 826,
+    "text_sha256": "24a4c04d8e07b88f4726a2452f21e5745ffe32f1c004786b75d63d25ca5744c0"
   },
   "last_attempted_post": {
-    "author": "大佬爷",
+    "author": "夏已季末",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43076577&type=3",
-    "attempt_index": 951
+    "url": "https://49217.com/#/corpusdetail?id=43076538&type=3",
+    "attempt_index": 964
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 950,
-  "stage": "detail: 大佬爷 334期:【肉菜草肖】发财猛料",
-  "progress_updated_at": "2026-11-29T20:58:08.961820+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 964,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-29T20:58:25.357935+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
