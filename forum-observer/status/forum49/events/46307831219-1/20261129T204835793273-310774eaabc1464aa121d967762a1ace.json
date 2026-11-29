@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46307831219",
+  "attempt": 1,
+  "event": "schedule",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46307831219",
+  "updated_at": "2026-11-29T20:48:35.793273+00:00",
+  "error": null,
+  "valid_materials": 45,
+  "valid_authors": 45,
+  "successful_post_opens": 319,
+  "article_details": {
+    "featured": {
+      "queued": 186,
+      "attempted": 186,
+      "opened": 186,
+      "extracted": 186,
+      "completed": 186
+    },
+    "ordinary": {
+      "queued": 778,
+      "attempted": 134,
+      "opened": 133,
+      "extracted": 133,
+      "completed": 133
+    }
+  },
+  "article_texts_extracted": 319,
+  "article_details_completed": 319,
+  "last_verified_post": {
+    "author": "旧梦如风",
+    "url": "https://49217.com/#/corpusdetail?id=43077748&type=3",
+    "verified_at": "2026-11-29T20:48:35.512838+00:00",
+    "text_length": 90,
+    "text_sha256": "2e08d6a250923e3b70154e95cda524684f3a6b3a3d6d59d095f29edbf64219c8"
+  },
+  "last_attempted_post": {
+    "author": "烽烟过往",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077747&type=3",
+    "attempt_index": 320
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T20:47:04.217888+00:00",
+      "featured_queued": 186,
+      "featured_attempted": 186,
+      "featured_completed": 186
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 319,
+  "stage": "detail: 烽烟过往 十码，十码，十码，中中中",
+  "progress_updated_at": "2026-11-29T20:48:35.720652+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
