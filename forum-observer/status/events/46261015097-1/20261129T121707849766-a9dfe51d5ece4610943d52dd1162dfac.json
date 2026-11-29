@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026333",
+  "state": "collecting_effectively",
+  "run_id": "46261015097",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46261015097",
+  "updated_at": "2026-11-29T12:17:07.849766+00:00",
+  "error": null,
+  "valid_materials": 46,
+  "valid_authors": 46,
+  "successful_post_opens": 213,
+  "article_details": {
+    "featured": {
+      "queued": 56,
+      "attempted": 56,
+      "opened": 56,
+      "extracted": 56,
+      "completed": 56
+    },
+    "ordinary": {
+      "queued": 453,
+      "attempted": 158,
+      "opened": 157,
+      "extracted": 157,
+      "completed": 157
+    }
+  },
+  "article_texts_extracted": 213,
+  "article_details_completed": 213,
+  "last_verified_post": {
+    "author": "幸运星星",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11359510&type=3",
+    "verified_at": "2026-11-29T12:17:07.205733+00:00",
+    "text_length": 848,
+    "text_sha256": "c497d13a0ac20234bb17d75bf8b60e84c291f4078a58fc50eeaf05c57e122b89"
+  },
+  "last_attempted_post": {
+    "author": "亿安来",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11360145&type=3",
+    "attempt_index": 214
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-29T12:15:10.793677+00:00",
+      "featured_queued": 56,
+      "featured_attempted": 56,
+      "featured_completed": 56
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 213,
+  "stage": "detail: 亿安来 杀五码",
+  "progress_updated_at": "2026-11-29T12:17:07.680925+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
