@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "issue": "2026332",
-  "updated_at": "2026-11-28T21:51:47.305580+00:00",
+  "issue": "2026333",
+  "updated_at": "2026-11-29T21:55:19.682474+00:00",
   "issues": {
     "2026332": {
       "beijing_date": "2026-11-28",
@@ -48,18 +48,60 @@
         }
       },
       "recovery_dispatches": []
+    },
+    "2026333": {
+      "beijing_date": "2026-11-29",
+      "models": {
+        "118": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "frozen": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            46261015097,
+            46186374425
+          ],
+          "verified_runs": [
+            46261015097,
+            46186374425
+          ],
+          "failures": [],
+          "manual_requests": 2
+        },
+        "49": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "frozen": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            46261019602,
+            46185549157
+          ],
+          "verified_runs": [
+            46261019602,
+            46185549157
+          ],
+          "failures": [],
+          "manual_requests": 2
+        }
+      },
+      "recovery_dispatches": []
     }
   },
   "models": {
     "118": {
-      "observed_issues": 1,
+      "observed_issues": 2,
       "milestones": {
-        "started": 1,
-        "collected": 1,
-        "draft_saved": 1,
-        "frozen": 1,
-        "settled": 1,
-        "synced": 1
+        "started": 2,
+        "collected": 2,
+        "draft_saved": 2,
+        "frozen": 2,
+        "settled": 2,
+        "synced": 2
       },
       "rates_pct": {
         "started": 100.0,
@@ -69,17 +111,17 @@
         "settled": 100.0,
         "synced": 100.0
       },
-      "manual_requests": 1
+      "manual_requests": 3
     },
     "49": {
-      "observed_issues": 1,
+      "observed_issues": 2,
       "milestones": {
-        "started": 1,
-        "collected": 1,
-        "draft_saved": 1,
-        "frozen": 1,
-        "settled": 1,
-        "synced": 1
+        "started": 2,
+        "collected": 2,
+        "draft_saved": 2,
+        "frozen": 2,
+        "settled": 2,
+        "synced": 2
       },
       "rates_pct": {
         "started": 100.0,
@@ -89,17 +131,17 @@
         "settled": 100.0,
         "synced": 100.0
       },
-      "manual_requests": 2
+      "manual_requests": 4
     }
   },
   "expected_beijing_dates": [
-    "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "recovery_dispatches": 0,
   "passed": false
