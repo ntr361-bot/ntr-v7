@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46354755908",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354755908",
+  "updated_at": "2026-11-30T04:48:56.295559+00:00",
+  "error": null,
+  "valid_materials": 55,
+  "valid_authors": 55,
+  "successful_post_opens": 322,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 862,
+      "attempted": 183,
+      "opened": 182,
+      "extracted": 181,
+      "completed": 182
+    }
+  },
+  "article_texts_extracted": 321,
+  "article_details_completed": 322,
+  "last_verified_post": {
+    "author": "明月夜深深",
+    "url": "https://49217.com/#/corpusdetail?id=43079841&type=3",
+    "verified_at": "2026-11-30T04:48:55.153528+00:00",
+    "text_length": 4338,
+    "text_sha256": "f011b1504fbbb6732a4d28c8bdf6cfdc9b9ccf886d8487b13b32d1ed23eb8e66"
+  },
+  "last_attempted_post": {
+    "author": "尽揽少女心",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43079962&type=3",
+    "attempt_index": 323
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T04:46:56.169096+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 321,
+  "stage": "detail: 尽揽少女心 平特一尾",
+  "progress_updated_at": "2026-11-30T04:48:56.043065+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
