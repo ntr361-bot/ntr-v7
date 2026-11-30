@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46354755908",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354755908",
+  "updated_at": "2026-11-30T04:47:51.979044+00:00",
+  "error": null,
+  "valid_materials": 51,
+  "valid_authors": 51,
+  "successful_post_opens": 227,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 862,
+      "attempted": 88,
+      "opened": 87,
+      "extracted": 87,
+      "completed": 87
+    }
+  },
+  "article_texts_extracted": 227,
+  "article_details_completed": 227,
+  "last_verified_post": {
+    "author": "哈妮克孜",
+    "url": "https://49217.com/#/corpusdetail?id=43080062&type=3",
+    "verified_at": "2026-11-30T04:47:51.489017+00:00",
+    "text_length": 107,
+    "text_sha256": "86e266c80ce413b06d872ec23eb6516ea7db6d818f330f3d744af22a0e532d03"
+  },
+  "last_attempted_post": {
+    "author": "东北彩王",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43080061&type=3",
+    "attempt_index": 228
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T04:46:56.169096+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 227,
+  "stage": "detail: 东北彩王 334期:【东北彩王】平特一肖",
+  "progress_updated_at": "2026-11-30T04:47:51.664925+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
