@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "46354750293",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354750293",
-  "updated_at": "2026-11-30T04:48:50.757531+00:00",
+  "updated_at": "2026-11-30T04:49:49.241557+00:00",
   "error": null,
-  "valid_materials": 59,
-  "valid_authors": 59,
-  "successful_post_opens": 387,
+  "valid_materials": 65,
+  "valid_authors": 65,
+  "successful_post_opens": 434,
   "article_details": {
     "featured": {
       "queued": 46,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 388,
-      "attempted": 342,
-      "opened": 341,
-      "extracted": 341,
-      "completed": 341
+      "attempted": 388,
+      "opened": 388,
+      "extracted": 388,
+      "completed": 388
     }
   },
-  "article_texts_extracted": 387,
-  "article_details_completed": 387,
+  "article_texts_extracted": 434,
+  "article_details_completed": 434,
   "last_verified_post": {
-    "author": "随风大哥哥",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366328&type=3",
-    "verified_at": "2026-11-30T04:48:49.476314+00:00",
-    "text_length": 72,
-    "text_sha256": "91c3fc4c12038cef12029cf175e141c48ecc4e01edfc787d651560e4e0e0cb4c"
+    "author": "头条号",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "verified_at": "2026-11-30T04:49:46.785841+00:00",
+    "text_length": 724,
+    "text_sha256": "04f01704bd04579a7cba517f70acf5075d9836a4376e27afc7c94360e401a6fe"
   },
   "last_attempted_post": {
-    "author": "小娃娃",
+    "author": "头条号",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366338&type=3",
-    "attempt_index": 388
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "attempt_index": 434
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 387,
-  "stage": "detail: 小娃娃 连续开3尾神仙都难买",
-  "progress_updated_at": "2026-11-30T04:48:50.158178+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 434,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-30T04:49:48.026999+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
