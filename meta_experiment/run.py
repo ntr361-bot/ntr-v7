@@ -137,9 +137,10 @@ def freeze(root,store,issue):
         if policy['strategy'] == 'validated-rule':
             from research import choose, validate
             validate(policy['rule'])
-            model, direction = choose(policy['rule'],active,h)
-            key = f'{model}/{direction}'
-            if key in forecasts:
+            selection = choose(policy['rule'],active,h)
+            if selection:
+                model, direction = selection
+                key = f'{model}/{direction}'
                 report.update(top6=forecasts[key],strategy=key,basis='已启用的经验证规则',
                               sources={model: {'direction': '正' if direction==1 else '反', 'weight': 1}})
         elif policy['strategy'] != 'existing-meta':
