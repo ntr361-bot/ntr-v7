@@ -90,7 +90,13 @@ jobs:
             if (Test-Path $issueReceipt) {
               $prior = Get-Content $issueReceipt -Raw | ConvertFrom-Json
               $historicalFailures = @($prior.historical_findings.PSObject.Properties | Where-Object { @($_.Value.PSObject.Properties).Count -gt 0 }).Count
-              $required = if ($issue -ge '2026335') { 13 } elseif ($issue -eq '2026334') { 12 } else { 11 }
+              # Preserve the already verified last legacy receipt as historical evidence.
+              if ($issue -eq '2026334' -and $prior.settled_count -eq 12 -and $prior.expected_count -eq 12 -and $prior.ledger_sync.state -eq 'verified') {
+                Write-Host 'Legacy META retired; preserving the verified historical receipt.'
+                'archived=true' >> $env:GITHUB_OUTPUT
+                exit 0
+              }
+              $required = if ($issue -ge '2026335') { 13 } else { 11 }
               if ($prior.expected_count -eq $required -and $prior.settled_count -eq $prior.expected_count -and $prior.ledger_sync.state -ne 'verified' -and !$historicalFailures) {
                 Write-Host "Settlement already complete for $issue; retrying ledger verification only."
                 exit 0
@@ -107,6 +113,7 @@ jobs:
           }
           throw 'main advanced repeatedly; settlement will retry from current main'
       - name: Read committed settlements back through the production ledger
+        if: steps.reconcile.outputs.archived != 'true'
         env:
           VERIFIED_ISSUE: ${{ steps.reconcile.outputs.issue }}
         shell: pwsh

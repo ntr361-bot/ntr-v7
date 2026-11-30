@@ -22,8 +22,12 @@ class DualTest(unittest.TestCase):
         self.assertIn(r['tracks']['meta']['strategy'],('combine/1','combine/-1','mixed'))
         with tempfile.TemporaryDirectory() as tmp:
             store=Path(tmp)
+            legacy=store/str(issue-1)
+            persist(legacy/'frozen.json',{'issue':issue-1,'schema_version':1,'models':{},'top6':'鼠牛虎兔龙蛇'})
+            persist(legacy/'settled.json',{'issue':issue-1,'actual':'鼠','hit':1})
             persist(store/str(issue)/'frozen.json',r)
             s=settle(ROOT,store,issue)
+            self.assertEqual(s['statistics']['all']['n'],1)
             for name in ('model','meta'):
                 self.assertEqual(s['tracks'][name]['hit'],int(s['actual'] in r['tracks'][name]['top6']))
             self.assertEqual(s,settle(ROOT,store,issue))
