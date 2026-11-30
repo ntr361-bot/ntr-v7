@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collected",
+  "run_id": "46344022142",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46344022142",
+  "updated_at": "2026-11-30T03:06:33.857978+00:00",
+  "error": null,
+  "valid_materials": 62,
+  "valid_authors": 62,
+  "successful_post_opens": 424,
+  "article_details": {
+    "featured": {
+      "queued": 39,
+      "attempted": 39,
+      "opened": 39,
+      "extracted": 39,
+      "completed": 39
+    },
+    "ordinary": {
+      "queued": 385,
+      "attempted": 385,
+      "opened": 385,
+      "extracted": 385,
+      "completed": 385
+    }
+  },
+  "article_texts_extracted": 424,
+  "article_details_completed": 424,
+  "last_verified_post": {
+    "author": "头条号",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "verified_at": "2026-11-30T03:06:31.632294+00:00",
+    "text_length": 724,
+    "text_sha256": "04f01704bd04579a7cba517f70acf5075d9836a4376e27afc7c94360e401a6fe"
+  },
+  "last_attempted_post": {
+    "author": "头条号",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "attempt_index": 424
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T02:59:59.506150+00:00",
+      "featured_queued": 39,
+      "featured_attempted": 39,
+      "featured_completed": 39
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 424,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-30T03:06:32.857676+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": false,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
+}
