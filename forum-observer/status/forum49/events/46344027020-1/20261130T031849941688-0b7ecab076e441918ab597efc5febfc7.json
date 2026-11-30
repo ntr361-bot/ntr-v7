@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collected",
+  "run_id": "46344027020",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46344027020",
+  "updated_at": "2026-11-30T03:18:49.941688+00:00",
+  "error": null,
+  "valid_materials": 125,
+  "valid_authors": 125,
+  "successful_post_opens": 994,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 145,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    },
+    "ordinary": {
+      "queued": 849,
+      "attempted": 849,
+      "opened": 849,
+      "extracted": 848,
+      "completed": 849
+    }
+  },
+  "article_texts_extracted": 993,
+  "article_details_completed": 994,
+  "last_verified_post": {
+    "author": "请自觉打赏包赢",
+    "url": "https://49217.com/#/corpusdetail?id=43077047&type=3",
+    "verified_at": "2026-11-30T03:18:46.740235+00:00",
+    "text_length": 86,
+    "text_sha256": "a46f527d4b4406a14bbbf3372c6e02b5d80e2f917ee0b769935e53dd866067d3"
+  },
+  "last_attempted_post": {
+    "author": "请自觉打赏包赢",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077047&type=3",
+    "attempt_index": 994
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T03:04:53.444807+00:00",
+      "featured_queued": 145,
+      "featured_attempted": 145,
+      "featured_completed": 145
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 993,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-30T03:18:48.097060+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 1,
+    "truncated": true,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
