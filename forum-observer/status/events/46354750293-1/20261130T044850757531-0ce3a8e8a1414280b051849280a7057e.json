@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46354750293",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354750293",
+  "updated_at": "2026-11-30T04:48:50.757531+00:00",
+  "error": null,
+  "valid_materials": 59,
+  "valid_authors": 59,
+  "successful_post_opens": 387,
+  "article_details": {
+    "featured": {
+      "queued": 46,
+      "attempted": 46,
+      "opened": 46,
+      "extracted": 46,
+      "completed": 46
+    },
+    "ordinary": {
+      "queued": 388,
+      "attempted": 342,
+      "opened": 341,
+      "extracted": 341,
+      "completed": 341
+    }
+  },
+  "article_texts_extracted": 387,
+  "article_details_completed": 387,
+  "last_verified_post": {
+    "author": "随风大哥哥",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366328&type=3",
+    "verified_at": "2026-11-30T04:48:49.476314+00:00",
+    "text_length": 72,
+    "text_sha256": "91c3fc4c12038cef12029cf175e141c48ecc4e01edfc787d651560e4e0e0cb4c"
+  },
+  "last_attempted_post": {
+    "author": "小娃娃",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366338&type=3",
+    "attempt_index": 388
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T04:43:09.746068+00:00",
+      "featured_queued": 46,
+      "featured_attempted": 46,
+      "featured_completed": 46
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 387,
+  "stage": "detail: 小娃娃 连续开3尾神仙都难买",
+  "progress_updated_at": "2026-11-30T04:48:50.158178+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
