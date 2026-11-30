@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46354755908",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354755908",
+  "updated_at": "2026-11-30T04:51:05.713856+00:00",
+  "error": null,
+  "valid_materials": 80,
+  "valid_authors": 80,
+  "successful_post_opens": 497,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 862,
+      "attempted": 358,
+      "opened": 357,
+      "extracted": 356,
+      "completed": 357
+    }
+  },
+  "article_texts_extracted": 496,
+  "article_details_completed": 497,
+  "last_verified_post": {
+    "author": "我真的不会玩",
+    "url": "https://49217.com/#/corpusdetail?id=43079499&type=3",
+    "verified_at": "2026-11-30T04:51:05.412487+00:00",
+    "text_length": 36,
+    "text_sha256": "e4abdff54a34929a01b28efe232e22e7133587d8d9ed0dc323c492b8794943ff"
+  },
+  "last_attempted_post": {
+    "author": "吉祥物米卡拉",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43079148&type=3",
+    "attempt_index": 498
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T04:46:56.169096+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 496,
+  "stage": "detail: 吉祥物米卡拉 天地3肖3码",
+  "progress_updated_at": "2026-11-30T04:51:05.680931+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
