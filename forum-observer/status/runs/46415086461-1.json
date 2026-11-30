@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46415086461",
-  "updated_at": "2026-11-30T12:07:28.238834+00:00",
+  "updated_at": "2026-11-30T12:08:32.336433+00:00",
   "error": null,
-  "valid_materials": 6,
-  "valid_authors": 6,
-  "successful_post_opens": 34,
+  "valid_materials": 33,
+  "valid_authors": 33,
+  "successful_post_opens": 135,
   "article_details": {
     "featured": {
       "queued": 54,
-      "attempted": 35,
-      "opened": 34,
-      "extracted": 34,
-      "completed": 34
+      "attempted": 54,
+      "opened": 54,
+      "extracted": 54,
+      "completed": 54
     },
     "ordinary": {
       "queued": 480,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 82,
+      "opened": 81,
+      "extracted": 81,
+      "completed": 81
     }
   },
-  "article_texts_extracted": 34,
-  "article_details_completed": 34,
+  "article_texts_extracted": 135,
+  "article_details_completed": 135,
   "last_verified_post": {
-    "author": "新人稳稳杀肖",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366267&type=3",
-    "verified_at": "2026-11-30T12:07:28.188586+00:00",
-    "text_length": 66,
-    "text_sha256": "7a640c19c581e1b3b33a1a6b27404c38d6a947694ad6f44eab2b9a9eb4ce0487"
+    "author": "潮州表",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11370975&type=3",
+    "verified_at": "2026-11-30T12:08:31.734268+00:00",
+    "text_length": 1097,
+    "text_sha256": "4a5168ca6ac8ba3151699a8f00045e35b95a65166c79dd13f808c3d376914e42"
   },
   "last_attempted_post": {
-    "author": "發財沙发",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11368834&type=3",
-    "attempt_index": 35
+    "author": "中发大大大大",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366971&type=3",
+    "attempt_index": 136
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T12:07:39.234863+00:00",
+      "featured_queued": 54,
+      "featured_attempted": 54,
+      "featured_completed": 54
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 34,
-  "stage": "detail: 發財沙发 澳门彩334期：¥發財发¥特肖¥",
-  "progress_updated_at": "2026-11-30T12:07:28.225080+00:00",
+  "raw_count": 135,
+  "stage": "detail: 中发大大大大 334",
+  "progress_updated_at": "2026-11-30T12:08:31.964587+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
