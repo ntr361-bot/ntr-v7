@@ -224,6 +224,22 @@
     }
   },
   "ledger_sync": {
-    "state": "pending"
+    "state": "verified",
+    "verified_models": [
+      "forum-observer",
+      "forum49",
+      "v65-50",
+      "v65-100",
+      "v65-all",
+      "v65-auto",
+      "v7",
+      "v7-auto",
+      "special-rule",
+      "comprehensive",
+      "ensemble",
+      "meta-legacy"
+    ],
+    "checked_at": "2026-11-30T14:24:06.140133+00:00",
+    "errors": {}
   }
 }
