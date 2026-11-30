@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46344027020",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46344027020",
+  "updated_at": "2026-11-30T03:16:15.143516+00:00",
+  "error": null,
+  "valid_materials": 110,
+  "valid_authors": 110,
+  "successful_post_opens": 873,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 145,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    },
+    "ordinary": {
+      "queued": 849,
+      "attempted": 729,
+      "opened": 728,
+      "extracted": 727,
+      "completed": 728
+    }
+  },
+  "article_texts_extracted": 872,
+  "article_details_completed": 873,
+  "last_verified_post": {
+    "author": "错位时空",
+    "url": "https://49217.com/#/corpusdetail?id=43077245&type=3",
+    "verified_at": "2026-11-30T03:16:13.625216+00:00",
+    "text_length": 62,
+    "text_sha256": "043c8530a39277fb2f0c486a559e4bac46a2fb5f904476a78e4e3c7c36eb2113"
+  },
+  "last_attempted_post": {
+    "author": "你的浅笑",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077244&type=3",
+    "attempt_index": 874
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T03:04:53.444807+00:00",
+      "featured_queued": 145,
+      "featured_attempted": 145,
+      "featured_completed": 145
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 872,
+  "stage": "detail: 你的浅笑 【你的浅笑】【五码中特】大家验证",
+  "progress_updated_at": "2026-11-30T03:16:14.285176+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
