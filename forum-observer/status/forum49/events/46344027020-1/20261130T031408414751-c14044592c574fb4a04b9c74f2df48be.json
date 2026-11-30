@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46344027020",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46344027020",
+  "updated_at": "2026-11-30T03:14:08.414751+00:00",
+  "error": null,
+  "valid_materials": 103,
+  "valid_authors": 103,
+  "successful_post_opens": 765,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 145,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    },
+    "ordinary": {
+      "queued": 849,
+      "attempted": 621,
+      "opened": 620,
+      "extracted": 619,
+      "completed": 620
+    }
+  },
+  "article_texts_extracted": 764,
+  "article_details_completed": 765,
+  "last_verified_post": {
+    "author": "雾波啊",
+    "url": "https://49217.com/#/corpusdetail?id=43077465&type=3",
+    "verified_at": "2026-11-30T03:14:07.667923+00:00",
+    "text_length": 95,
+    "text_sha256": "76471863747c6757a1ffb07c2f9247974b7fe613f4a6e82af5c3bc6e11d9a17e"
+  },
+  "last_attempted_post": {
+    "author": "蘑菇头",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077461&type=3",
+    "attempt_index": 766
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T03:04:53.444807+00:00",
+      "featured_queued": 145,
+      "featured_attempted": 145,
+      "featured_completed": 145
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 764,
+  "stage": "detail: 蘑菇头 四肖中特",
+  "progress_updated_at": "2026-11-30T03:14:08.245547+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
