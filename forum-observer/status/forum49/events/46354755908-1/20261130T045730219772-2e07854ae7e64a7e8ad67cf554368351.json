@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46354755908",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354755908",
+  "updated_at": "2026-11-30T04:57:30.219772+00:00",
+  "error": null,
+  "valid_materials": 129,
+  "valid_authors": 129,
+  "successful_post_opens": 915,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 862,
+      "attempted": 776,
+      "opened": 775,
+      "extracted": 774,
+      "completed": 775
+    }
+  },
+  "article_texts_extracted": 914,
+  "article_details_completed": 915,
+  "last_verified_post": {
+    "author": "有求必硬",
+    "url": "https://49217.com/#/corpusdetail?id=43077286&type=3",
+    "verified_at": "2026-11-30T04:57:28.975022+00:00",
+    "text_length": 149,
+    "text_sha256": "45bd866d10e9f2cdce602c518ae85c99dec1329568424ccda2ec139758826775"
+  },
+  "last_attempted_post": {
+    "author": "蒼老蒒",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43077284&type=3",
+    "attempt_index": 916
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T04:46:56.169096+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 914,
+  "stage": "detail: 蒼老蒒 【蒼蒒】确定过眼神【平特一肖】",
+  "progress_updated_at": "2026-11-30T04:57:29.448012+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
