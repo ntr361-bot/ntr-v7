@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46415095165",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46415095165",
+  "updated_at": "2026-11-30T12:18:00.638845+00:00",
+  "error": null,
+  "valid_materials": 134,
+  "valid_authors": 134,
+  "successful_post_opens": 565,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 812,
+      "attempted": 417,
+      "opened": 416,
+      "extracted": 413,
+      "completed": 416
+    }
+  },
+  "article_texts_extracted": 562,
+  "article_details_completed": 565,
+  "last_verified_post": {
+    "author": "你的枸杞茶",
+    "url": "https://49217.com/#/corpusdetail?id=43080535&type=3",
+    "verified_at": "2026-11-30T12:17:59.621740+00:00",
+    "text_length": 4565,
+    "text_sha256": "4caf4989bb278124a880871a9dae58a571bd6cb5f8bbb891baf96e2e7201e2d9"
+  },
+  "last_attempted_post": {
+    "author": "那湾表",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43080533&type=3",
+    "attempt_index": 566
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T12:11:40.838596+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 562,
+  "stage": "detail: 那湾表 334",
+  "progress_updated_at": "2026-11-30T12:18:00.241491+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 3
+  },
+  "coverage_label": null
+}
