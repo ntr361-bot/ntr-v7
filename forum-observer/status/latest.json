@@ -1,47 +1,63 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46354750293",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354750293",
-  "updated_at": "2026-11-30T04:42:22.935528+00:00",
+  "updated_at": "2026-11-30T04:43:30.733727+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 20,
+  "valid_authors": 20,
+  "successful_post_opens": 80,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 46,
+      "attempted": 46,
+      "opened": 46,
+      "extracted": 46,
+      "completed": 46
     },
     "ordinary": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 388,
+      "attempted": 35,
+      "opened": 34,
+      "extracted": 34,
+      "completed": 34
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 80,
+  "article_details_completed": 80,
+  "last_verified_post": {
+    "author": "赖赖赖",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11368485&type=3",
+    "verified_at": "2026-11-30T04:43:30.035876+00:00",
+    "text_length": 1549,
+    "text_sha256": "07c283d2ac7cda346b9c9901b14ec8cbee4eaf5ac29fe7944e461675c685f999"
+  },
+  "last_attempted_post": {
+    "author": "天衍四十九",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11368710&type=3",
+    "attempt_index": 81
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T04:43:09.746068+00:00",
+      "featured_queued": 46,
+      "featured_attempted": 46,
+      "featured_completed": 46
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 71",
-  "progress_updated_at": "2026-11-30T04:42:22.926596+00:00",
+  "raw_count": 80,
+  "stage": "detail: 天衍四十九 真的随机发",
+  "progress_updated_at": "2026-11-30T04:43:30.183215+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
