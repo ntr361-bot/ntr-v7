@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46344027020",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46344027020",
+  "updated_at": "2026-11-30T03:07:48.905193+00:00",
+  "error": null,
+  "valid_materials": 50,
+  "valid_authors": 50,
+  "successful_post_opens": 381,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 145,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    },
+    "ordinary": {
+      "queued": 849,
+      "attempted": 237,
+      "opened": 236,
+      "extracted": 235,
+      "completed": 236
+    }
+  },
+  "article_texts_extracted": 380,
+  "article_details_completed": 381,
+  "last_verified_post": {
+    "author": "蝶舞沧海",
+    "url": "https://49217.com/#/corpusdetail?id=43079853&type=3",
+    "verified_at": "2026-11-30T03:07:48.355032+00:00",
+    "text_length": 42,
+    "text_sha256": "620bb9785713ea27837d8d397339c66673a9dde0db505d7a7c341ef10f041f1b"
+  },
+  "last_attempted_post": {
+    "author": "悔旧日",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43079852&type=3",
+    "attempt_index": 382
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T03:04:53.444807+00:00",
+      "featured_queued": 145,
+      "featured_attempted": 145,
+      "featured_completed": 145
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 380,
+  "stage": "detail: 悔旧日 中特码波路",
+  "progress_updated_at": "2026-11-30T03:07:48.626001+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
