@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46354755908",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354755908",
-  "updated_at": "2026-11-30T04:44:34.289666+00:00",
+  "updated_at": "2026-11-30T04:45:41.990395+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 2,
+  "valid_authors": 2,
+  "successful_post_opens": 9,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 140,
+      "attempted": 10,
+      "opened": 9,
+      "extracted": 9,
+      "completed": 9
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 862,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 9,
+  "article_details_completed": 9,
+  "last_verified_post": {
+    "author": "海王码",
+    "url": "https://49217.com/#/corpusdetail?id=43076701&type=3",
+    "verified_at": "2026-11-30T04:45:41.493385+00:00",
+    "text_length": 619,
+    "text_sha256": "d3d22ab0c74efe204353091783bddd267e1161b38d64bba5caf37939dfed63e2"
+  },
+  "last_attempted_post": {
+    "author": "因为梦想所以折腾",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43076722&type=3",
+    "attempt_index": 10
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 170",
-  "progress_updated_at": "2026-11-30T04:44:34.058835+00:00",
+  "raw_count": 9,
+  "stage": "detail: 因为梦想所以折腾 稳中⑤肖",
+  "progress_updated_at": "2026-11-30T04:45:41.503062+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
