@@ -1,0 +1,178 @@
+"""Isolated META journal and adapters for official daily data and unified receipts."""
+import argparse
+import hashlib
+import json
+import os
+import tempfile
+import subprocess
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+
+from engine import Z, bootstrap, decision, replay, stats
+
+BJ = timezone(timedelta(hours=8))
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read(path):
+    return json.loads(path.read_text(encoding='utf-8-sig'))
+
+
+def timestamp(value):
+    t = datetime.fromisoformat(value)
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+
+
+def persist(path, obj):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent,delete=False) as f:
+        tmp = Path(f.name)
+        f.write(json.dumps(obj,ensure_ascii=False,indent=2).encode())
+        f.flush()
+        os.fsync(f.fileno())
+    try:
+        os.link(tmp,path)
+    except FileExistsError:
+        pass
+    finally:
+        tmp.unlink()
+    return read(path)
+
+
+def collect(root, issue, now):
+    daily = read(root/f'site/data/daily-records/{issue}.json')
+    if int(daily['issue'])!=issue or int(daily['source_issue'])>=issue or daily['status']!='success' or daily['verification'].get('actual_zodiac'):
+        raise ValueError('无有效开奖前日报')
+    active = {}
+    if timestamp(daily['generated_at'])<=now:
+        for k,v in daily['ai_zodiac'].items():
+            active[k.replace('_','-')] = ''.join(v['top6'])
+        for k,m in [('ensemble','ensemble'),('comprehensive_score','comprehensive')]:
+            if daily.get(k):
+                active[m] = ''.join(v['zodiac'] for v in daily[k][:6])
+        special = daily.get('special_rule')
+        if special and int(special['source_issue'])<issue:
+            active['special-rule'] = ''.join(special['zodiacs'][:6])
+    runtime = read(root/'site/data/runtime-state.json')
+    for r in runtime['predictions']:
+        if int(r['issue'])!=issue or r.get('actualZodiac') or timestamp(r['predictTime'])>now:
+            continue
+        key = (r['modelVersion'],r['analysisPeriods'])
+        m = {('v7',7000):'v7',('V7',7000):'v7',('AI生肖预测 V7',7000):'v7',
+             ('v7_auto',7250):'v7-auto',('V7 AutoLearning',7250):'v7-auto'}.get(key)
+        if m:
+            six = ''.join(r['top6Zodiac'].split(','))
+            if m in active and active[m]!=six:
+                raise ValueError('冲突的V7记录')
+            active[m] = six
+    for folder,m in [('archive','forum-observer'),('forum49','forum49')]:
+        p = root/f'forum-observer/{folder}/issues/{issue}/snapshot.json'
+        if p.exists():
+            snap = read(p)
+            digest = snap.pop('digest')
+            if hashlib.sha256(json.dumps(snap,ensure_ascii=False,sort_keys=True).encode()).hexdigest()!=digest:
+                raise ValueError('论坛快照摘要不符')
+            if int(snap['issue'])==issue and timestamp(snap['frozen_at'])<=now:
+                active[m] = ''.join(snap['top6'])
+    return active
+
+
+def history(store, issue):
+    groups = bootstrap()
+    for p in sorted(store.glob('*/settled.json')):
+        i = int(p.parent.name)
+        if i>=issue or i in groups:
+            continue
+        rec = read(p)
+        frozen = read(p.with_name('frozen.json'))
+        groups[i] = [[i,m,r['top6'],rec['actual']] for m,r in frozen['models'].items() if r['top6']]
+    return replay(groups,issue)
+
+
+def freeze(root,store,issue):
+    path = store/str(issue)/'frozen.json'
+    if path.exists():
+        return read(path)
+    now = datetime.now(BJ)
+    deadline = now.replace(hour=21,minute=30,second=0,microsecond=0)
+    if issue!=int(now.strftime('%Y%j')) or now>deadline:
+        raise ValueError('期号或开奖前冻结窗口不符')
+    if (root/f'site/data/settlement/issues/{issue}.json').exists() and read(root/f'site/data/settlement/issues/{issue}.json').get('draw_confirmed'):
+        raise ValueError('已开奖')
+    h,p,_ = history(store,issue)
+    cutoff = deadline.replace(minute=15)
+    if now < cutoff:
+        raise ValueError('尚未到21:15决策时点')
+    revision = subprocess.check_output(['git','rev-list','--first-parent','-1','--before='+cutoff.isoformat(),'HEAD'],cwd=root,text=True).strip()
+    if not revision:
+        raise ValueError('无法核实截止时的仓库版本')
+    with tempfile.TemporaryDirectory() as tmp:
+        selected = Path(tmp)
+        paths = [f'site/data/daily-records/{issue}.json','site/data/runtime-state.json']
+        paths.extend(f'forum-observer/{folder}/issues/{issue}/snapshot.json' for folder in ('archive','forum49'))
+        for name in paths:
+            result = subprocess.run(['git','show',f'{revision}:{name}'],cwd=root,capture_output=True)
+            if result.returncode and name in paths[:2]:
+                raise ValueError('缺少必要的源文件 '+name)
+            if not result.returncode:
+                dest = selected/name
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                dest.write_bytes(result.stdout)
+        report,_ = decision(issue,collect(selected,issue,cutoff),h,p)
+    report.update(source_commit=revision,input_cutoff=cutoff.isoformat())
+    end = datetime.now(BJ)
+    if end>deadline:
+        raise ValueError('错过冻结截止时间')
+    report.update(generated_at=now.isoformat(),frozen_at=end.isoformat())
+    return persist(path,report)
+
+
+def settle(root,store,issue):
+    folder = store/str(issue)
+    path = folder/'settled.json'
+    frozen = read(folder/'frozen.json')
+    receipt = read(root/f'site/data/settlement/issues/{issue}.json')
+    actuals = {r['actual'] for r in receipt['models'] if r['state']=='settled' and r.get('actual')}
+    if int(receipt['issue'])!=issue or not receipt['draw_confirmed'] or len(actuals)!=1:
+        raise ValueError('统一结算回执未确认或开奖结果不一致')
+    actual, = actuals
+    if actual not in list(Z):
+        raise ValueError('开奖生肖无效')
+    if path.exists():
+        old = read(path)
+        if old['actual']!=actual:
+            raise ValueError('已结算结果冲突')
+        return old
+    hits = {int(p.parent.name):read(p)['hit'] for p in store.glob('*/settled.json') if int(p.parent.name)<issue}
+    hit = int(actual in frozen['top6'])
+    run = 1
+    while hits.get(issue-run)==hit:
+        run += 1
+    return persist(path,dict(issue=issue,actual=actual,hit=hit,reverse_hit=1-hit,hit_run=run if hit else 0,
+                             miss_run=run if not hit else 0,settled_at=datetime.now(BJ).isoformat(),
+                             version=frozen['version'],statistics=stats([hits[i] for i in sorted(hits)]+[hit])))
+
+
+def evaluation(store):
+    rows = [read(p) for p in sorted(store.glob('*/settled.json'))]
+    comparisons = {}
+    for r in rows:
+        f = read(store/str(r['issue'])/'frozen.json')
+        for m,v in f['models'].items():
+            if v['top6']:
+                comparisons.setdefault(m,[]).append((r['hit'],int(r['actual'] in v['top6'])))
+    return dict(meta=stats([r['hit'] for r in rows]),matched={m:dict(meta=stats([a for a,b in pairs]),
+                model=stats([b for a,b in pairs])) for m,pairs in comparisons.items()})
+
+
+if __name__=='__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('action',choices=['freeze','settle','evaluate'])
+    parser.add_argument('--issue',type=int,default=int(datetime.now(BJ).strftime('%Y%j')))
+    parser.add_argument('--store',type=Path,required=True)
+    args = parser.parse_args()
+    if args.action=='evaluate':
+        result = evaluation(args.store)
+    else:
+        result = (freeze if args.action=='freeze' else settle)(ROOT,args.store,args.issue)
+    print(json.dumps(result,ensure_ascii=False,indent=2))
