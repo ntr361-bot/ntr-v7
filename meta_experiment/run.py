@@ -146,15 +146,18 @@ def freeze(root,store,issue):
     return persist(path,report)
 
 
-def settle(root,store,issue):
+def settle(root,store,issue,*,confirmed_actual=None):
     folder = store/str(issue)
     path = folder/'settled.json'
     frozen = read(folder/'frozen.json')
-    receipt = read(root/f'site/data/settlement/issues/{issue}.json')
-    actuals = {r['actual'] for r in receipt['models'] if r['state']=='settled' and r.get('actual')}
-    if int(receipt['issue'])!=issue or not receipt['draw_confirmed'] or len(actuals)!=1:
-        raise ValueError('统一结算回执未确认或开奖结果不一致')
-    actual, = actuals
+    if confirmed_actual is None:
+        receipt = read(root/f'site/data/settlement/issues/{issue}.json')
+        actuals = {r['actual'] for r in receipt['models'] if r['state']=='settled' and r.get('actual')}
+        if int(receipt['issue'])!=issue or not receipt['draw_confirmed'] or len(actuals)!=1:
+            raise ValueError('统一结算回执未确认或开奖结果不一致')
+        actual, = actuals
+    else:
+        actual = confirmed_actual
     if actual not in list(Z):
         raise ValueError('开奖生肖无效')
     if path.exists():

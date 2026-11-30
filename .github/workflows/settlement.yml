@@ -20,6 +20,7 @@ on:
       - 'scripts/*settlement*'
       - 'forum-observer/forum_observer/cycle.py'
       - 'forum-observer/forum_observer/live_draw.py'
+      - 'meta_experiment/run.py'
 
 permissions:
   contents: read
@@ -35,7 +36,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m unittest discover -s scripts -p test_settlement.py -v
+      - run: python -m unittest discover -s scripts -p 'test_settlement*.py' -v
+      - run: python -m unittest discover -s meta_experiment -p 'test_*.py' -v
       - run: python -m unittest discover -s tests -p 'test_*cycle*.py' -v
         working-directory: forum-observer
   settle:
@@ -87,14 +89,15 @@ jobs:
             git reset --hard origin/main; Ensure-Success
             if (Test-Path $issueReceipt) {
               $prior = Get-Content $issueReceipt -Raw | ConvertFrom-Json
-              $historicalFailures = @($prior.historical_findings.PSObject.Properties.Name).Count
-              if ($prior.settled_count -eq $prior.expected_count -and $prior.ledger_sync.state -ne 'verified' -and !$historicalFailures) {
+              $historicalFailures = @($prior.historical_findings.PSObject.Properties | Where-Object { @($_.Value.PSObject.Properties).Count -gt 0 }).Count
+              $required = if ($issue -ge '2026335') { 13 } elseif ($issue -eq '2026334') { 12 } else { 11 }
+              if ($prior.expected_count -eq $required -and $prior.settled_count -eq $prior.expected_count -and $prior.ledger_sync.state -ne 'verified' -and !$historicalFailures) {
                 Write-Host "Settlement already complete for $issue; retrying ledger verification only."
                 exit 0
               }
             }
             python scripts/settlement.py @arguments; Ensure-Success
-            git add site/data/history.json site/data/daily-records site/data/runtime-state.json site/data/prediction-traces site/data/forum-observer site/data/forum49 site/data/settlement forum-observer/archive forum-observer/forum49; Ensure-Success
+            git add site/data/history.json site/data/daily-records site/data/runtime-state.json site/data/prediction-traces site/data/forum-observer site/data/forum49 site/data/settlement forum-observer/archive forum-observer/forum49 meta_experiment/journal; Ensure-Success
             git diff --cached --quiet
             if ($LASTEXITCODE -eq 0) { exit 0 }
             git commit -m 'chore(settlement): reconcile verified draws'; Ensure-Success
@@ -121,12 +124,18 @@ jobs:
               continue
             }
             git add site/data/settlement
-            git commit -m 'chore(settlement): record production ledger verification'
-            if ($LASTEXITCODE -ne 0) { throw 'Could not commit ledger read-back receipt' }
+            git diff --cached --quiet
+            if ($LASTEXITCODE -ne 0) {
+              git commit -m 'chore(settlement): record production ledger verification'
+              if ($LASTEXITCODE -ne 0) { throw 'Could not commit ledger read-back receipt' }
+            }
             git push origin HEAD:main
             if ($LASTEXITCODE -eq 0) {
               "Issue $($receipt.issue): $($receipt.settled_count)/$($receipt.expected_count) settled, production ledger $($receipt.ledger_sync.state)" >> $env:GITHUB_STEP_SUMMARY
-              if ($receipt.ledger_sync.state -eq 'failed') { throw 'Production ledger read-back failed; next run retries synchronization' }
+              if (!$receipt.draw_confirmed) { throw 'Draw not confirmed: later retry required' }
+              if ($receipt.settled_count -ne $receipt.expected_count -or $receipt.ledger_sync.state -ne 'verified') {
+                throw 'Settlement or ledger read-back incomplete; later retry required'
+              }
               exit 0
             }
           }

@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "forum-observer"))
 from forum_observer import author_profiles, cycle, live_draw, collection_result
 from forum_observer.core import ZODIACS
+import settlement_meta
 
 DATA = ROOT / "site" / "data"
 STATUS = DATA / "settlement" / "latest.json"
@@ -380,6 +381,14 @@ def run(args):
     rows = [{"id": model["id"], "label": model["label"],
              **results[model["id"]].get(target, entry("failed", "model_not_active_for_issue"))}
             for model in models]
+    meta = settlement_meta.reconcile(ROOT,target,draws,conflicts,apply=args.apply)
+    for key in settlement_meta.expected(target):
+        rows.append({"id":key,"label":settlement_meta.LABELS[key],
+                     **meta.get(target,{}).get(key,entry("failed","meta_settlement_missing"))})
+    for issue,group in meta.items():
+        for key,outcome in group.items():
+            if outcome["state"]=="failed":
+                failures.setdefault(key,{})[issue]=outcome["reason"]
     attempts = previous.get("attempts", 0) + 1 if previous.get("issue") == target else 1
     if run_url and previous.get("run_url") == run_url:
         attempts -= 1
@@ -453,8 +462,12 @@ def verify_ledger(report):
                     verified.append(model["id"])
         except (OSError, ValueError, KeyError) as error:
             errors["formal"] = f"{type(error).__name__}: {error}"
-    return {"state": "failed" if errors else "verified", "verified_models": verified,
-            "checked_at": stamp(), "errors": errors}
+    meta_verified, meta_errors = settlement_meta.verify(ROOT,issue,settled,read_live)
+    verified.extend(meta_verified)
+    errors.update(meta_errors)
+    complete = all(row["state"]=="settled" for row in report["models"]) and set(verified)==settled
+    return {"state": "failed" if errors else "verified" if complete else "partial",
+            "verified_models": verified,"checked_at": stamp(), "errors": errors}
 
 
 if __name__ == "__main__":
