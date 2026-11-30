@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-01T07:31:59.322523+08:00",
+  "updated_at": "2026-12-01T07:31:59.322523+08:00",
+  "issue": "2026335",
+  "mode": "probe",
+  "state": "attention",
+  "probes": {
+    "118": {
+      "state": "reachable",
+      "host": "x5k1pok.11852.com",
+      "http_status": 206
+    },
+    "49": {
+      "state": "reachable",
+      "host": "49217.com",
+      "http_status": 206
+    }
+  },
+  "archive_audit": {},
+  "settlement_audit": {},
+  "last_30_manual_operations": {
+    "scope": "last_30_ledger_manual_dispatches; success=parent_verified_committed_evidence",
+    "sample_size": 17,
+    "completed": 17,
+    "verified": 9,
+    "failed_or_cancelled": 8,
+    "in_progress": 0,
+    "verified_rate_pct": 52.9,
+    "mean_completed_minutes": 17.4,
+    "by_target": {
+      "both": {
+        "total": 16,
+        "verified": 9
+      },
+      "49": {
+        "total": 1,
+        "verified": 0
+      }
+    },
+    "sample_complete": false,
+    "by_model": {
+      "118": {
+        "requested": 16,
+        "started": 14,
+        "unmatched": 2,
+        "collection_attempts": 11,
+        "effective_collections": 8,
+        "archived_reports": 8,
+        "startup_rate_pct": 87.5,
+        "effective_collection_rate_pct": 72.7,
+        "report_archive_rate_pct": 72.7
+      },
+      "49": {
+        "requested": 17,
+        "started": 16,
+        "unmatched": 1,
+        "collection_attempts": 12,
+        "effective_collections": 9,
+        "archived_reports": 9,
+        "startup_rate_pct": 94.1,
+        "effective_collection_rate_pct": 75.0,
+        "report_archive_rate_pct": 75.0
+      }
+    }
+  },
+  "recovery_dispatches": [],
+  "seven_issue_review": {},
+  "current_check_findings": [
+    "manual_verified_rate_below_80_pct"
+  ],
+  "findings": [
+    "118_audit_no_verified_snapshot",
+    "49_audit_no_verified_snapshot",
+    "manual_verified_rate_below_80_pct"
+  ],
+  "notes": "Probe only checks HTTP shell, not actual DOM parsing; reliability counts only completed verified parent workflows. Scheduled runs may dispatch existing guarded recovery workflows."
+}
