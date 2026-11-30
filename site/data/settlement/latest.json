@@ -1,96 +1,79 @@
 {
   "schema_version": 1,
-  "issue": "2026333",
-  "attempts": 2,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46313717185",
-  "checked_at": "2026-11-29T21:44:30.482882+00:00",
+  "issue": "2026334",
+  "attempts": 1,
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46343651743",
+  "checked_at": "2026-11-30T02:54:57.998628+00:00",
   "last_settlement_at": "2026-11-29T21:28:58.482271+00:00",
-  "draw_confirmed": true,
+  "draw_confirmed": false,
   "expected_count": 11,
-  "settled_count": 11,
+  "settled_count": 0,
   "models": [
     {
       "id": "v65-50",
       "label": "50期",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "v65-100",
       "label": "100期",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "v65-all",
       "label": "全部历史",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "v65-auto",
       "label": "自动学习V6.5",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "v7",
       "label": "整合V7",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "special-rule",
       "label": "特别规律",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "ensemble",
       "label": "集成预测",
-      "state": "settled",
-      "actual": "鼠",
-      "special_number": "43"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "forum-observer",
       "label": "118论坛模型",
-      "state": "settled",
-      "digest": "0bf1f169abab2369577836329ead236c73c3474155b4a7a95d83fa84173c6358",
-      "actual": "鼠",
-      "rank": 5,
-      "top6_hit": true,
-      "author_statistics": "settled"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     },
     {
       "id": "forum49",
       "label": "49论坛模型",
-      "state": "settled",
-      "digest": "31fdcb7e20c7ad3d30ad76cb0f702bce76938eb433ceffee264d8bd5f4dabb7f",
-      "actual": "鼠",
-      "rank": 6,
-      "top6_hit": true,
-      "author_statistics": "settled"
+      "state": "waiting",
+      "reason": "draw_unconfirmed"
     }
   ],
   "new_forum_settlements": {
@@ -203,8 +186,7 @@
       "2026325": "snapshot_missing",
       "2026326": "snapshot_missing",
       "2026327": "snapshot_missing",
-      "2026331": "snapshot_missing",
-      "2026334": "snapshot_missing"
+      "2026331": "snapshot_missing"
     },
     "forum49": {
       "2026316": "snapshot_missing",
@@ -214,26 +196,10 @@
       "2026325": "snapshot_missing",
       "2026327": "snapshot_missing",
       "2026329": "snapshot_missing",
-      "2026331": "snapshot_missing",
-      "2026334": "snapshot_missing"
+      "2026331": "snapshot_missing"
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-50",
-      "v65-100",
-      "v65-all",
-      "v65-auto",
-      "v7",
-      "v7-auto",
-      "special-rule",
-      "comprehensive",
-      "ensemble"
-    ],
-    "checked_at": "2026-11-29T21:44:34.829083+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
