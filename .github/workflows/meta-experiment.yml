@@ -23,9 +23,17 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Install optional Codex CLI
+        if: vars.META_CODEX_ENABLED == 'true' && github.event_name != 'workflow_run'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: npm install -g @openai/codex@0.130.0
       - shell: bash
         env:
           ACTION_KIND: ${{ github.event_name }}
+          META_CODEX_ENABLED: ${{ vars.META_CODEX_ENABLED }}
+          META_CODEX_MODEL: ${{ vars.META_CODEX_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
           set -eu
           git config user.name 'github-actions[bot]'
@@ -36,6 +44,8 @@ jobs:
             git reset --hard origin/main
             mkdir -p "$store"
             if [[ "$ACTION_KIND" != workflow_run ]]; then
+              # Retry pushes without making a second paid inference call.
+              if [[ "$attempt" != 1 ]]; then export META_CODEX_ENABLED=false; fi
               python meta_experiment/run.py freeze --store "$store"
             else
               for file in "$store"/*/frozen.json; do
@@ -52,6 +62,8 @@ jobs:
                 cp "$RUNNER_TEMP/meta-evaluation.json" "$store/evaluation.json"
               fi
             fi
+            python meta_experiment/run.py index --store "$store" > "$RUNNER_TEMP/meta-index.json"
+            cp "$RUNNER_TEMP/meta-index.json" "$store/index.json"
             git add "$store"
             git diff --cached --quiet && exit 0
             git commit -m 'Record META experiment journal'

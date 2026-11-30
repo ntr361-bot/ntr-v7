@@ -71,10 +71,15 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--store', type=Path, default=ROOT/'meta_experiment/journal')
     parser.add_argument('--export', action='store_true')
+    parser.add_argument('--dual', action='store_true')
     parser.add_argument('--rule', type=Path)
     args = parser.parse_args()
     groups = history_groups(args.store, 9999999)
-    if args.rule:
+    if args.dual:
+        from dual import dual_replay, track_stats
+        rows = dual_replay(groups)
+        result = dict(rows=rows, model=track_stats([r['model_hit'] for r in rows]), meta=track_stats([r['meta_hit'] for r in rows]))
+    elif args.rule:
         result = evaluate(groups, read(args.rule))
     elif args.export:
         result = groups

@@ -10,6 +10,8 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 from engine import CUTOFF, Z, bootstrap, decision, replay, stats
+from dual import dual_decision, track_stats
+from codex_advisor import advise
 
 BJ = timezone(timedelta(hours=8))
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,20 +133,11 @@ def freeze(root,store,issue):
                 rec = collection_result.latest(root,root/f'forum-observer/{folder}/issues/{issue}',cutoff)
                 if rec:
                     active[m] = ''.join(rec['top6'])
-        report,forecasts = decision(issue,active,h,p)
         policy = read(ROOT/'meta_experiment/active-policy.json')
-        report['policy_version'] = policy['version']
-        if policy['strategy'] == 'validated-rule':
-            from research import choose, validate
-            validate(policy['rule'])
-            selection = choose(policy['rule'],active,h)
-            if selection:
-                model, direction = selection
-                key = f'{model}/{direction}'
-                report.update(top6=forecasts[key],strategy=key,basis='已启用的经验证规则',
-                              sources={model: {'direction': '正' if direction==1 else '反', 'weight': 1}})
-        elif policy['strategy'] != 'existing-meta':
+        if policy['strategy'] != 'dual-track':
             raise ValueError('Unknown active META policy')
+        report,forecasts = dual_decision(issue,active,h,p,advisor=advise)
+        report['policy_version'] = policy['version']
     report.update(source_commit=revision,input_cutoff=cutoff.isoformat())
     end = datetime.now(BJ)
     if end>deadline:
@@ -174,9 +167,17 @@ def settle(root,store,issue):
     run = 1
     while hits.get(issue-run)==hit:
         run += 1
-    return persist(path,dict(issue=issue,actual=actual,hit=hit,reverse_hit=1-hit,hit_run=run if hit else 0,
-                             miss_run=run if not hit else 0,settled_at=datetime.now(BJ).isoformat(),
-                             version=frozen['version'],statistics=stats([hits[i] for i in sorted(hits)]+[hit])))
+    result=dict(issue=issue,actual=actual,hit=hit,reverse_hit=1-hit,hit_run=run if hit else 0,
+                miss_run=run if not hit else 0,settled_at=datetime.now(BJ).isoformat(),
+                version=frozen['version'],statistics=stats([hits[i] for i in sorted(hits)]+[hit]))
+    if frozen.get('schema_version')==2:
+        prior=[read(p) for p in sorted(store.glob('*/settled.json')) if int(p.parent.name)<issue]
+        result['tracks']={}
+        for name in ('model','meta'):
+            value=int(actual in frozen['tracks'][name]['top6'])
+            previous=[r['tracks'][name]['hit'] for r in prior if name in r.get('tracks',{})]
+            result['tracks'][name]=dict(hit=value,statistics=track_stats(previous+[value]))
+    return persist(path,result)
 
 
 def evaluation(store):
@@ -188,17 +189,33 @@ def evaluation(store):
             if v['top6']:
                 comparisons.setdefault(m,[]).append((r['hit'],int(r['actual'] in v['top6'])))
     return dict(meta=stats([r['hit'] for r in rows]),matched={m:dict(meta=stats([a for a,b in pairs]),
-                model=stats([b for a,b in pairs])) for m,pairs in comparisons.items()})
+                model=stats([b for a,b in pairs])) for m,pairs in comparisons.items()},
+                dual={name:track_stats([r['tracks'][name]['hit'] for r in rows if name in r.get('tracks',{})])
+                      for name in ('model','meta')})
+
+def journal_index(store):
+    rows=[]
+    for path in sorted(store.glob('*/frozen.json'),reverse=True):
+        record=read(path)
+        if record.get('schema_version')!=2:
+            continue
+        receipt=path.with_name('settled.json')
+        settled=read(receipt) if receipt.exists() else {}
+        rows.append(dict(issue=record['issue'],tracks=record['tracks'],codex=record.get('codex',{}),
+                         actual=settled.get('actual'),settlement=settled.get('tracks',{})))
+    return dict(schema_version=2,rows=rows,statistics=evaluation(store)['dual'])
 
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('action',choices=['freeze','settle','evaluate'])
+    parser.add_argument('action',choices=['freeze','settle','evaluate','index'])
     parser.add_argument('--issue',type=int,default=int(datetime.now(BJ).strftime('%Y%j')))
     parser.add_argument('--store',type=Path,required=True)
     args = parser.parse_args()
     if args.action=='evaluate':
         result = evaluation(args.store)
+    elif args.action=='index':
+        result = journal_index(args.store)
     else:
         result = (freeze if args.action=='freeze' else settle)(ROOT,args.store,args.issue)
     print(json.dumps(result,ensure_ascii=False,indent=2))

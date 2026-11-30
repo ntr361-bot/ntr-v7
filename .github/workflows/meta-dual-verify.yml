@@ -1,0 +1,15 @@
+name: META dual-track verification
+on:
+  pull_request:
+    paths: ['meta_experiment/**', '.github/workflows/meta-experiment.yml', '.github/workflows/meta-dual-verify.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m unittest discover -s meta_experiment -p 'test_*.py' -v
+      - run: python meta_experiment/research.py --dual > "$RUNNER_TEMP/meta-dual-replay.json"
