@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "46415086461",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46415086461",
-  "updated_at": "2026-11-30T12:16:01.716375+00:00",
+  "updated_at": "2026-11-30T12:16:17.680179+00:00",
   "error": null,
-  "valid_materials": 91,
-  "valid_authors": 91,
-  "successful_post_opens": 523,
+  "valid_materials": 92,
+  "valid_authors": 92,
+  "successful_post_opens": 534,
   "article_details": {
     "featured": {
       "queued": 54,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 480,
-      "attempted": 470,
-      "opened": 469,
-      "extracted": 469,
-      "completed": 469
+      "attempted": 480,
+      "opened": 480,
+      "extracted": 480,
+      "completed": 480
     }
   },
-  "article_texts_extracted": 523,
-  "article_details_completed": 523,
+  "article_texts_extracted": 534,
+  "article_details_completed": 534,
   "last_verified_post": {
-    "author": "盛世唐朝",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366428&type=3",
-    "verified_at": "2026-11-30T12:16:00.066974+00:00",
-    "text_length": 483,
-    "text_sha256": "78a861b78f19d9434db03f1e622dc4b8cfaf54f85e367bafb4ffce5b93cc133b"
+    "author": "头条号",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "verified_at": "2026-11-30T12:16:15.552342+00:00",
+    "text_length": 724,
+    "text_sha256": "04f01704bd04579a7cba517f70acf5075d9836a4376e27afc7c94360e401a6fe"
   },
   "last_attempted_post": {
-    "author": "踩着高跷看矮子",
+    "author": "头条号",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366411&type=3",
-    "attempt_index": 524
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "attempt_index": 534
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 523,
-  "stage": "detail: 踩着高跷看矮子 香山伍肖",
-  "progress_updated_at": "2026-11-30T12:16:00.941257+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 534,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-30T12:16:17.080239+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
