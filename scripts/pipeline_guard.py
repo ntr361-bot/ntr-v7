@@ -46,8 +46,15 @@ def validate(root=ROOT):
     if any(name != f'{issue}.json' for name, issue in zip(names, issues)):
         raise ValueError('Invalid manifest filename')
     history = read(root / 'history.json')
-    if latest != int(history['latest_issue']) + 1 or int(manifest['latest_issue']) != latest:
+    draw = int(history['latest_issue'])
+    if latest not in (draw, draw + 1) or int(manifest['latest_issue']) != latest:
         raise ValueError('Draw/manifest next-issue mismatch')
+    # A confirmed draw can be settled before the next day's forecast exists.
+    # In this state neither next-issue artifact may exist; partial or
+    # unindexed predictions must still fail closed.
+    if latest == draw and any((root / folder / f'{draw + 1}.json').exists()
+                              for folder in ('predictions', 'daily-records')):
+        raise ValueError('Unindexed next-issue forecast')
     if int(read(root / 'predictions' / 'latest.json')['latest_issue']) != latest:
         raise ValueError('Prediction latest pointer mismatch')
     aggregate = read(root / 'daily-records' / 'history.json')
