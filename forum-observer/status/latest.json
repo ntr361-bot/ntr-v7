@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "46344022142",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46344022142",
-  "updated_at": "2026-11-30T03:05:48.105599+00:00",
+  "updated_at": "2026-11-30T03:06:33.857978+00:00",
   "error": null,
-  "valid_materials": 55,
-  "valid_authors": 55,
-  "successful_post_opens": 387,
+  "valid_materials": 62,
+  "valid_authors": 62,
+  "successful_post_opens": 424,
   "article_details": {
     "featured": {
       "queued": 39,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 385,
-      "attempted": 349,
-      "opened": 348,
-      "extracted": 348,
-      "completed": 348
+      "attempted": 385,
+      "opened": 385,
+      "extracted": 385,
+      "completed": 385
     }
   },
-  "article_texts_extracted": 387,
-  "article_details_completed": 387,
+  "article_texts_extracted": 424,
+  "article_details_completed": 424,
   "last_verified_post": {
-    "author": "西瓜平特",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366385&type=3",
-    "verified_at": "2026-11-30T03:05:47.200023+00:00",
-    "text_length": 136,
-    "text_sha256": "1ec02e7e29f35102b08b1f4127182b2bda6846b2d2a12a5ec0bbc638421fb216"
+    "author": "头条号",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "verified_at": "2026-11-30T03:06:31.632294+00:00",
+    "text_length": 724,
+    "text_sha256": "04f01704bd04579a7cba517f70acf5075d9836a4376e27afc7c94360e401a6fe"
   },
   "last_attempted_post": {
-    "author": "时来运赚",
+    "author": "头条号",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366378&type=3",
-    "attempt_index": 388
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11366395&type=3",
+    "attempt_index": 424
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 387,
-  "stage": "detail: 时来运赚 原创公式九肖中特",
-  "progress_updated_at": "2026-11-30T03:05:47.868467+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 424,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-30T03:06:32.857676+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
