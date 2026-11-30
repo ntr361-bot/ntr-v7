@@ -20,6 +20,14 @@ class DualTest(unittest.TestCase):
         self.assertIn(r['tracks']['model']['model'],active)
         self.assertTrue(all(valid_six(t['top6']) for t in r['tracks'].values()))
         self.assertIn(r['tracks']['meta']['strategy'],('combine/1','combine/-1','mixed'))
+        b=r['tracks']['meta']
+        self.assertAlmostEqual(sum(s['weight'] for s in b['sources'].values()),1.0)
+        self.assertAlmostEqual(sum(b['zodiac_scores'].values()),6.0)
+        for z in b['top6']:
+            self.assertGreaterEqual(b['zodiac_scores'][z]+1e-10,max(b['zodiac_scores'][x] for x in b['zodiac_scores'] if x not in b['top6']))
+        for m,source in b['sources'].items():
+            self.assertEqual(source['original_top6'],active[m])
+            self.assertAlmostEqual(b['zodiac_scores'][source['voted_top6'][0]],sum(s['weight'] for s in b['sources'].values() if source['voted_top6'][0] in s['voted_top6']))
         with tempfile.TemporaryDirectory() as tmp:
             store=Path(tmp)
             legacy=store/str(issue-1)

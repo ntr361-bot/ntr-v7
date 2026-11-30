@@ -1,7 +1,7 @@
 """META v2: independent single-source and multi-source experimental tracks."""
 import hashlib
 from collections import defaultdict
-from engine import MODELS, Z, complement, correlations, decision, stats
+from engine import MODELS, Z, complement, correlations, decision, stats, candidate_weights
 
 VERSION = 'meta-2-dual-2040'
 
@@ -53,6 +53,21 @@ def dual_decision(issue, active, history, performance, advisor=None):
     track_b = dict(strategy=b,top6=combined[b],
                    basis='多模型综合候选独立选择',lower_bound=report['lower_bounds'][b],
                    samples=report['candidate_samples'][b])
+    profiles = {m:r['history'] for m,r in report['models'].items()}
+    weights = candidate_weights(active,profiles,report['pairwise'])[b]
+    total = sum(map(abs,weights.values()))
+    track_b['sources'] = {
+        m:dict(direction='正' if w>0 else '反',weight=abs(w)/total,
+               original_top6=active[m],voted_top6=active[m] if w>0 else complement(active[m]))
+        for m,w in weights.items()
+    }
+    track_b['zodiac_scores'] = {
+        z:sum(abs(w) for m,w in weights.items()
+              if z in (active[m] if w>0 else complement(active[m])))/total
+        for z in Z
+    }
+    track_a['candidate_count'] = len(singles)
+    track_b['candidate_count'] = len(combined)
     if not all(valid_six(t['top6']) for t in (track_a,track_b)):
         raise ValueError('双轨输出无效')
     report.update(version=VERSION, schema_version=2, top6=track_b['top6'],strategy=b,
