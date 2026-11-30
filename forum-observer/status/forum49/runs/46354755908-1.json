@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "46354755908",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46354755908",
-  "updated_at": "2026-11-30T04:58:34.237130+00:00",
+  "updated_at": "2026-11-30T04:59:03.289578+00:00",
   "error": null,
   "valid_materials": 135,
   "valid_authors": 135,
-  "successful_post_opens": 977,
+  "successful_post_opens": 1002,
   "article_details": {
     "featured": {
       "queued": 140,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 862,
-      "attempted": 837,
-      "opened": 837,
-      "extracted": 836,
-      "completed": 837
+      "attempted": 862,
+      "opened": 862,
+      "extracted": 861,
+      "completed": 862
     }
   },
-  "article_texts_extracted": 976,
-  "article_details_completed": 977,
+  "article_texts_extracted": 1001,
+  "article_details_completed": 1002,
   "last_verified_post": {
-    "author": "全仓梭哈只赢不输",
-    "url": "https://49217.com/#/corpusdetail?id=43077190&type=3",
-    "verified_at": "2026-11-30T04:58:33.908059+00:00",
-    "text_length": 628,
-    "text_sha256": "f606403cd7f41582f81f035fd0a14fc29431e3e2e9e9977e633dc2864443ad00"
+    "author": "爱似毒",
+    "url": "https://49217.com/#/corpusdetail?id=43077071&type=3",
+    "verified_at": "2026-11-30T04:59:00.524538+00:00",
+    "text_length": 93,
+    "text_sha256": "e95878367b7fa8365051a125e44771f3867f3a0c75b8a2951cb0e07798fcc7b9"
   },
   "last_attempted_post": {
-    "author": "全仓梭哈只赢不输",
+    "author": "爱似毒",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43077190&type=3",
-    "attempt_index": 977
+    "url": "https://49217.com/#/corpusdetail?id=43077071&type=3",
+    "attempt_index": 1002
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 976,
-  "stage": "detail_complete",
-  "progress_updated_at": "2026-11-30T04:58:34.166581+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 1001,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-30T04:59:01.564993+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
-    "detail_errors": 0,
-    "truncated": null,
+    "detail_errors": 1,
+    "truncated": true,
     "unextracted_current_posts": 1
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
