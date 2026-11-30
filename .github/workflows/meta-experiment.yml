@@ -1,0 +1,60 @@
+name: META experiment
+on:
+  schedule:
+    - cron: '40,49 12 * * *'
+  workflow_run:
+    workflows: ['Unified model settlement']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: meta-journal
+  cancel-in-progress: false
+jobs:
+  journal:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - shell: bash
+        env:
+          ACTION_KIND: ${{ github.event_name }}
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          store=meta_experiment/journal
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p "$store"
+            if [[ "$ACTION_KIND" != workflow_run ]]; then
+              python meta_experiment/run.py freeze --store "$store"
+            else
+              for file in "$store"/*/frozen.json; do
+                [[ -f "$file" ]] || continue
+                folder=$(dirname "$file")
+                issue=$(basename "$folder")
+                receipt="site/data/settlement/issues/$issue.json"
+                if [[ ! -f "$folder/settled.json" && -f "$receipt" ]] && jq -e '.draw_confirmed' "$receipt" >/dev/null; then
+                  python meta_experiment/run.py settle --store "$store" --issue "$issue"
+                fi
+              done
+              python meta_experiment/run.py evaluate --store "$store" > "$RUNNER_TEMP/meta-evaluation.json"
+              if compgen -G "$store/*/settled.json" >/dev/null; then
+                cp "$RUNNER_TEMP/meta-evaluation.json" "$store/evaluation.json"
+              fi
+            fi
+            git add "$store"
+            git diff --cached --quiet && exit 0
+            git commit -m 'Record META experiment journal'
+            git push origin HEAD:main && exit 0
+          done
+          exit 1
