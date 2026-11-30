@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 
 from .forum49 import DEFAULT_URL as FORUM49_URL
 from .runtime import GitHub
+from .collection_result import FIRST_ISSUE
 from .schedule import current_issue, freeze_window_allowed
 
 TZ = ZoneInfo("Asia/Shanghai")
@@ -262,7 +263,8 @@ def snapshot_audit(github, issue):
                 valid = (draft.get("issue") == issue and type(draft.get("valid_materials")) is int
                          and draft["valid_materials"] > 0 and bool(report.get("sha")))
                 results[model] = {
-                    "state": "draft_not_frozen" if valid else "no_verified_snapshot",
+                    "state": ("collection_ready" if valid else "no_valid_collection") if issue >= FIRST_ISSUE
+                    else ("draft_not_frozen" if valid else "no_verified_snapshot"),
                     "report_present": bool(report.get("sha")),
                     "draft_present": bool(draft),
                 }
@@ -313,7 +315,7 @@ def findings_for(mode, probes, audits, stats):
                 findings.append(f"{model}_probe_{result['state']}")
     if mode in ("audit", "all"):
         for model, result in audits.items():
-            if result["state"] != "frozen_verified":
+            if result["state"] not in ("frozen_verified", "collection_ready"):
                 findings.append(f"{model}_audit_{result['state']}")
     # A low rate becomes meaningful only after at least 10 completed samples.
     if stats["completed"] >= 10 and stats["verified_rate_pct"] < 80:
@@ -422,7 +424,7 @@ def issue_operations(github, date, issue, audits, settlement):
             "started": bool(draft_runs or verified),
             "collected": bool(verified),
             "draft_saved": bool(verified),
-            "frozen": frozen,
+            **({"frozen": frozen} if issue < FIRST_ISSUE else {}),
             "settled": settled,
             "synced": synced,
             "started_runs": draft_runs,
@@ -444,7 +446,7 @@ def rolling_acceptance(github, day, issue, operations, recoveries):
     for model in FORUM_WORKFLOWS:
         rows = [entry["models"][model] for entry in days.values() if model in entry["models"]]
         counts = {step: sum(bool(row[step]) for row in rows)
-                  for step in ("started", "collected", "draft_saved", "frozen", "settled", "synced")}
+                  for step in ("started", "collected", "draft_saved", "settled", "synced")}
         metrics[model] = {
             "observed_issues": len(rows),
             "milestones": counts,
@@ -469,7 +471,7 @@ def rolling_acceptance(github, day, issue, operations, recoveries):
 def recover(github, now, issue, audits, settlement):
     """One dispatch per existing check, using the guarded production entry."""
     actions = []
-    if any(row["state"] in ("frozen_verified", "draft_not_frozen") for row in audits.values()) and (now.hour, now.minute) >= (21,40):
+    if any(row["state"] in ("frozen_verified", "draft_not_frozen", "collection_ready") for row in audits.values()) and (now.hour, now.minute) >= (21,40):
         needs_retry = (settlement.get("state") != "verified"
                        or settlement.get("ledger_sync") in ("pending", "failed")
                        or any(reason == "draw_unconfirmed" for reason in settlement.get("pending", {}).values()))
