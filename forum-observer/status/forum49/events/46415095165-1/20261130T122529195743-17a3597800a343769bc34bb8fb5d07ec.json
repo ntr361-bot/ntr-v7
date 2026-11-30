@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46415095165",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46415095165",
+  "updated_at": "2026-11-30T12:25:29.195743+00:00",
+  "error": null,
+  "valid_materials": 187,
+  "valid_authors": 187,
+  "successful_post_opens": 914,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 812,
+      "attempted": 766,
+      "opened": 765,
+      "extracted": 761,
+      "completed": 765
+    }
+  },
+  "article_texts_extracted": 910,
+  "article_details_completed": 914,
+  "last_verified_post": {
+    "author": "湿了想要",
+    "url": "https://49217.com/#/corpusdetail?id=43078439&type=3",
+    "verified_at": "2026-11-30T12:25:28.223578+00:00",
+    "text_length": 3,
+    "text_sha256": "c62275a8a2ca4f8cdd01c363ec2aff628e7d0c62d326cd0bcb283da35ee35a68"
+  },
+  "last_attempted_post": {
+    "author": "因为梦想所以折腾",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43079357&type=3",
+    "attempt_index": 915
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T12:11:40.838596+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 910,
+  "stage": "detail: 因为梦想所以折腾 特码",
+  "progress_updated_at": "2026-11-30T12:25:29.044365+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 4
+  },
+  "coverage_label": null
+}
