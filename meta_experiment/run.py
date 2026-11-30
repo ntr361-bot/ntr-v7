@@ -8,7 +8,7 @@ import subprocess
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-from engine import Z, bootstrap, decision, replay, stats
+from engine import CUTOFF, Z, bootstrap, decision, replay, stats
 
 BJ = timezone(timedelta(hours=8))
 ROOT = Path(__file__).resolve().parents[1]
@@ -100,9 +100,9 @@ def freeze(root,store,issue):
     if (root/f'site/data/settlement/issues/{issue}.json').exists() and read(root/f'site/data/settlement/issues/{issue}.json').get('draw_confirmed'):
         raise ValueError('已开奖')
     h,p,_ = history(store,issue)
-    cutoff = deadline.replace(minute=15)
+    cutoff = now.replace(**CUTOFF)
     if now < cutoff:
-        raise ValueError('尚未到21:15决策时点')
+        raise ValueError('尚未到20:40决策时点')
     revision = subprocess.check_output(['git','rev-list','--first-parent','-1','--before='+cutoff.isoformat(),'HEAD'],cwd=root,text=True).strip()
     if not revision:
         raise ValueError('无法核实截止时的仓库版本')

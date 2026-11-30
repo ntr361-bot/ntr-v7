@@ -1,7 +1,7 @@
 name: META experiment
 on:
   schedule:
-    - cron: '15,24 13 * * *'
+    - cron: '40,49 12 * * *'
   workflow_run:
     workflows: ['Unified model settlement']
     types: [completed]

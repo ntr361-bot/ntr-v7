@@ -11,7 +11,8 @@ from statistics import mean
 
 Z = '鼠牛虎兔龙蛇马羊猴鸡狗猪'
 MODELS = 'v65-50 v65-100 v65-all v65-auto v7 v7-auto special-rule comprehensive ensemble forum-observer forum49'.split()
-VERSION = 'meta-1'
+VERSION = 'meta-1-2040'
+CUTOFF = dict(hour=20, minute=40, second=0, microsecond=0)
 WINDOWS = (5, 10, 20, 30, 50, 100)
 
 
@@ -72,7 +73,7 @@ def decision(issue, active, history, performance):
         candidates['mixed'] = mixed
 
     def tie(label):
-        return hashlib.sha256(f'{VERSION}/{issue}/{label}'.encode()).hexdigest()
+        return hashlib.sha256(f'meta-1/{issue}/{label}'.encode()).hexdigest()
 
     forecasts = {}
     for label, weights in candidates.items():
@@ -105,7 +106,7 @@ def bootstrap():
     groups = defaultdict(list)
     for row in rows:
         draw = datetime.fromisoformat(row[4])
-        cutoff = draw.replace(hour=21, minute=15, second=0, microsecond=0)
+        cutoff = draw.replace(**CUTOFF)
         if max(datetime.fromisoformat(row[5]),datetime.fromisoformat(row[6])) <= cutoff < draw:
             groups[row[0]].append(row)
     return groups
