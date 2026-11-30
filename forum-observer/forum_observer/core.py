@@ -186,7 +186,7 @@ def freeze(result: dict[str,Any], directory: Path, now: str, draw_at: str) -> Pa
     return output
 
 
-def verify_scored_result(result, min_materials=25):
+def verify_scored_result(result, min_materials=25, *, checked_at=None):
     """Verify the unchanged scoring rules; sample count is an audit policy, not a vote rule."""
     rows=[p for p in result.get('parsed_predictions',[]) if p.get('counted_for_ranking')]
     if len(rows)<min_materials or result.get('valid_materials')!=len(rows):
@@ -217,6 +217,6 @@ def verify_scored_result(result, min_materials=25):
         raise ValueError('prediction prefix does not match ranking')
     deadline=datetime.fromisoformat(result['draw_at'])
     fetched=datetime.fromisoformat(result['fetched_at'])
-    if deadline.tzinfo is None or fetched.tzinfo is None or fetched>=deadline or datetime.now(timezone.utc)>=deadline:
+    if deadline.tzinfo is None or fetched.tzinfo is None or fetched>=deadline or (checked_at or datetime.now(timezone.utc))>=deadline:
         raise ValueError('freeze gate is past the verified draw cutoff')
     return True

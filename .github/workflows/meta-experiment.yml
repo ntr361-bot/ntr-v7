@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   journal:
-    if: github.ref == 'refs/heads/main' && vars.META_EXPERIMENT_ENABLED == 'true'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write

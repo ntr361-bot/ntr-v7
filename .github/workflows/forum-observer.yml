@@ -14,15 +14,11 @@ on:
       mode:
         description: collect | freeze current draft
         type: choice
-        options: [collect, freeze]
+        options: [collect]
         required: false
         default: collect
   # Automatic collection backups remain at the existing slots; any delayed or
   # manual collection can start 24 hours. Freeze remains at 21:00/21:05.
-  schedule:
-    - cron: "25 12 * * *"
-    - cron: "0 13 * * *"
-    - cron: "5 13 * * *"
   # Legacy collection markers may still arrive.
   # Push events run THIS file from the trigger branch and always check out main.
   push:
@@ -218,32 +214,3 @@ jobs:
         working-directory: forum-observer
         run: |
           python -c "import json,pathlib,sys; p=pathlib.Path('backtest-286/comparison.json'); ok=p.is_file() and json.loads(p.read_text()).get('status')=='recognized_valid_evidence_scored'; print('Retrospective complete and comparable:',ok); sys.exit(0 if ok else 2)"
-
-  freeze:
-    if: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'freeze') || (github.event_name == 'schedule' && (github.event.schedule == '0 13 * * *' || github.event.schedule == '5 13 * * *')) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'trigger(forum-freeze):')) }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 7
-    concurrency:
-      group: forum-observer-freeze
-      cancel-in-progress: false
-    permissions:
-      contents: write
-      actions: read
-      issues: write
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Freeze or verify committed snapshot and ledger source
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REQUESTED_ISSUE: ${{ inputs.issue }}
-          FREEZE_PHASE: ${{ github.event_name != 'schedule' && 'manual' || (github.event.schedule == '5 13 * * *' && 'verify' || 'auto') }}
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python -m forum_observer.freeze_operation forum-observer "$FREEZE_PHASE"

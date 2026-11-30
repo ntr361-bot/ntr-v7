@@ -118,9 +118,8 @@ class ReliabilityRecoveryTests(unittest.TestCase):
         github = Mock()
         github.request.return_value = {"workflow_runs": []}
         audits = {"118": {"state": "draft_not_frozen"}, "49": {"state": "no_verified_snapshot"}}
-        self.assertEqual(health_check.recover(github, self.now, self.issue, audits, {}), ["118_freeze"])
-        github.request.assert_called_with("actions/workflows/forum-observer.yml/dispatches", "POST",
-                                          {"ref": "main", "inputs": {"mode": "freeze", "issue": self.issue}})
+        self.assertEqual(health_check.recover(github,self.now,self.issue,audits,{}),[])
+        github.request.assert_not_called()
         github.reset_mock()
         self.assertEqual(health_check.recover(github, self.now.replace(minute=37), self.issue, audits, {}), [])
         github.request.assert_not_called()

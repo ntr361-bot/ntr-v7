@@ -197,43 +197,14 @@ class ScheduleTests(unittest.TestCase):
                 decide(self.at(19, 40), tmp)
 
 
-    def test_workflow_audit_never_activates_freeze(self):
-        """Regression: audit pushes must not finalize; freeze needs dispatch
-        or the authorized nightly freeze cron (user decision 2026-11-19)."""
-        workflow = (Path(__file__).resolve().parents[2] / ".github" /
-                    "workflows" / "forum-observer.yml").read_text(encoding="utf-8")
-        freeze_job = workflow.split("\n  freeze:\n", 1)[1]
-        self.assertIn("inputs.mode == 'freeze'", freeze_job)
-        self.assertNotIn("trigger(forum-audit):", freeze_job)
-        self.assertNotIn("forum_observer.runtime supervise", freeze_job)
-        # Nightly automation (user-authorized 2026-11-19): only the authorized
-        # cron slots exist — 20:25 collect, 21:00/21:05 freeze (Beijing).
-        self.assertIn("schedule:", workflow)
-        for cron in ('"25 12 * * *"', '"0 13 * * *"', '"5 13 * * *"'):
-            self.assertIn("- cron: " + cron, workflow)
-        for retired in ('0,5,10 12', '30,35,40 12'):
-            self.assertNotIn(retired, workflow)
-        self.assertIn("workflow_dispatch:", workflow)
-        self.assertIn("forum_observer.freeze_operation", workflow)
-        self.assertIn("forum_observer.publish_collection forum-observer", workflow)
-        self.assertIn("any delayed or", workflow)
-        self.assertNotIn("Reject delayed scheduled collection", workflow)
-        self.assertNotIn("Align GPT collection trigger", workflow)
-
-    def test_workflow_nightly_cron_matches_freeze_window(self):
-        """Nightly cron (user-authorized revised): collects at 20:25 as a backup,
-        freeze at 21:00/21:05 Beijing; manual dispatch keeps working."""
-        workflow = (Path(__file__).resolve().parents[2] / ".github" /
-                    "workflows" / "forum-observer.yml").read_text(encoding="utf-8")
-        self.assertIn("mode:", workflow)
-        self.assertIn("freeze", workflow)
-        self.assertIn("github.event.schedule == '25 12 * * *'", workflow)
-        self.assertIn("github.event.schedule == '0 13 * * *'", workflow)
-        self.assertIn("github.event.schedule == '5 13 * * *'", workflow)
-        # External freeze is gated in exactly the same pre-draw window as cron.
-        self.assertIn("trigger(forum-freeze):", workflow)
-        self.assertIn("forum_observer.freeze_operation", workflow)
-        self.assertIn("--require-snapshot", workflow)
+    def test_collection_enters_only_by_request(self):
+        for file in ("forum-observer.yml","forum49-model.yml"):
+            workflow = (Path(__file__).resolve().parents[2] / ".github/workflows" / file).read_text()
+            self.assertIn("workflow_dispatch:",workflow)
+            self.assertNotIn("  schedule:",workflow)
+            self.assertNotIn("  freeze:",workflow)
+            self.assertNotIn("forum_observer.freeze_operation",workflow)
+            self.assertIn("forum_observer.publish_collection",workflow)
 
     def test_forum49_gate_automatic_once_manual_always(self):
         with TemporaryDirectory() as tmp:
@@ -321,13 +292,6 @@ class ScheduleTests(unittest.TestCase):
         self.assertIn("github.event_name != 'workflow_dispatch' && 'true'", workflow)
         self.assertIn("Publish and verify committed current-run draft", workflow)
         self.assertIn("forum_observer.publish_collection forum49", workflow)
-        self.assertIn("trigger(forum49-freeze):", workflow)
-        self.assertIn("forum_observer.freeze_operation forum49", workflow)
-        for cron in ('"20 12 * * *"', '"0 13 * * *"', '"5 13 * * *"'):
-            self.assertIn("- cron: " + cron, workflow)
-        # Collect gate refuses the freeze crons; freeze job accepts only them.
-        self.assertIn("github.event.schedule != '0 13 * * *'", workflow)
-        self.assertIn("github.event.schedule == '0 13 * * *'", workflow)
 
 
 if __name__ == "__main__":

@@ -60,7 +60,12 @@ def frozen_evidence(folder):
     snap_file, obs_file = folder / "snapshot.json", folder / "observation.json"
     if not snap_file.is_file() or not obs_file.is_file():
         raise ValueError("missing frozen snapshot or contemporaneous observation")
-    snapshot, obs = load(snap_file), load(obs_file)
+    snapshot = load(snap_file)
+    if snapshot.get("decision_source") == "collection_receipt":
+        obs_file = folder / "rounds" / Path(snapshot["source_draft"]).parent.name / "draft-status.json"
+        if hashlib.sha256(obs_file.read_bytes()).hexdigest() != snapshot["source_sha256"]:
+            raise ValueError("collection evidence mismatch")
+    obs = load(obs_file)
     issue = folder.name
     if not re.fullmatch(r"20\d{5}", issue):
         raise ValueError("invalid issue")

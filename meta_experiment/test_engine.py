@@ -25,7 +25,7 @@ class ActualHistoryTest(unittest.TestCase):
             self.assertEqual(s,settle(ROOT,store,issue))
             self.assertEqual(s['hit']+s['reverse_hit'],1)
             self.assertEqual(set(evaluation(store)['matched']),set(active))
-            self.assertEqual(len(active),9)
+            self.assertEqual(len(active),11)
             self.assertEqual(freeze(ROOT,store,issue),report)
             with self.assertRaises(ValueError):
                 freeze(ROOT,store,2026332)

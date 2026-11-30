@@ -469,16 +469,7 @@ def rolling_acceptance(github, day, issue, operations, recoveries):
 def recover(github, now, issue, audits, settlement):
     """One dispatch per existing check, using the guarded production entry."""
     actions = []
-    if freeze_window_allowed(now) and issue == current_issue(now):
-        for model, workflow in FORUM_WORKFLOWS.items():
-            if audits.get(model, {}).get("state") != "draft_not_frozen":
-                continue
-            runs = github.request(f"actions/workflows/{workflow}/runs?per_page=15").get("workflow_runs", [])
-            if not any(r.get("status") != "completed" and "freeze" in str(r.get("display_title", "")).lower() for r in runs):
-                github.request(f"actions/workflows/{workflow}/dispatches", "POST",
-                               {"ref": "main", "inputs": {"mode": "freeze", "issue": issue}})
-                actions.append(f"{model}_freeze")
-    elif any(row["state"] == "frozen_verified" for row in audits.values()):
+    if any(row["state"] in ("frozen_verified", "draft_not_frozen") for row in audits.values()) and (now.hour, now.minute) >= (21,40):
         needs_retry = (settlement.get("state") != "verified"
                        or settlement.get("ledger_sync") in ("pending", "failed")
                        or any(reason == "draw_unconfirmed" for reason in settlement.get("pending", {}).values()))

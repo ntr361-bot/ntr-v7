@@ -14,7 +14,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "forum-observer"))
-from forum_observer import author_profiles, cycle, live_draw
+from forum_observer import author_profiles, cycle, live_draw, collection_result
 from forum_observer.core import ZODIACS
 
 DATA = ROOT / "site" / "data"
@@ -109,10 +109,22 @@ def reconcile_forum(model, issues, draws, conflicts, history_file, *, apply):
             continue
         folder = archive / "issues" / issue
         try:
-            if not (folder / "snapshot.json").is_file():
+            if (folder / "snapshot.json").is_file():
+                snapshot = cycle.verified_snapshot(folder)
+            elif issue >= collection_result.FIRST_ISSUE and issue not in conflicts:
+                if not draws.get(issue):
+                    outcomes[issue] = entry("waiting", "draw_unconfirmed")
+                    continue
+                snapshot = collection_result.latest(ROOT, folder, cycle.draw_time(draws[issue]))
+                if not snapshot:
+                    outcomes[issue] = entry("failed", "valid_pre_draw_collection_missing")
+                    continue
+                if apply:
+                    cycle.write_once(folder / "snapshot.json", snapshot)
+                    snapshot = cycle.verified_snapshot(folder)
+            else:
                 outcomes[issue] = entry("failed", "snapshot_missing")
                 continue
-            snapshot = cycle.verified_snapshot(folder)
             if issue in conflicts:
                 outcomes[issue] = entry("failed", "draw_source_conflict")
                 continue

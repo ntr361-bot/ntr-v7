@@ -18,7 +18,7 @@ on:
         description: Collect and publish draft, or freeze eligible current-day draft
         required: true
         type: choice
-        options: [collect, freeze]
+        options: [collect]
         default: collect
 
 # The dispatcher itself never runs collector code, changes history or writes

@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import os
+import sys
 import tempfile
 import subprocess
 from datetime import datetime, timezone, timedelta
@@ -118,7 +119,15 @@ def freeze(root,store,issue):
                 dest = selected/name
                 dest.parent.mkdir(parents=True,exist_ok=True)
                 dest.write_bytes(result.stdout)
-        report,_ = decision(issue,collect(selected,issue,cutoff),h,p)
+        active = collect(selected,issue,cutoff)
+        sys.path.insert(0,str(ROOT/'forum-observer'))
+        from forum_observer import collection_result
+        for folder,m in [('archive','forum-observer'),('forum49','forum49')]:
+            if str(issue)>=collection_result.FIRST_ISSUE:
+                rec = collection_result.latest(root,root/f'forum-observer/{folder}/issues/{issue}',cutoff)
+                if rec:
+                    active[m] = ''.join(rec['top6'])
+        report,_ = decision(issue,active,h,p)
     report.update(source_commit=revision,input_cutoff=cutoff.isoformat())
     end = datetime.now(BJ)
     if end>deadline:
