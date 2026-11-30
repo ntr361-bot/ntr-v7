@@ -78,7 +78,7 @@ def collect(root, issue, now):
     return active
 
 
-def history(store, issue):
+def history_groups(store, issue):
     groups = bootstrap()
     for p in sorted(store.glob('*/settled.json')):
         i = int(p.parent.name)
@@ -87,7 +87,11 @@ def history(store, issue):
         rec = read(p)
         frozen = read(p.with_name('frozen.json'))
         groups[i] = [[i,m,r['top6'],rec['actual']] for m,r in frozen['models'].items() if r['top6']]
-    return replay(groups,issue)
+    return groups
+
+
+def history(store, issue):
+    return replay(history_groups(store,issue),issue)
 
 
 def freeze(root,store,issue):
@@ -127,7 +131,19 @@ def freeze(root,store,issue):
                 rec = collection_result.latest(root,root/f'forum-observer/{folder}/issues/{issue}',cutoff)
                 if rec:
                     active[m] = ''.join(rec['top6'])
-        report,_ = decision(issue,active,h,p)
+        report,forecasts = decision(issue,active,h,p)
+        policy = read(ROOT/'meta_experiment/active-policy.json')
+        report['policy_version'] = policy['version']
+        if policy['strategy'] == 'validated-rule':
+            from research import choose, validate
+            validate(policy['rule'])
+            model, direction = choose(policy['rule'],active,h)
+            key = f'{model}/{direction}'
+            if key in forecasts:
+                report.update(top6=forecasts[key],strategy=key,basis='已启用的经验证规则',
+                              sources={model: {'direction': '正' if direction==1 else '反', 'weight': 1}})
+        elif policy['strategy'] != 'existing-meta':
+            raise ValueError('Unknown active META policy')
     report.update(source_commit=revision,input_cutoff=cutoff.isoformat())
     end = datetime.now(BJ)
     if end>deadline:
