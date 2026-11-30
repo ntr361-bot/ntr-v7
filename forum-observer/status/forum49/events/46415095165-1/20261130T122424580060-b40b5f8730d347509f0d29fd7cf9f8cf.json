@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46415095165",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46415095165",
+  "updated_at": "2026-11-30T12:24:24.580060+00:00",
+  "error": null,
+  "valid_materials": 180,
+  "valid_authors": 180,
+  "successful_post_opens": 866,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 812,
+      "attempted": 718,
+      "opened": 717,
+      "extracted": 713,
+      "completed": 717
+    }
+  },
+  "article_texts_extracted": 862,
+  "article_details_completed": 866,
+  "last_verified_post": {
+    "author": "灵韵飞五",
+    "url": "https://49217.com/#/corpusdetail?id=43079871&type=3",
+    "verified_at": "2026-11-30T12:24:22.940757+00:00",
+    "text_length": 46,
+    "text_sha256": "ee3239055ef56229ae5fcb3a62f6d6bae71fbe3571f20b36b8694660bd3ff7bb"
+  },
+  "last_attempted_post": {
+    "author": "月光易缠",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43079870&type=3",
+    "attempt_index": 867
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-11-30T12:11:40.838596+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 862,
+  "stage": "detail: 月光易缠 惠泽一波，这份料我跟踪来下注，跟大家分享。",
+  "progress_updated_at": "2026-11-30T12:24:23.742602+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 4
+  },
+  "coverage_label": null
+}
