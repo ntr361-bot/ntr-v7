@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46415095165",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46415095165",
-  "updated_at": "2026-11-30T12:09:28.563413+00:00",
+  "updated_at": "2026-11-30T12:10:32.299565+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 7,
+  "valid_authors": 7,
+  "successful_post_opens": 40,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 149,
+      "attempted": 41,
+      "opened": 40,
+      "extracted": 40,
+      "completed": 40
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 812,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 40,
+  "article_details_completed": 40,
+  "last_verified_post": {
+    "author": "广州增压器",
+    "url": "https://49217.com/#/corpusdetail?id=43077008&type=3",
+    "verified_at": "2026-11-30T12:10:31.934553+00:00",
+    "text_length": 452,
+    "text_sha256": "228804336c119bd73e9366f2f01412c33cf059cf5a3e8890f11a4ce98fff4653"
+  },
+  "last_attempted_post": {
+    "author": "海边捡石头",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43077091&type=3",
+    "attempt_index": 41
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 185",
-  "progress_updated_at": "2026-11-30T12:09:27.746342+00:00",
+  "raw_count": 40,
+  "stage": "detail: 海边捡石头 特码大包围＋长跟稳赢",
+  "progress_updated_at": "2026-11-30T12:10:31.974701+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
