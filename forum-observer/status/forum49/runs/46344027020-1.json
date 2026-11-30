@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46344027020",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46344027020",
-  "updated_at": "2026-11-30T03:02:30.283943+00:00",
+  "updated_at": "2026-11-30T03:03:34.053792+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 3,
+  "valid_authors": 3,
+  "successful_post_opens": 14,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 145,
+      "attempted": 15,
+      "opened": 14,
+      "extracted": 14,
+      "completed": 14
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 849,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 14,
+  "article_details_completed": 14,
+  "last_verified_post": {
+    "author": "精准消杀",
+    "url": "https://49217.com/#/corpusdetail?id=43079069&type=3",
+    "verified_at": "2026-11-30T03:03:33.969883+00:00",
+    "text_length": 59,
+    "text_sha256": "ad030e8e0fa16c18f2f4cc6921cccc9714ae5739766b2030b5de70d0bbdd6915"
+  },
+  "last_attempted_post": {
+    "author": "冰美式一大杯",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43076837&type=3",
+    "attempt_index": 15
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 178",
-  "progress_updated_at": "2026-11-30T03:02:28.984808+00:00",
+  "raw_count": 14,
+  "stage": "detail: 冰美式一大杯 花花💌三期⑯码🦩‹精选特肖›🧚🏻‍♀️",
+  "progress_updated_at": "2026-11-30T03:03:34.003131+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
