@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026334",
+  "state": "collecting_effectively",
+  "run_id": "46415095165",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46415095165",
+  "updated_at": "2026-11-30T12:11:36.120523+00:00",
+  "error": null,
+  "valid_materials": 36,
+  "valid_authors": 36,
+  "successful_post_opens": 142,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 143,
+      "opened": 142,
+      "extracted": 142,
+      "completed": 142
+    },
+    "ordinary": {
+      "queued": 812,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 142,
+  "article_details_completed": 142,
+  "last_verified_post": {
+    "author": "精准消杀",
+    "url": "https://49217.com/#/corpusdetail?id=43079071&type=3",
+    "verified_at": "2026-11-30T12:11:35.916384+00:00",
+    "text_length": 60,
+    "text_sha256": "da52b210777a50427f3a0c19086da31d096207590357296aa260074685b72fa3"
+  },
+  "last_attempted_post": {
+    "author": "寂静之夜",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43079825&type=3",
+    "attempt_index": 143
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 142,
+  "stage": "detail: 寂静之夜 澳门",
+  "progress_updated_at": "2026-11-30T12:11:36.085824+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
