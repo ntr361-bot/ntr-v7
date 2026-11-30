@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026334",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "46415095165",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46415095165",
-  "updated_at": "2026-11-30T12:26:33.089630+00:00",
+  "updated_at": "2026-11-30T12:26:38.242812+00:00",
   "error": null,
-  "valid_materials": 196,
-  "valid_authors": 196,
-  "successful_post_opens": 959,
+  "valid_materials": 197,
+  "valid_authors": 197,
+  "successful_post_opens": 961,
   "article_details": {
     "featured": {
       "queued": 149,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 812,
-      "attempted": 811,
-      "opened": 810,
-      "extracted": 806,
-      "completed": 810
+      "attempted": 812,
+      "opened": 812,
+      "extracted": 808,
+      "completed": 812
     }
   },
-  "article_texts_extracted": 955,
-  "article_details_completed": 959,
+  "article_texts_extracted": 957,
+  "article_details_completed": 961,
   "last_verified_post": {
-    "author": "小艺输入",
-    "url": "https://49217.com/#/corpusdetail?id=43079496&type=3",
-    "verified_at": "2026-11-30T12:26:31.623810+00:00",
-    "text_length": 37,
-    "text_sha256": "6ef11e576d39b9ad51fb2fdcb53ab8812e10fbb27ad06c87097f487f994ef587"
+    "author": "湖南阿森新号",
+    "url": "https://49217.com/#/corpusdetail?id=43079178&type=3",
+    "verified_at": "2026-11-30T12:26:34.536765+00:00",
+    "text_length": 42,
+    "text_sha256": "b873db362fdf7b3026f3996468398d0c32eaf7cbbf7124ae895798d2595331ba"
   },
   "last_attempted_post": {
-    "author": "香港澳门杀一肖",
+    "author": "湖南阿森新号",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43078488&type=3",
-    "attempt_index": 960
+    "url": "https://49217.com/#/corpusdetail?id=43079178&type=3",
+    "attempt_index": 961
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 955,
-  "stage": "detail: 香港澳门杀一肖 杀一肖",
-  "progress_updated_at": "2026-11-30T12:26:32.532788+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 957,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-11-30T12:26:36.061005+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
-    "detail_errors": 0,
-    "truncated": null,
+    "detail_errors": 4,
+    "truncated": true,
     "unextracted_current_posts": 4
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
