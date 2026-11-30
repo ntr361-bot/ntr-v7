@@ -20,10 +20,22 @@ class DualTest(unittest.TestCase):
         self.assertIn(r['tracks']['model']['model'],active)
         self.assertTrue(all(valid_six(t['top6']) for t in r['tracks'].values()))
         self.assertIn(r['tracks']['meta']['strategy'],('combine/1','combine/-1','mixed'))
+        b=r['tracks']['meta']
+        self.assertAlmostEqual(sum(s['weight'] for s in b['sources'].values()),1.0)
+        self.assertAlmostEqual(sum(b['zodiac_scores'].values()),6.0)
+        for z in b['top6']:
+            self.assertGreaterEqual(b['zodiac_scores'][z]+1e-10,max(b['zodiac_scores'][x] for x in b['zodiac_scores'] if x not in b['top6']))
+        for m,source in b['sources'].items():
+            self.assertEqual(source['original_top6'],active[m])
+            self.assertAlmostEqual(b['zodiac_scores'][source['voted_top6'][0]],sum(s['weight'] for s in b['sources'].values() if source['voted_top6'][0] in s['voted_top6']))
         with tempfile.TemporaryDirectory() as tmp:
             store=Path(tmp)
+            legacy=store/str(issue-1)
+            persist(legacy/'frozen.json',{'issue':issue-1,'schema_version':1,'models':{},'top6':'鼠牛虎兔龙蛇'})
+            persist(legacy/'settled.json',{'issue':issue-1,'actual':'鼠','hit':1})
             persist(store/str(issue)/'frozen.json',r)
             s=settle(ROOT,store,issue)
+            self.assertEqual(s['statistics']['all']['n'],1)
             for name in ('model','meta'):
                 self.assertEqual(s['tracks'][name]['hit'],int(s['actual'] in r['tracks'][name]['top6']))
             self.assertEqual(s,settle(ROOT,store,issue))

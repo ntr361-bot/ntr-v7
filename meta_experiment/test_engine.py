@@ -20,12 +20,11 @@ class ActualHistoryTest(unittest.TestCase):
             snapshot = store/str(issue)/'frozen.json'
             persist(snapshot,report)
             self.assertEqual(persist(snapshot,{}),report)
-            s = settle(ROOT,store,issue)
-            self.assertEqual(s['actual'],groups[issue][0][3])
-            self.assertEqual(s,settle(ROOT,store,issue))
-            self.assertEqual(s['hit']+s['reverse_hit'],1)
-            self.assertEqual(set(evaluation(store)['matched']),set(active))
+            with self.assertRaises(ValueError):
+                settle(ROOT,store,issue)
+            self.assertEqual(evaluation(store)['matched'],{})
             self.assertEqual(len(active),11)
-            self.assertEqual(freeze(ROOT,store,issue),report)
+            with self.assertRaises(ValueError):
+                freeze(ROOT,store,issue)
             with self.assertRaises(ValueError):
                 freeze(ROOT,store,2026332)

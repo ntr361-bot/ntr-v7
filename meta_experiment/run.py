@@ -99,7 +99,10 @@ def history(store, issue):
 def freeze(root,store,issue):
     path = store/str(issue)/'frozen.json'
     if path.exists():
-        return read(path)
+        record = read(path)
+        if record.get('schema_version') != 2:
+            raise ValueError('旧版META已退役，历史档案只读')
+        return record
     now = datetime.now(BJ)
     deadline = now.replace(hour=21,minute=30,second=0,microsecond=0)
     if issue!=int(now.strftime('%Y%j')) or now>deadline:
@@ -150,6 +153,8 @@ def settle(root,store,issue,*,confirmed_actual=None):
     folder = store/str(issue)
     path = folder/'settled.json'
     frozen = read(folder/'frozen.json')
+    if frozen.get('schema_version') != 2:
+        raise ValueError('旧版META已退役，历史档案只读')
     if confirmed_actual is None:
         receipt = read(root/f'site/data/settlement/issues/{issue}.json')
         actuals = {r['actual'] for r in receipt['models'] if r['state']=='settled' and r.get('actual')}
@@ -165,7 +170,9 @@ def settle(root,store,issue,*,confirmed_actual=None):
         if old['actual']!=actual:
             raise ValueError('已结算结果冲突')
         return old
-    hits = {int(p.parent.name):read(p)['hit'] for p in store.glob('*/settled.json') if int(p.parent.name)<issue}
+    prior = [read(p) for p in sorted(store.glob('*/settled.json')) if int(p.parent.name)<issue]
+    prior = [r for r in prior if 'model' in r.get('tracks',{}) and 'meta' in r.get('tracks',{})]
+    hits = {int(r['issue']):r['tracks']['meta']['hit'] for r in prior}
     hit = int(actual in frozen['top6'])
     run = 1
     while hits.get(issue-run)==hit:
@@ -174,7 +181,6 @@ def settle(root,store,issue,*,confirmed_actual=None):
                 miss_run=run if not hit else 0,settled_at=datetime.now(BJ).isoformat(),
                 version=frozen['version'],statistics=stats([hits[i] for i in sorted(hits)]+[hit]))
     if frozen.get('schema_version')==2:
-        prior=[read(p) for p in sorted(store.glob('*/settled.json')) if int(p.parent.name)<issue]
         result['tracks']={}
         for name in ('model','meta'):
             value=int(actual in frozen['tracks'][name]['top6'])
@@ -185,6 +191,7 @@ def settle(root,store,issue,*,confirmed_actual=None):
 
 def evaluation(store):
     rows = [read(p) for p in sorted(store.glob('*/settled.json'))]
+    rows = [r for r in rows if 'model' in r.get('tracks',{}) and 'meta' in r.get('tracks',{})]
     comparisons = {}
     for r in rows:
         f = read(store/str(r['issue'])/'frozen.json')

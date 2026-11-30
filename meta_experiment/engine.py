@@ -49,11 +49,7 @@ def correlations(history, active):
     return pairs
 
 
-def decision(issue, active, history, performance):
-    if not active or any(m not in MODELS or len(v)!=6 or len(set(v)&set(Z))!=6 for m,v in active.items()):
-        raise ValueError('缺少有效六肖或模型标识异常')
-    profiles = {m:stats(list(history[m].values())) for m in MODELS}
-    pairs = correlations(history,active)
+def candidate_weights(active, profiles, pairs):
     candidates = {}
     for m in active:
         for direction in (1,-1):
@@ -71,6 +67,16 @@ def decision(issue, active, history, performance):
             mixed[m] = edge/(1+redundancy)
     if mixed:
         candidates['mixed'] = mixed
+
+    return candidates
+
+
+def decision(issue, active, history, performance):
+    if not active or any(m not in MODELS or len(v)!=6 or len(set(v)&set(Z))!=6 for m,v in active.items()):
+        raise ValueError('缺少有效六肖或模型标识异常')
+    profiles = {m:stats(list(history[m].values())) for m in MODELS}
+    pairs = correlations(history,active)
+    candidates = candidate_weights(active, profiles, pairs)
 
     def tie(label):
         return hashlib.sha256(f'meta-1/{issue}/{label}'.encode()).hexdigest()

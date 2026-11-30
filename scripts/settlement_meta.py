@@ -6,13 +6,11 @@ from pathlib import Path
 from datetime import datetime
 from forum_observer import cycle
 
-FIRST='2026334'
 DUAL_FIRST='2026335'
-LABELS={'meta-legacy':'META 旧版单轨','meta-model':'META A组','meta-combined':'META B组'}
+LABELS={'meta-model':'META A组','meta-combined':'META B组'}
 
 def expected(issue):
-    if issue<FIRST: return ()
-    return ('meta-legacy',) if issue<DUAL_FIRST else ('meta-model','meta-combined')
+    return ('meta-model','meta-combined') if issue>=DUAL_FIRST else ()
 
 def read(path):
     return json.loads(path.read_text(encoding='utf-8-sig'))
@@ -55,11 +53,9 @@ def reconcile(root,target,draws,conflicts,*,apply):
                 if stamp.tzinfo is None or stamp>=when:
                     raise ValueError('meta_not_provably_pre_draw')
             source_before_draw(root,path,when)
-            if issue>=DUAL_FIRST:
-                if frozen.get('schema_version')!=2: raise ValueError('meta_dual_prediction_missing')
-                tracks={'meta-model':frozen['tracks']['model']['top6'],'meta-combined':frozen['tracks']['meta']['top6']}
-                if frozen['top6']!=tracks['meta-combined']: raise ValueError('meta_alias_mismatch')
-            else: tracks={'meta-legacy':frozen['top6']}
+            if frozen.get('schema_version')!=2: raise ValueError('meta_dual_prediction_missing')
+            tracks={'meta-model':frozen['tracks']['model']['top6'],'meta-combined':frozen['tracks']['meta']['top6']}
+            if frozen['top6']!=tracks['meta-combined']: raise ValueError('meta_alias_mismatch')
             if any(not isinstance(s,str) or len(s)!=6 or len(set(s)&set('鼠牛虎兔龙蛇马羊猴鸡狗猪'))!=6 for s in tracks.values()):
                 raise ValueError('meta_invalid_six')
             actual=draw['special_zodiac']; dest=path.with_name('settled.json')
@@ -68,7 +64,7 @@ def reconcile(root,target,draws,conflicts,*,apply):
             else:
                 results[issue]=rows('ready'); continue
             if rec['issue']!=int(issue) or rec['actual']!=actual: raise ValueError('meta_settlement_conflict')
-            observed={'meta-legacy':rec['hit']} if issue<DUAL_FIRST else {'meta-model':rec['tracks']['model']['hit'],'meta-combined':rec['tracks']['meta']['hit']}
+            observed={'meta-model':rec['tracks']['model']['hit'],'meta-combined':rec['tracks']['meta']['hit']}
             if any(observed[k]!=int(actual in s) for k,s in tracks.items()): raise ValueError('meta_settlement_conflict')
             results[issue]={k:dict(state='settled',actual=actual,top6_hit=bool(observed[k])) for k in keys}
         except (OSError,ValueError,KeyError,TypeError,subprocess.CalledProcessError) as error:
