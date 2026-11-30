@@ -2,10 +2,6 @@ name: META experiment
 on:
   schedule:
     - cron: '40,49 12 * * *'
-  workflow_run:
-    workflows: ['Unified model settlement']
-    types: [completed]
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -24,7 +20,7 @@ jobs:
           ref: main
           fetch-depth: 0
       - name: Install optional Codex CLI
-        if: vars.META_CODEX_ENABLED == 'true' && github.event_name != 'workflow_run'
+        if: vars.META_CODEX_ENABLED == 'true'
         continue-on-error: true
         timeout-minutes: 3
         run: npm install -g @openai/codex@0.130.0
@@ -43,25 +39,9 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             mkdir -p "$store"
-            if [[ "$ACTION_KIND" != workflow_run ]]; then
-              # Retry pushes without making a second paid inference call.
-              if [[ "$attempt" != 1 ]]; then export META_CODEX_ENABLED=false; fi
-              python meta_experiment/run.py freeze --store "$store"
-            else
-              for file in "$store"/*/frozen.json; do
-                [[ -f "$file" ]] || continue
-                folder=$(dirname "$file")
-                issue=$(basename "$folder")
-                receipt="site/data/settlement/issues/$issue.json"
-                if [[ ! -f "$folder/settled.json" && -f "$receipt" ]] && jq -e '.draw_confirmed' "$receipt" >/dev/null; then
-                  python meta_experiment/run.py settle --store "$store" --issue "$issue"
-                fi
-              done
-              python meta_experiment/run.py evaluate --store "$store" > "$RUNNER_TEMP/meta-evaluation.json"
-              if compgen -G "$store/*/settled.json" >/dev/null; then
-                cp "$RUNNER_TEMP/meta-evaluation.json" "$store/evaluation.json"
-              fi
-            fi
+            # Unified model settlement owns all settlement writes.
+            if [[ "$attempt" != 1 ]]; then export META_CODEX_ENABLED=false; fi
+            python meta_experiment/run.py freeze --store "$store"
             python meta_experiment/run.py index --store "$store" > "$RUNNER_TEMP/meta-index.json"
             cp "$RUNNER_TEMP/meta-index.json" "$store/index.json"
             git add "$store"
