@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026335",
+  "state": "failed",
+  "run_id": "46649985183",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649985183",
+  "updated_at": "2026-12-01T13:01:35.659553+00:00",
+  "error": "collection_quality_failed: detail_errors=1; unextracted_current_posts=1",
+  "valid_materials": 89,
+  "valid_authors": 89,
+  "successful_post_opens": 559,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 500,
+      "attempted": 500,
+      "opened": 500,
+      "extracted": 499,
+      "completed": 500
+    }
+  },
+  "article_texts_extracted": 558,
+  "article_details_completed": 559,
+  "last_verified_post": {
+    "author": "盛世唐朝",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11372454&type=3",
+    "verified_at": "2026-12-01T13:01:22.995927+00:00",
+    "text_length": 559,
+    "text_sha256": "ddbc22420f90fa8e5600357573a2ccd057527ae2c678e02d0c882eaf2e3d8fa7"
+  },
+  "last_attempted_post": {
+    "author": "盛世唐朝",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11372454&type=3",
+    "attempt_index": 559
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-01T12:53:00.078968+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 558,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-01T13:01:24.454766+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 1,
+    "truncated": false,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
+}
