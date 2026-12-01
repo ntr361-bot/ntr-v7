@@ -1,8 +1,14 @@
 name: META experiment
+run-name: ${{ inputs.scheduler_issue && format('META ledger scheduler {0}', inputs.scheduler_issue) || 'META experiment' }}
 on:
   schedule:
     - cron: '40,49 12 * * *'
   workflow_dispatch:
+    inputs:
+      scheduler_issue:
+        description: Beijing issue pinned by the ledger scheduler
+        required: false
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -26,6 +32,7 @@ jobs:
         run: npm install -g @openai/codex@0.130.0
       - shell: bash
         env:
+          SCHEDULER_ISSUE: ${{ inputs.scheduler_issue }}
           ACTION_KIND: ${{ github.event_name }}
           META_CODEX_ENABLED: ${{ vars.META_CODEX_ENABLED }}
           META_CODEX_MODEL: ${{ vars.META_CODEX_MODEL }}
@@ -34,6 +41,14 @@ jobs:
           set -eu
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          issue_args=()
+          if [[ -n "$SCHEDULER_ISSUE" ]]; then
+            if [[ ! "$SCHEDULER_ISSUE" =~ ^[0-9]{7}$ ]] || [[ "$SCHEDULER_ISSUE" != "$(TZ=Asia/Shanghai date +%Y%j)" ]]; then
+              echo '::error::Ledger scheduler supplied a mismatched issue'
+              exit 1
+            fi
+            issue_args=(--issue "$SCHEDULER_ISSUE")
+          fi
           store=meta_experiment/journal
           for attempt in 1 2 3 4; do
             git fetch origin main
@@ -41,7 +56,7 @@ jobs:
             mkdir -p "$store"
             # Unified model settlement owns all settlement writes.
             if [[ "$attempt" != 1 ]]; then export META_CODEX_ENABLED=false; fi
-            python meta_experiment/run.py freeze --store "$store"
+            python meta_experiment/run.py freeze --store "$store" "${issue_args[@]}"
             python meta_experiment/run.py index --store "$store" > "$RUNNER_TEMP/meta-index.json"
             cp "$RUNNER_TEMP/meta-index.json" "$store/index.json"
             git add "$store"
