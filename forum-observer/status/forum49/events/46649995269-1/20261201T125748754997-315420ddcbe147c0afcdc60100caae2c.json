@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026335",
+  "state": "collecting_effectively",
+  "run_id": "46649995269",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649995269",
+  "updated_at": "2026-12-01T12:57:48.754997+00:00",
+  "error": null,
+  "valid_materials": 30,
+  "valid_authors": 30,
+  "successful_post_opens": 125,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 126,
+      "opened": 125,
+      "extracted": 125,
+      "completed": 125
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 125,
+  "article_details_completed": 125,
+  "last_verified_post": {
+    "author": "九次拒绝王阿姨",
+    "url": "https://49217.com/#/corpusdetail?id=43088609&type=3",
+    "verified_at": "2026-12-01T12:57:48.300519+00:00",
+    "text_length": 164,
+    "text_sha256": "a6b58ed4178e1ec2e85fe7634f3dd535582aedf7c9b80c29f9c733a6f48b9555"
+  },
+  "last_attempted_post": {
+    "author": "乱舞春秋",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43088603&type=3",
+    "attempt_index": 126
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 125,
+  "stage": "detail: 乱舞春秋 精心研究【必中六肖】",
+  "progress_updated_at": "2026-12-01T12:57:48.472515+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
