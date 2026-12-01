@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026335",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "46649995269",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649995269",
-  "updated_at": "2026-12-01T13:11:51.792780+00:00",
+  "updated_at": "2026-12-01T13:12:33.906987+00:00",
   "error": null,
-  "valid_materials": 202,
-  "valid_authors": 202,
-  "successful_post_opens": 922,
+  "valid_materials": 205,
+  "valid_authors": 205,
+  "successful_post_opens": 951,
   "article_details": {
     "featured": {
       "queued": 150,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 801,
-      "attempted": 773,
-      "opened": 772,
-      "extracted": 767,
-      "completed": 772
+      "attempted": 801,
+      "opened": 801,
+      "extracted": 796,
+      "completed": 801
     }
   },
-  "article_texts_extracted": 917,
-  "article_details_completed": 922,
+  "article_texts_extracted": 946,
+  "article_details_completed": 951,
   "last_verified_post": {
-    "author": "全球焦點",
-    "url": "https://49217.com/#/corpusdetail?id=43088054&type=3",
-    "verified_at": "2026-12-01T13:11:50.665127+00:00",
-    "text_length": 94,
-    "text_sha256": "a80cc99d4045736f13e09daf21000cbbb7eee5fbfedd37625729dd859d136f27"
+    "author": "天如海",
+    "url": "https://49217.com/#/corpusdetail?id=43088020&type=3",
+    "verified_at": "2026-12-01T13:12:30.294510+00:00",
+    "text_length": 87,
+    "text_sha256": "47105d04e3025aed3ece38612a89e991d1340d2b1c4930910842677fc1d1bf3e"
   },
   "last_attempted_post": {
-    "author": "哖少輕狂",
+    "author": "天如海",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43088053&type=3",
-    "attempt_index": 923
+    "url": "https://49217.com/#/corpusdetail?id=43088020&type=3",
+    "attempt_index": 951
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 917,
-  "stage": "detail: 哖少輕狂 黄金四肖",
-  "progress_updated_at": "2026-12-01T13:11:51.510091+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 946,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-01T13:12:31.629595+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
-    "detail_errors": 0,
-    "truncated": null,
+    "detail_errors": 5,
+    "truncated": true,
     "unextracted_current_posts": 5
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
