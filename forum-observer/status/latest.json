@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026335",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46649985183",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649985183",
-  "updated_at": "2026-12-01T12:51:31.928615+00:00",
+  "updated_at": "2026-12-01T12:52:35.775506+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 2,
+  "valid_authors": 2,
+  "successful_post_opens": 14,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 59,
+      "attempted": 15,
+      "opened": 14,
+      "extracted": 14,
+      "completed": 14
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 500,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 14,
+  "article_details_completed": 14,
+  "last_verified_post": {
+    "author": "林昭兒",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11374665&type=3",
+    "verified_at": "2026-12-01T12:52:35.315974+00:00",
+    "text_length": 150,
+    "text_sha256": "c41471d32a6f87e705d0b1f26fb1b63c0760993d6243031e284bdf89c3ded674"
+  },
+  "last_attempted_post": {
+    "author": "窝里马",
+    "is_featured": true,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11372437&type=3",
+    "attempt_index": 15
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 71",
-  "progress_updated_at": "2026-12-01T12:51:31.770485+00:00",
+  "raw_count": 14,
+  "stage": "detail: 窝里马 再接再厉",
+  "progress_updated_at": "2026-12-01T12:52:35.339903+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
