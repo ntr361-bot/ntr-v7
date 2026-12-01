@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026335",
+  "state": "collecting_effectively",
+  "run_id": "46649985183",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649985183",
+  "updated_at": "2026-12-01T13:00:03.803951+00:00",
+  "error": null,
+  "valid_materials": 84,
+  "valid_authors": 84,
+  "successful_post_opens": 499,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 500,
+      "attempted": 441,
+      "opened": 440,
+      "extracted": 439,
+      "completed": 440
+    }
+  },
+  "article_texts_extracted": 498,
+  "article_details_completed": 499,
+  "last_verified_post": {
+    "author": "水东枭雄",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11372453&type=3",
+    "verified_at": "2026-12-01T13:00:02.550616+00:00",
+    "text_length": 413,
+    "text_sha256": "7c21a5ec9f7001f38361251fbc16ddce7e6c40114c886d697bc3d498b080922c"
+  },
+  "last_attempted_post": {
+    "author": "幸运星星",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11372509&type=3",
+    "attempt_index": 500
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-01T12:53:00.078968+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 498,
+  "stage": "detail: 幸运星星 精准-绝禁",
+  "progress_updated_at": "2026-12-01T13:00:03.341439+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
