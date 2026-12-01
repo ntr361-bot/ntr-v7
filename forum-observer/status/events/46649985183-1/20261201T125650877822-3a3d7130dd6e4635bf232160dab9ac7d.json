@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026335",
+  "state": "collecting_effectively",
+  "run_id": "46649985183",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649985183",
+  "updated_at": "2026-12-01T12:56:50.877822+00:00",
+  "error": null,
+  "valid_materials": 62,
+  "valid_authors": 62,
+  "successful_post_opens": 348,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 500,
+      "attempted": 290,
+      "opened": 289,
+      "extracted": 288,
+      "completed": 289
+    }
+  },
+  "article_texts_extracted": 347,
+  "article_details_completed": 348,
+  "last_verified_post": {
+    "author": "草菅人命",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11372815&type=3",
+    "verified_at": "2026-12-01T12:56:49.321723+00:00",
+    "text_length": 125,
+    "text_sha256": "05f26bb0fc4dc57b8d199d63573562f422cc23b644d23bd2aca51b896d079eb4"
+  },
+  "last_attempted_post": {
+    "author": "横生枝节",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11372814&type=3",
+    "attempt_index": 349
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-01T12:53:00.078968+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 347,
+  "stage": "detail: 横生枝节 335期：两个半单双",
+  "progress_updated_at": "2026-12-01T12:56:50.030483+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
