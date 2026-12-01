@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026335",
+  "state": "collecting_effectively",
+  "run_id": "46649995269",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649995269",
+  "updated_at": "2026-12-01T13:10:47.143862+00:00",
+  "error": null,
+  "valid_materials": 200,
+  "valid_authors": 200,
+  "successful_post_opens": 875,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 726,
+      "opened": 725,
+      "extracted": 720,
+      "completed": 725
+    }
+  },
+  "article_texts_extracted": 870,
+  "article_details_completed": 875,
+  "last_verified_post": {
+    "author": "饮惯烈酒",
+    "url": "https://49217.com/#/corpusdetail?id=43088100&type=3",
+    "verified_at": "2026-12-01T13:10:45.867978+00:00",
+    "text_length": 67,
+    "text_sha256": "52c2b7b256168c7a86ae056e1abdaef3342fb6d741c99b6fef33fde47f4f26bb"
+  },
+  "last_attempted_post": {
+    "author": "比你帅",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43088099&type=3",
+    "attempt_index": 876
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-01T12:58:05.544179+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 870,
+  "stage": "detail: 比你帅 一波中特",
+  "progress_updated_at": "2026-12-01T13:10:46.679443+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 5
+  },
+  "coverage_label": null
+}
