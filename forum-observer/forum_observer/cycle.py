@@ -5,6 +5,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from .core import ZODIACS, SCORING_RULE_VERSION, verify_scored_result
+from .schedule import COLLECTION_CUTOFF
 
 TZ=ZoneInfo('Asia/Shanghai')
 
@@ -186,11 +187,12 @@ def sync(out,archive,history,public_dir=None,live_draws=None,*,defer_freeze=Fals
     if defer_freeze and status is not None:
         expected=f"{now_local.year}{now_local.timetuple().tm_yday:03d}"
         captured=datetime.fromisoformat(status['fetched_at'])
-        cutoff=now_local.replace(hour=21,minute=0,second=0,microsecond=0)
+        hour, minute = COLLECTION_CUTOFF
+        cutoff = now_local.replace(hour=hour, minute=minute, second=0, microsecond=0)
         if issue!=expected:
             raise ValueError('collector report is not for the current local-day issue')
         if captured.tzinfo is None or captured.astimezone(TZ)>=cutoff:
-            raise ValueError('collector completed at/after 21:00; preserved prior draft')
+            raise ValueError('collector completed at/after 21:20; preserved prior draft')
         valid_count=int(status.get('valid_materials') or 0)
         ranking=status.get('ranking') or []
         full_ranking=(len(ranking)==12

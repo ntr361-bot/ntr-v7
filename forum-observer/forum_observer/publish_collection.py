@@ -49,7 +49,7 @@ def publish(model, out, issue):
             sync(out, archive, "../site/data/history.json", public, defer_freeze=True,
                  model_id=model, allow_settlement=False)
             receipt = verify_publication(folder, issue, run_id, attempt, Path.read_bytes)
-            draft, _ = load_draft(folder, issue, timestamp(status["fetched_at"]))
+            draft, _ = load_draft(folder, issue, timestamp(status["fetched_at"]), for_collection=True)
             if str(draft["collection_run_id"]) != run_id or draft["collection_run_attempt"] != attempt:
                 raise ValueError("published pointer does not identify this collection")
             if model == 'forum49':

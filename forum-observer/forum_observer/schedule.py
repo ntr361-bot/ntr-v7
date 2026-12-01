@@ -17,6 +17,7 @@ CUTOFF_HOUR, CUTOFF_MINUTE = 21, 0
 # Existing backup cron identity is retained for compatibility; it is not a time gate.
 BACKUP_COLLECT_CRON = '25 12 * * *'
 EVENING_START = (20, 0)
+COLLECTION_CUTOFF = (21, 20)
 FREEZE_START = (21, 0)
 FREEZE_END = (21, 31)
 MAX_SECONDS = 1800
@@ -105,10 +106,9 @@ def decide(now, archive, manual=False, scheduled=False, slot=None, requested_rou
     # Cron slots and trigger markers identify a request, but never limit its
     # execution time. Delayed events are evaluated against the current issue.
     frozen = snapshot_exists(archive, issue)
-    after_freeze = minute >= FREEZE_START
-    if frozen or after_freeze:
+    if frozen or minute >= COLLECTION_CUTOFF:
         # Post-freeze observations run in test mode and never publish to the
-        # formal archive, even if a delayed freeze has not produced a snapshot.
+        # formal archive, even if no snapshot exists.
         return True, issue, MAX_SECONDS, "manual_test_after_freeze"
     draft = Path(archive) / 'issues' / issue / 'draft-status.json'
     if not manual and draft.exists():
@@ -137,7 +137,7 @@ def forum49_collect_gate(archive, now, skip_if_collected):
     minute = (local.hour, local.minute)
     issue = current_issue(local)
     frozen = snapshot_exists(archive, issue)
-    if minute >= FREEZE_START or frozen:
+    if minute >= COLLECTION_CUTOFF or frozen:
         return True, "manual_test_after_freeze", True
     if not skip_if_collected:
         return True, "manual_collection", False

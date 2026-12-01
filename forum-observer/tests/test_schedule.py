@@ -35,7 +35,7 @@ class ScheduleTests(unittest.TestCase):
             self.assertEqual(current_issue(self.at(20,20)),issue)
             go,_,seconds,reason=decide(self.at(20,20),tmp,scheduled=True,requested_round='1')
             self.assertTrue(go,reason)
-            # Runs until the 21:00 cutoff (capped), not the old 20:26 round-one end.
+            # Each collection retains the existing 30-minute run cap.
             self.assertEqual(seconds,1800)
             folder=Path(tmp)/"issues"/issue
             folder.mkdir(parents=True)
@@ -60,7 +60,8 @@ class ScheduleTests(unittest.TestCase):
             self.assertTrue(decide(self.at(20, 57), tmp)[0])
             self.assertTrue(decide(self.at(20, 59), tmp)[0])
             self.assertTrue(decide(self.at(21, 0), tmp)[0])
-            self.assertEqual(decide(self.at(21, 0), tmp)[3], "manual_test_after_freeze")
+            self.assertEqual(decide(self.at(21, 19), tmp, manual=True)[3], "manual_rerun")
+            self.assertEqual(decide(self.at(21, 20), tmp)[3], "manual_test_after_freeze")
             self.write_snapshot(tmp, "2026285")
             self.assertTrue(decide(self.at(19, 10, 13), tmp)[0])
             self.assertEqual(current_issue(self.at(19, 10, 13)), "2026286")
@@ -225,10 +226,10 @@ class ScheduleTests(unittest.TestCase):
             # Manual dispatch keeps working at any time.
             self.assertEqual(forum49_collect_gate(tmp, self.at(20, 40), False), (True, "manual_collection", False))
             self.assertEqual(forum49_collect_gate(tmp, self.at(19, 0), False), (True, "manual_collection", False))
-            # From 21:00 a manual run is a test only; automatic runs never start.
-            self.assertEqual(forum49_collect_gate(tmp, self.at(21, 5), False), (True, "manual_test_after_freeze", True))
+            # At 21:20 later runs become isolated observations.
+            self.assertEqual(forum49_collect_gate(tmp, self.at(21, 20), False), (True, "manual_test_after_freeze", True))
             self.assertEqual(forum49_collect_gate(tmp, self.at(23, 0), False)[2], True)
-            self.assertEqual(forum49_collect_gate(tmp, self.at(21, 5), True),
+            self.assertEqual(forum49_collect_gate(tmp, self.at(21, 20), True),
                              (True, "manual_test_after_freeze", True))
 
     def test_manual_118_collection_any_time_before_freeze_then_test_only(self):
@@ -245,9 +246,9 @@ class ScheduleTests(unittest.TestCase):
                 "issue": issue, "status": "ready_observation", "valid_materials": 80,
                 "fetched_at": self.at(20, 31).isoformat()}), encoding="utf-8")
             self.assertEqual(decide(self.at(20, 45), tmp, manual=True)[3], "manual_rerun")
-            # After 21:00, a run is isolated test collection and never delays freeze.
-            self.assertEqual(decide(self.at(21, 2), tmp, manual=True)[3], "manual_test_after_freeze")
-            self.assertTrue(decide(self.at(21, 2), tmp, manual=True)[0])
+            # At 21:20, collection becomes an isolated observation.
+            self.assertEqual(decide(self.at(21, 20), tmp, manual=True)[3], "manual_test_after_freeze")
+            self.assertTrue(decide(self.at(21, 20), tmp, manual=True)[0])
             # After the window, or once frozen: test collection allowed.
             self.assertEqual(decide(self.at(21, 30), tmp, manual=True)[3], "manual_test_after_freeze")
             self.write_snapshot(tmp, issue)

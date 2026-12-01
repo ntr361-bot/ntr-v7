@@ -232,6 +232,22 @@ class CycleTests(unittest.TestCase):
                 (folder/'snapshot.json').unlink()
                 with self.assertRaisesRegex(ValueError,'post-cutoff draft cannot be frozen'):
                     sync(out,archive,history,finalize=True)
+                # Publication can accept a later collection while freeze rules stay fixed.
+                clock['now']='2026-10-18T21:19:59+08:00'
+                current=out/'status.json'
+                collected=json.loads(current.read_text(encoding='utf-8'))
+                collected['fetched_at']=clock['now']
+                current.write_text(json.dumps(collected), encoding='utf-8')
+                sync(out,archive,history,defer_freeze=True)
+                pointer=folder/'draft-status.json'
+                self.assertEqual(json.loads(pointer.read_text())['fetched_at'], clock['now'])
+                clock['now']='2026-10-18T21:20:00+08:00'
+                collected['fetched_at']=clock['now']
+                current.write_text(json.dumps(collected), encoding='utf-8')
+                with self.assertRaisesRegex(ValueError,'at/after 21:20'):
+                    sync(out,archive,history,defer_freeze=True)
+                self.assertEqual(json.loads(pointer.read_text())['fetched_at'],
+                                 '2026-10-18T21:19:59+08:00')
                 # Freeze a valid pre-cutoff draft succeeds.
                 late_status['fetched_at']='2026-10-18T20:14:01+08:00'
                 (folder/'draft-status.json').write_text(json.dumps(late_status,ensure_ascii=False),encoding='utf-8')

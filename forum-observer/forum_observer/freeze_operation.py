@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 from .core import SCORING_RULE_VERSION, ZODIACS, verify_scored_result
 from .cycle import atomic_bytes, sync
 from .runtime import GitHub
-from .schedule import FREEZE_END, TZ, current_issue, snapshot_exists
+from .schedule import COLLECTION_CUTOFF, FREEZE_END, FREEZE_START, TZ, current_issue, snapshot_exists
 
 ARCHIVES = {"forum-observer": "archive", "forum49": "forum49"}
 HISTORY = Path("../site/data/history.json")
@@ -50,16 +50,17 @@ def check_window(issue, now, manual):
         raise FreezeError("outside_safe_freeze_window")
 
 
-def load_draft(folder, issue, now):
+def load_draft(folder, issue, now, *, for_collection=False):
     return validate_draft(folder, issue, now, read_json(folder / "draft-status.json"),
-                          (folder / "report.md").read_bytes())
+                          (folder / "report.md").read_bytes(), for_collection=for_collection)
 
 
-def validate_draft(folder, issue, now, status, report):
+def validate_draft(folder, issue, now, status, report, *, for_collection=False):
+    hour, minute = COLLECTION_CUTOFF if for_collection else FREEZE_START
     fetched = timestamp(status["fetched_at"])
     draw = timestamp(status["draw_at"])
     if (status.get("issue") != issue or fetched.date() != now.date()
-            or fetched >= now.replace(hour=21, minute=0, second=0, microsecond=0)
+            or fetched >= now.replace(hour=hour, minute=minute, second=0, microsecond=0)
             or draw.date() != now.date() or (draw.hour, draw.minute) != (21, 32)
             or status.get("pre_draw_verified") is not True):
         raise FreezeError("draft_issue_or_time_mismatch")
