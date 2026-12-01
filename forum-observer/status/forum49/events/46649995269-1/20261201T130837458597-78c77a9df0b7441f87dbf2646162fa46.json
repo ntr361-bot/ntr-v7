@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026335",
+  "state": "collecting_effectively",
+  "run_id": "46649995269",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649995269",
+  "updated_at": "2026-12-01T13:08:37.458597+00:00",
+  "error": null,
+  "valid_materials": 186,
+  "valid_authors": 186,
+  "successful_post_opens": 775,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 626,
+      "opened": 625,
+      "extracted": 620,
+      "completed": 625
+    }
+  },
+  "article_texts_extracted": 770,
+  "article_details_completed": 775,
+  "last_verified_post": {
+    "author": "天下莲花",
+    "url": "https://49217.com/#/corpusdetail?id=43088342&type=3",
+    "verified_at": "2026-12-01T13:08:35.954036+00:00",
+    "text_length": 270,
+    "text_sha256": "99c3e3118737d6bdaaba803032be7b0cf6b616d60b66926e41bb8b124d4c0304"
+  },
+  "last_attempted_post": {
+    "author": "那湾表",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43088353&type=3",
+    "attempt_index": 776
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-01T12:58:05.544179+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 770,
+  "stage": "detail: 那湾表 335",
+  "progress_updated_at": "2026-12-01T13:08:36.685917+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 5
+  },
+  "coverage_label": null
+}
