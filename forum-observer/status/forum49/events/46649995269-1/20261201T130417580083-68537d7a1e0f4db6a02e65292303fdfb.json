@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026335",
+  "state": "collecting_effectively",
+  "run_id": "46649995269",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46649995269",
+  "updated_at": "2026-12-01T13:04:17.580083+00:00",
+  "error": null,
+  "valid_materials": 140,
+  "valid_authors": 140,
+  "successful_post_opens": 554,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 405,
+      "opened": 404,
+      "extracted": 402,
+      "completed": 404
+    }
+  },
+  "article_texts_extracted": 552,
+  "article_details_completed": 554,
+  "last_verified_post": {
+    "author": "稳大中必胜",
+    "url": "https://49217.com/#/corpusdetail?id=43090182&type=3",
+    "verified_at": "2026-12-01T13:04:16.637324+00:00",
+    "text_length": 979,
+    "text_sha256": "8bb5d34948a0702648b6fd550503d39e8873e345bfc77a68d853cd9f44dcb3eb"
+  },
+  "last_attempted_post": {
+    "author": "麻贵凡",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43090176&type=3",
+    "attempt_index": 555
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-01T12:58:05.544179+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 552,
+  "stage": "detail: 麻贵凡 蛇兔猴马",
+  "progress_updated_at": "2026-12-01T13:04:17.187235+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 2
+  },
+  "coverage_label": null
+}
