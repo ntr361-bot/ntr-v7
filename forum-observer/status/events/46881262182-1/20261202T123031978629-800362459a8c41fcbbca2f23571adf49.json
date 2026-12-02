@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46881262182",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881262182",
+  "updated_at": "2026-12-02T12:30:31.978629+00:00",
+  "error": null,
+  "valid_materials": 2,
+  "valid_authors": 2,
+  "successful_post_opens": 30,
+  "article_details": {
+    "featured": {
+      "queued": 54,
+      "attempted": 30,
+      "opened": 30,
+      "extracted": 30,
+      "completed": 30
+    },
+    "ordinary": {
+      "queued": 500,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 30,
+  "article_details_completed": 30,
+  "last_verified_post": {
+    "author": "区政富",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377774&type=3",
+    "verified_at": "2026-12-02T12:30:31.957275+00:00",
+    "text_length": 68,
+    "text_sha256": "bbe08d521f03dd5354deadb95caddf0b0236e796d6c5257584ea88119bb62db3"
+  },
+  "last_attempted_post": {
+    "author": "区政富",
+    "is_featured": true,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377774&type=3",
+    "attempt_index": 30
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 30,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-02T12:30:31.974141+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
