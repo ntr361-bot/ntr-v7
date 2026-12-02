@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46866986081",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866986081",
+  "updated_at": "2026-12-02T11:16:42.995525+00:00",
+  "error": null,
+  "valid_materials": 153,
+  "valid_authors": 153,
+  "successful_post_opens": 736,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 824,
+      "attempted": 597,
+      "opened": 596,
+      "extracted": 594,
+      "completed": 596
+    }
+  },
+  "article_texts_extracted": 734,
+  "article_details_completed": 736,
+  "last_verified_post": {
+    "author": "掌权者",
+    "url": "https://49217.com/#/corpusdetail?id=43096595&type=3",
+    "verified_at": "2026-12-02T11:16:41.943083+00:00",
+    "text_length": 87,
+    "text_sha256": "e4f45fd8b4b4eb7fc382a3f2639fcb6a0259677e12e5173ecc502e5ff9307b11"
+  },
+  "last_attempted_post": {
+    "author": "偷心少年",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43096594&type=3",
+    "attempt_index": 737
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T11:07:35.564407+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 734,
+  "stage": "detail: 偷心少年 三肖中特",
+  "progress_updated_at": "2026-12-02T11:16:42.564604+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 2
+  },
+  "coverage_label": null
+}
