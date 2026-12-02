@@ -15,7 +15,7 @@ on:
         options: [both, '118', '49']
         default: both
       mode:
-        description: Collect and publish draft, or freeze eligible current-day draft
+        description: Collect and verify the current-day report
         required: true
         type: choice
         options: [collect]

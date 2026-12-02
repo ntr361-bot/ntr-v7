@@ -191,7 +191,8 @@ def sync(out,archive,history,public_dir=None,live_draws=None,*,defer_freeze=Fals
         cutoff = now_local.replace(hour=hour, minute=minute, second=0, microsecond=0)
         if issue!=expected:
             raise ValueError('collector report is not for the current local-day issue')
-        if captured.tzinfo is None or captured.astimezone(TZ)>=cutoff:
+        if (captured.tzinfo is None or captured.astimezone(TZ).date()!=now_local.date()
+                or captured.astimezone(TZ)>=cutoff):
             raise ValueError('collector completed at/after 21:20; preserved prior draft')
         valid_count=int(status.get('valid_materials') or 0)
         ranking=status.get('ranking') or []

@@ -203,6 +203,7 @@ class ScheduleTests(unittest.TestCase):
             workflow = (Path(__file__).resolve().parents[2] / ".github/workflows" / file).read_text()
             self.assertIn("workflow_dispatch:",workflow)
             self.assertNotIn("  schedule:",workflow)
+            self.assertNotIn("  push:",workflow)
             self.assertNotIn("  freeze:",workflow)
             self.assertNotIn("forum_observer.freeze_operation",workflow)
             self.assertIn("forum_observer.publish_collection",workflow)
@@ -274,25 +275,12 @@ class ScheduleTests(unittest.TestCase):
                                         "fetched_at": self.at(20, 0, 11).isoformat()}), encoding="utf-8")
             self.assertFalse(freeze_window_allowed(now, tmp))
 
-    def test_forum49_workflow_keeps_manual_and_adds_nightly_cron(self):
-        """Manual dispatch stays; nightly cron (user-authorized 2026-11-19) is
-        limited to 20:20 collect and 21:00/21:05 freeze (Beijing)."""
-        workflow = (Path(__file__).resolve().parents[2] / ".github" /
-                    "workflows" / "forum49-model.yml").read_text(encoding="utf-8")
-        self.assertIn("workflow_dispatch:", workflow)
-        self.assertIn("mode:", workflow)
-        self.assertIn("freeze", workflow)
-        # Manual dispatch remains explicit; a late cron must not be marked green.
-        self.assertIn("github.event_name == 'workflow_dispatch'", workflow)
-        self.assertNotIn("Reject delayed scheduled collection", workflow)
-        # Backup push trigger belongs to an isolated marker branch; never
-        # reuses 118's trigger branch or initiates a freeze.
-        self.assertIn("branches: [forum49-trigger]", workflow)
-        self.assertIn("forum-observer/triggers/forum49/**", workflow)
-        self.assertIn("trigger(forum49-collect):", workflow)
-        self.assertIn("github.event_name != 'workflow_dispatch' && 'true'", workflow)
+    def test_forum49_preserves_independent_collection_and_unified_settlement(self):
+        workflow = (Path(__file__).resolve().parents[2] / ".github/workflows/forum49-model.yml").read_text()
+        self.assertIn("options: [collect, settle]", workflow)
         self.assertIn("Publish and verify committed current-run draft", workflow)
         self.assertIn("forum_observer.publish_collection forum49", workflow)
+        self.assertIn("settlement.yml", workflow)
 
 
 if __name__ == "__main__":

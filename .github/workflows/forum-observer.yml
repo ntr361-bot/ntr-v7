@@ -1,5 +1,5 @@
 name: Forum observer daily cycle
-run-name: ${{ inputs.request_id && format('Forum 118 {0} manual#{1}', inputs.mode, inputs.request_id) || (github.event_name == 'workflow_dispatch' && format('Forum 118 {0}', inputs.mode || 'collect')) || (github.event_name == 'schedule' && format('Forum 118 scheduled {0}', (github.event.schedule == '0 13 * * *' || github.event.schedule == '5 13 * * *') && 'freeze' || 'collect')) || 'Forum observer daily cycle' }}
+run-name: ${{ inputs.request_id && format('Forum 118 {0} manual#{1}', inputs.mode, inputs.request_id) || format('Forum 118 {0}', inputs.mode || 'collect') }}
 on:
   workflow_dispatch:
     inputs:
@@ -12,19 +12,11 @@ on:
         type: string
         required: false
       mode:
-        description: collect | freeze current draft
+        description: Collect and publish the current issue report
         type: choice
         options: [collect]
         required: false
         default: collect
-  # Automatic collection backups remain at the existing slots; any delayed or
-  # manual collection can start 24 hours. Freeze remains at 21:00/21:05.
-  # Legacy collection markers may still arrive.
-  # Push events run THIS file from the trigger branch and always check out main.
-  push:
-    branches: [forum-gpt-trigger]
-    paths:
-      - 'forum-observer/triggers/**'
 permissions:
   contents: write
   actions: read
@@ -33,7 +25,6 @@ defaults:
     working-directory: forum-observer
 jobs:
   forum-cycle:
-    if: ${{ (github.event_name != 'push' || (!startsWith(github.event.head_commit.message, 'trigger(forum-retro286):') && !startsWith(github.event.head_commit.message, 'trigger(forum):') && !startsWith(github.event.head_commit.message, 'trigger(forum-collect):'))) && !((github.event_name == 'workflow_dispatch' && inputs.mode == 'freeze') || (github.event_name == 'schedule' && (github.event.schedule == '0 13 * * *' || github.event.schedule == '5 13 * * *')) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'trigger(forum-freeze):'))) }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     concurrency:
@@ -54,20 +45,7 @@ jobs:
         run: python -m forum_observer.runtime starting
       - name: Decide current-issue collection
         id: collection-gate
-        # Existing backup schedule and manual/GPT triggers may enter at any time; snapshots remain immutable.
-        # Audit/settlement/reconciliation triggers must never collect new evidence.
-        if: (github.event_name == 'workflow_dispatch' && inputs.mode != 'freeze') || (github.event_name == 'schedule' && github.event.schedule == '25 12 * * *') || (github.event_name == 'push' && (startsWith(github.event.head_commit.message, 'trigger(forum-collect-1):') || startsWith(github.event.head_commit.message, 'trigger(forum-collect-2):') || startsWith(github.event.head_commit.message, 'trigger(forum-collect-manual):')))
-        env:
-          MANUAL_DISPATCH: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'trigger(forum-collect-manual):')) }}
-          SCHEDULED_RUN: ${{ github.event_name == 'schedule' || (github.event_name == 'push' && (startsWith(github.event.head_commit.message, 'trigger(forum-collect-1):') || startsWith(github.event.head_commit.message, 'trigger(forum-collect-2):'))) }}
-          FORUM_SCHEDULE_CRON: ${{ github.event.schedule }}
-          FORUM_REQUESTED_ROUND: ${{ startsWith(github.event.head_commit.message, 'trigger(forum-collect-1):') && '1' || (startsWith(github.event.head_commit.message, 'trigger(forum-collect-2):') && '2' || '') }}
-        run: |
-          if [ "$MANUAL_DISPATCH" = "true" ]; then
-            python -m forum_observer.schedule --archive archive --github-output "$GITHUB_OUTPUT" --manual
-          else
-            python -m forum_observer.schedule --archive archive --github-output "$GITHUB_OUTPUT" --scheduled
-          fi
+        run: python -m forum_observer.schedule --archive archive --github-output "$GITHUB_OUTPUT" --manual
       - name: Match dispatcher issue
         if: inputs.issue != ''
         env:
@@ -94,10 +72,7 @@ jobs:
         timeout-minutes: 35
         env:
           GH_TOKEN: ${{ github.token }}
-          MANUAL_DISPATCH: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'trigger(forum-collect-manual):')) }}
-          SCHEDULED_RUN: ${{ github.event_name == 'schedule' || (github.event_name == 'push' && (startsWith(github.event.head_commit.message, 'trigger(forum-collect-1):') || startsWith(github.event.head_commit.message, 'trigger(forum-collect-2):'))) }}
-          FORUM_SCHEDULE_CRON: ${{ github.event.schedule }}
-          FORUM_REQUESTED_ROUND: ${{ startsWith(github.event.head_commit.message, 'trigger(forum-collect-1):') && '1' || (startsWith(github.event.head_commit.message, 'trigger(forum-collect-2):') && '2' || '') }}
+          MANUAL_DISPATCH: "true"
           FORUM_GATE_ISSUE: ${{ steps.collection-gate.outputs.issue }}
           FORUM_COLLECTION_ROUND: ${{ steps.collection-gate.outputs.collection_round }}
           SCHEDULE_GATE_REASON: ${{ steps.collection-gate.outputs.reason }}
@@ -117,9 +92,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python -m forum_observer.publish_collection forum-observer out "$ISSUE"
-      - name: Audit immutable current-issue snapshot (GPT audit only)
-        if: github.event_name == 'push' && startsWith(github.event.head_commit.message, 'trigger(forum-audit):')
-        run: python -m forum_observer.schedule --archive archive --require-snapshot
       - name: Report status
         if: always()
         shell: bash
@@ -149,6 +121,7 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
+          MANUAL_DISPATCH: "true"
           FORUM_GATE_ISSUE: ${{ steps.collection-gate.outputs.issue }}
           OBSERVE_OUTCOME: ${{ steps.observe.outcome }}
           JOB_STATUS: ${{ job.status }}
@@ -168,49 +141,3 @@ jobs:
             forum-observer/out/status.json
             forum-observer/out/collection-error.json
           if-no-files-found: warn
-
-  forum-286-retrospective:
-    # Explicit one-off run only. Never called by manual collection or freeze.
-    if: ${{ github.event_name == 'push' && startsWith(github.event.head_commit.message, 'trigger(forum-retro286):') }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    permissions:
-      contents: read
-    steps:
-      - name: Checkout current collector and preserved frozen baseline
-        uses: actions/checkout@v4
-        with:
-          ref: main
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Install public forum browser (no OCR)
-        run: |
-          pip install playwright
-          python -m playwright install --with-deps chromium
-      - name: Run collector unit tests
-        working-directory: forum-observer
-        run: python -m unittest discover -s tests -q
-      - name: Crawl all reachable 286 text, comments and score independently
-        id: backtest
-        working-directory: forum-observer
-        continue-on-error: true
-        run: |
-          python -u -m forum_observer.full_backtest \
-            --issue 2026286 --config collector-config.json \
-            --out backtest-286 --snapshot archive/issues/2026286/snapshot.json
-      - name: Upload isolated historical evidence and comparison
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: forum-286-exhaustive-text-backtest
-          path: |
-            forum-observer/backtest-286/
-          retention-days: 30
-          if-no-files-found: warn
-      - name: Verify independent recognizable-evidence scoring and retain coverage warnings
-        if: always()
-        working-directory: forum-observer
-        run: |
-          python -c "import json,pathlib,sys; p=pathlib.Path('backtest-286/comparison.json'); ok=p.is_file() and json.loads(p.read_text()).get('status')=='recognized_valid_evidence_scored'; print('Retrospective complete and comparable:',ok); sys.exit(0 if ok else 2)"
