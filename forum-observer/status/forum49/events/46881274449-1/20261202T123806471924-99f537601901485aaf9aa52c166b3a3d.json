@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46881274449",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881274449",
+  "updated_at": "2026-12-02T12:38:06.471924+00:00",
+  "error": null,
+  "valid_materials": 73,
+  "valid_authors": 73,
+  "successful_post_opens": 353,
+  "article_details": {
+    "featured": {
+      "queued": 112,
+      "attempted": 112,
+      "opened": 112,
+      "extracted": 112,
+      "completed": 112
+    },
+    "ordinary": {
+      "queued": 800,
+      "attempted": 242,
+      "opened": 241,
+      "extracted": 240,
+      "completed": 241
+    }
+  },
+  "article_texts_extracted": 352,
+  "article_details_completed": 353,
+  "last_verified_post": {
+    "author": "小豆豆发发发",
+    "url": "https://49217.com/#/corpusdetail?id=43099440&type=3",
+    "verified_at": "2026-12-02T12:38:05.454306+00:00",
+    "text_length": 118,
+    "text_sha256": "965587aca2fd18dc77a6bc55f33ab6871f1e61b46fb13d90860c0f16899c7729"
+  },
+  "last_attempted_post": {
+    "author": "多少个十年之约",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43099430&type=3",
+    "attempt_index": 354
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:34:43.645344+00:00",
+      "featured_queued": 112,
+      "featured_attempted": 112,
+      "featured_completed": 112
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 352,
+  "stage": "detail: 多少个十年之约 固定【三行+杀一肖】",
+  "progress_updated_at": "2026-12-02T12:38:05.876502+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
