@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881274449",
-  "updated_at": "2026-12-02T12:33:48.818676+00:00",
+  "updated_at": "2026-12-02T12:34:53.549529+00:00",
   "error": null,
-  "valid_materials": 9,
-  "valid_authors": 9,
-  "successful_post_opens": 25,
+  "valid_materials": 31,
+  "valid_authors": 31,
+  "successful_post_opens": 123,
   "article_details": {
     "featured": {
       "queued": 112,
-      "attempted": 26,
-      "opened": 25,
-      "extracted": 25,
-      "completed": 25
+      "attempted": 112,
+      "opened": 112,
+      "extracted": 112,
+      "completed": 112
     },
     "ordinary": {
       "queued": 800,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 12,
+      "opened": 11,
+      "extracted": 11,
+      "completed": 11
     }
   },
-  "article_texts_extracted": 25,
-  "article_details_completed": 25,
+  "article_texts_extracted": 123,
+  "article_details_completed": 123,
   "last_verified_post": {
-    "author": "勤奋的毛毛姐",
-    "url": "https://49217.com/#/corpusdetail?id=43091169&type=3",
-    "verified_at": "2026-12-02T12:33:48.315893+00:00",
-    "text_length": 354,
-    "text_sha256": "41ba70f7d375ea6d7b5f4423e90d165f7bd8ab7d119c846a3b7c7fe4833dc4e0"
+    "author": "乐园的神",
+    "url": "https://49217.com/#/corpusdetail?id=43100148&type=3",
+    "verified_at": "2026-12-02T12:34:52.998362+00:00",
+    "text_length": 194,
+    "text_sha256": "f199a3fe46686fa8b2e7e94c43c47da13e3ac92c57fdbc1a22cf68256feb1e30"
   },
   "last_attempted_post": {
-    "author": "农夫山泉有点淡",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43091084&type=3",
-    "attempt_index": 26
+    "author": "缘来珍惜",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43100059&type=3",
+    "attempt_index": 124
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:34:43.645344+00:00",
+      "featured_queued": 112,
+      "featured_attempted": 112,
+      "featured_completed": 112
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 25,
-  "stage": "detail: 农夫山泉有点淡 336期绝禁一肖",
-  "progress_updated_at": "2026-12-02T12:33:48.369105+00:00",
+  "raw_count": 123,
+  "stage": "detail: 缘来珍惜 三肖",
+  "progress_updated_at": "2026-12-02T12:34:53.197911+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
