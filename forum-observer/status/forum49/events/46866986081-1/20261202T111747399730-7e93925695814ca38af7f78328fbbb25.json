@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46866986081",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866986081",
+  "updated_at": "2026-12-02T11:17:47.399730+00:00",
+  "error": null,
+  "valid_materials": 157,
+  "valid_authors": 157,
+  "successful_post_opens": 792,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 824,
+      "attempted": 652,
+      "opened": 652,
+      "extracted": 650,
+      "completed": 652
+    }
+  },
+  "article_texts_extracted": 790,
+  "article_details_completed": 792,
+  "last_verified_post": {
+    "author": "尽揽少女心",
+    "url": "https://49217.com/#/corpusdetail?id=43096539&type=3",
+    "verified_at": "2026-12-02T11:17:46.758465+00:00",
+    "text_length": 63,
+    "text_sha256": "0656b3c413a8f2b02c6009554602e7d627e00125a2e038414b37676bab2d2e0d"
+  },
+  "last_attempted_post": {
+    "author": "尽揽少女心",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43096539&type=3",
+    "attempt_index": 792
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T11:07:35.564407+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 790,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-02T11:17:47.079932+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 2
+  },
+  "coverage_label": null
+}
