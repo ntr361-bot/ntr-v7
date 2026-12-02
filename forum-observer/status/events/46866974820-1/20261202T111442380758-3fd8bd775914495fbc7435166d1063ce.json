@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46866974820",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866974820",
+  "updated_at": "2026-12-02T11:14:42.380758+00:00",
+  "error": null,
+  "valid_materials": 79,
+  "valid_authors": 79,
+  "successful_post_opens": 515,
+  "article_details": {
+    "featured": {
+      "queued": 54,
+      "attempted": 54,
+      "opened": 54,
+      "extracted": 54,
+      "completed": 54
+    },
+    "ordinary": {
+      "queued": 478,
+      "attempted": 462,
+      "opened": 461,
+      "extracted": 461,
+      "completed": 461
+    }
+  },
+  "article_texts_extracted": 515,
+  "article_details_completed": 515,
+  "last_verified_post": {
+    "author": "殇有多疼",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377719&type=3",
+    "verified_at": "2026-12-02T11:14:40.722687+00:00",
+    "text_length": 200,
+    "text_sha256": "ec6797cf8b50f767292ae7d0760fc04cc6e36dbb155499ff39237ce5e6e8f303"
+  },
+  "last_attempted_post": {
+    "author": "无意恋红尘",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377714&type=3",
+    "attempt_index": 516
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T11:04:29.921942+00:00",
+      "featured_queued": 54,
+      "featured_attempted": 54,
+      "featured_completed": 54
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 515,
+  "stage": "detail: 无意恋红尘 三行中特",
+  "progress_updated_at": "2026-12-02T11:14:41.963768+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
