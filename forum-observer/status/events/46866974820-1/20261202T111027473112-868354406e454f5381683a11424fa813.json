@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46866974820",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866974820",
+  "updated_at": "2026-12-02T11:10:27.473112+00:00",
+  "error": null,
+  "valid_materials": 62,
+  "valid_authors": 62,
+  "successful_post_opens": 367,
+  "article_details": {
+    "featured": {
+      "queued": 54,
+      "attempted": 54,
+      "opened": 54,
+      "extracted": 54,
+      "completed": 54
+    },
+    "ordinary": {
+      "queued": 478,
+      "attempted": 313,
+      "opened": 313,
+      "extracted": 313,
+      "completed": 313
+    }
+  },
+  "article_texts_extracted": 367,
+  "article_details_completed": 367,
+  "last_verified_post": {
+    "author": "路人为谁空舞",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377929&type=3",
+    "verified_at": "2026-12-02T11:10:26.566105+00:00",
+    "text_length": 90,
+    "text_sha256": "bea7ef9a7d96a09ff0bf4eef403a23a1abbff9d84619d125416c551cf88e16af"
+  },
+  "last_attempted_post": {
+    "author": "路人为谁空舞",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377929&type=3",
+    "attempt_index": 367
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T11:04:29.921942+00:00",
+      "featured_queued": 54,
+      "featured_attempted": 54,
+      "featured_completed": 54
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 367,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-02T11:10:27.125290+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
