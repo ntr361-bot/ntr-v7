@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46881274449",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881274449",
+  "updated_at": "2026-12-02T12:50:58.284549+00:00",
+  "error": null,
+  "valid_materials": 187,
+  "valid_authors": 187,
+  "successful_post_opens": 905,
+  "article_details": {
+    "featured": {
+      "queued": 112,
+      "attempted": 112,
+      "opened": 112,
+      "extracted": 112,
+      "completed": 112
+    },
+    "ordinary": {
+      "queued": 800,
+      "attempted": 794,
+      "opened": 793,
+      "extracted": 790,
+      "completed": 793
+    }
+  },
+  "article_texts_extracted": 902,
+  "article_details_completed": 905,
+  "last_verified_post": {
+    "author": "泪相思",
+    "url": "https://49217.com/#/corpusdetail?id=43096658&type=3",
+    "verified_at": "2026-12-02T12:50:56.497070+00:00",
+    "text_length": 76,
+    "text_sha256": "47fb2cf402c1b1af1f26fb221314404a2ac93f76259409c345024c1132c0b0c7"
+  },
+  "last_attempted_post": {
+    "author": "箜歡囍",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43096657&type=3",
+    "attempt_index": 906
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:34:43.645344+00:00",
+      "featured_queued": 112,
+      "featured_attempted": 112,
+      "featured_completed": 112
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 902,
+  "stage": "detail: 箜歡囍 四分之一",
+  "progress_updated_at": "2026-12-02T12:50:57.702368+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 3
+  },
+  "coverage_label": null
+}
