@@ -2,6 +2,118 @@
   "schema_version": 2,
   "rows": [
     {
+      "issue": 2026336,
+      "tracks": {
+        "model": {
+          "strategy": "v7-auto/1",
+          "model": "v7-auto",
+          "direction": "正",
+          "top6": "兔牛猴马狗猪",
+          "original_top6": "兔猴马狗牛猪",
+          "basis": "单模型正反向候选独立选择",
+          "lower_bound": 0.42320052498273836,
+          "samples": 30,
+          "candidate_count": 22
+        },
+        "meta": {
+          "strategy": "combine/-1",
+          "top6": "鸡羊兔马牛蛇",
+          "basis": "多模型综合候选独立选择",
+          "lower_bound": 0.36142013281525043,
+          "samples": 30,
+          "sources": {
+            "v65-50": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "猪鼠蛇羊龙猴",
+              "voted_top6": "牛虎兔马鸡狗"
+            },
+            "v65-100": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "马羊猪猴鼠蛇",
+              "voted_top6": "牛虎兔龙鸡狗"
+            },
+            "v65-all": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "猴猪马鼠狗虎",
+              "voted_top6": "牛兔龙蛇羊鸡"
+            },
+            "v65-auto": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "猴猪龙蛇虎狗",
+              "voted_top6": "鼠牛兔马羊鸡"
+            },
+            "ensemble": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "龙牛鼠狗鸡虎",
+              "voted_top6": "兔蛇马羊猴猪"
+            },
+            "comprehensive": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "龙虎鼠狗猴牛",
+              "voted_top6": "兔蛇马羊鸡猪"
+            },
+            "special-rule": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "猪龙狗鼠马蛇",
+              "voted_top6": "牛虎兔羊猴鸡"
+            },
+            "v7": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "兔虎猴龙狗蛇",
+              "voted_top6": "鼠牛马羊鸡猪"
+            },
+            "v7-auto": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "兔猴马狗牛猪",
+              "voted_top6": "鼠虎龙蛇羊鸡"
+            },
+            "forum-observer": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "兔蛇猪鼠牛猴",
+              "voted_top6": "虎龙马羊鸡狗"
+            },
+            "forum49": {
+              "direction": "反",
+              "weight": 0.09090909090909091,
+              "original_top6": "兔牛猪虎龙狗",
+              "voted_top6": "鼠蛇马羊猴鸡"
+            }
+          },
+          "zodiac_scores": {
+            "鼠": 0.36363636363636365,
+            "牛": 0.5454545454545454,
+            "虎": 0.45454545454545453,
+            "兔": 0.6363636363636364,
+            "龙": 0.36363636363636365,
+            "蛇": 0.45454545454545453,
+            "马": 0.6363636363636364,
+            "羊": 0.8181818181818182,
+            "猴": 0.2727272727272727,
+            "鸡": 0.9090909090909091,
+            "狗": 0.2727272727272727,
+            "猪": 0.2727272727272727
+          },
+          "candidate_count": 3
+        }
+      },
+      "codex": {
+        "state": "disabled",
+        "reason": "Codex未启用"
+      },
+      "actual": null,
+      "settlement": {}
+    },
+    {
       "issue": 2026335,
       "tracks": {
         "model": {
