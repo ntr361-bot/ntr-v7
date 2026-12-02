@@ -1,39 +1,39 @@
 # 论坛 2026336 采集成绩单
 
 状态：ready_observation
-**有效资料：81份**（经期号核对、去重且实际计分）
+**有效资料：89份**（经期号核对、去重且实际计分）
 计分规则：2026-11-06-one-author-9-8-7-6-priority-v10
-有效推荐：54份；有效杀肖：27份
-加精来源有效资料：7份；普通来源有效资料：74份
+有效推荐：61份；有效杀肖：28份
+加精来源有效资料：7份；普通来源有效资料：82份
 当期加精帖发现：54篇
 加精正文：入队：54篇；尝试：54篇；成功打开：54篇；提取正文：54篇；结束检查：54篇
-普通正文：入队：478篇；尝试：478篇；成功打开：478篇；提取正文：478篇；结束检查：478篇
+普通正文：入队：500篇；尝试：500篇；成功打开：500篇；提取正文：500篇；结束检查：500篇
 加精优先顺序核验：通过
-抓取资料记录：532条；解析候选：214份
+抓取资料记录：554条；解析候选：231份
 覆盖范围：当期帖子正文详情：抽样检查，评论采集已关闭
-未计分候选：133份；无有效评分的帖子：451篇
-有效作者：81人；需要至少：25份有效资料
-优先作者名单内发现作者：15人；其他作者：460人
-抓取时间：2026-12-02T11:15:13.309238+00:00
+未计分候选：142份；无有效评分的帖子：465篇
+有效作者：89人；需要至少：25份有效资料
+优先作者名单内发现作者：15人；其他作者：478人
+抓取时间：2026-12-02T12:39:17.771546+00:00
 来源：https://x5k1pok.11852.com:8443/#/forum
 
 观察Top1：兔
 观察Top3：兔、蛇、猪
-观察Top6：兔、蛇、猪、鼠、羊、猴
+观察Top6：兔、蛇、猪、鼠、牛、猴
 
 ## 十二生肖观察排名
-1. 兔：8.431097
-2. 蛇：7.403319
-3. 猪：6.951299
-4. 鼠：6.771573
-5. 羊：6.755988
-6. 猴：6.755231
-7. 鸡：6.711977
-8. 马：6.632684
-9. 牛：6.509957
-10. 虎：6.501299
-11. 龙：5.925866
-12. 狗：5.649711
+1. 兔：9.400974
+2. 蛇：8.063672
+3. 猪：7.667208
+4. 鼠：7.61645
+5. 牛：7.503644
+6. 猴：7.300866
+7. 羊：7.267532
+8. 虎：7.161652
+9. 鸡：6.965945
+10. 马：6.848593
+11. 龙：6.694986
+12. 狗：6.508478
 
 **来自下一期帖子的本期历史记录：0条**
 涉及作者：0人
@@ -46,13 +46,13 @@
 - 贝贝丹丹：澳门彩 | 精选六肖     鸡,兔,狗,龙,蛇,马,；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378567&type=3
 - 贝贝丹丹：特选四肖     鸡,兔,狗,龙,；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378567&type=3
 - 贝贝丹丹：笃选二肖     鸡,兔,；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378567&type=3
+- 蛋蛋有伤：336期绝禁一肖  羊；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377437&type=3
 - 贝贝丹丹：平三肖     鼠,羊,兔,；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378563&type=3
 - 贝贝丹丹：平一肖     鼠,；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378563&type=3
 - 贝贝丹丹：杀四肖     鼠,牛,虎,羊,；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378562&type=3
 - 贝贝丹丹：杀三肖     牛,虎,羊,；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378562&type=3
 - 贝贝丹丹：杀二肖     虎,羊,；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378562&type=3
 - 贝贝丹丹：杀一肖     羊,；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378562&type=3
-- 蛋蛋有伤：336期绝禁一肖  羊；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377437&type=3
 - 叶落归根：336期家野两肖【家禽+猴蛇】开:？00准 | ；排除原因：missing or conflicting named-group definitions；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377737&type=3
 - 阳光风雪：336期 绝杀猴；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377502&type=3
 - 阳光风雪：三肖马龙牛；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377502&type=3
@@ -73,6 +73,13 @@
 - 投桃报李：336期三肖:蛇兔鼠	五码:14.02.28.40.07；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377640&type=3
 - 投桃报李：336期二肖:蛇兔	四码:14.02.28.40；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377640&type=3
 - 阳光下的真实：336期:家畜野兽【野兽+狗羊】開？00准 | ；排除原因：missing or conflicting named-group definitions；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377938&type=3
+- 勤奋的毛毛姐：336期杀一肖【猴】开？；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377455&type=3
+- 烟花烂漫：澳门七肖 | 334特肖 鸡龙猪马蛇虎鼠 开羊❌；排除原因：source line names another issue；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384333&type=3
+- 烟花烂漫：澳门七肖 | 335特肖 兔鸡狗鼠马猴虎 开鸡2肖中；排除原因：source line names another issue；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384333&type=3
+- 烟花烂漫：333特肖 兔牛鸡猴龙鼠狗 开鼠6肖中；排除原因：source line names another issue；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384333&type=3
+- 释然吖：🔥🔥🔥六肖中特🔥🔥🔥自用记录 | 336期：牛,虎,兔,蛇,龙,猴 开？？；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384395&type=3
+- 大小王来了：336期杀马？；排除原因：unknown or unverified mode；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384502&type=3
+- 六合拉拉：336期必杀两肖： 羊鸡    开：猫？；排除原因：unknown or unverified mode；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384482&type=3
 - 西瓜平特：四肖兔蛇虎马；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384243&type=3
 - 庄家杀手：328🔪两肖-马龙✔️；排除原因：source line names another issue；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384150&type=3
 - 庄家杀手：329🔪两肖-龙鸡✔️；排除原因：source line names another issue；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384150&type=3
@@ -85,8 +92,8 @@
 - 港澳牛总：三肖中特龙狗猪；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384142&type=3
 - 湘西密藏：336期平特一肖：（蛇） 开：？✔；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384048&type=3
 - 金诗如梦：336期 杀（鼠虎狗马）开猫猫准；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383793&type=3
-- 宝古佬：336期，5肖中特：虎羊兔蛇鼠，开？；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383500&type=3
 - 徐徐渐进：336期，5肖中特：羊牛鼠蛇狗；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383468&type=3
+- 宝古佬：336期，5肖中特：虎羊兔蛇鼠，开？；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383500&type=3
 - 潮州表：336期杀:鸡 杀肖类 [L序] 落1头+落4头+落5位+落6码+期尾+4  连准:6期；排除原因：duplicate author/equal priority earlier source；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382456&type=3
 - 潮州表：336期杀:猪 杀肖类 [D序] 平1头+平5合尾+平3尾+平6尾+平2段+平2合尾+6  连准:24期；排除原因：duplicate author/equal priority earlier source；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382456&type=3
 - 潮州表：336期杀:猴 杀肖类 [L序] 落4头+落5头+总分合+落1合尾+4  连准:18期；排除原因：duplicate author/equal priority earlier source；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382456&type=3
@@ -102,10 +109,10 @@
 - 萌你一身血：336期【五肖中特】【猴兔龙羊鼠】开:？？中；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381172&type=3
 - 狗不狗：334🔪猴牛鼠✔️；排除原因：source line names another issue；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378566&type=3
 - 狗不狗：335🔪龙牛羊✔️；排除原因：source line names another issue；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378566&type=3
-- 魔王子：平特一肖(龙)；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378329&type=3
 - 赖赖赖：336期绝杀两肖兔马开；排除原因：duplicate author/equal priority earlier source；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378167&type=3
 - 赖赖赖：336期绝杀三肖马羊蛇开；排除原因：duplicate author/equal priority earlier source；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378167&type=3
 - 赖赖赖：336期绝杀四肖兔马鸡鼠开；排除原因：duplicate author/equal priority earlier source；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378167&type=3
+- 魔王子：平特一肖(龙)；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378329&type=3
 - 中奖很高：336期:↑五肖中特↓【鼠蛇马羊猪】开:？00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378057&type=3
 - 竹马起飞：336期:↑四肖中特↓【猪猴羊蛇】开:？00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378055&type=3
 - 朱唇一尝：336期：成语平特肖:【鸡飞蛋打】 开:00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378050&type=3
@@ -130,6 +137,7 @@
 - 黄大仙：336期五肖虎龙牛鸡猪；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377959&type=3
 - 司法部：336期:五肖:狗羊兔猴蛇马开00准；排除原因：declared zodiac count does not match picks；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377957&type=3
 - 谢谢你给我的爱：336期:稳中五肖:虎猴蛇狗猪 开00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377956&type=3
+- 顶峰相见：336期:高级精选五肖:鼠蛇马羊猪 开00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377951&type=3
 - 南昌麻将：336期五肖【马兔羊狗龙】开00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377945&type=3
 - 长青诗：336期:六肖中特【龙羊猪马虎鸡】？00准；排除原因：unknown or unverified mode；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377932&type=3
 - 情深不寿：336期:平特一肖《鸡》开00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377928&type=3
@@ -161,6 +169,7 @@
 - 天道酬勤：336期:四肖【鼠虎鸡马】开00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377819&type=3
 - 六叔他叔：336期【五肖】【蛇狗兔龙鸡】开00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377816&type=3
 - 老六神算：336期：精选四肖【兔狗马羊】开00准；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377807&type=3
+- 青瓜心水：336期绝杀一肖《龙》；排除原因：superseded_by_same_author_higher_priority；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377456&type=3
 - 西瓜平特：336期平特一肖《蛇》重压20w；排除原因：recommendation requires at least 6 distinct zodiacs；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377449&type=3
 - 王牌杀手：336期绝杀龙。 杀牛马兔。 杀4尾。杀金单。杀金大；排除原因：audit: truncated bare kill zodiac list；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377523&type=3
 - 八闽郡王：替换版🔪虎猴蛇猪；排除原因：duplicate author/equal priority earlier source；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377555&type=3
@@ -189,40 +198,40 @@
 - 斩草除根：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377647&type=3
 - 中是情：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377526&type=3
 - 窝里马：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377454&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
-- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
 - 二二攻：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384158&type=3
 - 二二攻：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384158&type=3
 - 二二攻：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384158&type=3
 - 二二攻：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384158&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
+- 梦幻加工厂：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
 - 六杀码统计：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377540&type=3
 - 氧宜多硅藻泥：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378011&type=3
 - 新人稳稳杀肖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377441&type=3
+- 灵云道人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383930&type=3
 - 大成稳中：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377439&type=3
-- 敢赌敢博：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378040&type=3
 - 敢赌敢博：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378066&type=3
+- 敢赌敢博：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378040&type=3
 - 大顺发富豪榜：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378074&type=3
 - 大顺发富豪榜：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378084&type=3
-- 灵云道人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383930&type=3
 - 路过大叔：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377570&type=3
 - 优优码皇：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378015&type=3
 - 优优码皇：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378007&type=3
@@ -233,8 +242,8 @@
 - 阳光风雪：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377493&type=3
 - 娱乐码皇：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377462&type=3
 - 發財沙发：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378118&type=3
-- 大家都中：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11379150&type=3
 - 大家都中：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11379039&type=3
+- 大家都中：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11379150&type=3
 - 大家都中：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11379073&type=3
 - 發財沙发：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378123&type=3
 - 發財沙发：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378123&type=3
@@ -256,26 +265,66 @@
 - 开花结果：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377639&type=3
 - 凉人暖颜凉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381167&type=3
 - 以实温故：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377486&type=3
+- 赵小刀：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377460&type=3
+- 赵小刀：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377460&type=3
+- 下辈子做男人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377490&type=3
+- 勤奋的毛毛姐：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377455&type=3
+- 朱砂澳狗：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377438&type=3
+- 朱砂澳狗：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377438&type=3
+- 朱砂澳狗：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377438&type=3
+- 朱砂澳狗：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377438&type=3
+- 朱砂澳狗：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377438&type=3
+- 牛哄哄：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377447&type=3
+- 金蝉转世：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382149&type=3
+- 迷茫哥：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384408&type=3
+- 我们的美好时光：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377589&type=3
+- 爱看码的牛马：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384286&type=3
+- 云飞诸葛：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384449&type=3
+- 我的未来不是梦：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384483&type=3
+- 天命人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384588&type=3
+- 幸运上上签：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384428&type=3
+- 彩坛剑客：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384452&type=3
+- 彩坛剑客：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384452&type=3
+- 彩坛剑客：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384452&type=3
+- 彩坛剑客：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384452&type=3
+- 彩坛剑客：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384452&type=3
+- 彩坛剑客：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384452&type=3
+- 港澳六叔：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384590&type=3
+- 八级大狂风：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384481&type=3
+- 八级大狂风：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384481&type=3
+- 八级大狂风：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384481&type=3
+- 八级大狂风：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384481&type=3
+- 八级大狂风：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384481&type=3
+- 八级大狂风：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384481&type=3
+- 港澳六叔：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384589&type=3
+- 羊无敌神医：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384263&type=3
+- 学会放弃等待机会：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384484&type=3
+- 学会放弃等待机会：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384484&type=3
+- 法兰克：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384451&type=3
+- 小六爷：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384501&type=3
+- 在哪啊：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384448&type=3
+- 赣饭王：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384539&type=3
+- 想要天天天中：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384429&type=3
+- 无言独上西楼：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384453&type=3
 - 铁海无崖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384261&type=3
 - 西瓜平特：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384217&type=3
-- 闷声捞金：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384216&type=3
 - 草乙人之：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384184&type=3
+- 闷声捞金：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384216&type=3
 - 澳門牛总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384215&type=3
 - 沐沐沐：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384149&type=3
-- 港澳牛总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384142&type=3
-- 港澳牛总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384142&type=3
 - 半场开香槟：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377453&type=3
+- 港澳牛总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384142&type=3
+- 港澳牛总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384142&type=3
 - 淇淇中钱：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384084&type=3
-- 很好很好：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384055&type=3
-- 澳数码：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384085&type=3
 - 天命人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383990&type=3
+- 澳数码：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384085&type=3
+- 很好很好：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384055&type=3
 - 风火狼烟：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382148&type=3
 - 追综走势：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384000&type=3
 - 小娃娃：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383989&type=3
-- 白头少年：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384003&type=3
 - 龙婆婆：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377519&type=3
-- 澳门神算子：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382646&type=3
 - 澳叔巴菲特：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383981&type=3
+- 澳门神算子：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382646&type=3
 - 天命人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378560&type=3
 - 我是民神：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383946&type=3
 - 暗号好：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383936&type=3
@@ -283,53 +332,50 @@
 - 深圳好日子：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383888&type=3
 - 深圳好日子：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383888&type=3
 - 朱佬二：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383863&type=3
-- 稳了的：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383794&type=3
-- 刘爸爸：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377620&type=3
 - 丸石那美：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383773&type=3
+- 刘爸爸：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377620&type=3
+- 稳了的：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383794&type=3
 - 幸运星星：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383758&type=3
 - 幸运星星：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383758&type=3
 - 主打九肖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383663&type=3
-- 牛哄哄：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377447&type=3
 - 上上签哦：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3
 - 上上签哦：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3
 - 上上签哦：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3
 - 上上签哦：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3
 - 上上签哦：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3
 - 上上签哦：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3
-- 火火红红：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383609&type=3
-- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
-- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
-- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
-- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
-- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
-- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
 - 专属数据：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377444&type=3
+- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
+- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
+- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
+- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
+- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
+- 卓楚赢：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
 - 天下和平中国：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383459&type=3
 - 好项目：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383448&type=3
 - 梦神机：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377450&type=3
-- 追忆流年：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382616&type=3
-- 莲前路：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382786&type=3
-- 随风大哥哥：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382830&type=3
-- 小谢总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382773&type=3
 - 随风大哥哥：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382780&type=3
 - 小小小何：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382734&type=3
+- 小谢总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382773&type=3
+- 随风大哥哥：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382830&type=3
+- 莲前路：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382786&type=3
 - 微笑美眉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382731&type=3
 - 微笑美眉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382731&type=3
 - 微笑美眉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382731&type=3
 - 微笑美眉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382731&type=3
 - 微笑美眉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382731&type=3
 - 微笑美眉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382731&type=3
-- 星期八八八八八八：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382863&type=3
-- 弓虽哥欠：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383262&type=3
-- 致富哥：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382862&type=3
-- 羊春三月：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383096&type=3
-- 二八码：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383261&type=3
 - 啊肥杀码：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383095&type=3
+- 二八码：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383261&type=3
+- 羊春三月：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383096&type=3
+- 致富哥：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382862&type=3
+- 弓虽哥欠：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383262&type=3
+- 星期八八八八八八：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382863&type=3
 - 星期八八八八八八：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382851&type=3
-- 小谢总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382831&type=3
 - 稳定特围：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377702&type=3
 - 稳定特围：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377702&type=3
 - 风中的神：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383161&type=3
+- 小谢总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382831&type=3
 - 不要问我是谁：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382578&type=3
 - 没眼睇乱：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377517&type=3
 - 没眼睇乱：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377517&type=3
@@ -337,15 +383,6 @@
 - 不吃香菜的猫：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382494&type=3
 - 星际黑洞：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382482&type=3
 - 粳米的蛋白：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382481&type=3
-- 星际黑洞：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382457&type=3
-- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
-- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
-- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
-- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
-- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
-- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
-- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
-- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
 - 星际黑洞：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382450&type=3
 - 星际黑洞：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382422&type=3
 - 星际黑洞：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382464&type=3
@@ -367,6 +404,15 @@
 - 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382456&type=3
 - 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382456&type=3
 - 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382456&type=3
+- 星际黑洞：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382457&type=3
+- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
+- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
+- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
+- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
+- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
+- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
+- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
+- 潮州表：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
 - 阿一森：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382216&type=3
 - 小白围统：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382215&type=3
 - 坤哥六合之神：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382191&type=3
@@ -375,7 +421,6 @@
 - 汤达人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382170&type=3
 - 是五主：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382169&type=3
 - 稳中稳长跟必赚：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377442&type=3
-- 金蝉转世：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382149&type=3
 - 六合园长：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382147&type=3
 - 求求其其：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382146&type=3
 - 湘之印：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382145&type=3
@@ -390,18 +435,18 @@
 - 狗不狗：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381598&type=3
 - 释然吖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381599&type=3
 - 上善若水：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381369&type=3
-- 哼哼哈兮：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377841&type=3
-- 不赌不服不富：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381332&type=3
 - 相得一彰：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381233&type=3
-- 周瑜伽砖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381177&type=3
+- 不赌不服不富：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381332&type=3
+- 哼哼哈兮：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377841&type=3
 - 时空思念：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381180&type=3
+- 周瑜伽砖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381177&type=3
 - 琦琦玉兰：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381187&type=3
-- 相得一彰：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381190&type=3
-- 周瑜伽砖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381179&type=3
-- 绝杀头尾专家：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381175&type=3
+- 时空思念：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381183&type=3
 - 帝尊神话：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381178&type=3
 - 六合园长：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381181&type=3
-- 时空思念：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381183&type=3
+- 绝杀头尾专家：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381175&type=3
+- 相得一彰：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381190&type=3
+- 周瑜伽砖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381179&type=3
 - 官桥恒美：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381176&type=3
 - 神统一号：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381173&type=3
 - 我帅我随意：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381171&type=3
@@ -412,17 +457,16 @@
 - 一点一撇一捺：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381166&type=3
 - 下辈子做男人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381157&type=3
 - 天衍四十九：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11381048&type=3
-- 先仙女：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380480&type=3
-- 澳预言家：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380795&type=3
 - 好多鱼：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378625&type=3
-- 灰灰猫：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11379340&type=3
-- 一岁一枯荣：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380723&type=3
-- 优雅小颜：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380831&type=3
+- 澳预言家：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380795&type=3
+- 先仙女：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380480&type=3
 - 枫叶凡：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380830&type=3
 - 寂寞一支烟：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378589&type=3
+- 优雅小颜：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380831&type=3
+- 一岁一枯荣：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380723&type=3
+- 灰灰猫：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11379340&type=3
 - 爱哥爱哥爱哥：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378574&type=3
 - 钱图无量：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378573&type=3
-- 数字投资研究院：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378570&type=3
 - 嗯斛咔嘛劜：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378569&type=3
 - 天命人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378568&type=3
 - 天命人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378559&type=3
@@ -436,23 +480,23 @@
 - 赖赖赖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378167&type=3
 - 赖赖赖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378167&type=3
 - 赖赖赖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378167&type=3
-- 天命人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378439&type=3
 - 顺财神来我家门：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378209&type=3
+- 天命人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378439&type=3
 - 三点半：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378165&type=3
 - 小场面：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378133&type=3
 - 一八二尾王：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378144&type=3
 - 不夜天：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378049&type=3
 - 半山秋水客：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377509&type=3
-- 今晚三头：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378056&type=3
 - 心宽财自来：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378046&type=3
+- 今晚三头：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378056&type=3
 - 归海一刀：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378080&type=3
-- 我悟了：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378081&type=3
-- 释然吖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378072&type=3
-- 释然吖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378077&type=3
+- 鼠爱大米：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378083&type=3
 - 太想念：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378079&type=3
 - 太想念：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378075&type=3
 - 太想念：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378078&type=3
-- 鼠爱大米：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378083&type=3
+- 释然吖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378077&type=3
+- 我悟了：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378081&type=3
+- 释然吖：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378072&type=3
 - 肌瘦的肖人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378076&type=3
 - 人黄的老狗：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378073&type=3
 - 信口易：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378071&type=3
@@ -638,22 +682,15 @@
 - 六合奇谈：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377809&type=3
 - 一个小目标：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377808&type=3
 - 叶枫阿：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377436&type=3
-- 朱砂澳狗：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377438&type=3
 - 港澳牛总：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377440&type=3
 - 西瓜平特：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377449&type=3
-- 勤奋的毛毛姐：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377455&type=3
 - 阁阁閤：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377459&type=3
-- 三合月：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377457&type=3
-- 赵小刀：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377460&type=3
 - 夜夜都爆中：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377464&type=3
-- 命运六合：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377461&type=3
-- 十四码围特：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377491&type=3
-- 彩坛剑客：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377480&type=3
 - 射到腿软：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377499&type=3
-- 下辈子做男人：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377490&type=3
-- 温文尔雅：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377504&type=3
 - 菲律宾老头：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377518&type=3
+- 温文尔雅：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377504&type=3
 - 鼠爱大米：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377503&type=3
+- 你要多少：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377588&type=3
 - 姐就不淑女：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377561&type=3
 - 姐就不淑女：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377561&type=3
 - 姐就不淑女：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377561&type=3
@@ -661,11 +698,9 @@
 - 姐就不淑女：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377561&type=3
 - 十二星座的爱情：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377641&type=3
 - 水东枭雄：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377712&type=3
-- 我们的美好时光：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377589&type=3
-- 你要多少：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377588&type=3
+- 每天吃香肉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377554&type=3
 - 鱼鱼鱼：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377445&type=3
 - 币安人生：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377470&type=3
-- 每天吃香肉：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377554&type=3
 - 藍海雲天：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377738&type=3
 - 星缀墨宇：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377736&type=3
 - 華燈初上：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377734&type=3
@@ -685,7 +720,7 @@
 - 回眸醉倾城：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377624&type=3
 - 干一杯烈酒：无法明确解析当期玩法，排除；https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377622&type=3
 
-## 待确认玩法（97篇）
+## 待确认玩法（103篇）
 以下待确认内容不参与排名、不计入有效资料份数。请回复条目编号及玩法解释，可将该条交给 Codex 增加解析规则和测试；规则确认前保持排除。
 
 ### 1. 贝贝丹丹 / 2026336
@@ -718,7 +753,27 @@
 未解析原因：superseded_by_same_author_higher_priority
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 2. 梦幻加工厂 / 2026336
+### 2. 二二攻 / 2026336
+标题：冬季必备
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384158&type=3
+发布时间：2026-12-02 18:46
+
+原文：
+> 鼠 牛 虎 兔 龙 蛇 马 羊 猴 鸡 猪
+未解析原因：unsupported or ambiguous play
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+原文：
+> 鼠 虎 龙 蛇 马 羊 猴 鸡 狗 猪
+未解析原因：unsupported or ambiguous play
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+原文：
+> 牛 虎 龙 蛇 马 羊 猴 鸡 猪
+未解析原因：unsupported or ambiguous play
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+### 3. 梦幻加工厂 / 2026336
 标题：336杀一肖统计
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378061&type=3
 发布时间：2026-12-02 01:44
@@ -747,26 +802,6 @@
 > ❌ 〖4次〗:鼠,猪,（共2个）
 未解析原因：unsupported or ambiguous play
 请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
-
-### 3. 二二攻 / 2026336
-标题：冬季必备
-来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384158&type=3
-发布时间：2026-12-02 18:46
-
-原文：
-> 鼠 牛 虎 兔 龙 蛇 马 羊 猴 鸡 猪
-未解析原因：unsupported or ambiguous play
-请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
-
-原文：
-> 鼠 虎 龙 蛇 马 羊 猴 鸡 狗 猪
-未解析原因：unsupported or ambiguous play
-请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
-
-原文：
-> 牛 虎 龙 蛇 马 羊 猴 鸡 猪
-未解析原因：unsupported or ambiguous play
-请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
 ### 4. 發財沙发 / 2026336
 标题：澳门彩336期：¥發財发¥特肖¥
@@ -848,17 +883,92 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 9. 闷声捞金 / 2026336
-标题：💤
-来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384216&type=3
-发布时间：2026-12-02 18:54
+### 9. 朱砂澳狗 / 2026336
+标题：精选🈲肖，主你自己
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377438&type=3
+发布时间：2026-12-02 20:03
 
 原文：
-> 336：马☛鸡兔猴羊龙蛇❶🉐
+> 〖1次〗:鼠,猴,（共2个）
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖2次〗:牛,虎,龙,蛇,猪,（共5个）
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖4次〗:羊,狗,（共2个）
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖5次〗:兔,鸡,（共2个）
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖6次〗:马,（共1个）
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+### 10. 金蝉转世 / 2026336
+标题：澳门336
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382149&type=3
+发布时间：2026-12-02 20:03
+
+原文：
+> 336期：蛇兔牛羊猪龙鼠 开？
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 10. 草乙人之 / 2026336
+### 11. 彩坛剑客 / 2026336
+标题：超级杀项统计，主少杀多次，杀肖杀码，尽位取杀近180期左右错3.现已连对60期左右。
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384452&type=3
+发布时间：2026-12-02 20:03
+
+原文：
+> 〖1次〗:鼠, (共1个)
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖2次〗:牛,蛇,猴, (共3个)
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖3次〗:鸡,猪, (共2个)
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖4次〗:兔,龙,马, (共3个)
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖5次〗:羊,狗, (共2个)
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 〖6次〗:虎, (共1个)
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+### 12. 赣饭王 / 2026336
+标题：336期
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384539&type=3
+发布时间：2026-12-02 20:03
+
+原文：
+> 牛猪鸡蛇狗虎，，401头，主蓝波，参考，勿跟
+未解析原因：unsupported or ambiguous play
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+### 13. 草乙人之 / 2026336
 标题：336
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384184&type=3
 发布时间：2026-12-02 18:54
@@ -868,7 +978,17 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 11. 澳門牛总 / 2026336
+### 14. 闷声捞金 / 2026336
+标题：💤
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384216&type=3
+发布时间：2026-12-02 18:54
+
+原文：
+> 336：马☛鸡兔猴羊龙蛇❶🉐
+未解析原因：unsupported or ambiguous play
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+### 15. 澳門牛总 / 2026336
 标题：澳门绝杀一肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384215&type=3
 发布时间：2026-12-02 18:54
@@ -878,7 +998,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 12. 港澳牛总 / 2026336
+### 16. 港澳牛总 / 2026336
 标题：澳门〈七肖中特〉
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384142&type=3
 发布时间：2026-12-02 18:46
@@ -888,7 +1008,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 13. 暗号好 / 2026336
+### 17. 暗号好 / 2026336
 标题：特在此中有长期见证跟必赚👇
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383936&type=3
 发布时间：2026-12-02 17:57
@@ -898,7 +1018,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 14. 中发大大大大 / 2026336
+### 18. 中发大大大大 / 2026336
 标题：336
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383864&type=3
 发布时间：2026-12-02 17:49
@@ -908,7 +1028,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 15. 上上签哦 / 2026336
+### 19. 上上签哦 / 2026336
 标题：杀肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3
 发布时间：2026-12-02 17:12
@@ -933,7 +1053,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 16. 卓楚赢 / 2026336
+### 20. 卓楚赢 / 2026336
 标题：杀肖统计（主杀多次）
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383554&type=3
 发布时间：2026-12-02 17:04
@@ -968,7 +1088,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
 
-### 17. 微笑美眉 / 2026336
+### 21. 微笑美眉 / 2026336
 标题：336杀肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382731&type=3
 发布时间：2026-12-02 16:39
@@ -1003,7 +1123,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
 
-### 18. 稳定特围 / 2026336
+### 22. 稳定特围 / 2026336
 标题：特肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377702&type=3
 发布时间：2026-12-02 16:39
@@ -1018,7 +1138,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 19. 没眼睇乱 / 2026336
+### 23. 没眼睇乱 / 2026336
 标题：自己记录一下，不要跟，不包中
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377517&type=3
 发布时间：2026-12-02 14:48
@@ -1033,7 +1153,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 20. 阿六哥 / 2026336
+### 24. 阿六哥 / 2026336
 标题：借鉴大师的
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382469&type=3
 发布时间：2026-12-02 14:35
@@ -1043,47 +1163,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 21. 潮州表 / 2026336
-标题：336期：公式综合资料
-来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
-发布时间：2026-12-02 14:24
-
-原文：
-> 共04次: 猪,xx
-未解析原因：unsupported or ambiguous play
-请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
-
-原文：
-> 共06次: 狗,羊,
-未解析原因：unsupported or ambiguous play
-请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
-
-原文：
-> 共09次: 蛇,猴,
-未解析原因：unsupported or ambiguous play
-请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
-
-原文：
-> 共10次: 马,鼠,
-未解析原因：unsupported or ambiguous play
-请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
-
-原文：
-> 共12次: 兔,虎,牛,
-未解析原因：unsupported or ambiguous play
-请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
-
-原文：
-> 共13次: 鸡,
-未解析原因：unsupported or ambiguous play
-请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
-
-原文：
-> 共17次: 龙,xx
-未解析原因：unsupported or ambiguous play
-请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
-
-### 22. 星际黑洞 / 2026336
+### 25. 星际黑洞 / 2026336
 标题：特肖～个人心水 自娱自乐！！！
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382464&type=3
 发布时间：2026-12-02 14:24
@@ -1093,7 +1173,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 23. 潮州表 / 2026336
+### 26. 潮州表 / 2026336
 标题：336期：选17条公式杀肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382456&type=3
 发布时间：2026-12-02 14:24
@@ -1138,7 +1218,47 @@
 未解析原因：unsupported or ambiguous play
 请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
 
-### 24. 求求其其 / 2026336
+### 27. 潮州表 / 2026336
+标题：336期：公式综合资料
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382465&type=3
+发布时间：2026-12-02 14:24
+
+原文：
+> 共04次: 猪,xx
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 共06次: 狗,羊,
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 共09次: 蛇,猴,
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 共10次: 马,鼠,
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 共12次: 兔,虎,牛,
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 共13次: 鸡,
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+原文：
+> 共17次: 龙,xx
+未解析原因：unsupported or ambiguous play
+请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
+
+### 28. 求求其其 / 2026336
 标题：七肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11382146&type=3
 发布时间：2026-12-02 13:04
@@ -1148,7 +1268,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 25. 一个人好 / 2026336
+### 29. 一个人好 / 2026336
 标题：穷人买码《盈利1:0》中三项，三肖也中。 每期有盈利算中
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377466&type=3
 发布时间：2026-12-02 12:31
@@ -1158,7 +1278,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 26. 一岁一枯荣 / 2026336
+### 30. 一岁一枯荣 / 2026336
 标题：336期家野四肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11380723&type=3
 发布时间：2026-12-02 08:24
@@ -1168,7 +1288,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 27. 赖赖赖 / 2026336
+### 31. 赖赖赖 / 2026336
 标题：生肖，行数，头数，平肖公式
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378167&type=3
 发布时间：2026-12-02 01:44
@@ -1188,7 +1308,7 @@
 未解析原因：duplicate author/equal priority earlier source
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 28. 顺财神来我家门 / 2026336
+### 32. 顺财神来我家门 / 2026336
 标题：336期六肖特肖猪羊牛蛇猴狗
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378209&type=3
 发布时间：2026-12-02 01:44
@@ -1198,7 +1318,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 29. 姹紫嫣 / 2026336
+### 33. 姹紫嫣 / 2026336
 标题：336期：家野三肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378047&type=3
 发布时间：2026-12-02 00:10
@@ -1208,7 +1328,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 30. 幕后神秘人 / 2026336
+### 34. 幕后神秘人 / 2026336
 标题：336期： 绝杀一肖一尾一头
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378036&type=3
 发布时间：2026-12-02 00:07
@@ -1218,7 +1338,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 31. 古月哥欠 / 2026336
+### 35. 古月哥欠 / 2026336
 标题：336期：古月哥欠（家野）六肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378035&type=3
 发布时间：2026-12-02 00:07
@@ -1228,7 +1348,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 32. 藕断丝连 / 2026336
+### 36. 藕断丝连 / 2026336
 标题：336期：五肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378031&type=3
 发布时间：2026-12-02 00:06
@@ -1238,7 +1358,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 33. 借花献佛 / 2026336
+### 37. 借花献佛 / 2026336
 标题：336期：五肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378024&type=3
 发布时间：2026-12-02 00:03
@@ -1248,7 +1368,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 34. 如火如荼 / 2026336
+### 38. 如火如荼 / 2026336
 标题：336期：黑白肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378014&type=3
 发布时间：2026-12-02 00:01
@@ -1263,7 +1383,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 35. 花枝招展 / 2026336
+### 39. 花枝招展 / 2026336
 标题：336期：三肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378010&type=3
 发布时间：2026-12-02 00:00
@@ -1273,7 +1393,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 36. 荆棘丛生 / 2026336
+### 40. 荆棘丛生 / 2026336
 标题：336期：四肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378009&type=3
 发布时间：2026-12-02 00:00
@@ -1283,7 +1403,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 37. 黄粱美梦 / 2026336
+### 41. 黄粱美梦 / 2026336
 标题：336期：三肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378008&type=3
 发布时间：2026-12-01 23:59
@@ -1293,7 +1413,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 38. 草木皆兵 / 2026336
+### 42. 草木皆兵 / 2026336
 标题：336期：吉美凶丑肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378004&type=3
 发布时间：2026-12-01 23:59
@@ -1303,7 +1423,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 39. 赢两千万 / 2026336
+### 43. 赢两千万 / 2026336
 标题：336期：前后肖，姐妹们，快去下注
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377978&type=3
 发布时间：2026-12-01 23:51
@@ -1318,7 +1438,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：请确认前肖、后肖的完整定义，以及加号后生肖如何合并；是否应展开为八肖？
 
-### 40. 咿呀呦 / 2026336
+### 44. 咿呀呦 / 2026336
 标题：336期：左右，直接下注的好料
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377969&type=3
 发布时间：2026-12-01 23:44
@@ -1333,7 +1453,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 41. 阅读拟定 / 2026336
+### 45. 阅读拟定 / 2026336
 标题：336期:五肖,实力见证准
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377964&type=3
 发布时间：2026-12-01 23:41
@@ -1343,7 +1463,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 42. 阿斯利康 / 2026336
+### 46. 阿斯利康 / 2026336
 标题：336期:四肖，小围
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377949&type=3
 发布时间：2026-12-01 23:36
@@ -1353,7 +1473,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 43. 周星驰啊 / 2026336
+### 47. 周星驰啊 / 2026336
 标题：336期：星爷『单双四肖』
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377946&type=3
 发布时间：2026-12-01 23:36
@@ -1363,7 +1483,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 44. 密封罐 / 2026336
+### 48. 密封罐 / 2026336
 标题：336期前后中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377944&type=3
 发布时间：2026-12-01 23:35
@@ -1378,7 +1498,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：请确认前肖、后肖的完整定义，以及加号后生肖如何合并；是否应展开为八肖？
 
-### 45. 拟定蒂娜 / 2026336
+### 49. 拟定蒂娜 / 2026336
 标题：336期天地肖爆特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377942&type=3
 发布时间：2026-12-01 23:35
@@ -1393,7 +1513,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 46. 顺米来 / 2026336
+### 50. 顺米来 / 2026336
 标题：336期吉美凶丑
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377940&type=3
 发布时间：2026-12-01 23:34
@@ -1403,7 +1523,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 47. 恋恋风景 / 2026336
+### 51. 恋恋风景 / 2026336
 标题：336期黑白，开完奖就更新！
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377936&type=3
 发布时间：2026-12-01 23:33
@@ -1418,7 +1538,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 48. 闻人钰 / 2026336
+### 52. 闻人钰 / 2026336
 标题：336期六肖，你们搏了吗
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377934&type=3
 发布时间：2026-12-01 23:33
@@ -1428,7 +1548,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 49. 旧巷里的旧少年 / 2026336
+### 53. 旧巷里的旧少年 / 2026336
 标题：336期日夜，你跟买了吗
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377924&type=3
 发布时间：2026-12-01 23:30
@@ -1443,7 +1563,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 50. 都是逆风 / 2026336
+### 54. 都是逆风 / 2026336
 标题：单双二肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377917&type=3
 发布时间：2026-12-01 23:29
@@ -1458,7 +1578,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 51. 眉眼一袭温良 / 2026336
+### 55. 眉眼一袭温良 / 2026336
 标题：336期：笔墨纸砚肖，有缘千里来相会,无缘对面不相逢
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377909&type=3
 发布时间：2026-12-01 23:27
@@ -1468,7 +1588,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 52. 凉风有信 / 2026336
+### 56. 凉风有信 / 2026336
 标题：336期...风雨雷电肖...★★...
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377908&type=3
 发布时间：2026-12-01 23:27
@@ -1478,7 +1598,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 53. 雁南飞 / 2026336
+### 57. 雁南飞 / 2026336
 标题：336期：肉菜草肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377907&type=3
 发布时间：2026-12-01 23:26
@@ -1488,7 +1608,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 54. 我该如何存在 / 2026336
+### 58. 我该如何存在 / 2026336
 标题：336期四季生肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377906&type=3
 发布时间：2026-12-01 23:26
@@ -1498,7 +1618,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 55. 鹤归孤山 / 2026336
+### 59. 鹤归孤山 / 2026336
 标题：336期琴棋书画肖，姐妹们，靠它好过靠男人
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377905&type=3
 发布时间：2026-12-01 23:26
@@ -1508,7 +1628,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 56. 背着棺材跳舞 / 2026336
+### 60. 背着棺材跳舞 / 2026336
 标题：336期精选左右肖思考人生
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377903&type=3
 发布时间：2026-12-01 23:25
@@ -1518,7 +1638,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 57. 暮雨而桐 / 2026336
+### 61. 暮雨而桐 / 2026336
 标题：336期:文武肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377900&type=3
 发布时间：2026-12-01 23:24
@@ -1528,7 +1648,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 58. 几番春秋 / 2026336
+### 62. 几番春秋 / 2026336
 标题：336期:肥瘦肖，姐妹们，下注他，不用靠人
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377898&type=3
 发布时间：2026-12-01 23:24
@@ -1538,7 +1658,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 59. 星星打烊 / 2026336
+### 63. 星星打烊 / 2026336
 标题：336期:大小肖，一夜致富的好料，兄弟们下注吗
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377897&type=3
 发布时间：2026-12-01 23:24
@@ -1548,7 +1668,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 60. 和云相伴 / 2026336
+### 64. 和云相伴 / 2026336
 标题：336期前肖后肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377896&type=3
 发布时间：2026-12-01 23:23
@@ -1558,7 +1678,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：请确认前肖、后肖的完整定义，以及加号后生肖如何合并；是否应展开为八肖？
 
-### 61. 相思入骨 / 2026336
+### 65. 相思入骨 / 2026336
 标题：336期:日肖夜肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377895&type=3
 发布时间：2026-12-01 23:23
@@ -1568,7 +1688,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 62. 该怎样生活 / 2026336
+### 66. 该怎样生活 / 2026336
 标题：336期:胆大小肖，要致富就冲呀，兄弟们
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377893&type=3
 发布时间：2026-12-01 23:23
@@ -1578,7 +1698,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 63. 一缕墨香 / 2026336
+### 67. 一缕墨香 / 2026336
 标题：336期:单笔双笔肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377891&type=3
 发布时间：2026-12-01 23:22
@@ -1588,7 +1708,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 64. 凉兮清婉丽 / 2026336
+### 68. 凉兮清婉丽 / 2026336
 标题：336期:男女肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377889&type=3
 发布时间：2026-12-01 23:22
@@ -1598,7 +1718,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 65. 定格我的天空 / 2026336
+### 69. 定格我的天空 / 2026336
 标题：336期:白黑肖(免费已公开）
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377887&type=3
 发布时间：2026-12-01 23:22
@@ -1608,7 +1728,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 66. 长欢久安 / 2026336
+### 70. 长欢久安 / 2026336
 标题：336期:天地肖，搏一搏，单车变摩托
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377885&type=3
 发布时间：2026-12-01 23:21
@@ -1618,7 +1738,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 67. 不再回头 / 2026336
+### 71. 不再回头 / 2026336
 标题：336期:阴阳肖，这份料我跟踪来下注，跟大家分享。
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377884&type=3
 发布时间：2026-12-01 23:21
@@ -1628,7 +1748,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 68. 不在乎又如何 / 2026336
+### 72. 不在乎又如何 / 2026336
 标题：336期:美丑肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377883&type=3
 发布时间：2026-12-01 23:21
@@ -1638,7 +1758,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 69. 夏末的清风 / 2026336
+### 73. 夏末的清风 / 2026336
 标题：336期:5肖，看好跟点
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377882&type=3
 发布时间：2026-12-01 23:21
@@ -1648,7 +1768,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 70. 香山论坛 / 2026336
+### 74. 香山论坛 / 2026336
 标题：香山论坛 (6+1肖)
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377877&type=3
 发布时间：2026-12-01 23:19
@@ -1658,7 +1778,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 71. 故事主角 / 2026336
+### 75. 故事主角 / 2026336
 标题：336期精选平特一肖思考人生
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377869&type=3
 发布时间：2026-12-01 23:17
@@ -1668,7 +1788,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 72. 边缘人 / 2026336
+### 76. 边缘人 / 2026336
 标题：336期:〖五肖〗推荐五肖,实力见证准
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377858&type=3
 发布时间：2026-12-01 23:13
@@ -1678,7 +1798,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 73. 苍天赚钱 / 2026336
+### 77. 苍天赚钱 / 2026336
 标题：336期:平特一肖 已更新
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377836&type=3
 发布时间：2026-12-01 23:07
@@ -1688,7 +1808,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 74. 白眼小公主 / 2026336
+### 78. 白眼小公主 / 2026336
 标题：336期：小公主实力杀三肖值得期待
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377827&type=3
 发布时间：2026-12-01 23:06
@@ -1698,7 +1818,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 75. 阿姨挣钱花 / 2026336
+### 79. 阿姨挣钱花 / 2026336
 标题：336期四肖爆特 必准
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377825&type=3
 发布时间：2026-12-01 23:06
@@ -1708,7 +1828,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 76. 风花雪月 / 2026336
+### 80. 风花雪月 / 2026336
 标题：336期:四肖≦四肖≧
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377817&type=3
 发布时间：2026-12-01 23:05
@@ -1718,7 +1838,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 77. 一个小目标 / 2026336
+### 81. 一个小目标 / 2026336
 标题：336期五肖，看好一起来下注
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377808&type=3
 发布时间：2026-12-01 23:05
@@ -1728,7 +1848,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 78. 港澳牛总 / 2026336
+### 82. 港澳牛总 / 2026336
 标题：澳门〈平特一肖〉
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377440&type=3
 发布时间：2026-12-01 22:57
@@ -1738,7 +1858,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 79. 阁阁閤 / 2026336
+### 83. 阁阁閤 / 2026336
 标题：336期 澳彩公式九肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377459&type=3
 发布时间：2026-12-01 22:56
@@ -1748,27 +1868,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 80. 命运六合 / 2026336
-标题：命运
-来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377461&type=3
-发布时间：2026-12-01 22:56
-
-原文：
-> 336期，虎蛇猴牛马猪
-未解析原因：unsupported or ambiguous play
-请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
-
-### 81. 十四码围特 / 2026336
-标题：已更新
-来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377491&type=3
-发布时间：2026-12-01 22:56
-
-原文：
-> 336期:龙兔虎牛鼠猪狗猴羊
-未解析原因：unsupported or ambiguous play
-请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
-
-### 82. 姐就不淑女 / 2026336
+### 84. 姐就不淑女 / 2026336
 标题：自用记录勿参
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377561&type=3
 发布时间：2026-12-01 22:55
@@ -1798,7 +1898,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这些数字表示推荐次数还是被杀次数？哪些档位才是最终推荐或排除的生肖？
 
-### 83. 物都是你 / 2026336
+### 85. 物都是你 / 2026336
 标题：单双二肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377625&type=3
 发布时间：2026-12-01 22:34
@@ -1808,7 +1908,7 @@
 未解析原因：unsupported or ambiguous play
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 84. 贝贝丹丹 / 2026336
+### 86. 贝贝丹丹 / 2026336
 标题：澳门彩336期：¥大数据¥杀肖¥
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378562&type=3
 发布时间：2026-12-02 12:28
@@ -1833,7 +1933,7 @@
 未解析原因：superseded_by_same_author_higher_priority
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 85. 叶落归根 / 2026336
+### 87. 叶落归根 / 2026336
 标题：港澳百家网【家畜ＶＳ野兽】
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377737&type=3
 发布时间：2026-12-01 22:50
@@ -1843,7 +1943,7 @@
 未解析原因：missing or conflicting named-group definitions
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 86. 时来运赚 / 2026336
+### 88. 时来运赚 / 2026336
 标题：原创公式九肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377452&type=3
 发布时间：2026-12-02 11:55
@@ -1853,7 +1953,7 @@
 未解析原因：unknown or unverified mode
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 87. 發財沙发 / 2026336
+### 89. 發財沙发 / 2026336
 标题：澳门彩336期：¥大数据¥杀肖¥
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378113&type=3
 发布时间：2026-12-02 01:44
@@ -1878,7 +1978,7 @@
 未解析原因：superseded_by_same_author_higher_priority
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 88. 阳光下的真实 / 2026336
+### 90. 阳光下的真实 / 2026336
 标题：336期：家禽+野兽 已更新
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377938&type=3
 发布时间：2026-12-01 23:34
@@ -1888,7 +1988,47 @@
 未解析原因：missing or conflicting named-group definitions
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 89. 无情哈拉少 / 2026336
+### 91. 勤奋的毛毛姐 / 2026336
+标题：336期杀一肖6肖中特
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377455&type=3
+发布时间：2026-12-02 20:03
+
+原文：
+> 336期杀一肖【猴】开？
+未解析原因：superseded_by_same_author_higher_priority
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+### 92. 烟花烂漫 / 2026336
+标题：澳门七肖
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384333&type=3
+发布时间：2026-12-02 20:03
+
+原文：
+> 澳门七肖 | 334特肖 鸡龙猪马蛇虎鼠 开羊❌
+未解析原因：source line names another issue
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+原文：
+> 澳门七肖 | 335特肖 兔鸡狗鼠马猴虎 开鸡2肖中
+未解析原因：source line names another issue
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+原文：
+> 333特肖 兔牛鸡猴龙鼠狗 开鼠6肖中
+未解析原因：source line names another issue
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+### 93. 释然吖 / 2026336
+标题：🔥🔥🔥六肖中特🔥🔥🔥自用记录
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11384395&type=3
+发布时间：2026-12-02 20:03
+
+原文：
+> 🔥🔥🔥六肖中特🔥🔥🔥自用记录 | 336期：牛,虎,兔,蛇,龙,猴 开？？
+未解析原因：superseded_by_same_author_higher_priority
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+### 94. 无情哈拉少 / 2026336
 标题：336期：红蓝绿肖中特
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378048&type=3
 发布时间：2026-12-02 00:10
@@ -1903,7 +2043,7 @@
 未解析原因：unknown or unverified mode
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 90. 王道人 / 2026336
+### 95. 王道人 / 2026336
 标题：336期：一份九肖选三肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378044&type=3
 发布时间：2026-12-02 00:09
@@ -1918,7 +2058,7 @@
 未解析原因：superseded_by_same_author_higher_priority
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 91. 瓜熟蒂落 / 2026336
+### 96. 瓜熟蒂落 / 2026336
 标题：336期：精品六肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377991&type=3
 发布时间：2026-12-01 23:55
@@ -1928,7 +2068,7 @@
 未解析原因：duplicate author/equal priority earlier source
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 92. 司法部 / 2026336
+### 97. 司法部 / 2026336
 标题：336期:五肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377957&type=3
 发布时间：2026-12-01 23:39
@@ -1938,7 +2078,7 @@
 未解析原因：declared zodiac count does not match picks
 请确认：玩法标注的生肖数量与正文不一致，请确认实际入选生肖及数量。
 
-### 93. 长青诗 / 2026336
+### 98. 长青诗 / 2026336
 标题：336期六肖，期期中这么简单就好
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377932&type=3
 发布时间：2026-12-01 23:32
@@ -1948,7 +2088,7 @@
 未解析原因：unknown or unverified mode
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 94. 红颜情断肠 / 2026336
+### 99. 红颜情断肠 / 2026336
 标题：336期红蓝绿肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377904&type=3
 发布时间：2026-12-01 23:25
@@ -1958,7 +2098,7 @@
 未解析原因：unknown or unverified mode
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 95. 觅青森 / 2026336
+### 100. 觅青森 / 2026336
 标题：336期实力打造独合肖，兄弟姐妹致富的好帮手
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377902&type=3
 发布时间：2026-12-01 23:25
@@ -1968,7 +2108,7 @@
 未解析原因：complementary zodiac group not selected for this issue
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 96. 心头的小情儿 / 2026336
+### 101. 心头的小情儿 / 2026336
 标题：336期:有无生肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377901&type=3
 发布时间：2026-12-01 23:25
@@ -1978,13 +2118,23 @@
 未解析原因：complementary zodiac group not selected for this issue
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
-### 97. 王道人 / 2026336
+### 102. 王道人 / 2026336
 标题：336期：一份九肖选三肖
 来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377832&type=3
 发布时间：2026-12-01 23:07
 
 原文：
 > 九肖:猴牛马兔羊龙狗猪鼠，六肖:猴牛马兔羊龙，三肖:猴牛马开：？？？
+未解析原因：superseded_by_same_author_higher_priority
+请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
+
+### 103. 青瓜心水 / 2026336
+标题：青瓜原创（绝杀一肖）9连准
+来源：https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377456&type=3
+发布时间：2026-12-01 22:57
+
+原文：
+> 336期绝杀一肖《龙》
 未解析原因：superseded_by_same_author_higher_priority
 请确认：这部分是推荐、杀码还是其他玩法？请说明实际入选或排除的生肖及转换规则。
 
