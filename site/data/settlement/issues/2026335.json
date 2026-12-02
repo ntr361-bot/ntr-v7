@@ -225,6 +225,21 @@
     }
   },
   "ledger_sync": {
-    "state": "pending"
+    "state": "partial",
+    "verified_models": [
+      "v65-50",
+      "v65-100",
+      "v65-all",
+      "v65-auto",
+      "v7",
+      "v7-auto",
+      "special-rule",
+      "comprehensive",
+      "ensemble",
+      "meta-combined",
+      "meta-model"
+    ],
+    "checked_at": "2026-12-02T12:27:26.403738+00:00",
+    "errors": {}
   }
 }
