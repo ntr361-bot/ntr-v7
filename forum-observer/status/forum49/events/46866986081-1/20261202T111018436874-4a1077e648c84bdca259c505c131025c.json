@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46866986081",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866986081",
+  "updated_at": "2026-12-02T11:10:18.436874+00:00",
+  "error": null,
+  "valid_materials": 93,
+  "valid_authors": 93,
+  "successful_post_opens": 361,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 824,
+      "attempted": 222,
+      "opened": 221,
+      "extracted": 220,
+      "completed": 221
+    }
+  },
+  "article_texts_extracted": 360,
+  "article_details_completed": 361,
+  "last_verified_post": {
+    "author": "大象鼻子长",
+    "url": "https://49217.com/#/corpusdetail?id=43098350&type=3",
+    "verified_at": "2026-12-02T11:10:17.505467+00:00",
+    "text_length": 742,
+    "text_sha256": "3789f8462bab114681b06942f17c0b6db23d1c72d6737c41671bc46897f440ef"
+  },
+  "last_attempted_post": {
+    "author": "半生悟",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43097992&type=3",
+    "attempt_index": 362
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T11:07:35.564407+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 360,
+  "stage": "detail: 半生悟 336期:澳三肖",
+  "progress_updated_at": "2026-12-02T11:10:17.864978+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
