@@ -1,108 +1,107 @@
 {
   "schema_version": 1,
-  "issue": "2026334",
-  "attempts": 2,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46438197766",
-  "checked_at": "2026-11-30T14:23:59.249109+00:00",
-  "last_settlement_at": "2026-11-30T14:23:59.249109+00:00",
+  "issue": "2026335",
+  "attempts": 1,
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46793574934",
+  "checked_at": "2026-12-02T02:16:29.727372+00:00",
+  "last_settlement_at": "2026-12-02T02:16:29.727372+00:00",
   "draw_confirmed": true,
-  "expected_count": 12,
-  "settled_count": 12,
+  "expected_count": 13,
+  "settled_count": 11,
   "models": [
     {
       "id": "v65-50",
       "label": "50期",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "v65-100",
       "label": "100期",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "v65-all",
       "label": "全部历史",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "v65-auto",
       "label": "自动学习V6.5",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "v7",
       "label": "整合V7",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "special-rule",
       "label": "特别规律",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "ensemble",
       "label": "集成预测",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "24"
+      "actual": "鸡",
+      "special_number": "22"
     },
     {
       "id": "forum-observer",
       "label": "118论坛模型",
-      "state": "settled",
-      "digest": "ed9a020b834c15939e8b120577e1452bc39ec697f9cf282f95f5e969f38f196f",
-      "actual": "羊",
-      "rank": 9,
-      "top6_hit": false,
-      "author_statistics": "skipped"
+      "state": "failed",
+      "reason": "valid_pre_draw_collection_missing"
     },
     {
       "id": "forum49",
       "label": "49论坛模型",
-      "state": "settled",
-      "digest": "beca9c4c72f7ae753c8f65999d5e29724735eac37d67f5f7d8d3d790ae63dcfe",
-      "actual": "羊",
-      "rank": 3,
-      "top6_hit": true,
-      "author_statistics": "skipped"
+      "state": "failed",
+      "reason": "valid_pre_draw_collection_missing"
     },
     {
-      "id": "meta-legacy",
-      "label": "META 旧版单轨",
+      "id": "meta-model",
+      "label": "META A组",
       "state": "settled",
-      "actual": "羊",
+      "actual": "鸡",
+      "top6_hit": false
+    },
+    {
+      "id": "meta-combined",
+      "label": "META B组",
+      "state": "settled",
+      "actual": "鸡",
       "top6_hit": false
     }
   ],
   "new_forum_settlements": {
-    "forum-observer": 1,
-    "forum49": 1
+    "forum-observer": 0,
+    "forum49": 0
   },
   "historical_findings": {
     "v65-50": {
@@ -210,7 +209,8 @@
       "2026325": "snapshot_missing",
       "2026326": "snapshot_missing",
       "2026327": "snapshot_missing",
-      "2026331": "snapshot_missing"
+      "2026331": "snapshot_missing",
+      "2026335": "valid_pre_draw_collection_missing"
     },
     "forum49": {
       "2026316": "snapshot_missing",
@@ -220,26 +220,11 @@
       "2026325": "snapshot_missing",
       "2026327": "snapshot_missing",
       "2026329": "snapshot_missing",
-      "2026331": "snapshot_missing"
+      "2026331": "snapshot_missing",
+      "2026335": "valid_pre_draw_collection_missing"
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-50",
-      "v65-100",
-      "v65-all",
-      "v65-auto",
-      "v7",
-      "v7-auto",
-      "special-rule",
-      "comprehensive",
-      "ensemble",
-      "meta-legacy"
-    ],
-    "checked_at": "2026-11-30T14:24:06.140133+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
