@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026336",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46866974820",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866974820",
-  "updated_at": "2026-12-02T11:02:59.720119+00:00",
+  "updated_at": "2026-12-02T11:04:03.198526+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 1,
+  "valid_authors": 1,
+  "successful_post_opens": 7,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 54,
+      "attempted": 8,
+      "opened": 7,
+      "extracted": 7,
+      "completed": 7
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 478,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 7,
+  "article_details_completed": 7,
+  "last_verified_post": {
+    "author": "节外生枝",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377748&type=3",
+    "verified_at": "2026-12-02T11:04:03.050297+00:00",
+    "text_length": 163,
+    "text_sha256": "96cfb4483558afc427cd10f1c5b5d4f600381864353f623422695a8f4d25622a"
+  },
+  "last_attempted_post": {
+    "author": "春兰秋菊",
+    "is_featured": true,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377747&type=3",
+    "attempt_index": 8
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 68",
-  "progress_updated_at": "2026-12-02T11:02:59.695791+00:00",
+  "raw_count": 7,
+  "stage": "detail: 春兰秋菊 港澳百家网【必中三头中特】",
+  "progress_updated_at": "2026-12-02T11:04:03.069564+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
