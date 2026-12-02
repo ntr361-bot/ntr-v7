@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46881274449",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881274449",
+  "updated_at": "2026-12-02T12:47:45.041669+00:00",
+  "error": null,
+  "valid_materials": 174,
+  "valid_authors": 174,
+  "successful_post_opens": 790,
+  "article_details": {
+    "featured": {
+      "queued": 112,
+      "attempted": 112,
+      "opened": 112,
+      "extracted": 112,
+      "completed": 112
+    },
+    "ordinary": {
+      "queued": 800,
+      "attempted": 679,
+      "opened": 678,
+      "extracted": 675,
+      "completed": 678
+    }
+  },
+  "article_texts_extracted": 787,
+  "article_details_completed": 790,
+  "last_verified_post": {
+    "author": "鸿卷长篇",
+    "url": "https://49217.com/#/corpusdetail?id=43096885&type=3",
+    "verified_at": "2026-12-02T12:47:42.852420+00:00",
+    "text_length": 46,
+    "text_sha256": "1002bf7d0948e833a2b8df4c5421e54aefa013bae02d0cca570e5f2767b90b7b"
+  },
+  "last_attempted_post": {
+    "author": "梦归所梦",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43096884&type=3",
+    "attempt_index": 791
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:34:43.645344+00:00",
+      "featured_queued": 112,
+      "featured_attempted": 112,
+      "featured_completed": 112
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 787,
+  "stage": "detail: 梦归所梦 二肖，中不中看运气了",
+  "progress_updated_at": "2026-12-02T12:47:43.980219+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 3
+  },
+  "coverage_label": null
+}
