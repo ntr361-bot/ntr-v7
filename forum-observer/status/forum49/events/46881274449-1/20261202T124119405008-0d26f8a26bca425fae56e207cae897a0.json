@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46881274449",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881274449",
+  "updated_at": "2026-12-02T12:41:19.405008+00:00",
+  "error": null,
+  "valid_materials": 122,
+  "valid_authors": 122,
+  "successful_post_opens": 531,
+  "article_details": {
+    "featured": {
+      "queued": 112,
+      "attempted": 112,
+      "opened": 112,
+      "extracted": 112,
+      "completed": 112
+    },
+    "ordinary": {
+      "queued": 800,
+      "attempted": 420,
+      "opened": 419,
+      "extracted": 417,
+      "completed": 419
+    }
+  },
+  "article_texts_extracted": 529,
+  "article_details_completed": 531,
+  "last_verified_post": {
+    "author": "山水竹林",
+    "url": "https://49217.com/#/corpusdetail?id=43098534&type=3",
+    "verified_at": "2026-12-02T12:41:18.367170+00:00",
+    "text_length": 23,
+    "text_sha256": "f3b38f867962353eaaf82710d61206b900b521d058b70336b0b8621245f65a75"
+  },
+  "last_attempted_post": {
+    "author": "雪飘花已落",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43098479&type=3",
+    "attempt_index": 532
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:34:43.645344+00:00",
+      "featured_queued": 112,
+      "featured_attempted": 112,
+      "featured_completed": 112
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 529,
+  "stage": "detail: 雪飘花已落 七肖中特，跟反随意",
+  "progress_updated_at": "2026-12-02T12:41:19.038448+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 2
+  },
+  "coverage_label": null
+}
