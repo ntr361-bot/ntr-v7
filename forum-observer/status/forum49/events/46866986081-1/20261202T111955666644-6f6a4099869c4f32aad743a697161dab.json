@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46866986081",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866986081",
+  "updated_at": "2026-12-02T11:19:55.666644+00:00",
+  "error": null,
+  "valid_materials": 175,
+  "valid_authors": 175,
+  "successful_post_opens": 898,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 824,
+      "attempted": 758,
+      "opened": 758,
+      "extracted": 755,
+      "completed": 758
+    }
+  },
+  "article_texts_extracted": 895,
+  "article_details_completed": 898,
+  "last_verified_post": {
+    "author": "一点一撇一捺",
+    "url": "https://49217.com/#/corpusdetail?id=43095622&type=3",
+    "verified_at": "2026-12-02T11:19:55.060949+00:00",
+    "text_length": 247,
+    "text_sha256": "3e960d4502a867b6ea95503050d0c1c307dab21f9e04bf25b59fc578cdfc1e09"
+  },
+  "last_attempted_post": {
+    "author": "一点一撇一捺",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43095622&type=3",
+    "attempt_index": 898
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T11:07:35.564407+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 895,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-02T11:19:55.385698+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 3
+  },
+  "coverage_label": null
+}
