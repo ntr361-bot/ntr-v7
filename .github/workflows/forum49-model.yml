@@ -1,11 +1,10 @@
 name: 49论坛模型 collection
-run-name: ${{ inputs.request_id && format('Forum 49 {0} manual#{1}', inputs.mode, inputs.request_id) || (github.event_name == 'workflow_dispatch' && format('Forum 49 {0}', inputs.mode || 'collect')) || (github.event_name == 'schedule' && format('Forum 49 scheduled {0}', (github.event.schedule == '0 13 * * *' || github.event.schedule == '5 13 * * *') && 'freeze' || 'collect')) || '49论坛模型 collection' }}
+run-name: ${{ inputs.request_id && format('Forum 49 {0} manual#{1}', inputs.mode, inputs.request_id) || format('Forum 49 {0}', inputs.mode || 'collect') }}
 # 49图库 高手论坛 (Macau only).
 # Reuses the 118论坛模型 collector, parser and freeze/settle cycle unchanged
 # (>=6 zodiac, kill-zodiac, one material per author; AGENTS.md 1-10), with its
 # own archive forum-observer/forum49/ and feed site/data/forum49/.
 #   mode=collect : explicit request -> replaceable current-issue draft (never a freeze).
-#   mode=freeze  : explicit request -> immutable current-issue draft
 #   mode=settle  : forward legacy manual requests to unified settlement
 # Never touches 118's archive/feed, D1 or formal V7.
 on:
@@ -16,7 +15,7 @@ on:
         required: false
         default: ''
       mode:
-        description: collect | freeze | settle
+        description: Collect or forward to unified settlement
         type: choice
         options: [collect, settle]
         required: false
@@ -37,13 +36,6 @@ on:
         description: Skip when an existing current-issue draft is present
         required: false
         default: 'false'
-  # Independent backup trigger. This branch must be based on deployed main,
-  # and its marker commit must start with trigger(forum49-collect):.
-  # Never listen to main pushes; those include other models' artifacts.
-  push:
-    branches: [forum49-trigger]
-    paths:
-      - 'forum-observer/triggers/forum49/**'
 permissions:
   contents: write
   actions: read
@@ -53,7 +45,7 @@ defaults:
 jobs:
   forum49-cycle:
     # Collection, freeze and settlement are separate jobs.
-    if: ${{ (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode != 'settle') || (github.event_name == 'push' && (startsWith(github.event.head_commit.message, 'trigger(forum49-collect):') || startsWith(github.event.head_commit.message, 'trigger(forum49-freeze):')))) && !((github.event_name == 'workflow_dispatch' && inputs.mode == 'freeze') || (github.event_name == 'schedule' && (github.event.schedule == '0 13 * * *' || github.event.schedule == '5 13 * * *')) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'trigger(forum49-freeze):'))) }}
+    if: inputs.mode == 'collect'
     runs-on: ubuntu-latest
     timeout-minutes: 85
     concurrency:
@@ -70,7 +62,6 @@ jobs:
 
       - name: Decide current-issue collection
         id: collection-gate
-        if: ${{ (github.event_name == 'workflow_dispatch' && (inputs.mode || 'collect') == 'collect') || (github.event_name == 'schedule' && github.event.schedule != '0 13 * * *' && github.event.schedule != '5 13 * * *') || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'trigger(forum49-collect):')) }}
         env:
           F49_SKIP_IF_COLLECTED: ${{ github.event_name != 'workflow_dispatch' && 'true' || inputs.skip_if_collected || 'false' }}
         run: python -m forum_observer.schedule --archive forum49 --github-output "$GITHUB_OUTPUT" --forum49-collect-gate

@@ -52,7 +52,7 @@ def draft_is_current_evening(data, issue, now, since=None):
     return (
         captured_local.date() == local.date()
         and current_issue(captured_local) == issue
-        and (captured_local.hour, captured_local.minute) >= (EVENING_START if since is None else since)
+        and (EVENING_START if since is None else since) <= (captured_local.hour, captured_local.minute) < COLLECTION_CUTOFF
     )
 
 
