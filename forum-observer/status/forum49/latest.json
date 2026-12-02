@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026336",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "46866986081",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866986081",
-  "updated_at": "2026-12-02T11:06:00.787635+00:00",
+  "updated_at": "2026-12-02T11:07:05.212924+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 26,
+  "valid_authors": 26,
+  "successful_post_opens": 91,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 140,
+      "attempted": 92,
+      "opened": 91,
+      "extracted": 91,
+      "completed": 91
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 824,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 91,
+  "article_details_completed": 91,
+  "last_verified_post": {
+    "author": "很准稳",
+    "url": "https://49217.com/#/corpusdetail?id=43091093&type=3",
+    "verified_at": "2026-12-02T11:07:04.910400+00:00",
+    "text_length": 72,
+    "text_sha256": "f7cad2b9ba6c9d64c854b8e113b6ec7d805562bffe605f413a5d88f1d7c3d82e"
+  },
+  "last_attempted_post": {
+    "author": "很准稳",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43096191&type=3",
+    "attempt_index": 92
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 195",
-  "progress_updated_at": "2026-12-02T11:06:00.255029+00:00",
+  "raw_count": 91,
+  "stage": "detail: 很准稳 精选双波中特",
+  "progress_updated_at": "2026-12-02T11:07:05.010523+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
