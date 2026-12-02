@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881262182",
-  "updated_at": "2026-12-02T12:30:31.978629+00:00",
+  "updated_at": "2026-12-02T12:31:35.760119+00:00",
   "error": null,
-  "valid_materials": 2,
-  "valid_authors": 2,
-  "successful_post_opens": 30,
+  "valid_materials": 28,
+  "valid_authors": 28,
+  "successful_post_opens": 136,
   "article_details": {
     "featured": {
       "queued": 54,
-      "attempted": 30,
-      "opened": 30,
-      "extracted": 30,
-      "completed": 30
+      "attempted": 54,
+      "opened": 54,
+      "extracted": 54,
+      "completed": 54
     },
     "ordinary": {
       "queued": 500,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 82,
+      "opened": 82,
+      "extracted": 82,
+      "completed": 82
     }
   },
-  "article_texts_extracted": 30,
-  "article_details_completed": 30,
+  "article_texts_extracted": 136,
+  "article_details_completed": 136,
   "last_verified_post": {
-    "author": "区政富",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377774&type=3",
-    "verified_at": "2026-12-02T12:30:31.957275+00:00",
-    "text_length": 68,
-    "text_sha256": "bbe08d521f03dd5354deadb95caddf0b0236e796d6c5257584ea88119bb62db3"
+    "author": "上上签哦",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3",
+    "verified_at": "2026-12-02T12:31:35.631440+00:00",
+    "text_length": 169,
+    "text_sha256": "0d14c9cb541c947cdac5ca72320add50379c58bdf74761a46c19b3ea5d121d6d"
   },
   "last_attempted_post": {
-    "author": "区政富",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11377774&type=3",
-    "attempt_index": 30
+    "author": "上上签哦",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383580&type=3",
+    "attempt_index": 136
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:30:45.100915+00:00",
+      "featured_queued": 54,
+      "featured_attempted": 54,
+      "featured_completed": 54
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 30,
+  "raw_count": 136,
   "stage": "detail_complete",
-  "progress_updated_at": "2026-12-02T12:30:31.974141+00:00",
+  "progress_updated_at": "2026-12-02T12:31:35.716683+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
