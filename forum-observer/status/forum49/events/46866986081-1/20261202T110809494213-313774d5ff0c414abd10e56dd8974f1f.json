@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46866986081",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866986081",
+  "updated_at": "2026-12-02T11:08:09.494213+00:00",
+  "error": null,
+  "valid_materials": 53,
+  "valid_authors": 53,
+  "successful_post_opens": 191,
+  "article_details": {
+    "featured": {
+      "queued": 140,
+      "attempted": 140,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 824,
+      "attempted": 52,
+      "opened": 51,
+      "extracted": 51,
+      "completed": 51
+    }
+  },
+  "article_texts_extracted": 191,
+  "article_details_completed": 191,
+  "last_verified_post": {
+    "author": "蒙新是耶",
+    "url": "https://49217.com/#/corpusdetail?id=43091618&type=3",
+    "verified_at": "2026-12-02T11:08:08.861809+00:00",
+    "text_length": 114,
+    "text_sha256": "e959a956ce548a5857d55c5797a2732e76f15b7b0714f28b7df00b1913c2fd22"
+  },
+  "last_attempted_post": {
+    "author": "山沟沟一枝花",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43099210&type=3",
+    "attempt_index": 192
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T11:07:35.564407+00:00",
+      "featured_queued": 140,
+      "featured_attempted": 140,
+      "featured_completed": 140
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 191,
+  "stage": "detail: 山沟沟一枝花 特肖中。 杀肖，供参考对错勿怪",
+  "progress_updated_at": "2026-12-02T11:08:09.031914+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
