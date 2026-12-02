@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46881274449",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881274449",
+  "updated_at": "2026-12-02T12:45:35.954998+00:00",
+  "error": null,
+  "valid_materials": 165,
+  "valid_authors": 165,
+  "successful_post_opens": 711,
+  "article_details": {
+    "featured": {
+      "queued": 112,
+      "attempted": 112,
+      "opened": 112,
+      "extracted": 112,
+      "completed": 112
+    },
+    "ordinary": {
+      "queued": 800,
+      "attempted": 599,
+      "opened": 599,
+      "extracted": 596,
+      "completed": 599
+    }
+  },
+  "article_texts_extracted": 708,
+  "article_details_completed": 711,
+  "last_verified_post": {
+    "author": "华山论彩",
+    "url": "https://49217.com/#/corpusdetail?id=43092694&type=3",
+    "verified_at": "2026-12-02T12:45:35.006280+00:00",
+    "text_length": 151,
+    "text_sha256": "15ac13ee681fe8ab6b3aee13296c0281ad71d660520c8d54cd75cca8f2cd4dde"
+  },
+  "last_attempted_post": {
+    "author": "华山论彩",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43092694&type=3",
+    "attempt_index": 711
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:34:43.645344+00:00",
+      "featured_queued": 112,
+      "featured_attempted": 112,
+      "featured_completed": 112
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 708,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-02T12:45:35.518760+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 3
+  },
+  "coverage_label": null
+}
