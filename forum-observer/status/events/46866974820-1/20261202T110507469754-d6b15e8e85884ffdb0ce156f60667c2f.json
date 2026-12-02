@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46866974820",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46866974820",
+  "updated_at": "2026-12-02T11:05:07.469754+00:00",
+  "error": null,
+  "valid_materials": 20,
+  "valid_authors": 20,
+  "successful_post_opens": 109,
+  "article_details": {
+    "featured": {
+      "queued": 54,
+      "attempted": 54,
+      "opened": 54,
+      "extracted": 54,
+      "completed": 54
+    },
+    "ordinary": {
+      "queued": 478,
+      "attempted": 56,
+      "opened": 55,
+      "extracted": 55,
+      "completed": 55
+    }
+  },
+  "article_texts_extracted": 109,
+  "article_details_completed": 109,
+  "last_verified_post": {
+    "author": "六公子",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383387&type=3",
+    "verified_at": "2026-12-02T11:05:06.944101+00:00",
+    "text_length": 219,
+    "text_sha256": "a1ce8878ed8669fcb0b88cfdafa8653d98fe51d9040c5ef653eaa149162aa106"
+  },
+  "last_attempted_post": {
+    "author": "好项目",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11383448&type=3",
+    "attempt_index": 110
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T11:04:29.921942+00:00",
+      "featured_queued": 54,
+      "featured_attempted": 54,
+      "featured_completed": 54
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 109,
+  "stage": "detail: 好项目 澳门开特",
+  "progress_updated_at": "2026-12-02T11:05:07.170699+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
