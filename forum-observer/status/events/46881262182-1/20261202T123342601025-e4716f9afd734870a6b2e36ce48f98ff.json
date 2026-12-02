@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46881262182",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881262182",
+  "updated_at": "2026-12-02T12:33:42.601025+00:00",
+  "error": null,
+  "valid_materials": 55,
+  "valid_authors": 55,
+  "successful_post_opens": 284,
+  "article_details": {
+    "featured": {
+      "queued": 54,
+      "attempted": 54,
+      "opened": 54,
+      "extracted": 54,
+      "completed": 54
+    },
+    "ordinary": {
+      "queued": 500,
+      "attempted": 231,
+      "opened": 230,
+      "extracted": 230,
+      "completed": 230
+    }
+  },
+  "article_texts_extracted": 284,
+  "article_details_completed": 284,
+  "last_verified_post": {
+    "author": "朱唇一尝",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378050&type=3",
+    "verified_at": "2026-12-02T12:33:41.646466+00:00",
+    "text_length": 200,
+    "text_sha256": "e195a79808f6b65d477ddadc20b51f1d3c4a7ccf7884a8f2b01b57148850e7d9"
+  },
+  "last_attempted_post": {
+    "author": "无情哈拉少",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11378048&type=3",
+    "attempt_index": 285
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:30:45.100915+00:00",
+      "featured_queued": 54,
+      "featured_attempted": 54,
+      "featured_completed": 54
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 284,
+  "stage": "detail: 无情哈拉少 336期：红蓝绿肖中特",
+  "progress_updated_at": "2026-12-02T12:33:42.256928+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
