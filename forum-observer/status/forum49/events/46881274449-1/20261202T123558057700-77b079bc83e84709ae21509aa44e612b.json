@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026336",
+  "state": "collecting_effectively",
+  "run_id": "46881274449",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46881274449",
+  "updated_at": "2026-12-02T12:35:58.057700+00:00",
+  "error": null,
+  "valid_materials": 51,
+  "valid_authors": 51,
+  "successful_post_opens": 208,
+  "article_details": {
+    "featured": {
+      "queued": 112,
+      "attempted": 112,
+      "opened": 112,
+      "extracted": 112,
+      "completed": 112
+    },
+    "ordinary": {
+      "queued": 800,
+      "attempted": 97,
+      "opened": 96,
+      "extracted": 95,
+      "completed": 96
+    }
+  },
+  "article_texts_extracted": 207,
+  "article_details_completed": 208,
+  "last_verified_post": {
+    "author": "有有有有呀",
+    "url": "https://49217.com/#/corpusdetail?id=43099784&type=3",
+    "verified_at": "2026-12-02T12:35:57.276389+00:00",
+    "text_length": 402,
+    "text_sha256": "c19ab95d7e01bd8befa69d8ae656d7809a9996adfedd2fd4748c1054ec482190"
+  },
+  "last_attempted_post": {
+    "author": "余生与友",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43099835&type=3",
+    "attempt_index": 209
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-02T12:34:43.645344+00:00",
+      "featured_queued": 112,
+      "featured_attempted": 112,
+      "featured_completed": 112
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 207,
+  "stage": "detail: 余生与友 336期中特",
+  "progress_updated_at": "2026-12-02T12:35:57.547043+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
