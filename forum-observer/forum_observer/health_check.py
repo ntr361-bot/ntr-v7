@@ -24,7 +24,7 @@ from zoneinfo import ZoneInfo
 from .forum49 import DEFAULT_URL as FORUM49_URL
 from .runtime import GitHub
 from .collection_result import FIRST_ISSUE
-from .schedule import current_issue, freeze_window_allowed
+from .schedule import current_issue
 
 TZ = ZoneInfo("Asia/Shanghai")
 ALERT_TITLE = "论坛采集稳定性告警（118/49）"
@@ -471,10 +471,11 @@ def rolling_acceptance(github, day, issue, operations, recoveries):
 def recover(github, now, issue, audits, settlement):
     """One dispatch per existing check, using the guarded production entry."""
     actions = []
-    if any(row["state"] in ("frozen_verified", "draft_not_frozen", "collection_ready") for row in audits.values()) and (now.hour, now.minute) >= (21,40):
+    target = datetime.strptime(issue, "%Y%j").replace(hour=21, minute=40, tzinfo=TZ)
+    if now >= target:
         needs_retry = (settlement.get("state") != "verified"
-                       or settlement.get("ledger_sync") in ("pending", "failed")
-                       or any(reason == "draw_unconfirmed" for reason in settlement.get("pending", {}).values()))
+                       or settlement.get("ledger_sync") != "verified"
+                       or bool(settlement.get("pending")))
         if needs_retry:
             runs = github.request("actions/workflows/settlement.yml/runs?per_page=10").get("workflow_runs", [])
             if not any(r.get("status") != "completed" for r in runs):
@@ -497,7 +498,8 @@ def run(mode, publish=True, github=None, now=None, root=Path("."), settlement_re
     if mode in ("probe", "all"):
         for model, url in model_urls(root / "collector-config.json").items():
             probes[model] = probe_with_retry(url)
-    compensation_slot = scheduled_recovery and freeze_window_allowed(now) and issue == current_issue(now)
+    # Recovery is an after-draw audit, not a pre-draw freeze operation.
+    compensation_slot = scheduled_recovery and mode in ("audit", "all")
     audits = safe_snapshot_audit(github, issue) if mode in ("audit", "all") or compensation_slot else {}
     stats = fetch_manual_sample(github)
     current_findings = findings_for(mode, probes, audits, stats)

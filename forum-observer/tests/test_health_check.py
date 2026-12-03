@@ -29,6 +29,30 @@ def parent(index, status="completed", conclusion="success", target="both", mode=
     }
 
 
+class SettlementRecoveryTests(unittest.TestCase):
+    def test_previous_issue_recovery_without_forum_snapshot(self):
+        g = unittest.mock.Mock()
+        g.request.side_effect = [{"workflow_runs": []}, {}]
+        now = datetime.fromisoformat("2026-12-03T07:15:00+08:00")
+        self.assertEqual(health.recover(g, now, "2026336", {}, {"state": "receipt_missing"}),
+                         ["unified_settlement"])
+        self.assertEqual(g.request.call_args.args[2]["inputs"]["issue"], "2026336")
+
+    def test_no_recovery_before_target_draw_window(self):
+        g = unittest.mock.Mock()
+        now = datetime.fromisoformat("2026-12-03T20:30:00+08:00")
+        self.assertEqual(health.recover(g, now, "2026337", {}, {}), [])
+        g.request.assert_not_called()
+
+    def test_partial_readback_can_retry(self):
+        g = unittest.mock.Mock()
+        g.request.side_effect = [{"workflow_runs": []}, {}]
+        now = datetime.fromisoformat("2026-12-02T22:35:00+08:00")
+        self.assertEqual(health.recover(g, now, "2026336", {},
+                         {"state": "verified", "ledger_sync": "partial"}),
+                         ["unified_settlement"])
+
+
 class FakeGithub:
     def __init__(self, snapshot=None, issue=2026327, report=True, alert_open=False):
         self.issue = str(issue)

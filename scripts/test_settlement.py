@@ -16,6 +16,16 @@ DRAW = {"issue": ISSUE, "special_number": "26", "special_zodiac": "蛇",
 
 
 class SettlementTests(unittest.TestCase):
+    def test_latest_eligible_issue_at_boundary_and_year_change(self):
+        from settlement_target import latest_eligible_issue
+        for stamp, expected in (
+            ("2026-12-03T16:22:00+08:00", "2026336"),
+            ("2026-12-03T21:39:59+08:00", "2026336"),
+            ("2026-12-03T21:40:00+08:00", "2026337"),
+            ("2027-01-01T07:15:00+08:00", "2026365"),
+        ):
+            self.assertEqual(latest_eligible_issue(datetime.fromisoformat(stamp)), expected)
+
     def test_draw_delay_and_conflicting_source(self):
         archive = {"status": "success", "records": []}
         early = datetime.fromisoformat("2026-11-26T21:35:00+08:00")

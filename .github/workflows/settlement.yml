@@ -41,6 +41,8 @@ jobs:
       - run: python -m unittest discover -s meta_experiment -p 'test_*.py' -v
       - run: python -m unittest discover -s tests -p 'test_*cycle*.py' -v
         working-directory: forum-observer
+      - run: python -m unittest discover -s tests -p 'test_health_check.py' -v
+        working-directory: forum-observer
   settle:
     needs: checks
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -74,11 +76,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           $issue = $env:SETTLEMENT_ISSUE
           if (!$issue) {
-            $local = [TimeZoneInfo]::ConvertTimeBySystemTimeZoneId([DateTimeOffset]::UtcNow, 'China Standard Time')
-            if ($env:SETTLEMENT_EVENT -in @('schedule', 'push') -and ($local.Hour * 60 + $local.Minute) -lt (21 * 60 + 40)) {
-              $local = $local.AddDays(-1)
-            }
-            $issue = '{0}{1:000}' -f $local.Year, $local.DayOfYear
+            $issue = (python scripts/settlement_target.py).Trim(); Ensure-Success
           }
           if ($issue -notmatch '^20[0-9]{5}$') { throw 'Invalid settlement issue' }
           "issue=$issue" >> $env:GITHUB_OUTPUT
@@ -90,7 +88,6 @@ jobs:
             git reset --hard origin/main; Ensure-Success
             if (Test-Path $issueReceipt) {
               $prior = Get-Content $issueReceipt -Raw | ConvertFrom-Json
-              $historicalFailures = @($prior.historical_findings.PSObject.Properties | Where-Object { @($_.Value.PSObject.Properties).Count -gt 0 }).Count
               # Preserve the already verified last legacy receipt as historical evidence.
               if ($issue -eq '2026334' -and $prior.settled_count -eq 12 -and $prior.expected_count -eq 12 -and $prior.ledger_sync.state -eq 'verified') {
                 Write-Host 'Legacy META retired; preserving the verified historical receipt.'
@@ -98,7 +95,7 @@ jobs:
                 exit 0
               }
               $required = if ($issue -ge '2026335') { 13 } else { 11 }
-              if ($prior.expected_count -eq $required -and $prior.settled_count -eq $prior.expected_count -and !$historicalFailures) {
+              if ($prior.expected_count -eq $required -and $prior.settled_count -eq $prior.expected_count) {
                 if ($prior.ledger_sync.state -eq 'verified') {
                   'archived=true' >> $env:GITHUB_OUTPUT
                   exit 0

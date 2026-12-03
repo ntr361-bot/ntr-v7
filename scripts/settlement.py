@@ -310,8 +310,8 @@ def save_status(report):
 
 def run(args):
     now = datetime.now(timezone.utc)
-    date = target_date(now, os.environ.get("SETTLEMENT_EVENT") == "schedule")
-    target = args.issue or issue_at(date)
+    from settlement_target import latest_eligible_issue
+    target = args.issue or latest_eligible_issue(now)
     config = registry()
     status = STATUS.parent / "issues" / (target + ".json")
     previous = load(status) if status.exists() else load(STATUS) if STATUS.exists() else {}
