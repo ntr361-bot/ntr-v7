@@ -62,7 +62,7 @@ class PipelineTests(unittest.TestCase):
             plan(self.root, scheduled=True, now=now + dt.timedelta(days=1))
 
     def test_unsettled_runtime_or_duplicate_manifest_fails(self):
-        self.change('runtime-state.json', lambda d: next(r for r in d['predictions'] if int(r['issue']) == self.draw).update(hitResult='未开奖'))
+        self.change('runtime-state.json', lambda d: next(r for r in d['predictions'] if int(r['issue']) == self.draw and r['modelVersion'] == 'v7').update(hitResult='未开奖'))
         with self.assertRaises(ValueError): validate(self.root)
 
     def test_settled_draw_without_next_forecast_and_unindexed_guard(self):
