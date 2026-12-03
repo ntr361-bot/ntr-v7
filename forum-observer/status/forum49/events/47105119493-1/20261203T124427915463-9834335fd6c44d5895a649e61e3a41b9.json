@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026337",
+  "state": "report_published",
+  "run_id": "47105119493",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47105119493",
+  "updated_at": "2026-12-03T12:44:27.915463+00:00",
+  "error": null,
+  "valid_materials": 195,
+  "valid_authors": 195,
+  "successful_post_opens": 936,
+  "article_details": {
+    "featured": {
+      "queued": 174,
+      "attempted": 174,
+      "opened": 174,
+      "extracted": 174,
+      "completed": 174
+    },
+    "ordinary": {
+      "queued": 762,
+      "attempted": 762,
+      "opened": 762,
+      "extracted": 762,
+      "completed": 762
+    }
+  },
+  "article_texts_extracted": 936,
+  "article_details_completed": 936,
+  "last_verified_post": {
+    "author": "杀庄九肖",
+    "url": "https://49217.com/#/corpusdetail?id=43104726&type=3",
+    "verified_at": "2026-12-03T12:44:17.188218+00:00",
+    "text_length": 35,
+    "text_sha256": "3c7a3aa0805687b15892fbae4f6a844566f38e22d958f18f8a0e47cc6ec4c89a"
+  },
+  "last_attempted_post": {
+    "author": "杀庄九肖",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43104726&type=3",
+    "attempt_index": 936
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-03T12:30:44.434562+00:00",
+      "featured_queued": 174,
+      "featured_attempted": 174,
+      "featured_completed": 174
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 936,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-03T12:44:18.650913+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
