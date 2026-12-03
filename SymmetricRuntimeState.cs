@@ -18,11 +18,9 @@ public static class SymmetricRuntimeStateSync
     {
         DatabaseHelper.InitializeDatabase();
         var memory = new Dictionary<string, string>(StringComparer.Ordinal);
-        foreach (string key in ExperimentModels.AllKeys.Append(ExperimentModels.IntelligentHistory).Distinct(StringComparer.Ordinal))
-        {
-            string? json = DatabaseHelper.LoadModelMemoryJson(ExperimentModels.MemoryKey(key));
-            if (!string.IsNullOrWhiteSpace(json)) memory[ExperimentModels.MemoryKey(key)] = json;
-        }
+        string key = ExperimentModels.MemoryKey(ExperimentModels.IntelligentHistory);
+        string? json = DatabaseHelper.LoadModelMemoryJson(key);
+        if (!string.IsNullOrWhiteSpace(json)) memory[key] = json;
         var draft = new SymmetricRuntimeStateSnapshot("v1", AIEngine.Version, codeVersion,
             DatabaseHelper.GetPredictionHistory(int.MaxValue)
                 .ToArray(), memory, "", DateTimeOffset.UtcNow.ToString("O"));

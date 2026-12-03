@@ -1,6 +1,6 @@
 namespace 六合分析软件;
 
-/// <summary>Stable identities for the four independent V6.5 experiments.</summary>
+/// <summary>Stable model identities, including archived V6.5 records.</summary>
 public static class ExperimentModels
 {
     public const string Period50 = "v65_50";
@@ -40,8 +40,8 @@ public static class ExperimentModels
     // 智能预测历史是另一套独立模型，不属于 V6.5 四模型实验。
     public const string IntelligentHistory = "intelligent-history";
 
-    public static IReadOnlyList<string> AllKeys { get; } =
-        new[] { Period50, Period100, AllHistory, AutoLearning };
+    public static bool IsRetired(string version, int periods) =>
+        Canonicalize(version, periods) is Period50 or Period100 or AutoLearning;
 
     public static string ForPeriods(int periods) => periods switch
     {

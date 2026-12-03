@@ -57,7 +57,7 @@ var tests = new (string Name, Action Run)[]
     ,("全部历史学习跨期数复用样本", AllHistoryLearningUsesStableBucket)
     ,("V6.5学习只接收同版本同周期样本", V65LearningAcceptsOnlyMatchingSnapshots)
     ,("四模型实验键独立且稳定", ExperimentalModelKeysAreStable)
-    ,("V6.5实验成绩榜统计四模型与状态", V65ExperimentScoreboardSummarizesModels)
+    ,("成绩榜排除退役模型", V65ExperimentScoreboardSummarizesModels)
     ,("成绩榜统计合并后的V7引擎", ScoreboardTracksMergedV7Engine)
     ,("成绩榜计入无排名但有命中的历史记录", ScoreboardCountsVerifiedRowsWithoutRanking)
     ,("成绩榜计入动态样本数的全部历史记录", ScoreboardCountsDynamicAllHistoryRows)
@@ -138,7 +138,7 @@ var tests = new (string Name, Action Run)[]
     ,("同构状态冲突不会部分写入", SymmetricStateConflictDoesNotPartiallyMerge)
     ,("预测历史保留本地与云端来源", PredictionHistoryPreservesPredictionSource)
     ,("V6.5预测历史只显示正式展示档", V65HistoryShowsOnlyDisplayedModels)
-    ,("手动刷新生成四个V6.5日更模型", RefreshAllPeriodsGeneratesAllV65DailyModels)
+    ,("手动刷新只生成保留的模型", RefreshAllPeriodsGeneratesAllV65DailyModels)
     ,("成绩榜不展示没有预测记录的模型", ScoreboardHidesModelsWithoutPredictionRecords)
 };
 
@@ -1172,7 +1172,8 @@ void ExperimentalModelKeysAreStable()
     Assert(ExperimentModels.ForPeriods(100) == ExperimentModels.Period100, "100期实验键错误");
     Assert(ExperimentModels.ForPeriods(AISettings.AllHistoryModeValue) == ExperimentModels.AllHistory,
         "全历史实验键错误");
-    Assert(ExperimentModels.AllKeys.Distinct().Count() == 4, "四个实验模型键必须互不相同");
+    Assert(ExperimentModels.IsRetired("V6.5", 50) && ExperimentModels.IsRetired("V6.5", 100) &&
+        !ExperimentModels.IsRetired("V6.5", 1320), "历史身份不得进入已退役类别");
     Assert(new ModelMemory(ExperimentModels.Period50).MemoryKey != new ModelMemory(ExperimentModels.Period100).MemoryKey,
         "50期与100期不得共用学习记忆");
 }
@@ -1490,7 +1491,7 @@ void CloudSyncStatusShowsSource()
 void DailyAutomationGeneratesV7Predictions()
 {
     string source = File.ReadAllText(Path.Combine(Directory.GetCurrentDirectory(), "DailyPredictionAutomation.cs"));
-    Assert(source.Contains("V7PredictionHistoryService.SaveAll(targetIssue.ToString(), learningHistory)"),
+    Assert(source.Contains("V7PredictionHistoryService.SaveAll(issue, history)"),
         "每日自动任务没有调用整合V7和V7自动学习预测生成器");
 }
 
@@ -2070,7 +2071,7 @@ void PredictionFeedbackIsPersistedExactlyOnce()
             new Dictionary<string,double> { ["AI"]=12-index, ["ML"]=index, ["State"]=6, ["V7"]=0 },
             new Dictionary<string,double> { ["frequency"]=(12-index)/12d, ["omission"]=index/12d })).ToArray());
     DatabaseHelper.SavePrediction("999101", string.Join(",", zodiacs.Take(3)), string.Join(",", zodiacs.Take(6)),
-        "01,02,03", "V6.5 AutoLearning", 7250, "test", "test", JsonSerializer.Serialize(zodiacs),
+        "01,02,03", "v7_auto", 7250, "test", "test", JsonSerializer.Serialize(zodiacs),
         JsonSerializer.Serialize(input.Zodiacs.ToDictionary(item => item.Zodiac, item => item.BaseScores)),
         JsonSerializer.Serialize(input), JsonSerializer.Serialize(ModelWeights.Default));
     var row = DatabaseHelper.GetPredictionHistory(int.MaxValue).First(item => item.Issue == "999101" && item.AnalysisPeriods == 7250);

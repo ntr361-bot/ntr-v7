@@ -1273,7 +1273,7 @@ namespace 六合分析软件
         {
             using (SQLiteConnection conn = GetConnection())
             {
-                string findSql = "SELECT Id, PredictZodiac, Top6Zodiac, ScoreDetails, ModelVersion, FinalRankingJson FROM PredictionHistory WHERE Issue=@issue" +
+                string findSql = "SELECT Id, PredictZodiac, Top6Zodiac, ScoreDetails, ModelVersion, FinalRankingJson, AnalysisPeriods FROM PredictionHistory WHERE Issue=@issue" +
                     (analysisPeriods.HasValue ? " AND AnalysisPeriods=@periods" : "") +
                     " AND (HitResult='未开奖' OR HitResult='')";
                 SQLiteCommand findCmd = new SQLiteCommand(findSql, conn);
@@ -1281,17 +1281,18 @@ namespace 六合分析软件
                 if (analysisPeriods.HasValue)
                     findCmd.Parameters.AddWithValue("@periods", analysisPeriods.Value);
 
-                var pending = new List<(int id, string top3, string top6, string scores, string modelVersion, string rankingJson)>();
+                var pending = new List<(int id, string top3, string top6, string scores, string modelVersion, string rankingJson, int periods)>();
                 using (SQLiteDataReader reader = findCmd.ExecuteReader())
                 {
                     while (reader.Read())
                         pending.Add((reader.GetInt32(0), reader.IsDBNull(1) ? "" : reader.GetString(1),
                             reader.IsDBNull(2) ? "" : reader.GetString(2), reader.IsDBNull(3) ? "" : reader.GetString(3),
-                            reader.IsDBNull(4) ? "" : reader.GetString(4), reader.IsDBNull(5) ? "" : reader.GetString(5)));
+                            reader.IsDBNull(4) ? "" : reader.GetString(4), reader.IsDBNull(5) ? "" : reader.GetString(5), reader.GetInt32(6)));
                 }
 
                 foreach (var item in pending)
                 {
+                    if (ExperimentModels.IsRetired(item.modelVersion, item.periods)) continue;
                     bool hit = !string.IsNullOrEmpty(item.top3) &&
                                !string.IsNullOrEmpty(actualZodiac) &&
                                item.top3.Split(',').Contains(actualZodiac);
@@ -1327,21 +1328,13 @@ namespace 六合分析软件
 
                     if (ExperimentModels.Canonicalize(item.modelVersion) == ExperimentModels.V7Auto)
                     {
-                        PredictionTraceLearningState beforeLearning = GetTraceLearningState();
-                        LearningOutcome outcome = ApplyAutomaticLearningForPrediction(item.id, actualZodiac);
+                        ApplyAutomaticLearningForPrediction(item.id, actualZodiac);
                         ApplyColorLearningForPrediction(item.id, actualNumber);
-                        TryRecordPredictionTraceOutcome(issue, actualZodiac, actualNumber, beforeLearning,
-                            GetTraceLearningState(), outcome.Updated);
                     }
 
                     Console.WriteLine($"[预测验证] 期号:{issue} 实际:{actualNumber} {actualZodiac} {(hit ? "命中" : "未命中")}");
                 }
-                if (pending.Count > 0 && PredictionTraceService.GetLiveOutcome(issue) is null)
-                {
-                    PredictionTraceLearningState state = GetTraceLearningState();
-                    TryRecordPredictionTraceOutcome(issue, actualZodiac, actualNumber, state, state, false,
-                        learningObserved: false, learningStatus: "NoMatchingAutoLearningSnapshot");
-                }
+
             }
         }
 
@@ -1435,33 +1428,6 @@ namespace 六合分析软件
                 System.Text.Json.JsonSerializer.Serialize(Content(right)), StringComparison.Ordinal);
         }
 
-        private static PredictionTraceLearningState GetTraceLearningState()
-        {
-            ModelMemoryState memory = new ModelMemory(ExperimentModels.AutoLearning).LoadOrCreate();
-            return new PredictionTraceLearningState(
-                new Dictionary<string, double>(memory.Weights.AsDictionary(), StringComparer.OrdinalIgnoreCase),
-                new Dictionary<string, double>(memory.MetaCoefficients, StringComparer.OrdinalIgnoreCase));
-        }
-
-        private static void TryRecordPredictionTraceOutcome(string issue, string actualZodiac, string actualNumber,
-            PredictionTraceLearningState beforeLearning, PredictionTraceLearningState afterLearning, bool updated,
-            bool learningObserved = true, string learningStatus = "")
-        {
-            try
-            {
-                PredictionTraceService.RecordLiveOutcome(issue, actualZodiac, actualNumber,
-                    beforeLearning, afterLearning, updated, learningObserved, learningStatus);
-            }
-            catch (InvalidOperationException)
-            {
-                // Older records do not have a real-time trace and must not be reconstructed.
-            }
-            catch (Exception ex)
-            {
-                // Observation failures must not change the established verification result.
-                AppLogger.Error("保存旁路预测追踪开奖结果", ex);
-            }
-        }
 
         public static void VerifyAIPredict(string actualZodiac)
         {
@@ -1701,9 +1667,12 @@ namespace 六合分析软件
                 int total = 0, hits = 0, top6Hits = 0;
                 using (SQLiteConnection conn = GetConnection())
                 {
-                    string periodFilter = analysisPeriods.HasValue
-                        ? " AND AnalysisPeriods=@analysisPeriods"
-                        : "";
+                    string periodFilter = analysisPeriods switch
+                    {
+                        AISettings.AllHistoryModeValue => " AND (ModelVersion='v65_all' OR (ModelVersion='V6.5' AND (AnalysisPeriods=0 OR AnalysisPeriods>100)))",
+                        not null => " AND AnalysisPeriods=@analysisPeriods",
+                        null => ""
+                    };
                     string sql = @"
                     WITH Ranked AS (
                         SELECT Issue, HitResult, Top6HitResult,
@@ -1786,41 +1755,29 @@ namespace 六合分析软件
             {
                 string snapshotJson;
                 string finalRankingJson;
-                string experimentKey;
                 using (SQLiteConnection claim = GetConnection())
                 {
                     EnsureAutoLearningSchema(claim);
                     using var claimCmd = new SQLiteCommand(@"UPDATE PredictionHistory SET LearningStatus='Processing'
-                        WHERE Id=@id AND (LearningStatus='Pending' OR LearningStatus='' OR LearningStatus IS NULL)", claim);
+                        WHERE Id=@id AND AnalysisPeriods=7250
+                        AND ModelVersion IN ('v7_auto','v7-auto','V7 AutoLearning')
+                        AND (LearningStatus='Pending' OR LearningStatus='' OR LearningStatus IS NULL)", claim);
                     claimCmd.Parameters.AddWithValue("@id", predictionId);
                     if (claimCmd.ExecuteNonQuery() != 1)
-                        return new LearningOutcome(false, false, 0, new ModelMemory().LoadOrCreate().Weights, "该期已经学习");
-                    using var read = new SQLiteCommand("SELECT FeatureSnapshotJson, FinalRankingJson, AnalysisPeriods, ModelVersion FROM PredictionHistory WHERE Id=@id", claim);
+                        return new LearningOutcome(false, false, 0, ModelWeights.Default, "没有待学习的 V7 预测");
+                    using var read = new SQLiteCommand("SELECT FeatureSnapshotJson, FinalRankingJson FROM PredictionHistory WHERE Id=@id", claim);
                     read.Parameters.AddWithValue("@id", predictionId);
                     using var reader = read.ExecuteReader();
                     if (!reader.Read()) throw new InvalidDataException("找不到预测记录");
                     snapshotJson = reader.IsDBNull(0) ? "" : reader.GetString(0);
                     finalRankingJson = reader.IsDBNull(1) ? "" : reader.GetString(1);
-                    int periods = reader.IsDBNull(2) ? 0 : reader.GetInt32(2);
-                    string modelVersion = reader.IsDBNull(3) ? "" : reader.GetString(3);
-                    string modelKey = ExperimentModels.Canonicalize(modelVersion, periods);
-                    bool isV65 = modelKey is ExperimentModels.Period50 or ExperimentModels.Period100 or
-                        ExperimentModels.AllHistory or ExperimentModels.AutoLearning;
-                    bool isV7 = modelKey == ExperimentModels.V7Auto;
-                    if (!isV65 && !isV7)
-                    {
-                        SetPredictionLearningState(predictionId, "SkippedExperiment", 0);
-                        return new LearningOutcome(false, false, 0, ModelWeights.Default, "淘汰模型不参与四模型实验学习");
-                    }
-                    experimentKey = isV7 ? ExperimentModels.IntelligentHistory :
-                        modelKey == ExperimentModels.AutoLearning
-                            ? ExperimentModels.AutoLearning : ExperimentModels.ForPeriods(periods);
+
                 }
 
                 if (string.IsNullOrWhiteSpace(snapshotJson))
                 {
                     SetPredictionLearningState(predictionId, "SkippedLegacy", 0);
-                    return new LearningOutcome(false, false, 0, new ModelMemory().LoadOrCreate().Weights, "旧记录没有完整评分，跳过学习");
+                    return new LearningOutcome(false, false, 0, new ModelMemory(ExperimentModels.IntelligentHistory).LoadOrCreate().Weights, "旧记录没有完整评分，跳过学习");
                 }
 
                 MetaPredictionInput? input = System.Text.Json.JsonSerializer.Deserialize<MetaPredictionInput>(snapshotJson);
@@ -1834,7 +1791,7 @@ namespace 六合分析软件
                     return new LearningOutcome(false, false, legacyRank, ModelWeights.Default,
                         "旧版 Rule 快照与当前 V7 自动学习特征不兼容，已保留验证结果但不写入新版记忆");
                 }
-                var memoryStore = new ModelMemory(experimentKey);
+                var memoryStore = new ModelMemory(ExperimentModels.IntelligentHistory);
                 ModelMemoryState memory = memoryStore.LoadOrCreate();
                 string[] savedRanking = System.Text.Json.JsonSerializer.Deserialize<string[]>(finalRankingJson) ?? Array.Empty<string>();
                 int actualRank = Array.FindIndex(savedRanking, item => item == actualZodiac) + 1;
@@ -1860,7 +1817,7 @@ namespace 六合分析软件
             {
                 SetPredictionLearningState(predictionId, "Error", 0);
                 AppLogger.Error("自动学习开奖反馈", ex);
-                return new LearningOutcome(false, false, 0, new ModelMemory().LoadOrCreate().Weights, ex.Message);
+                return new LearningOutcome(false, false, 0, new ModelMemory(ExperimentModels.IntelligentHistory).LoadOrCreate().Weights, ex.Message);
             }
         }
 
@@ -1874,13 +1831,15 @@ namespace 六合分析软件
         {
             string modelVersion;
             using (SQLiteConnection conn = GetConnection())
-            using (var modelCommand = new SQLiteCommand("SELECT ModelVersion FROM PredictionHistory WHERE Id=@id", conn))
+            using (var modelCommand = new SQLiteCommand("SELECT ModelVersion FROM PredictionHistory WHERE Id=@id AND AnalysisPeriods=7250", conn))
             {
                 modelCommand.Parameters.AddWithValue("@id", predictionId);
                 modelVersion = Convert.ToString(modelCommand.ExecuteScalar()) ?? "";
             }
-            var memoryStore = new ModelMemory(modelVersion.StartsWith("V7", StringComparison.OrdinalIgnoreCase)
-                ? ExperimentModels.IntelligentHistory : ExperimentModels.AutoLearning);
+            if (ExperimentModels.Canonicalize(modelVersion) != ExperimentModels.V7Auto)
+                return new ColorLearningOutcome(false, false, false, false, ColorLearningWeights.Default,
+                    "没有待学习的 V7 预测");
+            var memoryStore = new ModelMemory(ExperimentModels.IntelligentHistory);
             ModelMemoryState memory = memoryStore.LoadOrCreate();
             string actualColor = ColorEngine.ColorOf(actualNumber);
             if (predictionId <= 0 || string.IsNullOrWhiteSpace(actualColor))

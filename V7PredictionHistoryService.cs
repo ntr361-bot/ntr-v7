@@ -68,7 +68,7 @@ public static class V7PredictionHistoryService
 
     public static string FormatAnalysisLabel(int analysisPeriods, string modelVersion) => analysisPeriods switch
     {
-        AutoLearningHistoryKey when ExperimentModels.Canonicalize(modelVersion, analysisPeriods) == ExperimentModels.AutoLearning => "自学习",
+        _ when IsV65DisplayedModel(modelVersion, analysisPeriods) => "全历史",
         LongTermHistoryKey when ExperimentModels.Canonicalize(modelVersion, analysisPeriods) == ExperimentModels.V7 => "V7",
         ShortTermHistoryKey when modelVersion.StartsWith("V7") => "50期",
         MediumTermHistoryKey when modelVersion.StartsWith("V7") => "100期",

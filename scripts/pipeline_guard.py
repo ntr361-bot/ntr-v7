@@ -80,6 +80,11 @@ def validate(root=ROOT):
     if not any(int(r['issue']) == latest and r['modelVersion'].lower() == 'v7' for r in runtime):
         raise ValueError('Latest formal V7 runtime row missing')
     for row in runtime:
+        version = row['modelVersion']
+        if version in ('v65_50', 'v65_100', 'v65_auto', 'v65-50', 'v65-100', 'v65-auto', 'V6.5 AutoLearning'):
+            continue
+        if version == 'V6.5' and row.get('analysisPeriods') in (50, 100):
+            continue
         draw = draws.get(int(row['issue']))
         if draw and (row.get('actualZodiac') != draw['special_zodiac'] or row.get('actualNumber') != draw['special_number'] or row.get('hitResult') in ('', '未开奖', None) or row.get('top6HitResult') in ('', '未开奖', None)):
             raise ValueError(f'Formal runtime model remains unsettled: {row["issue"]}/{row["modelVersion"]}')

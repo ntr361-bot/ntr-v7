@@ -17,7 +17,7 @@ public sealed record AutoLearningReportData(
 {
     public static AutoLearningReportData Load()
     {
-        ModelMemoryState memory = new ModelMemory().LoadOrCreate();
+        ModelMemoryState memory = new ModelMemory(ExperimentModels.IntelligentHistory).LoadOrCreate();
         bool[] top3 = memory.RecentTop3.TakeLast(100).ToArray();
         bool[] top6 = memory.RecentTop6.TakeLast(100).ToArray();
         double[] ranks = memory.RecentReciprocalRanks.TakeLast(100).ToArray();
