@@ -22,3 +22,34 @@ A is an independent single-model direction selection. B is a freely selected six
 The default inference batch is one explicit CLI call; no calls happen during preparation, scoring or CI. Local CLI auth may use subscription or API billing depending on the installed configuration; verify it before invoking. No API key or plan is changed by this lab.
 
 The current stage is historical research only. A future prospective, cutoff-pinned data adapter and independent experiment archive must be reviewed before daily scheduling or production integration.
+
+## Phone / Codex Cloud (manual, isolated handoff)
+
+Codex Cloud itself is the research analyst, not a nested CLI call. Publish a dedicated
+cloud environment in the Codex web interface. Do not attach this repository, any
+repository containing historical outcomes, GitHub/ledger credentials, connectors,
+or external search tools. Disable network access. If the account cannot create an
+environment with these restrictions, stop rather than run a contaminated blind test.
+
+The PR-only offline CI generates two distinct short-lived artifacts:
+- `meta-ai-cloud-request`: only request.json; download/extract on the phone and
+  attach this file to a new isolated Codex Cloud task. Follow its instruction and
+  return the JSON response. No CLI login or API key is embedded.
+- `meta-ai-cloud-evaluator`: trusted evaluator state, including the hidden outcome.
+  Never give this artifact, CI logs, the repository, or its URL to the analyst.
+  The artifacts share repository access controls; artifact separation is NOT an
+  access-control boundary. Use a new isolated analyst environment with no repo access.
+
+For independent scoring, use a separate trusted environment (not the analyst)
+with this branch checked out and the extracted evaluator directory:
+```sh
+python meta_experiment/ai_lab.py cloud-export --out /tmp/evaluator --packet /tmp/request.json
+python meta_experiment/ai_lab.py cloud-import --out /tmp/evaluator --packet /tmp/response.json --task-ref "<cloud task ID or URL>"
+python meta_experiment/ai_lab.py score --out /tmp/evaluator --source codex-cloud-imported
+```
+The first command is unnecessary when using the exported CI request.
+The import validates the input hash and answer schema, refuses overwrite, and
+keeps manually imported responses separate from CLI results. A task reference is
+operator-supplied; it does not establish genuine Codex provenance. Verify the task
+receipt and isolation manually. Synthetic CI tests are not real model inference.
+This is a manual phone-compatible pilot, not unattended dispatch or live integration.

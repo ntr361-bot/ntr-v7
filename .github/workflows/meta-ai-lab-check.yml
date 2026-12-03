@@ -13,6 +13,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -22,3 +24,21 @@ jobs:
         run: python meta_experiment/ai_lab.py prepare --out "$RUNNER_TEMP/meta-ai-lab" --count 100
       - name: Score baseline only
         run: python meta_experiment/ai_lab.py score --out "$RUNNER_TEMP/meta-ai-lab"
+      - name: Prepare single cloud pilot (offline only)
+        run: |
+          python meta_experiment/ai_lab.py prepare --out "$RUNNER_TEMP/meta-cloud-evaluator" --count 1
+          python meta_experiment/ai_lab.py cloud-export --out "$RUNNER_TEMP/meta-cloud-evaluator" --packet "$RUNNER_TEMP/request.json"
+      - name: Upload only the blinded request
+        uses: actions/upload-artifact@v4
+        with:
+          name: meta-ai-cloud-request
+          path: ${{ runner.temp }}/request.json
+          retention-days: 7
+          if-no-files-found: error
+      - name: Upload separate evaluator state (never give to analyst)
+        uses: actions/upload-artifact@v4
+        with:
+          name: meta-ai-cloud-evaluator
+          path: ${{ runner.temp }}/meta-cloud-evaluator/
+          retention-days: 7
+          if-no-files-found: error

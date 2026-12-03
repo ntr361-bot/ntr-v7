@@ -183,6 +183,102 @@ def infer(out, limit):
     return {"completed": done, "new_answers": len(done)}
 
 
+
+CLOUD_SOURCE = "codex-cloud-imported"
+
+
+def export_cloud(out, packet, case_name=None):
+    """Transfer only anonymous inputs, never control.json or repository files."""
+    cases = read(out / "control.json")["cases"]
+    choices = [c for c in cases if
+               (case_name is None or c["case"] == case_name)
+               and not (out / "cloud-answers" / (c["case"] + ".json")).exists()]
+    if not choices:
+        raise ValueError("no matching unanswered cloud case")
+    case = choices[0]
+    payload = verified_input(out, case)
+    if set(payload) != {"symbols", "past", "current_models"}:
+        raise ValueError("unexpected blind payload fields")
+    request = {
+        "version": "meta-ai-cloud-v1",
+        "input_sha256": case["input_sha256"],
+        "instruction": PROMPT.replace("Read input.json.", "Read the input object in this request.")
+            + " Return only a JSON object with input_sha256 (copy exactly) and answer (schema below).",
+        "answer_schema": SCHEMA,
+        "input": payload,
+    }
+    write_new(packet, request)
+    return {"exported": 1, "packet": str(packet), "input_sha256": case["input_sha256"]}
+
+
+def import_cloud(out, response_path, task_ref):
+    """Validate a manually transferred answer; do not imply authenticated provenance."""
+    if not task_ref or not task_ref.strip() or len(task_ref) > 1000:
+        raise ValueError("provide the cloud task reference for manual audit")
+    response = read(response_path)
+    if not isinstance(response, dict) or set(response) != {"input_sha256", "answer"}:
+        raise ValueError("cloud response must contain only input_sha256 and answer")
+    cases = [c for c in read(out / "control.json")["cases"]
+             if c["input_sha256"] == response["input_sha256"]]
+    if len(cases) != 1:
+        raise ValueError("unknown or ambiguous input hash")
+    case = cases[0]
+    validate(response["answer"], verified_input(out, case))
+    dest = out / "cloud-answers" / (case["case"] + ".json")
+    write_new(dest, {"source": CLOUD_SOURCE, "input_sha256": case["input_sha256"],
+                     "answer": response["answer"], "task_ref": task_ref.strip(),
+                     "provenance": "operator-supplied; not independently authenticated"})
+    return {"imported": 1, "source": CLOUD_SOURCE, "provenance_verified": False}
+
+
+def cloud_selftest():
+    """Synthetic transfer tests only; never contact a model."""
+    import unittest
+
+    class CloudTests(unittest.TestCase):
+        def test_transfer_and_source_separation(self):
+            with tempfile.TemporaryDirectory() as d:
+                root = Path(d)
+                out = root / "evaluation"
+                payload = {"symbols": CODES, "past": [], "current_models": {"v7": CODES[:6]}}
+                case = {"case": "case-001", "issue": 2026001,
+                        "input_sha256": digest(payload), "actual": CODES[0],
+                        "baseline_a_hit": 1, "baseline_b_hit": 0}
+                write_new(out / "inputs" / "case-001.json", payload)
+                write_new(out / "control.json", {"cases": [case]})
+                packet = root / "request.json"
+                export_cloud(out, packet)
+                request = read(packet)
+                self.assertEqual(request["input"], payload)
+                self.assertNotIn("2026001", canonical(request))
+                self.assertNotIn("baseline_a_hit", canonical(request))
+                self.assertNotIn("control.json", canonical(request))
+                answer = {"a_model": "v7", "a_direction": "positive",
+                          "b_six": CODES[:6], "reason": "synthetic test"}
+                bad = root / "bad.json"
+                write_new(bad, {"input_sha256": "wrong", "answer": answer})
+                with self.assertRaises(ValueError):
+                    import_cloud(out, bad, "synthetic")
+                invalid = root / "invalid.json"
+                write_new(invalid, {"input_sha256": digest(payload),
+                                    "answer": {**answer, "b_six": [CODES[0]] * 6}})
+                with self.assertRaises(ValueError):
+                    import_cloud(out, invalid, "synthetic")
+                response = root / "response.json"
+                write_new(response, {"input_sha256": digest(payload), "answer": answer})
+                import_cloud(out, response, "synthetic")
+                self.assertEqual(score(out)["ai_completed"], 0)
+                self.assertEqual(score(out, CLOUD_SOURCE)["ai_completed"], 1)
+                self.assertEqual(score(out, CLOUD_SOURCE)["ai_a"]["hits"], 1)
+                self.assertFalse(score(out, CLOUD_SOURCE)["provenance_verified"])
+                with self.assertRaises(FileExistsError):
+                    import_cloud(out, response, "synthetic")
+
+    suite = unittest.defaultTestLoader.loadTestsFromTestCase(CloudTests)
+    if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
+        raise SystemExit(1)
+
+
 def metrics(hits):
     n, k = len(hits), sum(hits)
     if not n:
@@ -196,16 +292,19 @@ def metrics(hits):
             "p_one_sided_vs_half": sum(math.comb(n, i) for i in range(k, n+1))/2**n}
 
 
-def score(out):
+def score(out, source="codex-cli"):
+    if source not in ("codex-cli", CLOUD_SOURCE):
+        raise ValueError("unsupported answer source")
+    answer_dir = "answers" if source == "codex-cli" else "cloud-answers"
     cases = read(out / "control.json")["cases"]
     a, b, ba, bb = [], [], [], []
     for case in cases:
         payload = verified_input(out, case)
-        dest = out / "answers" / (case["case"] + ".json")
+        dest = out / answer_dir / (case["case"] + ".json")
         if not dest.exists():
             continue
         saved = read(dest)
-        if saved.get("source") != "codex-cli" or saved.get("input_sha256") != case["input_sha256"]:
+        if saved.get("source") != source or saved.get("input_sha256") != case["input_sha256"]:
             raise ValueError("unverified answer")
         aa, bs = validate(saved["answer"], payload)
         a.append(int(case["actual"] in aa))
@@ -216,6 +315,7 @@ def score(out):
         return {"ai_only_hit": sum(x > y for x,y in zip(ai,base)),
                 "baseline_only_hit": sum(x < y for x,y in zip(ai,base))}
     return {"planned_cases": len(cases), "ai_completed": len(a),
+            "answer_source": source, "provenance_verified": False if source == CLOUD_SOURCE else None,
             "random_reference": 0.5, "ai_a": metrics(a), "ai_b": metrics(b),
             "baseline_a_all": metrics([c["baseline_a_hit"] for c in cases]),
             "baseline_b_all": metrics([c["baseline_b_hit"] for c in cases]),
@@ -261,13 +361,18 @@ def selftest():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["prepare","infer","score","selftest"])
+    parser.add_argument("action", choices=["prepare","infer","score","selftest","cloud-export","cloud-import"])
     parser.add_argument("--out", type=Path)
     parser.add_argument("--count", type=int, default=100)
     parser.add_argument("--limit", type=int, default=1)
+    parser.add_argument("--packet", type=Path)
+    parser.add_argument("--case")
+    parser.add_argument("--task-ref")
+    parser.add_argument("--source", choices=["codex-cli", CLOUD_SOURCE], default="codex-cli")
     args = parser.parse_args()
     if args.action == "selftest":
         selftest()
+        cloud_selftest()
         return
     if not args.out:
         parser.error("--out is required")
@@ -280,8 +385,18 @@ def main():
         result = prepare(out,args.count,os.urandom(32).hex())
     elif args.action == "infer":
         result = infer(out,args.limit)
+    elif args.action in ("cloud-export", "cloud-import"):
+        if not args.packet:
+            parser.error("--packet is required")
+        packet = args.packet.resolve()
+        if packet == repo or repo in packet.parents:
+            parser.error("--packet must be outside the repository")
+        if args.action == "cloud-export":
+            result = export_cloud(out, packet, args.case)
+        else:
+            result = import_cloud(out, packet, args.task_ref)
     else:
-        result = score(out)
+        result = score(out, args.source)
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
 
