@@ -48,14 +48,12 @@ def collect(root, issue, now):
         raise ValueError('无有效开奖前日报')
     active = {}
     if timestamp(daily['generated_at'])<=now:
-        for k,v in daily['ai_zodiac'].items():
-            active[k.replace('_','-')] = ''.join(v['top6'])
-        for k,m in [('ensemble','ensemble'),('comprehensive_score','comprehensive')]:
-            if daily.get(k):
-                active[m] = ''.join(v['zodiac'] for v in daily[k][:6])
-        special = daily.get('special_rule')
-        if special and int(special['source_issue'])<issue:
-            active['special-rule'] = ''.join(special['zodiacs'][:6])
+        ai = daily['ai_zodiac']
+        all_history = next((ai[key] for key in ('v65_all', 'v65-all', 'all', '0') if key in ai), None)
+        if all_history:
+            active['v65-all'] = ''.join(all_history['top6'])
+        if daily.get('comprehensive_score'):
+            active['comprehensive'] = ''.join(v['zodiac'] for v in daily['comprehensive_score'][:6])
     runtime = read(root/'site/data/runtime-state.json')
     for r in runtime['predictions']:
         if int(r['issue'])!=issue or r.get('actualZodiac') or timestamp(r['predictTime'])>now:

@@ -257,7 +257,7 @@ public static class V65ExperimentScoreboardView
 
         void LoadRows()
         {
-            headerHint.Text = $"已开奖记录 · 两组独立统计 · V6.5自动学习：{V65ExperimentScoreboardService.LoadAutoLearningState()}";
+            headerHint.Text = "已开奖记录 · 全历史与 V7 模型";
             grid.Rows.Clear();
             foreach (V65ExperimentScoreboardRow row in V65ExperimentScoreboardService.Load())
             {
@@ -268,7 +268,7 @@ public static class V65ExperimentScoreboardView
                     row.MaximumTop6Misses, row.CurrentTop6Misses, row.Status);
                 DataGridViewRow gridRow = grid.Rows[index];
                 gridRow.Tag = row.ModelName;
-                bool v65 = row.Group == "V6.5四模型实验";
+                bool v65 = row.Group == "V6.5全历史";
                 gridRow.DefaultCellStyle.BackColor = v65 ? Color.FromArgb(249, 252, 255) : Color.FromArgb(253, 251, 255);
                 gridRow.Cells["Group"].Style.BackColor = v65 ? Color.FromArgb(236, 246, 255) : Color.FromArgb(246, 239, 255);
                 gridRow.Cells["Group"].Style.ForeColor = v65 ? Color.FromArgb(35, 84, 136) : Color.FromArgb(93, 67, 132);

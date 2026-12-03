@@ -31,13 +31,6 @@ namespace 六合分析软件
 
             // 启动主界面
 
-            if (Array.Exists(args, a => a == "--v6-report"))
-            {
-                Console.OutputEncoding = System.Text.Encoding.UTF8;
-                Console.WriteLine(V6UpgradeReportService.GenerateReport(500));
-                return;
-            }
-
             DatabaseHelper.RecalculateVerifiedPredictionResults();
 
             Application.Run(new Form1());

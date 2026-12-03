@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from engine import bootstrap, decision, replay
+from engine import MODELS, bootstrap, decision, replay
 from run import ROOT, evaluation, freeze, persist, settle
 
 
@@ -10,7 +10,7 @@ class ActualHistoryTest(unittest.TestCase):
         groups = bootstrap()
         issue = 2026333
         h,p,_ = replay(groups,issue)
-        active = {r[1]:r[2] for r in groups[issue]}
+        active = {r[1]:r[2] for r in groups[issue] if r[1] in MODELS}
         report,_ = decision(issue,active,h,p)
         _,_,trials = replay(groups,issue+1)
         self.assertEqual(report['top6'],trials[-1][2])
@@ -23,7 +23,7 @@ class ActualHistoryTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 settle(ROOT,store,issue)
             self.assertEqual(evaluation(store)['matched'],{})
-            self.assertEqual(len(active),11)
+            self.assertEqual(len(active),6)
             with self.assertRaises(ValueError):
                 freeze(ROOT,store,issue)
             with self.assertRaises(ValueError):

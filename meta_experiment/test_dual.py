@@ -5,7 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 from unittest.mock import patch
 from dual import dual_decision, dual_replay, valid_six
-from engine import bootstrap, replay
+from engine import MODELS, bootstrap, replay
 from codex_advisor import advise
 from run import ROOT, persist, settle, journal_index
 
@@ -14,7 +14,7 @@ class DualTest(unittest.TestCase):
         groups=bootstrap()
         issue=2026333
         history,performance,_=replay(groups,issue)
-        active={r[1]:r[2] for r in groups[issue]}
+        active={r[1]:r[2] for r in groups[issue] if r[1] in MODELS}
         r,_=dual_decision(issue,active,history,performance)
         self.assertEqual(r['schema_version'],2)
         self.assertIn(r['tracks']['model']['model'],active)

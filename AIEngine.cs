@@ -90,18 +90,10 @@ namespace 六合分析软件
         /// </summary>
         public static Dictionary<int, PredictResult> RefreshAllPeriodPredictions()
         {
-            // 手动刷新与云端日更必须产出同一组基础快照；否则 V6.5 自动学习
-            // 缺少同一期的 50/100/全部历史输入，成绩榜也会留下空档。
-            int[] periods = { 50, 100, AISettings.AllHistoryModeValue };
-            var results = new Dictionary<int, PredictResult>();
-
-            foreach (int period in periods)
-                results[period] = Predict(period, forceRefresh: true);
-
-            string targetPeriod = results[100].PredictPeriod;
-            IReadOnlyList<DatabaseHelper.HistoryRecord> history = DatabaseHelper.GetLatestHistory(int.MaxValue);
-            V7PredictionHistoryService.SaveAutoLearning(targetPeriod, history);
-            V7PredictionHistoryService.SaveAll(targetPeriod, history);
+            int period = AISettings.AllHistoryModeValue;
+            var result = Predict(period, forceRefresh: true);
+            var results = new Dictionary<int, PredictResult> { [period] = result };
+            V7PredictionHistoryService.SaveAll(result.PredictPeriod, DatabaseHelper.GetLatestHistory(int.MaxValue));
 
             return results;
         }
@@ -124,18 +116,17 @@ namespace 六合分析软件
         {
             int periods = requestedPeriods < 0 ? AISettings.AnalysisPeriods : requestedPeriods;
             // 旧设置中的200/500期模型已取消，自动迁移为全部历史。
-            return periods is 200 or 500 ? AISettings.AllHistoryModeValue : periods;
+            return periods is 50 or 100 or 200 or 500 ? AISettings.AllHistoryModeValue : periods;
         }
 
         private static PredictResult RunPrediction(int periods, bool includeExternalAnalysis)
         {
             var engine = new V65RuleScoringEngine();
             int historyLimit = AISettings.ResolveHistoryLimit(periods);
-            // 正式三条基础模型固定使用各自的 V6.5 权重；旧候选权重搜索只允许在实验回测中运行。
+            // 全历史模型继续使用固定的 V6.5 权重。
             var v2Result = engine.Predict(periods, V65ExperimentPipeline.GetWeightsForPeriods(periods));
             V65RuleScoringEngine.WeightConfig selectedWeights = v2Result.UsedWeights;
             string learningDetails = PredictionLearningService.ApplyCalibration(v2Result, v2Result.AnalysisPeriods);
-            // 回测与模型竞争由 V65ExperimentBacktestService 按需执行，不能伪装为正式预测已经运行。
             RollingBacktestResult? rollingBacktest = null;
             List<ModelScoreResult>? modelCompetition = null;
 
@@ -263,38 +254,16 @@ namespace 六合分析软件
         }
 
         /// <summary>
-        /// 保存预测结果到数据库（每期唯一，已存在则更新）
+        /// 保存预测结果到数据库（每期唯一，保留首发记录）
         /// </summary>
         private static void SaveToDatabase(PredictResult result)
         {
             try
             {
-                string nextPeriod = "";
-                string yearPet = "";
-                try
-                {
-                    var latest = DatabaseHelper.GetLatestHistory(1);
-                    if (latest.Count > 0 && !string.IsNullOrEmpty(latest[0].Period))
-                    {
-                        int latestNum = int.Parse(latest[0].Period);
-                        nextPeriod = (latestNum + 1).ToString();
-                        
-                        // 获取年份生肖
-                        string year = latest[0].OpenTime.Length >= 4 ? latest[0].OpenTime.Substring(0, 4) : "";
-                        if (!string.IsNullOrEmpty(year))
-                        {
-                            yearPet = DatabaseHelper.GetYearPetPublic(year);
-                        }
-                    }
-                }
-                catch { }
-
-                if (string.IsNullOrEmpty(nextPeriod))
+                string nextPeriod = result.PredictPeriod;
+                if (string.IsNullOrWhiteSpace(nextPeriod))
                     return;
 
-                result.PredictPeriod = nextPeriod;
-                // 三条基础模型必须保留自己的原始排序；自动学习只能在它们保存完
-                // 同一期快照后单独生成第四条预测，不能把基础模型反向覆盖。
                 string[] finalRanking = result.AllScores
                     .OrderByDescending(s => s.TotalScore)
                     .Select(s => s.Zodiac)

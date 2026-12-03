@@ -36,7 +36,6 @@ var tests = new (string Name, Action Run)[]
     ("dry-run 不修改文件", DryRunDoesNotWrite),
     ("历史数据截止期生效", HistoryCutoffWorks),
     ("历史截止期内可读取下一期基础预测快照", PredictionSnapshotsRemainVisibleDuringHistoryCutoff),
-    ("特码规律生成六肖", ZodiacRuleGeneratesSix),
     ("全功能dry-run不写文件", DailyDryRunDoesNotWrite),
     ("每日自动任务同时生成V7预测", DailyAutomationGeneratesV7Predictions),
     ("有效抓取数据校验", ValidCrawlDataPasses),
@@ -58,12 +57,7 @@ var tests = new (string Name, Action Run)[]
     ,("全部历史学习跨期数复用样本", AllHistoryLearningUsesStableBucket)
     ,("V6.5学习只接收同版本同周期样本", V65LearningAcceptsOnlyMatchingSnapshots)
     ,("四模型实验键独立且稳定", ExperimentalModelKeysAreStable)
-    ,("自动学习只读取同一期三条基础快照", AutoLearningUsesThreeBaseSnapshots)
-    ,("V6.5自动学习在正式使用前完成历史预训练", V65AutoLearningBootstrapsHistoricalMemory)
-    ,("V6.5回测使用正式三模型快照", V65BacktestUsesFormalModelChain)
-    ,("V6.5三条基础模型应用各自固定权重", V65BaseModelsUseConfiguredWeights)
-    ,("V6.5回测实际比较四条实验模型", V65BacktestComparesFourExperimentModels)
-    ,("V6.5实验成绩榜统计四模型与状态", V65ExperimentScoreboardSummarizesModels)
+    ,("成绩榜排除退役模型", V65ExperimentScoreboardSummarizesModels)
     ,("成绩榜统计合并后的V7引擎", ScoreboardTracksMergedV7Engine)
     ,("成绩榜计入无排名但有命中的历史记录", ScoreboardCountsVerifiedRowsWithoutRanking)
     ,("成绩榜计入动态样本数的全部历史记录", ScoreboardCountsDynamicAllHistoryRows)
@@ -116,7 +110,6 @@ var tests = new (string Name, Action Run)[]
     ,("meta ranking uses safe fallback and normalized probabilities", MetaRankingIsSafeAndNormalized)
     ,("automatic learning uses top3 five and top6 three miss thresholds", AutomaticLearningUsesDualMissThresholds)
     ,("prediction feedback is persisted exactly once", PredictionFeedbackIsPersistedExactlyOnce)
-    ,("automatic learning evaluation is chronological", AutomaticLearningEvaluationIsChronological)
     ,("color learning weights stay bounded", ColorLearningWeightsStayBounded)
     ,("color learning uses independent main and dual miss thresholds", ColorLearningUsesIndependentMissThresholds)
     ,("color feedback is idempotent", ColorFeedbackIsIdempotent)
@@ -135,8 +128,7 @@ var tests = new (string Name, Action Run)[]
     ,("current web wave map is never claimed for a prior lunar year", HistoricalWaveColorDoesNotClaimCurrentWebMap)
     ,("crawler save backfills a missing wave color without counting a new draw", CrawlerSaveBackfillsWaveColor)
     ,("旁路 PredictionTrace 是不可变且不触碰正式预测历史", PredictionTraceIsImmutableAndIsolated)
-    ,("正式四模型可旁路捕获 Trace 与开奖结果", FormalPredictionTraceCapturesLiveAndOutcome)
-    ,("正式 Trace 接受动态全历史样本数", FormalPredictionTraceAcceptsDynamicAllHistoryPeriod)
+    ,("历史 Trace 及其结算保持兼容", FormalPredictionTraceCapturesLiveAndOutcome)
     ,("云端预测档案保留本地同等完整模型快照", CloudPredictionArchiveKeepsFullLocalSnapshots)
     ,("同构模型状态快照具有稳定哈希且学习事件冲突可检测", SymmetricModelStateSnapshotDetectsConflicts)
     ,("云端发布流程包含同构运行状态", CloudWorkflowPublishesSymmetricRuntimeState)
@@ -145,7 +137,7 @@ var tests = new (string Name, Action Run)[]
     ,("同构状态冲突不会部分写入", SymmetricStateConflictDoesNotPartiallyMerge)
     ,("预测历史保留本地与云端来源", PredictionHistoryPreservesPredictionSource)
     ,("V6.5预测历史只显示正式展示档", V65HistoryShowsOnlyDisplayedModels)
-    ,("手动刷新生成四个V6.5日更模型", RefreshAllPeriodsGeneratesAllV65DailyModels)
+    ,("手动刷新只生成保留的模型", RefreshAllPeriodsGeneratesAllV65DailyModels)
     ,("成绩榜不展示没有预测记录的模型", ScoreboardHidesModelsWithoutPredictionRecords)
 };
 
@@ -546,15 +538,8 @@ void PredictionSnapshotsRemainVisibleDuringHistoryCutoff()
             "base", finalRankingJson: "[\"鼠\",\"牛\",\"虎\",\"兔\",\"龙\",\"蛇\",\"马\",\"羊\",\"猴\",\"鸡\",\"狗\",\"猪\"]");
 
     using (DatabaseHelper.UseHistoryThroughIssue(101))
-        Assert(V7PredictionHistoryService.HasCompleteV65BaseSnapshots(issue, DatabaseHelper.GetPredictionHistory(int.MaxValue)),
+        Assert(DatabaseHelper.GetPredictionHistory(int.MaxValue).Count(row => row.Issue == issue) >= 3,
             "生成下一期自动学习时必须能读取同一期三条基础预测快照");
-}
-
-void ZodiacRuleGeneratesSix()
-{
-    ZodiacRulePrediction result = ZodiacRulePredictionService.Predict(103);
-    Assert(result.SourceIssue == "102", "特码规律应使用最新已开奖期");
-    Assert(result.Zodiacs.Count == 6, "特码规律应生成6个不重复生肖");
 }
 
 void DailyDryRunDoesNotWrite()
@@ -833,12 +818,10 @@ void RuntimeStateHashIsCanonicalAndStable()
 
 void V65HistoryShowsOnlyDisplayedModels()
 {
-    Assert(V7PredictionHistoryService.IsV65DisplayedModel("V6.5", 100), "100期应显示");
-    Assert(V7PredictionHistoryService.IsV65DisplayedModel("V6.5 AutoLearning", 7250), "V6.5自动学习应显示在AI预测历史");
-    Assert(!V7PredictionHistoryService.IsV65DisplayedModel("V6.5", 50), "50期不应显示");
-    Assert(!V7PredictionHistoryService.IsV65DisplayedModel("V6.5", 0), "全部历史不应显示");
-    Assert(!V7PredictionHistoryService.IsV65DisplayedModel("V6.3", 100), "旧模型不应显示");
-    Assert(!V7PredictionHistoryService.IsV65DisplayedModel("云端每日自动预测", 1320), "云端旧档案不应显示");
+    Assert(V7PredictionHistoryService.IsV65DisplayedModel("V6.5", 1320), "全历史应显示");
+    Assert(!V7PredictionHistoryService.IsV65DisplayedModel("V6.5", 50), "50期已退役");
+    Assert(!V7PredictionHistoryService.IsV65DisplayedModel("V6.5", 100), "100期已退役");
+    Assert(!V7PredictionHistoryService.IsV65DisplayedModel("V6.5 AutoLearning", 7250), "V6.5自动学习已退役");
 }
 
 void RefreshAllPeriodsGeneratesAllV65DailyModels()
@@ -850,28 +833,23 @@ void RefreshAllPeriodsGeneratesAllV65DailyModels()
         DatabaseHelper.InsertHistory((999800 + i).ToString(), "010203040506", "07", "马",
             $"2026-01-{(i % 28) + 1:00} 21:30:00", $"2026-01-{(i % 28) + 1:00}");
     var results = AIEngine.RefreshAllPeriodPredictions();
-    Assert(results.Keys.SequenceEqual(new[] { 50, 100, AISettings.AllHistoryModeValue }),
-        "手动刷新必须同时生成50期、100期和全部历史三条基础预测");
-    string issue = results[100].PredictPeriod;
-    int allHistoryPeriods = results[AISettings.AllHistoryModeValue].AnalysisPeriods;
-    DatabaseHelper.PredictionRecord[] rows = DatabaseHelper.GetPredictionHistory(int.MaxValue)
-        .Where(row => row.Issue == issue).ToArray();
-    Assert(rows.Any(row => ExperimentModels.Canonicalize(row.ModelVersion, row.AnalysisPeriods) == ExperimentModels.Period50 && row.AnalysisPeriods == 50) &&
-        rows.Any(row => ExperimentModels.Canonicalize(row.ModelVersion, row.AnalysisPeriods) == ExperimentModels.Period100 && row.AnalysisPeriods == 100) &&
-        rows.Any(row => ExperimentModels.Canonicalize(row.ModelVersion, row.AnalysisPeriods) == ExperimentModels.AllHistory && row.AnalysisPeriods == allHistoryPeriods) &&
-        rows.Any(row => ExperimentModels.Canonicalize(row.ModelVersion, row.AnalysisPeriods) == ExperimentModels.AutoLearning),
-        "手动刷新后缺少基础模型或V6.5自动学习的同一期预测记录");
+    Assert(results.Keys.SequenceEqual(new[] { AISettings.AllHistoryModeValue }), "只生成全历史模型");
+    string issue = results[AISettings.AllHistoryModeValue].PredictPeriod;
+    var keys = DatabaseHelper.GetPredictionHistory(int.MaxValue).Where(row => row.Issue == issue)
+        .Select(row => ExperimentModels.Canonicalize(row.ModelVersion, row.AnalysisPeriods)).ToHashSet();
+    Assert(keys.SetEquals(new[] { ExperimentModels.AllHistory, ExperimentModels.V7, ExperimentModels.V7Auto }),
+        "保留全历史及两条独立V7记录");
 }
 
 void ScoreboardHidesModelsWithoutPredictionRecords()
 {
     var onlyOneModel = new DatabaseHelper.PredictionRecord
     {
-        Issue = "999991", ModelVersion = "V6.5", AnalysisPeriods = 100,
+        Issue = "999991", ModelVersion = "V6.5", AnalysisPeriods = 1320,
         PredictZodiac = "鼠,牛,虎", Top6Zodiac = "鼠,牛,虎,兔,龙,蛇"
     };
     IReadOnlyList<V65ExperimentScoreboardRow> rows = V65ExperimentScoreboardService.Build(new[] { onlyOneModel });
-    Assert(rows.Select(row => row.ModelName).SequenceEqual(new[] { "V6.5-100期" }),
+    Assert(rows.Select(row => row.ModelName).SequenceEqual(new[] { "V6.5-全部历史" }),
         "成绩榜不应为没有任何预测记录的模型创建空白查看入口");
 }
 
@@ -883,7 +861,7 @@ void PublishedPredictionVerificationIsRecorded()
       "issue": 102,
       "status": "success",
       "ai_zodiac": {
-        "100": { "top3": ["龙", "马", "蛇"], "top6": ["龙", "马", "蛇", "兔", "虎", "牛"] }
+        "all": { "top3": ["龙", "马", "蛇"], "top6": ["龙", "马", "蛇", "兔", "虎", "牛"] }
       },
       "special_rule": { "zodiacs": ["龙", "马", "蛇", "兔", "虎", "牛"] },
       "comprehensive_score": [{ "zodiac": "龙" }, { "zodiac": "马" }],
@@ -896,9 +874,9 @@ void PublishedPredictionVerificationIsRecorded()
     using JsonDocument document = JsonDocument.Parse(File.ReadAllText(Path.Combine(output, "102.json")));
     JsonElement root = document.RootElement;
     Assert(root.GetProperty("verification").GetProperty("actual_zodiac").GetString() == "龙", "应记录实际生肖");
-    Assert(root.GetProperty("ai_zodiac").GetProperty("100").GetProperty("top3_hit").GetBoolean(), "应记录前三命中");
+    Assert(root.GetProperty("ai_zodiac").GetProperty("all").GetProperty("top3_hit").GetBoolean(), "应记录前三命中");
     Assert(root.GetProperty("comprehensive_score")[0].GetProperty("result").GetString() == "命中", "应逐项记录综合评分命中");
-    Assert(root.GetProperty("ensemble")[0].GetProperty("result").GetString() == "未命中", "应逐项记录集成模型未命中");
+    Assert(!root.GetProperty("ensemble")[0].TryGetProperty("result", out _), "集成模型历史不再结算");
 }
 
 void ExtremeOmissionDoesNotKeepRising()
@@ -1193,156 +1171,23 @@ void ExperimentalModelKeysAreStable()
     Assert(ExperimentModels.ForPeriods(100) == ExperimentModels.Period100, "100期实验键错误");
     Assert(ExperimentModels.ForPeriods(AISettings.AllHistoryModeValue) == ExperimentModels.AllHistory,
         "全历史实验键错误");
-    Assert(ExperimentModels.AllKeys.Distinct().Count() == 4, "四个实验模型键必须互不相同");
+    Assert(ExperimentModels.IsRetired("V6.5", 50) && ExperimentModels.IsRetired("V6.5", 100) &&
+        !ExperimentModels.IsRetired("V6.5", 1320), "历史身份不得进入已退役类别");
     Assert(new ModelMemory(ExperimentModels.Period50).MemoryKey != new ModelMemory(ExperimentModels.Period100).MemoryKey,
         "50期与100期不得共用学习记忆");
 }
 
-void AutoLearningUsesThreeBaseSnapshots()
-{
-    string[] all = { "鼠", "牛", "虎", "兔", "龙", "蛇", "马", "羊", "猴", "鸡", "狗", "猪" };
-    string[] fifty = { "虎", "鼠", "牛", "兔", "龙", "蛇", "马", "羊", "猴", "鸡", "狗", "猪" };
-    string[] hundred = { "牛", "鼠", "虎", "兔", "龙", "蛇", "马", "羊", "猴", "鸡", "狗", "猪" };
-    var rows = new[]
-    {
-        new DatabaseHelper.PredictionRecord { Issue = "base-snapshot", ModelVersion = "V6.5", AnalysisPeriods = 50, FinalRankingJson = System.Text.Json.JsonSerializer.Serialize(fifty) },
-        new DatabaseHelper.PredictionRecord { Issue = "base-snapshot", ModelVersion = "V6.5", AnalysisPeriods = 100, FinalRankingJson = System.Text.Json.JsonSerializer.Serialize(hundred) },
-        new DatabaseHelper.PredictionRecord { Issue = "base-snapshot", ModelVersion = "V6.5", AnalysisPeriods = AISettings.AllHistoryModeValue, FinalRankingJson = System.Text.Json.JsonSerializer.Serialize(all) }
-    };
-
-    AutoLearningSnapshot snapshot = AutoLearningSnapshotBuilder.BuildFromBasePredictions(
-        "base-snapshot", rows, new ModelMemory(ExperimentModels.AutoLearning).LoadOrCreate());
-    var dynamicAllRows = rows.Select(row => new DatabaseHelper.PredictionRecord
-    {
-        Issue = row.Issue, ModelVersion = row.ModelVersion,
-        AnalysisPeriods = row.AnalysisPeriods == AISettings.AllHistoryModeValue ? 1320 : row.AnalysisPeriods,
-        FinalRankingJson = row.FinalRankingJson
-    }).ToArray();
-    Assert(V7PredictionHistoryService.HasCompleteV65BaseSnapshots("base-snapshot", dynamicAllRows),
-        "dynamic all-history sample count must be accepted as the third V6.5 base snapshot");
-    Assert(snapshot.BaselineRanking.SequenceEqual(all), "自动学习基线必须来自全部历史基础模型快照");
-    ZodiacMetaFeatures mouse = snapshot.Input.Zodiacs.Single(item => item.Zodiac == "鼠");
-    Assert(mouse.BaseScores["AI"] == mouse.BaseScores["ML"] && mouse.BaseScores["ML"] < mouse.BaseScores["State"],
-        "自动学习没有按50/100/全部历史三条独立快照生成特征");
-}
-
-void V65BacktestUsesFormalModelChain()
-{
-    var history = Enumerable.Range(1, 40).Select(index => new DatabaseHelper.HistoryRecord
-    {
-        Period = (2026000 + index).ToString(),
-        SpecialZodiac = new[] { "鼠", "牛", "虎", "兔" }[index % 4],
-        SpecialNumber = ((index % 49) + 1).ToString("D2")
-    }).ToArray();
-
-    AutoLearningSnapshot snapshot = V65ExperimentPipeline.BuildSnapshot(history, "2026041", new ModelMemoryState());
-    Assert(snapshot.Input.Zodiacs.Count == 12, "V6.5回测没有生成完整十二生肖快照");
-    Assert(snapshot.BaselineRanking.Count == 12, "V6.5回测没有使用全部历史正式模型作为基线");
-    Assert(snapshot.Input.Zodiacs.All(item => item.BaseScores.Keys.OrderBy(key => key)
-        .SequenceEqual(new[] { "AI", "ML", "State", "V7" })),
-        "V6.5回测没有从三条正式基础模型构造自动学习输入");
-}
-
-void V65BaseModelsUseConfiguredWeights()
-{
-    var history = Enumerable.Range(1, 40).Select(index => new DatabaseHelper.HistoryRecord
-    {
-        Period = (2026000 + index).ToString(),
-        SpecialZodiac = new[] { "鼠", "牛", "虎", "兔", "龙" }[index % 5],
-        SpecialNumber = ((index % 49) + 1).ToString("D2")
-    }).ToArray();
-
-    var models = V65ExperimentPipeline.RunBaseModels(history, "2026041");
-    var fifty = models.Single(model => model.AnalysisPeriods == 50).Result.UsedWeights;
-    var hundred = models.Single(model => model.AnalysisPeriods == 100).Result.UsedWeights;
-    var all = models.Single(model => model.AnalysisPeriods == AISettings.AllHistoryModeValue).Result.UsedWeights;
-    Assert(fifty.FrequencyWeight == 0.16 && fifty.PeriodPatternWeight == 0.32,
-        "50期正式预测没有应用V6.5固定权重");
-    Assert(hundred.FrequencyWeight == 0.24 && hundred.HotColdWeight == 0.20,
-        "100期正式预测没有应用V6.5固定权重");
-    Assert(all.FrequencyWeight == 0.17 && all.PeriodPatternWeight == 0.34,
-        "全部历史正式预测没有应用V6.5固定权重");
-}
-
-void V65BacktestComparesFourExperimentModels()
-{
-    var history = Enumerable.Range(1, 48).Select(index => new DatabaseHelper.HistoryRecord
-    {
-        Period = (2026000 + index).ToString(),
-        SpecialZodiac = new[] { "鼠", "牛", "虎", "兔", "龙", "蛇" }[index % 6],
-        SpecialNumber = ((index % 49) + 1).ToString("D2")
-    }).ToArray();
-
-    var result = V65ExperimentBacktestService.Run(history, minimumTrainingPeriods: 12);
-    Assert(result.Models.Select(model => model.ModelName).SequenceEqual(
-            new[] { "V6.5-50期", "V6.5-100期", "V6.5-全部历史", "V6.5-自动学习" }),
-        "V6.5回测没有只比较四条正式实验模型");
-    Assert(result.Models.All(model => model.TotalTests == 36),
-        "四个V6.5实验模型没有在相同目标期上比较");
-}
-
 void V65ExperimentScoreboardSummarizesModels()
 {
-    var records = new List<DatabaseHelper.PredictionRecord>();
-    string[] ranking = { "鼠", "牛", "虎", "兔", "龙", "蛇", "马", "羊", "猴", "鸡", "狗", "猪" };
-    for (int issue = 1; issue <= 30; issue++)
-    {
-        foreach (int period in new[] { 50, 100, AISettings.AllHistoryModeValue })
-        {
-            int rank = period == 50 ? 1 : period == 100 ? 4 : 7;
-            records.Add(new DatabaseHelper.PredictionRecord
-            {
-                Issue = issue.ToString(), ModelVersion = "V6.5", AnalysisPeriods = period,
-                ActualZodiac = "鼠", FinalRankingJson = System.Text.Json.JsonSerializer.Serialize(ranking),
-                ActualRank = rank, Top6Zodiac = rank <= 6 ? "鼠,牛,虎,兔,龙,蛇" : "牛,虎,兔,龙,蛇,马"
-            });
-        }
-        records.Add(new DatabaseHelper.PredictionRecord
-        {
-            Issue = issue.ToString(), ModelVersion = "V6.5 AutoLearning", AnalysisPeriods = 7250,
-            ActualZodiac = "鼠", ActualRank = 9, Top6Zodiac = "牛,虎,兔,龙,蛇,马"
-        });
-        records.Add(new DatabaseHelper.PredictionRecord
-        {
-            Issue = issue.ToString(), ModelVersion = "V7 ML LightGBM", AnalysisPeriods = 7200,
-            ActualZodiac = "鼠", ActualRank = 3, Top6Zodiac = "鼠,牛,虎,兔,龙,蛇"
-        });
-        records.Add(new DatabaseHelper.PredictionRecord
-        {
-            Issue = issue.ToString(), ModelVersion = "V7", AnalysisPeriods = 7000,
-            ActualZodiac = "鼠", ActualRank = 4, Top6Zodiac = "鼠,牛,虎,兔,龙,蛇"
-        });
-        records.Add(new DatabaseHelper.PredictionRecord
-        {
-            Issue = issue.ToString(), ModelVersion = "V7 AutoLearning", AnalysisPeriods = 7250,
-            ActualZodiac = "鼠", ActualRank = 5, Top6Zodiac = "鼠,牛,虎,兔,龙,蛇"
-        });
-    }
-
-    IReadOnlyList<V65ExperimentScoreboardRow> rows = V65ExperimentScoreboardService.Build(records);
-    V65ExperimentScoreboardRow[] v65Rows = rows.Where(row => row.Group == "V6.5四模型实验").ToArray();
-    Assert(v65Rows.Select(row => row.ModelName).SequenceEqual(
-            new[] { "V6.5-50期", "V6.5-100期", "V6.5-全部历史", "V6.5-自动学习" }),
-        "实验成绩榜没有固定显示四条V6.5模型");
-    V65ExperimentScoreboardRow fifty = v65Rows[0];
-    Assert(fifty.Samples == 30 && fifty.Top3HitRate == 1 && fifty.Top6HitRate == 1 && fifty.Status == "领先",
-        "领先模型的累计成绩或状态计算错误");
-    V65ExperimentScoreboardRow auto = v65Rows[^1];
-    Assert(auto.CurrentTop6Misses == 30 && auto.MaximumTop6Misses == 30 && auto.Status == "暂停",
-        "连续TOP6未中模型没有进入暂停状态");
-    Assert(V65ExperimentScoreboardService.DescribeAutoLearningState(new ModelMemoryState
-    {
-        LearnedSamples = 42, LastTrainingIssue = "2026224"
-    }) == "已学习·42样本·至2026224",
-        "自动学习状态没有显示训练样本与最后训练期号");
-    Assert(rows.Select(row => row.ModelName).SequenceEqual(new[]
-    {
-        "V6.5-50期", "V6.5-100期", "V6.5-全部历史", "V6.5-自动学习",
-        "整合 V7", "V7 自动学习"
-    }), "成绩榜必须只显示六个每日运行、可验算模型");
-    Assert(!rows.Any(row => row.ModelName.Contains("短期") || row.ModelName.Contains("中期") ||
-        row.ModelName.Contains("长期") || row.ModelName.Contains("ML")),
-        "未运行的旧模型不应继续出现在成绩榜");
+    var records = new[] {
+        new DatabaseHelper.PredictionRecord { ModelVersion = "V6.5", AnalysisPeriods = 50, Issue = "2026336" },
+        new DatabaseHelper.PredictionRecord { ModelVersion = "V6.5", AnalysisPeriods = 100, Issue = "2026336" },
+        new DatabaseHelper.PredictionRecord { ModelVersion = "V6.5 AutoLearning", AnalysisPeriods = 7250, Issue = "2026336" },
+        new DatabaseHelper.PredictionRecord { ModelVersion = "V6.5", AnalysisPeriods = 1320, Issue = "2026336" },
+        new DatabaseHelper.PredictionRecord { ModelVersion = "v7", AnalysisPeriods = 7000, Issue = "2026336" },
+        new DatabaseHelper.PredictionRecord { ModelVersion = "v7_auto", AnalysisPeriods = 7250, Issue = "2026336" }
+    };
+    Assert(V65ExperimentScoreboardService.Build(records).Count == 3, "成绩榜只展示仍在运行的模型");
 }
 
 void ScoreboardTracksMergedV7Engine()
@@ -1361,13 +1206,13 @@ void ScoreboardCountsVerifiedRowsWithoutRanking()
 {
     var record = new DatabaseHelper.PredictionRecord
     {
-        Issue = "999601", ModelVersion = "V6.5", AnalysisPeriods = 100,
+        Issue = "999601", ModelVersion = "V6.5", AnalysisPeriods = 1320,
         PredictZodiac = "鼠,牛,虎", Top6Zodiac = "鼠,牛,虎,兔,龙,蛇",
         ActualZodiac = "鼠", HitResult = "命中", Top6HitResult = "命中",
         ActualRank = 0, FinalRankingJson = ""
     };
     var rows = V65ExperimentScoreboardService.Build(new[] { record });
-    var row = rows.Single(r => r.ModelName == "V6.5-100期");
+    var row = rows.Single(r => r.ModelName == "V6.5-全部历史");
     Assert(row.Samples == 1 && row.Top3HitRate == 1 && row.Top6HitRate == 1,
         "无排名快照但有命中结果的历史记录应计入成绩榜");
 }
@@ -1453,12 +1298,8 @@ void AutoLearningPredictionIsFormalHistoryRow()
 void CloudSiteUsesAutoLearningSlot()
 {
     string script = File.ReadAllText(Path.Combine(ProjectRoot(), "site", "app.js"));
-    Assert(script.Contains("['100', 'auto']"),
-        "cloud site does not display the 100/auto slots");
-    Assert(!script.Contains("'50'", StringComparison.Ordinal) &&
-           !script.Contains("'all'", StringComparison.Ordinal) &&
-           !script.Contains("'200'", StringComparison.Ordinal),
-        "cloud site still displays a retired period slot");
+    Assert(script.Contains("v65_all") && !script.Contains("special_rule"),
+        "云端静态页只读取仍在运行的模型");
 }
 
 void CloudWorkflowUsesSingleDailyRunAndFailedRetry()
@@ -1558,7 +1399,7 @@ void LegacyPredictionHistoryExcludesRemovedAndV7Rows()
         .Select(row => Convert.ToString(row.Cells["ModelVersion"].Value) ?? "")
         .ToArray();
     Assert(versions.Contains("V6.5"), "legacy prediction history lost its V6.5 row");
-    Assert(versions.Contains("V6.5 AutoLearning"), "AI prediction history should display the V6.5 automatic-learning row");
+    Assert(!versions.Contains("V6.5 AutoLearning"), "AI prediction history should display the V6.5 automatic-learning row");
     Assert(versions.Contains("V7 AutoLearning"), "AI prediction history should display the V7 automatic-learning row");
     Assert(!versions.Contains("V6.3"), "legacy prediction history still displays V6.3 rows");
     Assert(versions.Any(version => version.StartsWith("V7", StringComparison.OrdinalIgnoreCase)),
@@ -1578,23 +1419,10 @@ void RemovedFixedPeriodModelHasNoEntryPoints()
 {
     Assert(AISettings.GetPeriodOptions().All(option => option.Value is not 200 and not 500),
         "AI settings still exposes a retired fixed-period model");
-    var baseField = typeof(DailyPredictionAutomation).GetField("BaseModelPeriods",
-        System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
-    int[] basePeriods = baseField?.GetValue(null) as int[] ?? Array.Empty<int>();
-    Assert(basePeriods.Length > 0 && !basePeriods.Contains(200) && !basePeriods.Contains(500),
-        "daily automation still generates a retired fixed-period model");
-    var displayField = typeof(DailyPredictionAutomation).GetField("DisplayPeriods",
-        System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Static);
-    Assert(displayField?.GetValue(null) is int[] displayPeriods && displayPeriods.SequenceEqual(basePeriods),
-        "daily automation cloud archive must publish every formal base-model snapshot");
     Assert(typeof(PredictionScoreService).GetMethod(nameof(PredictionScoreService.Predict))!
         .GetParameters()[0].DefaultValue is int scoreDefault && scoreDefault == int.MaxValue,
         "comprehensive scoring still defaults to the retired 500-period model");
-    var ensemblePredict = typeof(EnsemblePredictionService).GetMethods()
-        .Single(method => method.Name == nameof(EnsemblePredictionService.Predict) &&
-            method.GetParameters() is var parameters && parameters.Length == 1 && parameters[0].ParameterType == typeof(int));
-    Assert(ensemblePredict.GetParameters()[0].DefaultValue is int ensembleDefault && ensembleDefault == int.MaxValue,
-        "ensemble prediction still defaults to the retired 500-period model");
+
 }
 
 void DatabaseInitializationPreservesRetiredPredictions()
@@ -1662,7 +1490,7 @@ void CloudSyncStatusShowsSource()
 void DailyAutomationGeneratesV7Predictions()
 {
     string source = File.ReadAllText(Path.Combine(Directory.GetCurrentDirectory(), "DailyPredictionAutomation.cs"));
-    Assert(source.Contains("V7PredictionHistoryService.SaveAll(targetIssue.ToString(), learningHistory)"),
+    Assert(source.Contains("V7PredictionHistoryService.SaveAll(issue, history)"),
         "每日自动任务没有调用整合V7和V7自动学习预测生成器");
 }
 
@@ -1673,7 +1501,7 @@ void ScoreboardProvidesThirtyVerifiedModelDetails()
     {
         records.Add(new DatabaseHelper.PredictionRecord
         {
-            Issue = issue.ToString(), ModelVersion = "V6.5", AnalysisPeriods = 100,
+            Issue = issue.ToString(), ModelVersion = "V6.5", AnalysisPeriods = 1320,
             PredictZodiac = "鼠,牛,虎", Top6Zodiac = "鼠,牛,虎,兔,龙,蛇",
             ActualZodiac = "鼠", ActualRank = 3, HitResult = "命中", Top6HitResult = "命中",
             PredictTime = $"2026-08-{issue:00} 22:00:00", PredictionSource = "本地生成"
@@ -1686,16 +1514,16 @@ void ScoreboardProvidesThirtyVerifiedModelDetails()
     });
     records.Add(new DatabaseHelper.PredictionRecord
     {
-        Issue = "1000", ModelVersion = "V6.5", AnalysisPeriods = 100,
+        Issue = "1000", ModelVersion = "V6.5", AnalysisPeriods = 1320,
         ActualZodiac = "", ActualRank = 0
     });
 
     IReadOnlyList<V65ExperimentScoreboardDetailRow> rows =
-        V65ExperimentScoreboardService.GetRecentVerifiedDetails("V6.5-100期", records);
+        V65ExperimentScoreboardService.GetRecentVerifiedDetails("V6.5-全部历史", records);
 
     Assert(rows.Count == 30 && rows.All(row => row.ActualRank is >= 1 and <= 12),
         "成绩榜明细应只返回该模型最近30条可验证记录");
-    Assert(rows.First().Issue == "31" && rows.Last().Issue == "2" && rows.All(row => row.ModelName == "V6.5-100期"),
+    Assert(rows.First().Issue == "31" && rows.Last().Issue == "2" && rows.All(row => row.ModelName == "V6.5-全部历史"),
         "成绩榜明细应按期号倒序且不混入其他模型");
 }
 
@@ -1706,20 +1534,20 @@ void ScoreboardDetailsIncludeLatestPrediction()
     {
         records.Add(new DatabaseHelper.PredictionRecord
         {
-            Issue = issue.ToString(), ModelVersion = "V6.5", AnalysisPeriods = 100,
+            Issue = issue.ToString(), ModelVersion = "V6.5", AnalysisPeriods = 1320,
             PredictZodiac = "鼠,牛,虎", Top6Zodiac = "鼠,牛,虎,兔,龙,蛇",
             ActualZodiac = "鼠", ActualRank = 3, HitResult = "命中", Top6HitResult = "命中"
         });
     }
     records.Add(new DatabaseHelper.PredictionRecord
     {
-        Issue = "32", ModelVersion = "V6.5", AnalysisPeriods = 100,
+        Issue = "32", ModelVersion = "V6.5", AnalysisPeriods = 1320,
         PredictZodiac = "马,羊,猴", Top6Zodiac = "马,羊,猴,鸡,狗,猪",
         ActualZodiac = "", ActualRank = 0, HitResult = "未开奖", Top6HitResult = "未开奖"
     });
 
     IReadOnlyList<V65ExperimentScoreboardDetailRow> rows =
-        V65ExperimentScoreboardService.GetScorecardDetails("V6.5-100期", records);
+        V65ExperimentScoreboardService.GetScorecardDetails("V6.5-全部历史", records);
 
     Assert(rows.Count == 31 && rows[0].Issue == "32" && rows[0].IsLatestPrediction && !rows[0].IsVerified,
         "成绩榜应在最近30期已开奖成绩前展示该模型最新的未开奖预测");
@@ -1758,21 +1586,6 @@ void CloudSyncDoesNotClaimCachedPredictionsAreImported()
         "cloud sync still claims cached legacy predictions were imported into local history");
     Assert(form.Contains("预测档案缓存"),
         "cloud sync status must explicitly identify prediction files as cache");
-}
-
-void V65AutoLearningBootstrapsHistoricalMemory()
-{
-    var history = Enumerable.Range(1, 40).Select(index => new DatabaseHelper.HistoryRecord
-    {
-        Period = (2023000 + index).ToString(),
-        OpenTime = $"2023-06-{((index - 1) % 28) + 1:D2} 21:30:00",
-        SpecialNumber = ((index % 49) + 1).ToString("D2"),
-        SpecialZodiac = new[] { "鼠", "牛", "虎", "兔" }[index % 4]
-    }).ToArray();
-
-    ModelMemoryState state = AutoLearningTrainer.EnsureInitialTraining(history, "test-v65-bootstrap");
-    Assert(state.LearnedSamples > 0 && state.LastTrainingIssue.Length > 0,
-        "V6.5 automatic learning did not bootstrap chronological historical experience");
 }
 
 void DefaultDataDirectoryIsStableAcrossReleaseBuilds()
@@ -2257,7 +2070,7 @@ void PredictionFeedbackIsPersistedExactlyOnce()
             new Dictionary<string,double> { ["AI"]=12-index, ["ML"]=index, ["State"]=6, ["V7"]=0 },
             new Dictionary<string,double> { ["frequency"]=(12-index)/12d, ["omission"]=index/12d })).ToArray());
     DatabaseHelper.SavePrediction("999101", string.Join(",", zodiacs.Take(3)), string.Join(",", zodiacs.Take(6)),
-        "01,02,03", "V6.5 AutoLearning", 7250, "test", "test", JsonSerializer.Serialize(zodiacs),
+        "01,02,03", "v7_auto", 7250, "test", "test", JsonSerializer.Serialize(zodiacs),
         JsonSerializer.Serialize(input.Zodiacs.ToDictionary(item => item.Zodiac, item => item.BaseScores)),
         JsonSerializer.Serialize(input), JsonSerializer.Serialize(ModelWeights.Default));
     var row = DatabaseHelper.GetPredictionHistory(int.MaxValue).First(item => item.Issue == "999101" && item.AnalysisPeriods == 7250);
@@ -2267,43 +2080,6 @@ void PredictionFeedbackIsPersistedExactlyOnce()
     Assert(first.Updated, "first prediction feedback was not learned");
     Assert(!second.Updated, "the same prediction feedback was learned twice");
     Assert(saved.LearningStatus == "Learned" && saved.ActualRank == 3, "learned state or actual rank was not persisted");
-}
-
-void AutomaticLearningEvaluationIsChronological()
-{
-    string[] zodiacs = { "Rat", "Ox", "Tiger", "Rabbit", "Dragon", "Snake", "Horse", "Goat", "Monkey", "Rooster", "Dog", "Pig" };
-    var rows = new List<DatabaseHelper.HistoryRecord>();
-    int issue = 2023001;
-    for (int i = 0; i < 180; i++)
-    {
-        int year = i < 120 ? 2023 + i/50 : 2026;
-        rows.Add(new DatabaseHelper.HistoryRecord
-        {
-            Period = (year*1000 + i%500 + 1).ToString(),
-            OpenTime = $"{year}-01-01 21:30:00",
-            SpecialZodiac = zodiacs[i%12],
-            SpecialNumber = ((i%49)+1).ToString("D2")
-        });
-        issue++;
-    }
-    AutoLearningEvaluationResult result = AutoLearningEvaluation.Run(rows);
-    Assert(result.TrainingSamples > 0 && result.TestSamples == 60, "evaluation did not use the intended train/test years");
-    Assert(!result.FutureDataLeakageDetected, "evaluation exposed the target or future draw to prediction");
-    Assert(result.Baseline.Samples == result.Learning.Samples, "baseline and learning evaluated different issues");
-    Assert(result.Latest50.Count == 50 && result.Latest50[^1].Issue == rows[^1].Period,
-        "evaluation did not retain the latest 50 chronological validation records");
-    Assert(result.ColorTrainingSamples > 0 && result.BaselineColor.Samples == 60 && result.LearningColor.Samples == 60,
-        "color evaluation did not use the intended chronological train/test split");
-    Assert(result.Latest50.All(item => !string.IsNullOrWhiteSpace(item.MainColor) &&
-        !string.IsNullOrWhiteSpace(item.DefenseColor) && !string.IsNullOrWhiteSpace(item.ActualColor)),
-        "latest 50 validation rows are missing color predictions or actual colors");
-    AutoLearningEvaluation.SaveLatest50ToPredictionHistory(result);
-    var savedColor = DatabaseHelper.GetPredictionHistory(int.MaxValue)
-        .First(item => item.Issue == rows[^1].Period && item.ModelVersion == "V7 AutoLearning Validation");
-    Assert(V7PredictionHistoryService.ExtractColorPrediction(savedColor.ScoreDetails) != "-",
-        "latest-50 history did not display main and defense colors");
-    Assert(savedColor.ReviewDetails.Contains("主波") && savedColor.ReviewDetails.Contains("双波"),
-        "latest-50 history did not record color hit outcomes");
 }
 
 void ColorLearningWeightsStayBounded()
@@ -2431,14 +2207,10 @@ void FormalPredictionTraceCapturesLiveAndOutcome()
 {
     const string issue = "999802";
     int before = DatabaseHelper.GetPredictionHistory(int.MaxValue).Count;
-    AIEngine.PredictResult[] baseModels = new[] { 50, 100, AISettings.AllHistoryModeValue }
-        .Select((period, modelIndex) => FormalTracePrediction(period, modelIndex)).ToArray();
-    AutoLearningSnapshot auto = FormalTraceAutoLearning(issue);
-
-    PredictionTraceService.CaptureLive(issue, "999801", 50, baseModels, auto, "test-commit");
+    PredictionTraceService.SaveLive(TraceFixture(issue, "999801", 41));
     PredictionTraceSnapshot trace = PredictionTraceService.GetLive(issue)
         ?? throw new InvalidOperationException("未捕获正式四模型 Trace");
-    Assert(trace.BaseModels.Select(model => model.ModelKey).OrderBy(key => key).SequenceEqual(
+    Assert(trace.BaseModels.Select(model => ExperimentModels.Canonicalize(model.ModelKey)).OrderBy(key => key).SequenceEqual(
             new[] { "v65_50", "v65_100", "v65_all" }.OrderBy(key => key)),
         "Trace 没有使用正式三基础模型身份");
     Assert(trace.BaseModels.All(model => model.Ranking.Count == 12) &&
@@ -2459,21 +2231,6 @@ void FormalPredictionTraceCapturesLiveAndOutcome()
     Assert(outcome.ActualZodiac == "马" && outcome.AutoRank is > 0 and <= 12 &&
         outcome.BaseRanks.Count == 3 && outcome.Top6Hit == (outcome.AutoRank <= 6) && outcome.WeightUpdateTriggered,
         "开奖结果没有保存真实名次、命中和学习前后状态");
-}
-
-void FormalPredictionTraceAcceptsDynamicAllHistoryPeriod()
-{
-    const string issue = "999803";
-    AIEngine.PredictResult[] baseModels = new[] { 50, 100, 1323 }
-        .Select((period, modelIndex) => FormalTracePrediction(period, modelIndex)).ToArray();
-
-    PredictionTraceService.CaptureLive(issue, "999802", 1323, baseModels,
-        FormalTraceAutoLearning(issue), "test-commit");
-    PredictionTraceSnapshot trace = PredictionTraceService.GetLive(issue)
-        ?? throw new InvalidOperationException("未捕获动态全历史 Trace");
-    PredictionTraceBaseModel allHistory = trace.BaseModels.Single(model => model.ModelKey == ExperimentModels.AllHistory);
-    Assert(allHistory.AnalysisPeriods == 1323 && Math.Abs(allHistory.Weights["P"] - .34) < .000001,
-        "动态全历史 Trace 没有使用全部历史模型权重");
 }
 
 void CloudPredictionArchiveKeepsFullLocalSnapshots()
@@ -2696,37 +2453,6 @@ void PredictionRunnerDoesNotReferenceRetiredIndependentLearning()
         "PredictionRunner 仍引用已删除的 IndependentLearningModel，导致所有运行器命令无法编译");
     Assert(!runner.Contains("IndependentLearningDaily", StringComparison.Ordinal),
         "PredictionRunner 仍引用已删除的 IndependentLearningDaily，导致所有运行器命令无法编译");
-}
-
-AIEngine.PredictResult FormalTracePrediction(int periods, int modelIndex)
-{
-    string[] zodiacs = { "鼠", "牛", "虎", "兔", "龙", "蛇", "马", "羊", "猴", "鸡", "狗", "猪" };
-    var scores = zodiacs.Select((zodiac, index) => new V65RuleScoringEngine.ZodiacScoreV2
-    {
-        Zodiac = zodiac, TotalScore = 120 - index - modelIndex,
-        FrequencyScore = 60 - index, RecentTrendScore = 50 - index, OmissionScore = 40 - index,
-        HotColdScore = 30 - index, PeriodPatternScore = 20 - index, ConsecutiveScore = 10 - index,
-        EightZodiacScore = index == 0 ? 2 : 0, TotalAppear = 10 - index, CurrentOmission = index
-    }).ToList();
-    return new AIEngine.PredictResult
-    {
-        AnalysisPeriods = periods, Version = AIEngine.Version, PredictPeriod = "999802", PredictTime = DateTime.Now,
-        AllScores = scores, Top3 = scores.Take(3).Select(item => item.Zodiac).ToList(),
-        Top6 = scores.Take(6).Select(item => item.Zodiac).ToList()
-    };
-}
-
-AutoLearningSnapshot FormalTraceAutoLearning(string issue)
-{
-    string[] zodiacs = { "鼠", "牛", "虎", "兔", "龙", "蛇", "马", "羊", "猴", "鸡", "狗", "猪" };
-    var input = new MetaPredictionInput(issue, zodiacs.Select((zodiac, index) => new ZodiacMetaFeatures(zodiac,
-        new Dictionary<string, double> { ["AI"] = (12 - index) / 12d, ["ML"] = (11 - index) / 12d,
-            ["State"] = (10 - index) / 12d, ["V7"] = index == 0 ? 1 : 0 },
-        new Dictionary<string, double> { ["model_consensus"] = index == 0 ? 1 : .2 })).ToArray());
-    var result = new MetaPredictionResult(zodiacs.Select((zodiac, index) => new RankedZodiac(zodiac,
-        (12 - index) / 78d, index + 1)).ToArray(), false, "");
-    return new AutoLearningSnapshot(input, zodiacs, result,
-        new ModelWeights(.4, .4, .2, 0));
 }
 
 PredictionTraceSnapshot TraceFixture(string issue, string cutoffIssue, double frequencyRaw)

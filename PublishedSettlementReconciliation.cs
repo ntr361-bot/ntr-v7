@@ -56,7 +56,7 @@ public static class PublishedSettlementReconciliation
             using SQLiteTransaction transaction = connection.BeginTransaction();
             using var select = new SQLiteCommand(
                 @"SELECT Id, PredictZodiac, Top6Zodiac, FinalRankingJson,
-                         ActualNumber, ActualZodiac, HitResult, Top6HitResult, ActualRank
+                         ActualNumber, ActualZodiac, HitResult, Top6HitResult, ActualRank, ModelVersion, AnalysisPeriods
                   FROM PredictionHistory WHERE Issue=@issue ORDER BY Id",
                 connection, transaction);
             select.Parameters.AddWithValue("@issue", issue);
@@ -64,9 +64,12 @@ public static class PublishedSettlementReconciliation
                 string number, string zodiac, string hit3, string hit6, int rank)>();
             using (SQLiteDataReader reader = select.ExecuteReader())
                 while (reader.Read())
+                {
+                    if (ExperimentModels.IsRetired(reader.GetString(9), reader.GetInt32(10))) continue;
                     entries.Add((reader.GetInt64(0), reader.GetString(1), reader.GetString(2),
                         reader.GetString(3), reader.GetString(4), reader.GetString(5),
                         reader.GetString(6), reader.GetString(7), reader.GetInt32(8)));
+                }
 
             foreach (var row in entries)
             {

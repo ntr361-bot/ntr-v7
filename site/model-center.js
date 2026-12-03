@@ -9,12 +9,7 @@ const detailBody = document.querySelector('#detail-body');
 const closeDetail = document.querySelector('#close-detail');
 const cloudApi = 'https://smart-ledger-2026.ntr133.chatgpt.site/api/v7-sync';
 
-const expectedModels = ['ai:regularity50', 'ai:period50_fair'];
-const preferredOrder = [
-  'ai:regularity50', 'ai:period50_fair',
-  'ai:auto', 'ai:100', 'ai:50', 'ai:all',
-  'special_rule', 'comprehensive_score', 'ensemble'
-];
+const preferredOrder = ['ai:all', 'comprehensive_score'];
 
 let modelRows = new Map();
 
@@ -43,25 +38,14 @@ async function loadRecentPredictions() {
 }
 
 function labelFor(key) {
-  const labels = {
-    'ai:regularity50': 'Regularity50',
-    'ai:period50_fair': 'Period50-Fair',
-    'ai:auto': '自动学习',
-    'ai:100': '100期旧模型',
-    'ai:50': '50期旧模型',
-    'ai:all': '长期旧模型',
-    'special_rule': '特码规律',
-    'comprehensive_score': '综合评分',
-    'ensemble': '集成排序'
-  };
+  const labels = { 'ai:all': '全部历史', comprehensive_score: '综合评分' };
   if (labels[key]) return labels[key];
   if (key.startsWith('ai:')) return `AI ${key.slice(3)}`;
   return key;
 }
 
 function categoryFor(key) {
-  if (key === 'ai:regularity50' || key === 'ai:period50_fair') return { text: 'Forward观察', cls: 'forward' };
-  if (key.startsWith('ai:')) return { text: '旧模型对照', cls: 'legacy' };
+  if (key.startsWith('ai:')) return { text: '全历史', cls: 'legacy' };
   return { text: '规则/综合', cls: 'rule' };
 }
 
@@ -81,13 +65,15 @@ function normalizePredictions(predictions) {
     const verified = prediction.verification?.status === 'verified' && !!actual;
     const generatedAt = prediction.generated_at || '';
 
-    for (const [name, item] of Object.entries(prediction.ai_zodiac || {})) {
+    const ai = prediction.ai_zodiac ?? {};
+    const item = ai.v65_all ?? ai['v65-all'] ?? ai.all ?? ai['0'];
+    if (item) {
       const top3 = asArray(item?.top3);
       const top6 = asArray(item?.top6);
       const fullRanking = asArray(item?.full_ranking);
       const modelActual = actual || item?.actual_zodiac || null;
       const modelVerified = verified || typeof item?.top6_hit === 'boolean';
-      addEntry(map, `ai:${name}`, {
+      addEntry(map, "ai:all", {
         issue: prediction.issue, generatedAt, top3, top6, actual: modelActual,
         verified: modelVerified,
         top3Hit: typeof item?.top3_hit === 'boolean' ? item.top3_hit : (modelVerified && modelActual ? top3.includes(modelActual) : null),
@@ -97,18 +83,7 @@ function normalizePredictions(predictions) {
       });
     }
 
-    if (prediction.special_rule) {
-      const top6 = asArray(prediction.special_rule.zodiacs);
-      addEntry(map, 'special_rule', {
-        issue: prediction.issue, generatedAt, top3: [], top6, actual, verified,
-        top3Hit: null,
-        top6Hit: typeof prediction.special_rule.hit === 'boolean' ? prediction.special_rule.hit :
-          (verified ? top6.includes(actual) : null),
-        actualRank: actual && top6.includes(actual) ? top6.indexOf(actual) + 1 : null
-      });
-    }
-
-    for (const key of ['comprehensive_score', 'ensemble']) {
+    for (const key of ['comprehensive_score']) {
       const ranking = asArray(prediction[key]).map(x => x?.zodiac).filter(Boolean);
       if (!ranking.length) continue;
       const top3 = ranking.slice(0, 3);
@@ -122,7 +97,6 @@ function normalizePredictions(predictions) {
     }
   }
 
-  for (const key of expectedModels) if (!map.has(key)) map.set(key, []);
   return map;
 }
 
