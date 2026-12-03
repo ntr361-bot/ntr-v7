@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T16:10:07.369118+08:00",
-  "updated_at": "2026-12-02T16:10:07.369118+08:00",
-  "issue": "2026336",
+  "checked_at": "2026-12-03T20:47:26.707789+08:00",
+  "updated_at": "2026-12-03T20:47:26.707789+08:00",
+  "issue": "2026337",
   "mode": "probe",
   "state": "attention",
   "probes": {
@@ -21,17 +21,17 @@
   "settlement_audit": {},
   "last_30_manual_operations": {
     "scope": "last_30_ledger_manual_dispatches; success=parent_verified_committed_evidence",
-    "sample_size": 18,
-    "completed": 18,
-    "verified": 9,
+    "sample_size": 21,
+    "completed": 21,
+    "verified": 12,
     "failed_or_cancelled": 9,
     "in_progress": 0,
-    "verified_rate_pct": 50.0,
-    "mean_completed_minutes": 17.8,
+    "verified_rate_pct": 57.1,
+    "mean_completed_minutes": 18.5,
     "by_target": {
       "both": {
-        "total": 17,
-        "verified": 9
+        "total": 20,
+        "verified": 12
       },
       "49": {
         "total": 1,
@@ -41,26 +41,26 @@
     "sample_complete": false,
     "by_model": {
       "118": {
-        "requested": 17,
-        "started": 15,
+        "requested": 20,
+        "started": 18,
         "unmatched": 2,
-        "collection_attempts": 12,
-        "effective_collections": 8,
-        "archived_reports": 8,
-        "startup_rate_pct": 88.2,
-        "effective_collection_rate_pct": 66.7,
-        "report_archive_rate_pct": 66.7
+        "collection_attempts": 15,
+        "effective_collections": 11,
+        "archived_reports": 11,
+        "startup_rate_pct": 90.0,
+        "effective_collection_rate_pct": 73.3,
+        "report_archive_rate_pct": 73.3
       },
       "49": {
-        "requested": 18,
-        "started": 17,
+        "requested": 21,
+        "started": 20,
         "unmatched": 1,
-        "collection_attempts": 13,
-        "effective_collections": 9,
-        "archived_reports": 9,
-        "startup_rate_pct": 94.4,
-        "effective_collection_rate_pct": 69.2,
-        "report_archive_rate_pct": 69.2
+        "collection_attempts": 16,
+        "effective_collections": 12,
+        "archived_reports": 12,
+        "startup_rate_pct": 95.2,
+        "effective_collection_rate_pct": 75.0,
+        "report_archive_rate_pct": 75.0
       }
     }
   },
