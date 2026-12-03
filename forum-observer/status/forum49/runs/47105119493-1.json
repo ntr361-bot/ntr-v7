@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026337",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "47105119493",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47105119493",
-  "updated_at": "2026-12-03T12:28:23.465297+00:00",
+  "updated_at": "2026-12-03T12:29:27.280279+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 15,
+  "valid_authors": 15,
+  "successful_post_opens": 49,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 174,
+      "attempted": 50,
+      "opened": 49,
+      "extracted": 49,
+      "completed": 49
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 762,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 49,
+  "article_details_completed": 49,
+  "last_verified_post": {
+    "author": "神算大神",
+    "url": "https://49217.com/#/corpusdetail?id=43107213&type=3",
+    "verified_at": "2026-12-03T12:29:26.771156+00:00",
+    "text_length": 96,
+    "text_sha256": "46855c852d9bea5c921614e9e24375d4bb90181b6c9e032af715b14455c6bbc3"
+  },
+  "last_attempted_post": {
+    "author": "一码疯子",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43101254&type=3",
+    "attempt_index": 50
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 186",
-  "progress_updated_at": "2026-12-03T12:28:22.752993+00:00",
+  "raw_count": 49,
+  "stage": "detail: 一码疯子 ❤️主攻平特一尾❤️",
+  "progress_updated_at": "2026-12-03T12:29:26.826935+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
