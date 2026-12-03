@@ -255,38 +255,16 @@ namespace 六合分析软件
         }
 
         /// <summary>
-        /// 保存预测结果到数据库（每期唯一，已存在则更新）
+        /// 保存预测结果到数据库（每期唯一，保留首发记录）
         /// </summary>
         private static void SaveToDatabase(PredictResult result)
         {
             try
             {
-                string nextPeriod = "";
-                string yearPet = "";
-                try
-                {
-                    var latest = DatabaseHelper.GetLatestHistory(1);
-                    if (latest.Count > 0 && !string.IsNullOrEmpty(latest[0].Period))
-                    {
-                        int latestNum = int.Parse(latest[0].Period);
-                        nextPeriod = (latestNum + 1).ToString();
-                        
-                        // 获取年份生肖
-                        string year = latest[0].OpenTime.Length >= 4 ? latest[0].OpenTime.Substring(0, 4) : "";
-                        if (!string.IsNullOrEmpty(year))
-                        {
-                            yearPet = DatabaseHelper.GetYearPetPublic(year);
-                        }
-                    }
-                }
-                catch { }
-
-                if (string.IsNullOrEmpty(nextPeriod))
+                string nextPeriod = result.PredictPeriod;
+                if (string.IsNullOrWhiteSpace(nextPeriod))
                     return;
 
-                result.PredictPeriod = nextPeriod;
-                // 三条基础模型必须保留自己的原始排序；自动学习只能在它们保存完
-                // 同一期快照后单独生成第四条预测，不能把基础模型反向覆盖。
                 string[] finalRanking = result.AllScores
                     .OrderByDescending(s => s.TotalScore)
                     .Select(s => s.Zodiac)
