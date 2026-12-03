@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'meta_experiment/ai_lab.py'
+      - 'meta_experiment/ai_daily.py'
       - 'meta_experiment/AI-LAB.md'
       - '.github/workflows/meta-ai-lab-check.yml'
 permissions:
@@ -20,6 +21,8 @@ jobs:
           python-version: '3.12'
       - name: Offline tests (no Codex calls)
         run: python meta_experiment/ai_lab.py selftest
+      - name: Prospective lifecycle tests (synthetic only)
+        run: python meta_experiment/ai_daily.py selftest
       - name: Build blinded retrospective cases
         run: python meta_experiment/ai_lab.py prepare --out "$RUNNER_TEMP/meta-ai-lab" --count 100
       - name: Score baseline only

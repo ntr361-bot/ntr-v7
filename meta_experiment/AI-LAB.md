@@ -21,7 +21,7 @@ A is an independent single-model direction selection. B is a freely selected six
 
 The default inference batch is one explicit CLI call; no calls happen during preparation, scoring or CI. Local CLI auth may use subscription or API billing depending on the installed configuration; verify it before invoking. No API key or plan is changed by this lab.
 
-The current stage is historical research only. A future prospective, cutoff-pinned data adapter and independent experiment archive must be reviewed before daily scheduling or production integration.
+The historical and prospective experiments are separate. The prospective adapter below requires a trusted coordinator and persistent independent storage before activation.
 
 ## Phone / Codex Cloud (manual, isolated handoff)
 
@@ -53,3 +53,42 @@ keeps manually imported responses separate from CLI results. A task reference is
 operator-supplied; it does not establish genuine Codex provenance. Verify the task
 receipt and isolation manually. Synthetic CI tests are not real model inference.
 This is a manual phone-compatible pilot, not unattended dispatch or live integration.
+
+## Prospective daily research (coordinator only; not scheduled)
+
+`ai_daily.py` accepts the existing schema-2 official snapshot from a trusted read-only
+source checkout. It does not run the production collector, predictor, advisor or
+settler. The input cutoff is Beijing 20:40, and the experiment accepts answers only
+before 21:20. Settlement requires a confirmed unified receipt and time >=21:30.
+These are research acceptance gates, not changes to production or collection.
+The coordinator must verify the authoritative draw schedule and stop if earlier
+than the research gates, confirm no draw before accepting, and pin the source
+checkout to an observed main revision. Do not use retrospective data as prospective.
+
+Use a trusted separate checkout or staged source directory, and a durable private
+store outside both the source and lab code checkouts. Example commands:
+```sh
+python meta_experiment/ai_daily.py prepare --source /data/main --store /data/lab --issue YYYYNNN > /tmp/request.json
+python meta_experiment/ai_daily.py accept --store /data/lab --issue YYYYNNN --response /tmp/response.json --receipt /tmp/task-receipt.json
+python meta_experiment/ai_daily.py settle --store /data/lab --issue YYYYNNN --receipt /data/main/site/data/settlement/issues/YYYYNNN.json
+python meta_experiment/ai_daily.py report --store /data/lab
+```
+Only the prepare stdout (anonymous request JSON) goes to a fresh META-AI-LAB
+environment. Never transfer the store, source repo, logs, or settlement receipt.
+The task receipt is a coordinator-observed object with task_id (UUID), environment,
+status (completed), started_at and completed_at (timezone-aware ISO-8601).
+Do not invent missing receipt fields. No fallback inference. A completed task
+must return the same input SHA-256 and valid answer schema.
+
+Coordinator retry policy: poll the existing task ID; do not launch duplicate tasks
+after an uncertain dispatch. Persist a dispatch receipt in trusted storage before
+polling. If the window closes, mark missed and never backfill the answer. A local
+record and caller-supplied timestamps are not independent proof of pre-draw
+publication. Before counting as verified prospective research, persist the
+accepted record with independently verifiable server timestamp prior to the gate.
+This code currently marks all answers coordinator-attested, not independently
+authenticated; a durable coordinator-side dispatch ledger, external timestamp
+validation, and actual scheduled execution are still to be commissioned.
+Reports show pending cases, counts, rolling rates, paired baseline and uncertainty.
+CI tests only synthetic data, with no calls or credentials. Never merge for
+production merely because the offline test passes.
