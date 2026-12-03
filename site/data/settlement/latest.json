@@ -152,6 +152,20 @@
     }
   },
   "ledger_sync": {
-    "state": "pending"
+    "state": "verified",
+    "verified_models": [
+      "forum-observer",
+      "forum49",
+      "v65-all",
+      "v7",
+      "v7-auto",
+      "comprehensive",
+      "meta-combined",
+      "meta-model",
+      "meta-ai-a",
+      "meta-ai-b"
+    ],
+    "checked_at": "2026-12-03T13:42:50.748837+00:00",
+    "errors": {}
   }
 }
