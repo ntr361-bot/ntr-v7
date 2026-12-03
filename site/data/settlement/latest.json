@@ -1,38 +1,17 @@
 {
   "schema_version": 1,
-  "issue": "2026336",
+  "issue": "2026337",
   "attempts": 1,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47067666403",
-  "checked_at": "2026-12-03T08:35:45.503566+00:00",
-  "last_settlement_at": "2026-12-03T08:29:38.669718+00:00",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47118253364",
+  "checked_at": "2026-12-03T13:42:43.804090+00:00",
+  "last_settlement_at": "2026-12-03T13:42:43.804090+00:00",
   "draw_confirmed": true,
-  "expected_count": 13,
-  "settled_count": 13,
+  "expected_count": 10,
+  "settled_count": 10,
   "models": [
-    {
-      "id": "v65-50",
-      "label": "50期",
-      "state": "settled",
-      "actual": "蛇",
-      "special_number": "02"
-    },
-    {
-      "id": "v65-100",
-      "label": "100期",
-      "state": "settled",
-      "actual": "蛇",
-      "special_number": "02"
-    },
     {
       "id": "v65-all",
       "label": "全部历史",
-      "state": "settled",
-      "actual": "蛇",
-      "special_number": "02"
-    },
-    {
-      "id": "v65-auto",
-      "label": "自动学习V6.5",
       "state": "settled",
       "actual": "蛇",
       "special_number": "02"
@@ -52,22 +31,8 @@
       "special_number": "02"
     },
     {
-      "id": "special-rule",
-      "label": "特别规律",
-      "state": "settled",
-      "actual": "蛇",
-      "special_number": "02"
-    },
-    {
       "id": "comprehensive",
       "label": "综合评分",
-      "state": "settled",
-      "actual": "蛇",
-      "special_number": "02"
-    },
-    {
-      "id": "ensemble",
-      "label": "集成预测",
       "state": "settled",
       "actual": "蛇",
       "special_number": "02"
@@ -76,20 +41,20 @@
       "id": "forum-observer",
       "label": "118论坛模型",
       "state": "settled",
-      "digest": "abbe561c73902e694e53e126e3ba83714a6931582a7b3ef9b472cccb6b578641",
+      "digest": "1d2b207cbe612701fa9d15c1e1130fdf8564fee72a31706af2536214ea1ca6ac",
       "actual": "蛇",
-      "rank": 2,
-      "top6_hit": true,
+      "rank": 12,
+      "top6_hit": false,
       "author_statistics": "settled"
     },
     {
       "id": "forum49",
       "label": "49论坛模型",
       "state": "settled",
-      "digest": "2e925a98acf84e044d8c038b69067503c8c942fe4affc03f6a15c49a88de0476",
+      "digest": "0ee35fa537ff1de3a61a2279cdecb8cb69beabbbb19bff231b84b99e8a44ddf8",
       "actual": "蛇",
-      "rank": 5,
-      "top6_hit": true,
+      "rank": 12,
+      "top6_hit": false,
       "author_statistics": "settled"
     },
     {
@@ -97,7 +62,7 @@
       "label": "META A组",
       "state": "settled",
       "actual": "蛇",
-      "top6_hit": false
+      "top6_hit": true
     },
     {
       "id": "meta-combined",
@@ -105,44 +70,27 @@
       "state": "settled",
       "actual": "蛇",
       "top6_hit": true
+    },
+    {
+      "id": "meta-ai-a",
+      "label": "META AI 独立盲测 A组",
+      "state": "settled",
+      "actual": "蛇",
+      "top6_hit": false
+    },
+    {
+      "id": "meta-ai-b",
+      "label": "META AI 独立盲测 B组",
+      "state": "settled",
+      "actual": "蛇",
+      "top6_hit": true
     }
   ],
   "new_forum_settlements": {
-    "forum-observer": 0,
-    "forum49": 0
+    "forum-observer": 1,
+    "forum49": 1
   },
   "historical_findings": {
-    "v65-50": {
-      "2026233": "formal_snapshot_missing_or_ambiguous",
-      "2026234": "formal_snapshot_missing_or_ambiguous",
-      "2026235": "formal_snapshot_missing_or_ambiguous",
-      "2026236": "formal_snapshot_missing_or_ambiguous",
-      "2026237": "formal_snapshot_missing_or_ambiguous",
-      "2026238": "formal_snapshot_missing_or_ambiguous",
-      "2026239": "formal_snapshot_missing_or_ambiguous",
-      "2026240": "formal_snapshot_missing_or_ambiguous",
-      "2026241": "formal_snapshot_missing_or_ambiguous",
-      "2026242": "formal_snapshot_missing_or_ambiguous",
-      "2026243": "formal_snapshot_missing_or_ambiguous",
-      "2026244": "formal_snapshot_missing_or_ambiguous",
-      "2026245": "formal_snapshot_missing_or_ambiguous",
-      "2026246": "formal_snapshot_missing_or_ambiguous",
-      "2026247": "formal_snapshot_missing_or_ambiguous",
-      "2026248": "formal_snapshot_missing_or_ambiguous",
-      "2026249": "formal_snapshot_missing_or_ambiguous",
-      "2026250": "formal_snapshot_missing_or_ambiguous",
-      "2026251": "formal_snapshot_missing_or_ambiguous",
-      "2026252": "formal_snapshot_missing_or_ambiguous",
-      "2026253": "formal_snapshot_missing_or_ambiguous",
-      "2026254": "formal_snapshot_missing_or_ambiguous",
-      "2026255": "formal_snapshot_missing_or_ambiguous",
-      "2026256": "formal_snapshot_missing_or_ambiguous",
-      "2026257": "formal_snapshot_missing_or_ambiguous",
-      "2026294": "formal_snapshot_missing_or_ambiguous"
-    },
-    "v65-100": {
-      "2026294": "formal_snapshot_missing_or_ambiguous"
-    },
     "v65-all": {
       "2026233": "formal_snapshot_missing_or_ambiguous",
       "2026234": "formal_snapshot_missing_or_ambiguous",
@@ -169,29 +117,6 @@
       "2026255": "formal_snapshot_missing_or_ambiguous",
       "2026256": "formal_snapshot_missing_or_ambiguous",
       "2026257": "formal_snapshot_missing_or_ambiguous",
-      "2026258": "formal_snapshot_missing_or_ambiguous",
-      "2026259": "formal_snapshot_missing_or_ambiguous",
-      "2026260": "formal_snapshot_missing_or_ambiguous",
-      "2026261": "formal_snapshot_missing_or_ambiguous",
-      "2026262": "formal_snapshot_missing_or_ambiguous",
-      "2026263": "formal_snapshot_missing_or_ambiguous",
-      "2026264": "formal_snapshot_missing_or_ambiguous",
-      "2026265": "formal_snapshot_missing_or_ambiguous",
-      "2026266": "formal_snapshot_missing_or_ambiguous",
-      "2026267": "formal_snapshot_missing_or_ambiguous",
-      "2026268": "formal_snapshot_missing_or_ambiguous",
-      "2026269": "formal_snapshot_missing_or_ambiguous",
-      "2026270": "formal_snapshot_missing_or_ambiguous",
-      "2026271": "formal_snapshot_missing_or_ambiguous",
-      "2026272": "formal_snapshot_missing_or_ambiguous",
-      "2026273": "formal_snapshot_missing_or_ambiguous",
-      "2026274": "formal_snapshot_missing_or_ambiguous",
-      "2026275": "formal_snapshot_missing_or_ambiguous",
-      "2026276": "formal_snapshot_missing_or_ambiguous",
-      "2026277": "formal_snapshot_missing_or_ambiguous",
-      "2026294": "formal_snapshot_missing_or_ambiguous"
-    },
-    "v65-auto": {
       "2026294": "formal_snapshot_missing_or_ambiguous"
     },
     "v7": {
@@ -200,13 +125,7 @@
     "v7-auto": {
       "2026294": "formal_snapshot_missing_or_ambiguous"
     },
-    "special-rule": {
-      "2026294": "formal_snapshot_missing_or_ambiguous"
-    },
     "comprehensive": {
-      "2026294": "formal_snapshot_missing_or_ambiguous"
-    },
-    "ensemble": {
       "2026294": "formal_snapshot_missing_or_ambiguous"
     },
     "forum-observer": {
@@ -233,23 +152,6 @@
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-50",
-      "v65-100",
-      "v65-all",
-      "v65-auto",
-      "v7",
-      "v7-auto",
-      "special-rule",
-      "comprehensive",
-      "ensemble",
-      "meta-combined",
-      "meta-model"
-    ],
-    "checked_at": "2026-12-03T08:35:51.528821+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
