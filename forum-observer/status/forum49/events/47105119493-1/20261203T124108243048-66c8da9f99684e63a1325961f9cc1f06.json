@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026337",
+  "state": "collecting_effectively",
+  "run_id": "47105119493",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47105119493",
+  "updated_at": "2026-12-03T12:41:08.243048+00:00",
+  "error": null,
+  "valid_materials": 176,
+  "valid_authors": 176,
+  "successful_post_opens": 794,
+  "article_details": {
+    "featured": {
+      "queued": 174,
+      "attempted": 174,
+      "opened": 174,
+      "extracted": 174,
+      "completed": 174
+    },
+    "ordinary": {
+      "queued": 762,
+      "attempted": 621,
+      "opened": 620,
+      "extracted": 620,
+      "completed": 620
+    }
+  },
+  "article_texts_extracted": 794,
+  "article_details_completed": 794,
+  "last_verified_post": {
+    "author": "随缘起势",
+    "url": "https://49217.com/#/corpusdetail?id=43100916&type=3",
+    "verified_at": "2026-12-03T12:41:06.778972+00:00",
+    "text_length": 78,
+    "text_sha256": "3ebd4620b3aeb5d25e9cd0df3cf62465b84ada8ed35b8099656b922db98563b0"
+  },
+  "last_attempted_post": {
+    "author": "自己把握",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43104970&type=3",
+    "attempt_index": 795
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-03T12:30:44.434562+00:00",
+      "featured_queued": 174,
+      "featured_attempted": 174,
+      "featured_completed": 174
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 794,
+  "stage": "detail: 自己把握 337期",
+  "progress_updated_at": "2026-12-03T12:41:07.554194+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
