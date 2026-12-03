@@ -1,32 +1,68 @@
 {
   "schema_version": 2,
   "issue": "2026337",
-  "state": "starting",
+  "state": "collecting_effectively",
   "run_id": "47105109093",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47105109093",
-  "updated_at": "2026-12-03T12:23:59.672547+00:00",
+  "updated_at": "2026-12-03T12:30:31.189950+00:00",
   "error": null,
-  "valid_materials": null,
-  "valid_authors": null,
-  "successful_post_opens": null,
-  "article_details": null,
-  "article_texts_extracted": null,
-  "article_details_completed": null,
-  "last_verified_post": null,
-  "last_attempted_post": null,
-  "priority_audit": null,
-  "raw_count": null,
-  "stage": null,
-  "progress_updated_at": null,
-  "collection_status": null,
+  "valid_materials": 74,
+  "valid_authors": 74,
+  "successful_post_opens": 401,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 492,
+      "attempted": 343,
+      "opened": 343,
+      "extracted": 342,
+      "completed": 343
+    }
+  },
+  "article_texts_extracted": 400,
+  "article_details_completed": 401,
+  "last_verified_post": {
+    "author": "暮雨而桐",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11385744&type=3",
+    "verified_at": "2026-12-03T12:30:30.974831+00:00",
+    "text_length": 66,
+    "text_sha256": "5ee8f4dceb933845af91641f47da64d12b0e2b8d19941cd7e40ca2ceb063f51b"
+  },
+  "last_attempted_post": {
+    "author": "暮雨而桐",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11385744&type=3",
+    "attempt_index": 401
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-03T12:26:25.674799+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 400,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-03T12:30:31.122381+00:00",
+  "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
     "truncated": null,
-    "unextracted_current_posts": null
+    "unextracted_current_posts": 1
   },
   "coverage_label": null
 }
