@@ -123,11 +123,10 @@ namespace 六合分析软件
         {
             var engine = new V65RuleScoringEngine();
             int historyLimit = AISettings.ResolveHistoryLimit(periods);
-            // 正式三条基础模型固定使用各自的 V6.5 权重；旧候选权重搜索只允许在实验回测中运行。
+            // 全历史模型继续使用固定的 V6.5 权重。
             var v2Result = engine.Predict(periods, V65ExperimentPipeline.GetWeightsForPeriods(periods));
             V65RuleScoringEngine.WeightConfig selectedWeights = v2Result.UsedWeights;
             string learningDetails = PredictionLearningService.ApplyCalibration(v2Result, v2Result.AnalysisPeriods);
-            // 回测与模型竞争由 V65ExperimentBacktestService 按需执行，不能伪装为正式预测已经运行。
             RollingBacktestResult? rollingBacktest = null;
             List<ModelScoreResult>? modelCompetition = null;
 

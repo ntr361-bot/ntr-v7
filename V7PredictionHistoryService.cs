@@ -55,17 +55,6 @@ public static class V7PredictionHistoryService
             snapshot.FinalRankingJson, snapshot.BaseModelScoresJson, snapshot.FeatureSnapshotJson, snapshot.WeightSnapshotJson);
     }
 
-    public static AutoLearningSnapshot BuildAutoLearningSnapshot(string targetPeriod,
-        IReadOnlyList<DatabaseHelper.HistoryRecord> history)
-    {
-        // 此方法只服务于独立的智能预测历史；不能读写 V6.5 四模型的记忆库。
-        ModelMemoryState memory = new ModelMemory(ExperimentModels.IntelligentHistory).LoadOrCreate();
-        MetaPredictionInput input = HistoricalMetaSnapshotBuilder.Build(history, targetPeriod);
-        IReadOnlyList<string> baseline = HistoricalMetaSnapshotBuilder.Baseline(input);
-        MetaPredictionResult result = new MetaPredictionEngine().Predict(input, memory, baseline);
-        return new AutoLearningSnapshot(input, baseline, result, memory.Weights);
-    }
-
     public static string FormatAnalysisLabel(int analysisPeriods, string modelVersion) => analysisPeriods switch
     {
         _ when IsV65DisplayedModel(modelVersion, analysisPeriods) => "全历史",

@@ -9,7 +9,6 @@ const detailBody = document.querySelector('#detail-body');
 const closeDetail = document.querySelector('#close-detail');
 const cloudApi = 'https://smart-ledger-2026.ntr133.chatgpt.site/api/v7-sync';
 
-const expectedModels = [];
 const preferredOrder = ['ai:all', 'comprehensive_score'];
 
 let modelRows = new Map();
@@ -46,8 +45,7 @@ function labelFor(key) {
 }
 
 function categoryFor(key) {
-  if (key === 'ai:regularity50' || key === 'ai:period50_fair') return { text: 'Forward观察', cls: 'forward' };
-  if (key.startsWith('ai:')) return { text: '旧模型对照', cls: 'legacy' };
+  if (key.startsWith('ai:')) return { text: '全历史', cls: 'legacy' };
   return { text: '规则/综合', cls: 'rule' };
 }
 
@@ -99,7 +97,6 @@ function normalizePredictions(predictions) {
     }
   }
 
-  for (const key of expectedModels) if (!map.has(key)) map.set(key, []);
   return map;
 }
 

@@ -2,25 +2,6 @@ using System.Text.Json;
 
 namespace 六合分析软件;
 
-public sealed record EvaluationMetrics(int Samples, double Top3, double Top6, double Mrr, int MaximumTop6Misses);
-public sealed record ColorEvaluationMetrics(int Samples, double MainHitRate, double DualHitRate,
-    int MaximumMainMisses, int MaximumDualMisses);
-public sealed record AutoLearningValidationRecord(
-    string Issue,
-    IReadOnlyList<string> Top3,
-    IReadOnlyList<string> Top6,
-    string ActualZodiac,
-    int ActualRank,
-    bool Top3Hit,
-    bool Top6Hit,
-    ModelWeights Weights,
-    string ActualNumber,
-    string MainColor,
-    string DefenseColor,
-    string ActualColor,
-    bool MainColorHit,
-    bool DualColorHit,
-    ColorLearningWeights ColorWeights);
 public static class HistoricalMetaSnapshotBuilder
 {
     public static MetaPredictionInput Build(IReadOnlyList<DatabaseHelper.HistoryRecord> prefix, string issue)
