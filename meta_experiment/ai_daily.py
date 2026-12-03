@@ -199,6 +199,39 @@ def prepare(source, store, issue, now):
     return packet_from_state(state)
 
 
+def reserve(store, issue, now):
+    require_window(issue, now)
+    folder = store / str(issue)
+    state = read(folder / "prepared.json")
+    packet_from_state(state)
+    path = folder / "dispatch-reserved.json"
+    if path.exists() or (folder / "accepted.json").exists():
+        raise ValueError("already reserved; reconcile existing dispatch, never launch again")
+    # Exclusive creation: only the first successful caller receives permission to submit.
+    with path.open("x", encoding="utf-8") as f:
+        json.dump({"issue": issue, "input_sha256": state["input_sha256"],
+                   "reserved_at": now.isoformat()}, f)
+        f.flush()
+        os.fsync(f.fileno())
+    return {"dispatch_allowed": True, "input_sha256": state["input_sha256"]}
+
+
+def bind_task(store, issue, receipt, now):
+    require_window(issue, now)
+    folder = store / str(issue)
+    reserved = read(folder / "dispatch-reserved.json")
+    if set(receipt) != {"task_id", "environment", "started_at"}:
+        raise ValueError("invalid dispatch receipt")
+    task_id = str(UUID(receipt["task_id"]))
+    if receipt["environment"] != "META-AI-LAB" or not ts(reserved["reserved_at"]) <= ts(receipt["started_at"]) <= now:
+        raise ValueError("invalid dispatch environment or time")
+    for p in store.glob("*/dispatch-task.json"):
+        if p.parent != folder and read(p)["task_id"] == task_id:
+            raise ValueError("duplicate task ID")
+    return immutable(folder / "dispatch-task.json", {**receipt, "task_id": task_id,
+                     "issue": issue, "input_sha256": reserved["input_sha256"]})
+
+
 def accept(store, issue, response, receipt, now):
     _, deadline = require_window(issue, now)
     folder = store / str(issue)
@@ -211,6 +244,10 @@ def accept(store, issue, response, receipt, now):
     if set(receipt) != {"task_id", "environment", "status", "started_at", "completed_at"}:
         raise ValueError("invalid task receipt")
     task_id = str(UUID(receipt["task_id"]))
+    dispatched = read(folder / "dispatch-task.json")
+    if (dispatched["task_id"] != task_id or dispatched["input_sha256"] != packet["input_sha256"]
+            or ts(dispatched["started_at"]) != ts(receipt["started_at"])):
+        raise ValueError("answer does not match reserved task")
     if receipt["environment"] != "META-AI-LAB" or receipt["status"] != "completed":
         raise ValueError("wrong task environment or state")
     if not ts(state["prepared_at"]) <= ts(receipt["started_at"]) <= ts(receipt["completed_at"]) <= now < deadline:
@@ -270,7 +307,8 @@ def settle(store, issue, receipt, now):
     return immutable(path, {**result, "settled_at": now.isoformat()})
 
 
-def report(store):
+def report(store, now=None):
+    now = now or datetime.now(BJ)
     rows, pending = [], []
     for p in sorted(store.glob("*/prepared.json")):
         s = read(p)
@@ -281,7 +319,18 @@ def report(store):
                 raise ValueError("settlement integrity failure")
             rows.append(v)
         else:
-            pending.append({"issue": s["issue"], "state": "accepted" if a.exists() else "awaiting_answer"})
+            expired = now >= ts(s["deadline"])
+            if a.exists():
+                state = "awaiting_settlement"
+            elif expired:
+                state = "missed_deadline"
+            elif p.with_name("dispatch-task.json").exists():
+                state = "awaiting_answer"
+            elif p.with_name("dispatch-reserved.json").exists():
+                state = "dispatch_uncertain"
+            else:
+                state = "prepared"
+            pending.append({"issue": s["issue"], "state": state})
     summary = {}
     for name in ("a", "b", "baseline_a", "baseline_b"):
         hits = [r[name + "_hit"] for r in rows]
@@ -330,6 +379,10 @@ def selftest():
                      "status": "completed", "started_at": now.isoformat(),
                      "completed_at": (now+timedelta(minutes=1)).isoformat()}
                 later = now+timedelta(minutes=2)
+                reserve(store, issue, now)
+                with self.assertRaises(ValueError):
+                    reserve(store, issue, now)
+                bind_task(store, issue, {k: r[k] for k in ("task_id", "environment", "started_at")}, later)
                 with self.assertRaises(ValueError):
                     accept(store, issue, {**answer, "input_sha256": "wrong"}, r, later)
                 with self.assertRaises(ValueError):
@@ -356,7 +409,7 @@ def selftest():
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action", choices=["prepare", "accept", "settle", "report", "selftest"])
+    p.add_argument("action", choices=["prepare", "reserve", "bind-task", "accept", "settle", "report", "selftest"])
     p.add_argument("--source", type=Path)
     p.add_argument("--store", type=Path)
     p.add_argument("--issue", type=int)
@@ -378,6 +431,12 @@ def main():
         if not args.source:
             p.error("--source required")
         result = prepare(args.source.resolve(), store, issue, now)
+    elif args.action == "reserve":
+        result = reserve(store, issue, now)
+    elif args.action == "bind-task":
+        if not args.receipt:
+            p.error("--receipt required")
+        result = bind_task(store, issue, read(args.receipt), now)
     elif args.action == "accept":
         if not args.response or not args.receipt:
             p.error("--response and --receipt required")

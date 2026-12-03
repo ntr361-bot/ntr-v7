@@ -69,6 +69,9 @@ Use a trusted separate checkout or staged source directory, and a durable privat
 store outside both the source and lab code checkouts. Example commands:
 ```sh
 python meta_experiment/ai_daily.py prepare --source /data/main --store /data/lab --issue YYYYNNN > /tmp/request.json
+python meta_experiment/ai_daily.py reserve --store /data/lab --issue YYYYNNN
+# Only after successful reserve, submit request.json to Codex once.
+python meta_experiment/ai_daily.py bind-task --store /data/lab --issue YYYYNNN --receipt /tmp/dispatch-receipt.json
 python meta_experiment/ai_daily.py accept --store /data/lab --issue YYYYNNN --response /tmp/response.json --receipt /tmp/task-receipt.json
 python meta_experiment/ai_daily.py settle --store /data/lab --issue YYYYNNN --receipt /data/main/site/data/settlement/issues/YYYYNNN.json
 python meta_experiment/ai_daily.py report --store /data/lab
@@ -81,14 +84,12 @@ Do not invent missing receipt fields. No fallback inference. A completed task
 must return the same input SHA-256 and valid answer schema.
 
 Coordinator retry policy: poll the existing task ID; do not launch duplicate tasks
-after an uncertain dispatch. Persist a dispatch receipt in trusted storage before
-polling. If the window closes, mark missed and never backfill the answer. A local
+after an uncertain dispatch. The reserve command grants a single submission slot; bind-task persists the observed task ID, environment and started_at before polling. An unresolved reservation must be reconciled manually or missed; never guess a task ID. If the window closes, mark missed and never backfill the answer. A local
 record and caller-supplied timestamps are not independent proof of pre-draw
 publication. Before counting as verified prospective research, persist the
 accepted record with independently verifiable server timestamp prior to the gate.
 This code currently marks all answers coordinator-attested, not independently
-authenticated; a durable coordinator-side dispatch ledger, external timestamp
-validation, and actual scheduled execution are still to be commissioned.
+authenticated; the local dispatch ledger requires durable external storage, and external timestamp validation and actual scheduled execution are still to be commissioned.
 Reports show pending cases, counts, rolling rates, paired baseline and uncertainty.
 CI tests only synthetic data, with no calls or credentials. Never merge for
 production merely because the offline test passes.
