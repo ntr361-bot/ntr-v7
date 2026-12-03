@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026337",
+  "state": "collecting_effectively",
+  "run_id": "47105119493",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47105119493",
+  "updated_at": "2026-12-03T12:40:04.298376+00:00",
+  "error": null,
+  "valid_materials": 171,
+  "valid_authors": 171,
+  "successful_post_opens": 745,
+  "article_details": {
+    "featured": {
+      "queued": 174,
+      "attempted": 174,
+      "opened": 174,
+      "extracted": 174,
+      "completed": 174
+    },
+    "ordinary": {
+      "queued": 762,
+      "attempted": 572,
+      "opened": 571,
+      "extracted": 571,
+      "completed": 571
+    }
+  },
+  "article_texts_extracted": 745,
+  "article_details_completed": 745,
+  "last_verified_post": {
+    "author": "一击即中赢未来",
+    "url": "https://49217.com/#/corpusdetail?id=43105150&type=3",
+    "verified_at": "2026-12-03T12:40:03.365797+00:00",
+    "text_length": 118,
+    "text_sha256": "79eabc1bf47b5c5d6e188f0b60ec10088ef32b6caace571231ceb107d926f260"
+  },
+  "last_attempted_post": {
+    "author": "运气炸串",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43105103&type=3",
+    "attempt_index": 746
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-03T12:30:44.434562+00:00",
+      "featured_queued": 174,
+      "featured_attempted": 174,
+      "featured_completed": 174
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 745,
+  "stage": "detail: 运气炸串 337期平特尾",
+  "progress_updated_at": "2026-12-03T12:40:04.137950+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
