@@ -1,107 +1,115 @@
 {
   "schema_version": 1,
-  "issue": "2026335",
-  "attempts": 3,
+  "issue": "2026336",
+  "attempts": 0,
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/46880968303",
-  "checked_at": "2026-12-02T12:27:06.322221+00:00",
-  "last_settlement_at": "2026-12-02T02:16:29.727372+00:00",
+  "checked_at": "2026-12-03T08:29:38.669718+00:00",
+  "last_settlement_at": "2026-12-03T08:29:38.669718+00:00",
   "draw_confirmed": true,
   "expected_count": 13,
-  "settled_count": 11,
+  "settled_count": 13,
   "models": [
     {
       "id": "v65-50",
       "label": "50期",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "v65-100",
       "label": "100期",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "v65-all",
       "label": "全部历史",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "v65-auto",
       "label": "自动学习V6.5",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "v7",
       "label": "整合V7",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "special-rule",
       "label": "特别规律",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "ensemble",
       "label": "集成预测",
       "state": "settled",
-      "actual": "鸡",
-      "special_number": "22"
+      "actual": "蛇",
+      "special_number": "02"
     },
     {
       "id": "forum-observer",
       "label": "118论坛模型",
-      "state": "failed",
-      "reason": "valid_pre_draw_collection_missing"
+      "state": "settled",
+      "digest": "abbe561c73902e694e53e126e3ba83714a6931582a7b3ef9b472cccb6b578641",
+      "actual": "蛇",
+      "rank": 2,
+      "top6_hit": true,
+      "author_statistics": "skipped"
     },
     {
       "id": "forum49",
       "label": "49论坛模型",
-      "state": "failed",
-      "reason": "valid_pre_draw_collection_missing"
+      "state": "settled",
+      "digest": "2e925a98acf84e044d8c038b69067503c8c942fe4affc03f6a15c49a88de0476",
+      "actual": "蛇",
+      "rank": 5,
+      "top6_hit": true,
+      "author_statistics": "skipped"
     },
     {
       "id": "meta-model",
       "label": "META A组",
       "state": "settled",
-      "actual": "鸡",
+      "actual": "蛇",
       "top6_hit": false
     },
     {
       "id": "meta-combined",
       "label": "META B组",
       "state": "settled",
-      "actual": "鸡",
-      "top6_hit": false
+      "actual": "蛇",
+      "top6_hit": true
     }
   ],
   "new_forum_settlements": {
-    "forum-observer": 0,
-    "forum49": 0
+    "forum-observer": 1,
+    "forum49": 1
   },
   "historical_findings": {
     "v65-50": {
@@ -225,21 +233,6 @@
     }
   },
   "ledger_sync": {
-    "state": "partial",
-    "verified_models": [
-      "v65-50",
-      "v65-100",
-      "v65-all",
-      "v65-auto",
-      "v7",
-      "v7-auto",
-      "special-rule",
-      "comprehensive",
-      "ensemble",
-      "meta-combined",
-      "meta-model"
-    ],
-    "checked_at": "2026-12-02T12:27:26.403738+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
