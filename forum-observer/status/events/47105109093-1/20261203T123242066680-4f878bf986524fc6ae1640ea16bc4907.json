@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026337",
+  "state": "collecting_effectively",
+  "run_id": "47105109093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47105109093",
+  "updated_at": "2026-12-03T12:32:42.066680+00:00",
+  "error": null,
+  "valid_materials": 96,
+  "valid_authors": 96,
+  "successful_post_opens": 548,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 492,
+      "attempted": 491,
+      "opened": 490,
+      "extracted": 489,
+      "completed": 490
+    }
+  },
+  "article_texts_extracted": 547,
+  "article_details_completed": 548,
+  "last_verified_post": {
+    "author": "币安人生",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11385158&type=3",
+    "verified_at": "2026-12-03T12:32:41.551511+00:00",
+    "text_length": 109,
+    "text_sha256": "1e5e2f604954a5038abd6e624a56f4da2a1b42b33e5470b27d75216e2d1332d5"
+  },
+  "last_attempted_post": {
+    "author": "每天吃香肉",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11385307&type=3",
+    "attempt_index": 549
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-03T12:26:25.674799+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 547,
+  "stage": "detail: 每天吃香肉 杀半波",
+  "progress_updated_at": "2026-12-03T12:32:41.980882+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
