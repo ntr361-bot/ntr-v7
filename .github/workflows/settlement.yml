@@ -99,6 +99,7 @@ jobs:
               $requiredIds = @((Get-Content scripts/settlement_models.json -Raw | ConvertFrom-Json).models.id)
               if ($issue -ge '2026335') { $requiredIds += @('meta-model', 'meta-combined') }
               $settledIds = @($prior.models | Where-Object state -eq 'settled' | ForEach-Object id)
+              if (Test-Path "meta_experiment/journal/$issue/independent.json") { $requiredIds += @('meta-ai-a', 'meta-ai-b') }
               $missing = @($requiredIds | Where-Object { $_ -notin $settledIds })
               $authorIncomplete = @($prior.models | Where-Object {
                 $_.id -in @('forum-observer', 'forum49') -and $_.state -eq 'settled' -and
