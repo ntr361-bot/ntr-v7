@@ -93,3 +93,45 @@ authenticated; the local dispatch ledger requires durable external storage, and 
 Reports show pending cases, counts, rolling rates, paired baseline and uncertainty.
 CI tests only synthetic data, with no calls or credentials. Never merge for
 production merely because the offline test passes.
+
+### Durable service evidence and commissioning
+
+Use a private owner-only coordinator archive, with one issue page and a separate
+monotonic reservation block. Never share its state, symbol mapping, task evidence
+or archive links with the analyst. On every deployment, verify the archive owner
+and absence of inherited or direct sharing. No archive data is committed to Git.
+
+1. Pin the lab source, observe the upstream revision, and stage the target
+   frozen snapshot and only earlier history. Check the official draw schedule
+   and the target's draw-closed status before preparing and before accepting.
+   Run `ai_daily.py prepare` and archive the prepared bundle before dispatch.
+   Do not change the 20:40 source cutoff when collection finishes late.
+2. Reserve the issue with a service-side compare-and-set on the coordinator
+   block using a fresh revision or block hash. Verify the winner and reserve
+   locally before sending. One accepted reservation per issue. Preserve it if
+   dispatch is uncertain; reconcile the exact task instead of starting another.
+3. Launch a new repository-free META-AI-LAB task with no parent history. Send
+   only the anonymous request and local analysis instructions. Record the
+   platform task and turn IDs and service timestamps. Archive the bound bundle.
+4. Read the actual completed turn and run `ai_daily.py accept`. Commit a block
+   containing the accepted bundle before 21:20 Beijing time. Read it back and
+   match the exact block, hash and revision to the Pages API change event.
+   Require the event's server `committed_at` before 21:20, not the client clock,
+   Git author date, or analyst's claimed time. Preserve the normalized proof;
+   `ai_daily_evidence.py attest` validates the binding and time window.
+5. In a later wake, restore the exact accepted bundle, re-read its server proof,
+   and use only a draw-confirmed matching official receipt. Run
+   `ai_daily_evidence.py settle` and archive its verified score. The `report`
+   action of that adapter includes only these scored prospective records.
+   Pending official receipts must be retried without rerunning inference.
+   Late or missing acceptance remains a missed issue; never backfill it.
+
+The archive adapter takes `pack --phase prepared|bound|accepted`, `restore
+--bundle`, `attest --proof` and `settle --proof --receipt`, with `--store`
+outside the checkout and an explicit `--issue`. The normalized proof includes
+`page_id`, `block_id`, `block_hash`, `sequence`, `update_id`, `committed_at`,
+`bundle_sha256` and `accept_sha256`. It is not a portable signature: authenticate
+it against the owner-only Pages API on every reconstruction, and require exact
+read-back of the bundle. A local JSON supplied by an operator is not independent
+proof. Run `python3 meta_experiment/ai_daily.py selftest` before commissioning.
+Do not enable a recurring task until a real new issue has passed every stage.

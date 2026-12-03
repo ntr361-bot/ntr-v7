@@ -401,6 +401,27 @@ def selftest():
                 self.assertEqual(scored["a_hit"], 1)
                 self.assertEqual(scored, settle(store, issue, official, gate+timedelta(minutes=1)))
                 self.assertEqual(report(store)["settled_count"], 1)
+                from ai_daily_evidence import pack, restore, attest, settle_verified, summarize_verified
+                bundle = pack(store, issue, "accepted")
+                restored = root / "restored"
+                self.assertEqual(restore(restored, issue, bundle)["phase"], "accepted")
+                self.assertEqual(read(restored / str(issue) / "accepted.json"), accepted)
+                with self.assertRaises(ValueError):
+                    restore(restored, issue, {**bundle, "bundle_sha256": "0"*64})
+                proof = {"page_id": "page_synthetic", "block_id": r["task_id"],
+                         "block_hash": "a"*64, "sequence": 1, "update_id": r["task_id"],
+                         "committed_at": (later+timedelta(seconds=2)).isoformat(),
+                         "bundle_sha256": bundle["bundle_sha256"], "accept_sha256": bundle["accept_sha256"]}
+                with self.assertRaises(ValueError):
+                    attest(restored, issue, {**proof, "committed_at": deadline.isoformat()}, gate)
+                with self.assertRaises(ValueError):
+                    attest(restored, issue, {**proof, "accept_sha256": "0"*64}, gate)
+                self.assertEqual(summarize_verified(store, gate)["settled_count"], 0)
+                official = {**official, "checked_at": gate.isoformat()}
+                scored_verified = settle_verified(restored, issue, official, proof, gate)
+                self.assertEqual(scored_verified["record"]["a_hit"], 1)
+                self.assertEqual(summarize_verified(restored, gate)["settled_count"], 1)
+                self.assertEqual(scored_verified, settle_verified(restored, issue, official, proof, gate))
                 with self.assertRaises(ValueError):
                     settle(store, issue, {**official, "models": [{"state": "settled", "actual": Z[-1]}]}, gate)
     if not unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromTestCase(Tests)).wasSuccessful():
