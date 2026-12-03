@@ -43,6 +43,8 @@ jobs:
         working-directory: forum-observer
       - run: python -m unittest discover -s tests -p 'test_health_check.py' -v
         working-directory: forum-observer
+      - run: python -m unittest discover -s tests -p 'test_author_profiles.py' -v
+        working-directory: forum-observer
   settle:
     needs: checks
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -95,7 +97,11 @@ jobs:
                 exit 0
               }
               $required = if ($issue -ge '2026335') { 13 } else { 11 }
-              if ($prior.expected_count -eq $required -and $prior.settled_count -eq $prior.expected_count) {
+              $authorIncomplete = @($prior.models | Where-Object {
+                $_.id -in @('forum-observer', 'forum49') -and $_.state -eq 'settled' -and
+                $_.author_statistics -ne 'settled'
+              }).Count -gt 0
+              if ($prior.expected_count -eq $required -and $prior.settled_count -eq $prior.expected_count -and !$authorIncomplete) {
                 if ($prior.ledger_sync.state -eq 'verified') {
                   'archived=true' >> $env:GITHUB_OUTPUT
                   exit 0

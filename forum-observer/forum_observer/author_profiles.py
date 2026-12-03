@@ -58,14 +58,24 @@ def frozen_evidence(folder):
     """Verify digest, cutoff, exact ranked votes and one counted vote per nickname."""
     folder = Path(folder)
     snap_file, obs_file = folder / "snapshot.json", folder / "observation.json"
-    if not snap_file.is_file() or not obs_file.is_file():
-        raise ValueError("missing frozen snapshot or contemporaneous observation")
+    if not snap_file.is_file():
+        raise ValueError("missing frozen snapshot")
     snapshot = load(snap_file)
     if snapshot.get("decision_source") == "collection_receipt":
         obs_file = folder / "rounds" / Path(snapshot["source_draft"]).parent.name / "draft-status.json"
-        if hashlib.sha256(obs_file.read_bytes()).hexdigest() != snapshot["source_sha256"]:
-            raise ValueError("collection evidence mismatch")
-    obs = load(obs_file)
+        payload = obs_file.read_bytes()
+        # Git's Windows checkout may translate LF to CRLF. Accept only the
+        # original bytes or their exact LF representation when the receipt's
+        # SHA-256 matches; never accept arbitrary JSON canonicalization.
+        if hashlib.sha256(payload).hexdigest() != snapshot["source_sha256"]:
+            payload = payload.replace(b"\r\n", b"\n")
+            if hashlib.sha256(payload).hexdigest() != snapshot["source_sha256"]:
+                raise ValueError("collection evidence mismatch")
+        obs = json.loads(payload)
+    else:
+        if not obs_file.is_file():
+            raise ValueError("missing contemporaneous observation")
+        obs = load(obs_file)
     issue = folder.name
     if not re.fullmatch(r"20\d{5}", issue):
         raise ValueError("invalid issue")
@@ -238,16 +248,25 @@ def write_json(path, value, *, immutable=False, compact=False):
 
 def file_digest(path):
     try:
-        return hashlib.sha256(path.read_bytes()).hexdigest()
+        # Checkpoint signatures must be stable across Linux and Windows.
+        return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
     except FileNotFoundError:
         return None
 
 
 def inputs(folder, record_path):
+    source = folder / "observation.json"
+    if not record_path.is_file():
+        try:
+            snapshot = load(folder / "snapshot.json")
+            if snapshot.get("decision_source") == "collection_receipt":
+                source = folder / "rounds" / Path(snapshot["source_draft"]).parent.name / "draft-status.json"
+        except (ValueError, KeyError, TypeError, OSError):
+            pass  # frozen_evidence will record the actual validation error
     return [
         file_digest(folder / "snapshot.json"),
         file_digest(record_path) if record_path.is_file() else
-        file_digest(folder / "observation.json"),
+        file_digest(source),
         record_path.is_file(),
         file_digest(folder / "settlement.json"),
     ]
@@ -329,7 +348,8 @@ def build(archive, *, rebuild=False):
     except (ValueError, TypeError, KeyError, OSError):
         pass
     changed = {issue for issue in signatures.keys() | before.keys()
-               if issue not in before or signatures.get(issue) != before[issue]["inputs"]}
+               if issue not in before or signatures.get(issue) != before[issue]["inputs"]
+               or before[issue].get("reason") == "collection evidence mismatch"}
     if valid_checkpoint and not changed:
         return result(before, state["author_count"], 0, 0)
     if before:

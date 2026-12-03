@@ -1,4 +1,5 @@
 """Isolated author history tests; no formal prediction or database writes."""
+import hashlib
 import json
 import unittest
 from pathlib import Path
@@ -58,6 +59,48 @@ def fixture(archive, duplicate=False, include_settlement=False):
 
 
 class AuthorProfilesTests(unittest.TestCase):
+    def test_receipt_sha_accepts_only_exact_lf_or_crlf_checkout(self):
+        with TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "archive"
+            folder = fixture(archive)
+            original = json.loads((folder / "observation.json").read_text())
+            payload = json.dumps(original, ensure_ascii=False, indent=2).encode("utf-8") + b"\n"
+            source = folder / "rounds" / "round1" / "draft-status.json"
+            source.parent.mkdir(parents=True)
+            source.write_bytes(payload.replace(b"\n", b"\r\n"))
+            snap = json.loads((folder / "snapshot.json").read_text())
+            snap.pop("digest")
+            snap.update(decision_source="collection_receipt",
+                        source_draft="archive/issues/" + ISSUE + "/rounds/round1/draft-status.json",
+                        source_sha256=hashlib.sha256(payload).hexdigest())
+            snap["digest"] = sha256(snap)
+            save(folder / "snapshot.json", snap)
+            (folder / "observation.json").unlink()
+            self.assertEqual(len(frozen_evidence(folder)["materials"]), 2)
+            source.write_bytes(payload + b" ")
+            with self.assertRaisesRegex(ValueError, "collection evidence mismatch"):
+                frozen_evidence(folder)
+
+    def test_skipped_collection_evidence_recovers_after_source_repair(self):
+        with TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "archive"
+            folder = fixture(archive)
+            payload = (folder / "observation.json").read_bytes()
+            source = folder / "rounds" / "round1" / "draft-status.json"
+            source.parent.mkdir(parents=True)
+            source.write_bytes(payload + b" ")
+            snap = json.loads((folder / "snapshot.json").read_text())
+            snap.pop("digest")
+            snap.update(decision_source="collection_receipt",
+                        source_draft="archive/issues/" + ISSUE + "/rounds/round1/draft-status.json",
+                        source_sha256=hashlib.sha256(payload).hexdigest())
+            snap["digest"] = sha256(snap)
+            save(folder / "snapshot.json", snap)
+            self.assertEqual(build(archive)["skipped_issues"][0]["reason"], "collection evidence mismatch")
+            source.write_bytes(payload)
+            self.assertEqual(build(archive)["created_issue_records"], 1)
+            self.assertEqual(build(archive)["reprocessed_issues"], 0)
+
     def test_verified_freeze_is_idempotent_and_settlement_is_derived(self):
         with TemporaryDirectory() as tmp:
             archive = Path(tmp) / "archive"
