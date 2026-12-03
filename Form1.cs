@@ -18,7 +18,6 @@ namespace 六合分析软件
         Button btnLive = null!;
         Button btnAnalyze = null!;
         Button btnPredict = null!;
-        Button btnCheck = null!;
         Button btnV7Models = null!;
 
         Label titleLabel = null!;
@@ -31,7 +30,7 @@ namespace 六合分析软件
         RadioButton rbDownload500 = null!;
 
         // AI 预测缓存（统一使用 AIEngine）
-        const int HomePredictionPeriods = 100;
+        const int HomePredictionPeriods = AISettings.AllHistoryModeValue;
         AIEngine.PredictResult? _cachedPredict;
         bool _cloudSyncRunning;
         bool _predictionLoading;
@@ -126,7 +125,6 @@ namespace 六合分析软件
             btnAnalyze = CreateButton("📊 数据中心", 320);
             btnPredict = CreateButton("走势预测", 370);
             btnV7Models = CreateButton("🧠 智能模型实验", 490);
-            btnCheck = CreateButton("📐 自用规律", 640);
 
             menuPanel.Controls.Add(btnHome);
             menuPanel.Controls.Add(btnHistory);
@@ -136,7 +134,6 @@ namespace 六合分析软件
             menuPanel.Controls.Add(btnAnalyze);
             menuPanel.Controls.Add(btnPredict);
             menuPanel.Controls.Add(btnV7Models);
-            menuPanel.Controls.Add(btnCheck);
 
             btnHome.Click += (s, e) => ShowHome();
             btnHistory.Click += BtnHistory_Click;
@@ -146,7 +143,6 @@ namespace 六合分析软件
             btnAnalyze.Click += BtnAnalyze_Click;
             btnPredict.Click += BtnPredict_Click;
             btnV7Models.Click += BtnV7Models_Click;
-            btnCheck.Click += BtnCheck_Click;
 
             // 主显示区域
             mainPanel = new Panel();
@@ -288,7 +284,7 @@ namespace 六合分析软件
             mainPanel.Controls.Add(section2);
 
             Label s2Title = new Label();
-            s2Title.Text = $"🤖 生肖预测（{HomePredictionPeriods}期） - {AIEngine.Version}";
+            s2Title.Text = $"🤖 生肖预测（全部历史） - {AIEngine.Version}";
             s2Title.Font = new Font("微软雅黑", 12, FontStyle.Bold);
             s2Title.ForeColor = Color.FromArgb(155, 89, 182);
             s2Title.Location = new Point(15, 10);
@@ -357,9 +353,9 @@ namespace 六合分析软件
 
             AddInfoLine(section3, 15, 15, $"📊 历史记录：{totalRecords} 期");
             if (aiTotal > 0)
-                AddInfoLine(section3, 15, 38, $"🎯 100期模型历史：{aiTotal} 期 | 命中率：{aiRate:F1}%（{aiHits}次）");
+                AddInfoLine(section3, 15, 38, $"🎯 全部历史模型：{aiTotal} 期 | 命中率：{aiRate:F1}%（{aiHits}次）");
             else
-                AddInfoLine(section3, 15, 38, "🎯 100期模型历史：暂无验证记录");
+                AddInfoLine(section3, 15, 38, "🎯 全部历史模型：暂无验证记录");
 
             // 系统状态
             string dbFile = DatabaseHelper.DatabasePath;
@@ -618,7 +614,7 @@ namespace 六合分析软件
 
             Label title = new Label
             {
-                Text = $"📜 近10期预测验证记录（{HomePredictionPeriods}期模型）",
+                Text = $"📜 近10期预测验证记录（全部历史模型）",
                 Font = new Font("微软雅黑", 11, FontStyle.Bold),
                 ForeColor = Color.FromArgb(80, 80, 110), Location = new Point(12, 8), AutoSize = true
             };
@@ -641,7 +637,7 @@ namespace 六合分析软件
             section.Controls.Add(list);
 
             var records = DatabaseHelper.GetPredictionHistory(200)
-                .Where(r => r.AnalysisPeriods == HomePredictionPeriods)
+                .Where(r => ExperimentModels.Canonicalize(r.ModelVersion, r.AnalysisPeriods) == ExperimentModels.AllHistory)
                 .GroupBy(r => r.Issue)
                 .OrderByDescending(g => int.TryParse(g.Key, out int issue) ? issue : 0)
                 .Take(10)
@@ -1061,11 +1057,5 @@ namespace 六合分析软件
             return latest > 0 ? (latest + 1).ToString() : "下一期";
         }
 
-        // 自用规律
-        private void BtnCheck_Click(object? sender, EventArgs e)
-        {
-            ZodiacRuleForm form = new ZodiacRuleForm();
-            form.ShowDialog();
-        }
     }
 }

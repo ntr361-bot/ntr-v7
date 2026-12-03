@@ -96,12 +96,15 @@ jobs:
                 'archived=true' >> $env:GITHUB_OUTPUT
                 exit 0
               }
-              $required = if ($issue -ge '2026335') { 13 } else { 11 }
+              $requiredIds = @((Get-Content scripts/settlement_models.json -Raw | ConvertFrom-Json).models.id)
+              if ($issue -ge '2026335') { $requiredIds += @('meta-model', 'meta-combined') }
+              $settledIds = @($prior.models | Where-Object state -eq 'settled' | ForEach-Object id)
+              $missing = @($requiredIds | Where-Object { $_ -notin $settledIds })
               $authorIncomplete = @($prior.models | Where-Object {
                 $_.id -in @('forum-observer', 'forum49') -and $_.state -eq 'settled' -and
                 $_.author_statistics -ne 'settled'
               }).Count -gt 0
-              if ($prior.expected_count -eq $required -and $prior.settled_count -eq $prior.expected_count -and !$authorIncomplete) {
+              if ($prior.draw_confirmed -and $missing.Count -eq 0 -and !$authorIncomplete) {
                 if ($prior.ledger_sync.state -eq 'verified') {
                   'archived=true' >> $env:GITHUB_OUTPUT
                   exit 0

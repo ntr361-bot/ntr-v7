@@ -1,5 +1,3 @@
-using System.Text.Json;
-
 namespace 六合分析软件;
 
 /// <summary>
@@ -7,7 +5,6 @@ namespace 六合分析软件;
 /// </summary>
 public static class V65ExperimentPipeline
 {
-    private static readonly int[] Periods = { 50, 100, AISettings.AllHistoryModeValue };
 
     private static readonly V65RuleScoringEngine.WeightConfig Period50Weights = new()
     {
@@ -27,7 +24,6 @@ public static class V65ExperimentPipeline
         HotColdWeight = 0.17, PeriodPatternWeight = 0.34, ConsecutiveWeight = 0
     };
 
-    public sealed record BaseModelPrediction(int AnalysisPeriods, V65RuleScoringEngine.PredictResultV2 Result);
 
     public static V65RuleScoringEngine.WeightConfig GetWeightsForPeriods(int periods)
     {
@@ -47,36 +43,5 @@ public static class V65ExperimentPipeline
             PeriodPatternWeight = source.PeriodPatternWeight,
             ConsecutiveWeight = source.ConsecutiveWeight
         };
-    }
-
-    public static IReadOnlyList<BaseModelPrediction> RunBaseModels(
-        IReadOnlyList<DatabaseHelper.HistoryRecord> prefix, string issue)
-    {
-        if (string.IsNullOrWhiteSpace(issue)) throw new ArgumentException("预测期号不能为空", nameof(issue));
-        var engine = new V65RuleScoringEngine();
-        return Periods.Select(period => new BaseModelPrediction(period,
-            engine.Predict(prefix, period, GetWeightsForPeriods(period)))).ToArray();
-    }
-
-    public static AutoLearningSnapshot BuildSnapshot(IReadOnlyList<DatabaseHelper.HistoryRecord> prefix,
-        string issue, ModelMemoryState memory)
-    {
-        var records = RunBaseModels(prefix, issue).Select(model =>
-        {
-            string[] ranking = model.Result.AllScores.OrderByDescending(score => score.TotalScore)
-                .Select(score => score.Zodiac).ToArray();
-            return new DatabaseHelper.PredictionRecord
-            {
-                Issue = issue,
-                ModelVersion = "V6.5",
-                AnalysisPeriods = model.AnalysisPeriods,
-                FinalRankingJson = JsonSerializer.Serialize(ranking)
-            };
-        }).ToArray();
-
-        var v7 = V7Engine.Predict(prefix);
-        string[] v7Ranking = v7.Probabilities.OrderByDescending(x => x.Value).ThenBy(x => x.Key)
-            .Select(x => x.Key).ToArray();
-        return AutoLearningSnapshotBuilder.BuildFromBasePredictions(issue, records, memory, v7Ranking);
     }
 }

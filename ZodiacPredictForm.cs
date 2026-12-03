@@ -17,7 +17,6 @@ namespace 六合分析软件
         Panel topBar = null!;
         ComboBox cboPeriods = null!;
         Button btnPredict = null!;
-        Button btnBacktest = null!;
         Panel scrollPanel = null!;
         Panel resultPanel = null!;
         Panel backtestPanel = null!;
@@ -77,7 +76,7 @@ namespace 六合分析软件
             cboPeriods.Location = new Point(450, 18);
             cboPeriods.Size = new Size(140, 30);
             cboPeriods.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboPeriods.Items.AddRange(new string[] { "100期" });
+            cboPeriods.Items.AddRange(new string[] { "全部历史" });
             cboPeriods.SelectedIndex = 0;
             topBar.Controls.Add(cboPeriods);
 
@@ -92,16 +91,6 @@ namespace 六合分析软件
             btnPredict.Click += BtnPredict_Click;
             topBar.Controls.Add(btnPredict);
 
-            btnBacktest = new Button();
-            btnBacktest.Text = "📊 回测验证";
-            btnBacktest.Font = new Font("微软雅黑", 11, FontStyle.Bold);
-            btnBacktest.Size = new Size(130, 40);
-            btnBacktest.Location = new Point(750, 15);
-            btnBacktest.BackColor = Color.FromArgb(46, 139, 87);
-            btnBacktest.ForeColor = Color.White;
-            btnBacktest.FlatAppearance.BorderSize = 0;
-            btnBacktest.Click += BtnBacktest_Click;
-            topBar.Controls.Add(btnBacktest);
 
             Button btnCompare = CreateToolButton("多周期对比", 350, 65, Color.FromArgb(110, 80, 180));
             btnCompare.Click += (s, e) => ShowMultiPeriodComparison();
@@ -114,7 +103,7 @@ namespace 六合分析软件
             Button btnHelp = CreateToolButton("统计口径", 630, 65, Color.FromArgb(90, 100, 110));
             btnHelp.Click += (s, e) => MessageBox.Show(
                 "本模块只使用真实开奖记录中的特码生肖（SpecialZodiac）。\n\n" +
-                "50/100期表示从最新一期向前取对应数量的有效记录，6个平码不参与预测、趋势或验证。\n" +
+                "全部历史模型使用全部有效开奖记录，6个平码不参与预测、趋势或验证。\n" +
                 "预测会按目标期号和分析周期自动留档，开奖后用实际特码生肖验证。",
                 "统计口径", MessageBoxButtons.OK, MessageBoxIcon.Information);
             topBar.Controls.Add(btnHelp);
@@ -167,7 +156,7 @@ namespace 六合分析软件
             panel.Controls.Add(welcome);
 
             Label hint = new Label();
-            hint.Text = "💡 每次会刷新100期预测并保存到预测历史记录；50期与全部历史在后台计算供自动学习使用\n预测只使用真实特码生肖，不使用平码数据";
+            hint.Text = "💡 刷新全部历史预测并保存到预测历史记录\n预测只使用真实特码生肖，不使用平码数据";
             hint.Font = new Font("微软雅黑", 10);
             hint.ForeColor = Color.Gray;
             hint.Location = new Point(30, 70);
@@ -177,7 +166,7 @@ namespace 六合分析软件
 
         private int GetPeriodCount()
         {
-            return 100;
+            return AISettings.AllHistoryModeValue;
         }
 
         private void CboPeriods_SelectedIndexChanged(object? sender, EventArgs e)
@@ -444,7 +433,7 @@ namespace 六合分析软件
         {
             int[] periods = { 100 };
             var results = periods.ToDictionary(p => p, p => AIEngine.GenerateForAutomation(p));
-            Form dialog = new Form { Text = "100期预测详情", Size = new Size(1000, 570), StartPosition = FormStartPosition.CenterParent };
+            Form dialog = new Form { Text = "全部历史预测详情", Size = new Size(1000, 570), StartPosition = FormStartPosition.CenterParent };
             DataGridView grid = new DataGridView
             {
                 Dock = DockStyle.Fill, ReadOnly = true, RowHeadersVisible = false,
@@ -503,76 +492,6 @@ namespace 六合分析软件
                 sb.AppendLine($"{s.Zodiac},{s.TotalScore:F1},{s.FrequencyScore:F1},{s.RecentTrendScore:F1},{s.OmissionScore:F1},{s.HotColdScore:F1},{s.PeriodPatternScore:F1},{s.ConsecutiveScore:F1},{s.TotalAppear}");
             File.WriteAllText(dialog.FileName, sb.ToString(), new UTF8Encoding(true));
             MessageBox.Show("报告已导出。", "完成", MessageBoxButtons.OK, MessageBoxIcon.Information);
-        }
-
-        private void BtnBacktest_Click(object? sender, EventArgs e)
-        {
-            btnBacktest.Enabled = false;
-            btnBacktest.Text = "⏳ 回测中...";
-            Application.DoEvents();
-
-            try
-            {
-                RenderMultiPeriodBacktest();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"回测失败：{ex.Message}", "错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-            finally
-            {
-                btnBacktest.Enabled = true;
-                btnBacktest.Text = "📊 回测验证";
-            }
-        }
-
-        private void RenderMultiPeriodBacktest()
-        {
-            backtestPanel.Controls.Clear();
-            var history = DatabaseHelper.GetHistory();
-            int minimumTraining = Math.Min(100, Math.Max(10, history.Count / 2));
-            V65ExperimentBacktestResult report = V65ExperimentBacktestService.Run(history, minimumTraining);
-
-            Label title = new Label
-            {
-                Text = "📊 50/100期回测对比（训练区间与验证区间严格分离）",
-                Font = new Font("微软雅黑", 13, FontStyle.Bold),
-                ForeColor = Color.FromArgb(46, 139, 87),
-                Location = new Point(20, 10), AutoSize = true
-            };
-            title.Text = "V6.5 four-model rolling backtest (50 / 100 / all history / auto learning)";
-            backtestPanel.Controls.Add(title);
-
-            DataGridView grid = new DataGridView
-            {
-                Location = new Point(20, 50), Size = new Size(Math.Max(760, backtestPanel.ClientSize.Width - 40), 150),
-                Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
-                ReadOnly = true, RowHeadersVisible = false, AllowUserToAddRows = false,
-                AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill, BackgroundColor = Color.White
-            };
-            grid.Columns.Add("Periods", "训练期数"); grid.Columns.Add("Tests", "验证次数");
-            grid.Columns.Add("Top3", "前3命中率"); grid.Columns.Add("Top6", "前6命中率");
-            grid.Columns.Add("HitStreak", "最大连中"); grid.Columns.Add("MissStreak", "最大连失");
-            grid.Columns.Add("Model", "最佳模型");
-            grid.Columns.Clear();
-            grid.Columns.Add("Model", "Experiment model"); grid.Columns.Add("Tests", "Tests");
-            grid.Columns.Add("Top3", "TOP3"); grid.Columns.Add("Top6", "TOP6");
-            grid.Columns.Add("MissStreak", "TOP6 max misses"); grid.Columns.Add("Stability", "Stability");
-            foreach (ModelScoreResult model in report.Models)
-                grid.Rows.Add(model.ModelName, model.TotalTests, $"{model.Top3HitRate:P1}",
-                    $"{model.Top6HitRate:P1}", model.MaxConsecutiveMisses, model.StabilityGrade);
-            backtestPanel.Controls.Add(grid);
-
-            Label note = new Label
-            {
-                Text = "说明：每次只使用目标开奖之前的真实特码生肖训练，再与下一期实际特码生肖比较，不使用未来数据。",
-                Font = new Font("微软雅黑", 10), ForeColor = Color.Gray,
-                Location = new Point(20, 215), AutoSize = true
-            };
-            note.Text = "Each target uses only prior draws. V6.5 four models share the same targets; intelligent history and ML experiments are excluded.";
-            backtestPanel.Controls.Add(note);
-            backtestPanel.Height = 270;
-            backtestPanel.Visible = true;
         }
 
         private void RenderBacktestResult(AIBacktestV2.BacktestReportV2 report)

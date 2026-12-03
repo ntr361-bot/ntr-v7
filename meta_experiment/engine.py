@@ -10,7 +10,7 @@ from pathlib import Path
 from statistics import mean
 
 Z = '鼠牛虎兔龙蛇马羊猴鸡狗猪'
-MODELS = 'v65-50 v65-100 v65-all v65-auto v7 v7-auto special-rule comprehensive ensemble forum-observer forum49'.split()
+MODELS = 'v65-all v7 v7-auto comprehensive forum-observer forum49'.split()
 VERSION = 'meta-1-2040'
 CUTOFF = dict(hour=20, minute=40, second=0, microsecond=0)
 WINDOWS = (5, 10, 20, 30, 50, 100)
@@ -125,7 +125,9 @@ def replay(groups, before):
     for i,rows in sorted(groups.items()):
         if i>=before:
             break
-        active = {r[1]:r[2] for r in rows}
+        active = {r[1]:r[2] for r in rows if r[1] in MODELS}
+        if not active:
+            continue
         actual, = {r[3] for r in rows}
         report, forecasts = decision(i,active,history,performance)
         trials.append((i,report['strategy'],report['top6'],actual,int(actual in report['top6'])))

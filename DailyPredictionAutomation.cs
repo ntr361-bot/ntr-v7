@@ -20,10 +20,6 @@ public sealed record DailyAiPrediction(
 
 public static class DailyPredictionAutomation
 {
-    // 基础档：50/100/全部历史 全部计算并保存（仅后台供自动学习学习，不进入展示文档）。
-    private static readonly int[] BaseModelPeriods = { 50, 100, AISettings.AllHistoryModeValue };
-    // 云端档案是桌面端完整预测快照的传输层，不是网页展示层；三套基础模型都必须发布。
-    private static readonly int[] DisplayPeriods = BaseModelPeriods;
     private static readonly JsonSerializerOptions JsonOptions = new() { WriteIndented = true };
 
     public static string Generate(long targetIssue, string outputDirectory, bool force = false, bool dryRun = false)
@@ -41,43 +37,16 @@ public static class DailyPredictionAutomation
         }
 
         Console.WriteLine($"[INFO] 开始生成第{targetIssue}期全部预测结果");
-        var ai = new Dictionary<string, DailyAiPrediction>();
-        var baseResults = new List<AIEngine.PredictResult>(BaseModelPeriods.Length);
-        foreach (int period in BaseModelPeriods)
-        {
-            AIEngine.PredictResult result = AIEngine.GenerateForAutomation(period, targetIssue.ToString());
-            if (result.Top3.Count == 0 || result.Top6.Count == 0)
-                throw new InvalidDataException($"{period}期 AI 预测结果为空");
-            AIEngine.SavePredictionHistory(result);
-            baseResults.Add(result);
-            if (DisplayPeriods.Contains(period))
-                ai[ExperimentModels.ForPeriods(period)] = CreateCompletePrediction(result);
-        }
-
-        IReadOnlyList<DatabaseHelper.HistoryRecord> learningHistory = DatabaseHelper.GetLatestHistory(int.MaxValue);
-        int longTermPeriods = Math.Max(1, learningHistory.Count);
-        AutoLearningFormalPrediction formalLearning = V7PredictionHistoryService.SaveAutoLearning(
-            targetIssue.ToString(), learningHistory);
-        // V7 integrates the same closed historical prefix as the daily V6.5 prediction.
-        // Persist it here so the scheduled cloud run and the desktop experiment view stay in sync.
-        V7PredictionHistoryService.SaveAll(targetIssue.ToString(), learningHistory);
-        AutoLearningSnapshot learning = formalLearning.Snapshot;
-        string[] autoTop3 = learning.Result.Ranking.Take(3).Select(item => item.Zodiac).ToArray();
-        string[] autoTop6 = learning.Result.Ranking.Take(6).Select(item => item.Zodiac).ToArray();
-        int targetYear = checked((int)(targetIssue / 1000));
-        int[] autoNumbers = Array.Empty<int>();
-        ai[ExperimentModels.AutoLearning] = CreateCompleteAutoPrediction(learning, autoTop3, autoTop6, autoNumbers);
-
-        // This is an isolated audit write. It runs only after all four formal records exist.
-        string historyCutoffIssue = DatabaseHelper.GetLatestPeriod();
-        PredictionTraceService.CaptureLive(targetIssue.ToString(), historyCutoffIssue, learningHistory.Count,
-            baseResults, learning, AIEngine.Version);
-
-        ZodiacRulePrediction rule = ZodiacRulePredictionService.Predict(targetIssue);
-        PredictionScoreService.ScoreResult score = PredictionScoreService.Predict(longTermPeriods, targetYear);
-        EnsemblePredictionService.PredictionReport ensemble = EnsemblePredictionService.Predict(longTermPeriods);
-        if (score.Predictions.Count == 0 || ensemble.Predictions.Count == 0 || rule.Zodiacs.Count == 0)
-            throw new InvalidDataException("综合预测或特码规律结果为空");
+        string issue = targetIssue.ToString();
+        var result = AIEngine.GenerateForAutomation(AISettings.AllHistoryModeValue, issue);
+        if (result.Top3.Count != 3 || result.Top6.Count != 6)
+            throw new InvalidDataException("全历史模型预测结果不完整");
+        AIEngine.SavePredictionHistory(result);
+        var history = DatabaseHelper.GetLatestHistory(int.MaxValue);
+        V7PredictionHistoryService.SaveAll(issue, history);
+        var score = PredictionScoreService.Predict(Math.Max(1, history.Count), checked((int)(targetIssue / 1000)));
+        if (score.Predictions.Count < 6)
+            throw new InvalidDataException("综合评分结果不完整");
 
         var document = new
         {
@@ -85,26 +54,14 @@ public static class DailyPredictionAutomation
             generated_at = DateTimeOffset.Now.ToString("O"),
             status = "success",
             model_version = AIEngine.Version,
-            source_issue = rule.SourceIssue,
-            ai_zodiac = ai,
-            special_rule = new
+            source_issue = long.Parse(DatabaseHelper.GetLatestPeriod()),
+            ai_zodiac = new Dictionary<string, DailyAiPrediction>
             {
-                source_issue = rule.SourceIssue,
-                first_number = rule.FirstNumber,
-                last_number = rule.LastNumber,
-                tail_sum = rule.TailSum,
-                mapped_number = rule.MappedNumber,
-                mapped_zodiac = rule.MappedZodiac,
-                zodiacs = rule.Zodiacs
+                [ExperimentModels.AllHistory] = CreateCompletePrediction(result)
             },
             comprehensive_score = score.Predictions.Take(6).Select(item => new
             {
                 zodiac = item.Zodiac, numbers = item.Number, total_score = item.TotalScore,
-                confidence = item.Confidence, reason = item.Reason
-            }).ToArray(),
-            ensemble = ensemble.Predictions.Take(6).Select(item => new
-            {
-                zodiac = item.Zodiac, final_score = Math.Round(item.FinalScore, 4),
                 confidence = item.Confidence, reason = item.Reason
             }).ToArray(),
             validation = new { passed = true, warnings = Array.Empty<string>() },
@@ -135,16 +92,6 @@ public static class DailyPredictionAutomation
             ranking,factors,JsonSerializer.Serialize(ranking.Select(x=>x.Zodiac)),JsonSerializer.Serialize(ordered.ToDictionary(x=>x.Zodiac,x=>x.TotalScore)),
             JsonSerializer.Serialize(ordered),JsonSerializer.Serialize(new{result.AnalysisPeriods,Model="V65RuleScoringEngine"}));
     }
-    private static DailyAiPrediction CreateCompleteAutoPrediction(AutoLearningSnapshot learning,string[] top3,string[] top6,int[] numbers)
-    {
-        var rows=learning.Result.Ranking.OrderBy(x=>x.Rank).ToArray();
-        var inputs=learning.Input.Zodiacs.ToDictionary(x=>x.Zodiac,x=>x.BaseScores);
-        var ranking=rows.Select(x=>new CloudZodiacSnapshot{Zodiac=x.Zodiac,Rank=x.Rank,TotalScore=x.Probability}).ToArray();
-        var factors=rows.ToDictionary(x=>x.Zodiac,x=> {var b=inputs[x.Zodiac];return new CloudFactorSnapshot{Frequency=b.GetValueOrDefault("AI"),Trend=b.GetValueOrDefault("ML"),Omission=b.GetValueOrDefault("State"),HotCold=b.GetValueOrDefault("V7")};});
-        return new(V7PredictionHistoryService.AutoLearningHistoryKey,top3,top6,numbers,learning.Result.UsedFallback?"基础排序":"已学习","自动学习模型",
-            ranking,factors,learning.FinalRankingJson,learning.BaseModelScoresJson,learning.FeatureSnapshotJson,learning.WeightSnapshotJson);
-    }
-
     public static IReadOnlyList<long> GenerateMissing(string predictionDirectory, string outputDirectory,
         long? requestedIssue = null, long? startIssue = null, bool force = false, bool dryRun = false,
         bool preserveFrozen = false, bool settleExisting = true)
@@ -181,8 +128,6 @@ public static class DailyPredictionAutomation
         if (targets.Length == 0) Console.WriteLine("[SUCCESS] 所有预测功能的每期记录已齐全");
         if (!dryRun)
         {
-            int upgraded = preserveFrozen ? 0 : UpgradeArchivedAutoLearning(outputDirectory);
-            Console.WriteLine($"[INFO] 已将{upgraded}期云端200期旧卡片替换为自动学习记录");
             if (settleExisting)
             {
                 int verified = VerifyPublishedPredictions(outputDirectory);
@@ -191,51 +136,6 @@ public static class DailyPredictionAutomation
             UpdateManifest(outputDirectory);
         }
         return targets;
-    }
-
-    public static int UpgradeArchivedAutoLearning(string directory)
-    {
-        DatabaseHelper.InitializeDatabase();
-        DatabaseHelper.HistoryRecord[] chronological = DatabaseHelper.GetLatestHistory(int.MaxValue)
-            .Where(record => long.TryParse(record.Period, out _))
-            .OrderBy(record => long.Parse(record.Period))
-            .ToArray();
-        var actualByIssue = chronological.ToDictionary(record => long.Parse(record.Period));
-        int updated = 0;
-
-        foreach (long issue in EnumerateIssues(directory).OrderBy(value => value))
-        {
-            string path = Path.Combine(directory, $"{issue}.json");
-            JsonObject root = JsonNode.Parse(File.ReadAllText(path))?.AsObject()
-                ?? throw new InvalidDataException($"第{issue}期云端预测文件无法解析");
-            JsonObject ai = root["ai_zodiac"] as JsonObject
-                ?? throw new InvalidDataException($"第{issue}期缺少AI预测记录");
-            if (ai[ExperimentModels.AutoLearning] is not null && ai["auto"] is null && ai["200"] is null) continue;
-
-            long prior = chronological.Select(record => long.Parse(record.Period)).LastOrDefault(value => value < issue);
-            if (prior == 0) continue;
-            using (DatabaseHelper.UseHistoryThroughIssue(prior))
-            {
-                IReadOnlyList<DatabaseHelper.HistoryRecord> prefix = DatabaseHelper.GetLatestHistory(int.MaxValue);
-                AutoLearningSnapshot learning = V7PredictionHistoryService.BuildAutoLearningSnapshot(issue.ToString(), prefix);
-                string[] top3 = learning.Result.Ranking.Take(3).Select(item => item.Zodiac).ToArray();
-                string[] top6 = learning.Result.Ranking.Take(6).Select(item => item.Zodiac).ToArray();
-                int[] numbers = Array.Empty<int>();
-                JsonObject auto = JsonSerializer.SerializeToNode(
-                    CreateCompleteAutoPrediction(learning, top3, top6, numbers), JsonOptions)!.AsObject();
-                if (actualByIssue.TryGetValue(issue, out DatabaseHelper.HistoryRecord? actual))
-                {
-                    auto["top3_hit"] = top3.Contains(actual.SpecialZodiac);
-                    auto["top6_hit"] = top6.Contains(actual.SpecialZodiac);
-                }
-                ai.Remove("200");
-                ai.Remove("auto");
-                ai[ExperimentModels.AutoLearning] = auto;
-            }
-            AtomicWrite(path, root);
-            updated++;
-        }
-        return updated;
     }
 
     public static int VerifyPublishedPredictions(string directory, IReadOnlySet<long>? eligibleIssues = null)
@@ -267,7 +167,7 @@ public static class DailyPredictionAutomation
             {
                 foreach ((string period, JsonNode? value) in ai)
                 {
-                    if (value is not JsonObject item) continue;
+                    if (period is not ("v65_all" or "v65-all" or "all" or "0") || value is not JsonObject item) continue;
                     bool top3Hit = ContainsZodiac(item["top3"], draw.SpecialZodiac);
                     bool top6Hit = ContainsZodiac(item["top6"], draw.SpecialZodiac);
                     item["actual_zodiac"] = draw.SpecialZodiac;
@@ -283,17 +183,7 @@ public static class DailyPredictionAutomation
                 }
             }
 
-            bool ruleHit = false;
-            if (root["special_rule"] is JsonObject rule)
-            {
-                ruleHit = ContainsZodiac(rule["zodiacs"], draw.SpecialZodiac);
-                rule["actual_zodiac"] = draw.SpecialZodiac;
-                rule["hit"] = ruleHit;
-                rule["result"] = ruleHit ? "命中" : "未命中";
-            }
-
             MarkRanking(root["comprehensive_score"], draw.SpecialZodiac);
-            MarkRanking(root["ensemble"], draw.SpecialZodiac);
             root["verification"] = new JsonObject
             {
                 ["status"] = "verified",
@@ -301,7 +191,6 @@ public static class DailyPredictionAutomation
                 ["actual_number"] = draw.SpecialNumber,
                 ["actual_zodiac"] = draw.SpecialZodiac,
                 ["ai_zodiac"] = aiResults,
-                ["special_rule_hit"] = ruleHit,
                 ["message"] = "已按真实开奖结果验算"
             };
             AtomicWrite(path, root);

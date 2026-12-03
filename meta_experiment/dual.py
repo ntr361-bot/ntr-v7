@@ -82,7 +82,9 @@ def dual_replay(groups, before=9999999):
     rows=[]
     for issue,group in sorted(groups.items()):
         if issue>=before: break
-        active={r[1]:r[2] for r in group}
+        active={r[1]:r[2] for r in group if r[1] in MODELS}
+        if not active:
+            continue
         actual,={r[3] for r in group}
         if len(active)>=2:
             report,forecasts=dual_decision(issue,active,history,performance)

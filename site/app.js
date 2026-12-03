@@ -46,10 +46,10 @@ function resultBadge(hit) {
 
 function renderAiPeriods(results) {
   const parent = document.querySelector('#ai-periods');
-  const periods = ['100', 'auto'];
+  const periods = ['all'];
   parent.replaceChildren(...periods.map(period => {
-    const result = results?.[period];
-    const periodLabel = period === 'auto' ? '自动学习' : `${period}期`;
+    const result = results?.v65_all ?? results?.['v65-all'] ?? results?.all ?? results?.['0'];
+    const periodLabel = '全部历史';
     if (!result) throw new Error(`缺少 ${periodLabel}AI预测`);
     const block = document.createElement('article');
     block.className = 'period-result';
@@ -139,13 +139,6 @@ async function loadPrediction() {
       ? `已验算：${verification.actual_number || '-'} ${verification.actual_zodiac || ''}`
       : '等待开奖');
     renderAiPeriods(result.ai_zodiac);
-    const rule = result.special_rule;
-    text('rule-formula', `源期 ${rule.source_issue}：${String(rule.first_number).padStart(2, '0')} 与 ${String(rule.last_number).padStart(2, '0')} 尾数和 ${rule.tail_sum} → ${String(rule.mapped_number).padStart(2, '0')} → ${rule.mapped_zodiac}`);
-    renderTokens('rule-zodiacs', rule.zodiacs);
-    document.querySelector('#rule-result')?.remove();
-    const ruleResult = resultBadge(rule.hit);
-    ruleResult.id = 'rule-result';
-    document.querySelector('#rule-zodiacs').after(ruleResult);
     renderRanking('score-results', result.comprehensive_score, 'total_score');
     state.hidden = true;
     panel.hidden = false;

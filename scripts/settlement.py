@@ -176,7 +176,8 @@ def reconcile_forum(model, issues, draws, conflicts, history_file, *, apply):
 def targets(model, daily, runtime):
     daily_key = model.get("daily")
     daily_model = (daily.get("ai_zodiac", {}).get(daily_key) or
-                   daily.get("ai_zodiac", {}).get(model.get("legacy_daily"))) if daily_key else None
+                   daily.get("ai_zodiac", {}).get(model.get("legacy_daily")) or
+                   daily.get("ai_zodiac", {}).get("0")) if daily_key else None
     if model.get("daily_section"):
         daily_model = daily.get(model["daily_section"])
     selected = [row for row in runtime if row["modelVersion"].lower() == model.get("version", "").lower()

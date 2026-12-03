@@ -33,7 +33,7 @@ public sealed record V65ExperimentScoreboardDetailRow(
     bool IsLatestPrediction);
 
 /// <summary>
-/// 只读取六个每日运行模型的已开奖预测记录，分别汇总 V6.5 四模型与 V7 两模型的表现。
+/// 汇总全历史、整合 V7 和 V7 自学习记录。
 /// </summary>
 public static class V65ExperimentScoreboardService
 {
@@ -41,13 +41,10 @@ public static class V65ExperimentScoreboardService
 
     private static readonly Definition[] Definitions =
     {
-        new("V6.5四模型实验", "V6.5-50期", row => IsV65(row) && row.AnalysisPeriods == 50),
-        new("V6.5四模型实验", "V6.5-100期", row => IsV65(row) && row.AnalysisPeriods == 100),
-        new("V6.5四模型实验", "V6.5-全部历史", row => IsV65(row) &&
+        new("V6.5全历史", "V6.5-全部历史", row => IsV65(row) &&
             (row.AnalysisPeriods == AISettings.AllHistoryModeValue || row.AnalysisPeriods > 100)),
-        new("V6.5四模型实验", "V6.5-自动学习", row => row.ModelVersion == "V6.5 AutoLearning"),
-        new("V7 每日模型", "整合 V7", row => row.ModelVersion == "V7"),
-        new("V7 每日模型", "V7 自动学习", row => row.ModelVersion == "V7 AutoLearning")
+        new("V7 每日模型", "整合 V7", row => ExperimentModels.Canonicalize(row.ModelVersion, row.AnalysisPeriods) == ExperimentModels.V7),
+        new("V7 每日模型", "V7 自动学习", row => ExperimentModels.Canonicalize(row.ModelVersion, row.AnalysisPeriods) == ExperimentModels.V7Auto)
     };
 
     public static IReadOnlyList<V65ExperimentScoreboardRow> Build(
@@ -125,17 +122,6 @@ public static class V65ExperimentScoreboardService
 
     public static IReadOnlyList<V65ExperimentScoreboardDetailRow> LoadScorecardDetails(string modelName, int verifiedLimit = 30) =>
         GetScorecardDetails(modelName, DatabaseHelper.GetPredictionHistory(int.MaxValue), verifiedLimit);
-
-    /// <summary>供数据中心直接说明 V6.5 自动学习是否已完成历史预训练。</summary>
-    public static string DescribeAutoLearningState(ModelMemoryState state)
-    {
-        if (state.LearnedSamples <= 0) return "待历史训练";
-        string issue = string.IsNullOrWhiteSpace(state.LastTrainingIssue) ? "-" : state.LastTrainingIssue;
-        return $"已学习·{state.LearnedSamples}样本·至{issue}";
-    }
-
-    public static string LoadAutoLearningState() => DescribeAutoLearningState(
-        new ModelMemory(ExperimentModels.AutoLearning).LoadOrCreate());
 
     private static Draft BuildDraft(Definition definition, IReadOnlyList<DatabaseHelper.PredictionRecord> records)
     {

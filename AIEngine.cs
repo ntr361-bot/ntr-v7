@@ -90,18 +90,10 @@ namespace 六合分析软件
         /// </summary>
         public static Dictionary<int, PredictResult> RefreshAllPeriodPredictions()
         {
-            // 手动刷新与云端日更必须产出同一组基础快照；否则 V6.5 自动学习
-            // 缺少同一期的 50/100/全部历史输入，成绩榜也会留下空档。
-            int[] periods = { 50, 100, AISettings.AllHistoryModeValue };
-            var results = new Dictionary<int, PredictResult>();
-
-            foreach (int period in periods)
-                results[period] = Predict(period, forceRefresh: true);
-
-            string targetPeriod = results[100].PredictPeriod;
-            IReadOnlyList<DatabaseHelper.HistoryRecord> history = DatabaseHelper.GetLatestHistory(int.MaxValue);
-            V7PredictionHistoryService.SaveAutoLearning(targetPeriod, history);
-            V7PredictionHistoryService.SaveAll(targetPeriod, history);
+            int period = AISettings.AllHistoryModeValue;
+            var result = Predict(period, forceRefresh: true);
+            var results = new Dictionary<int, PredictResult> { [period] = result };
+            V7PredictionHistoryService.SaveAll(result.PredictPeriod, DatabaseHelper.GetLatestHistory(int.MaxValue));
 
             return results;
         }
@@ -124,7 +116,7 @@ namespace 六合分析软件
         {
             int periods = requestedPeriods < 0 ? AISettings.AnalysisPeriods : requestedPeriods;
             // 旧设置中的200/500期模型已取消，自动迁移为全部历史。
-            return periods is 200 or 500 ? AISettings.AllHistoryModeValue : periods;
+            return periods is 50 or 100 or 200 or 500 ? AISettings.AllHistoryModeValue : periods;
         }
 
         private static PredictResult RunPrediction(int periods, bool includeExternalAnalysis)

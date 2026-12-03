@@ -1,7 +1,5 @@
 namespace 六合分析软件;
 
-public sealed record AutoLearningFormalPrediction(AutoLearningSnapshot Snapshot, ColorPredictionResult Color);
-
 public static class V7PredictionHistoryService
 {
     public const int LongTermHistoryKey = 7000;
@@ -16,8 +14,7 @@ public static class V7PredictionHistoryService
     /// 仅保留在数据库供研究与成绩榜使用。
     /// </summary>
     public static bool IsV65DisplayedModel(string modelVersion, int analysisPeriods) =>
-        (ExperimentModels.Canonicalize(modelVersion, analysisPeriods) == ExperimentModels.Period100) ||
-        (ExperimentModels.Canonicalize(modelVersion, analysisPeriods) == ExperimentModels.AutoLearning && analysisPeriods == AutoLearningHistoryKey);
+        ExperimentModels.Canonicalize(modelVersion, analysisPeriods) == ExperimentModels.AllHistory;
 
     /// <summary>
     /// AI 预测历史保留整合 V7 与 V7 自动学习；短/中/长/ML 明细继续留在数据库供研究、回测和追溯。
@@ -38,45 +35,6 @@ public static class V7PredictionHistoryService
 
         SaveIntelligentAutoLearning(targetPeriod, history, color, report.Text);
     }
-
-    public static AutoLearningFormalPrediction SaveAutoLearning(string targetPeriod,
-        IReadOnlyList<DatabaseHelper.HistoryRecord> history, ColorPredictionResult? color = null,
-        string learningDetails = "自动学习模型正式预测")
-    {
-        // V6.5 自动学习仅由已开奖的 V6.5 四模型记录更新；不能用另一套手写快照预训练。
-        // The formal V6.5 meta model must begin with chronological historical
-        // experience, not wait for one hundred future live draws to accumulate.
-        ModelMemoryState colorMemory = AutoLearningTrainer.EnsureInitialTraining(history, ExperimentModels.AutoLearning);
-        color ??= ColorEngine.Predict(history, colorMemory.ColorLearning.Weights);
-        string colorDetails = $"波色排除:{color.Excluded};主:{color.Main};防:{color.Defense}";
-        string colorSnapshot = ColorPredictionSnapshotCodec.Encode(targetPeriod, color);
-        ModelMemoryState memory = colorMemory;
-        var saved = DatabaseHelper.GetPredictionHistory(int.MaxValue);
-        if (!HasCompleteV65BaseSnapshots(targetPeriod, saved))
-            throw new InvalidOperationException("V6.5自动学习必须先取得同一期50期、100期和全部历史三条基础预测快照。");
-        var v7 = V7Engine.Predict(history);
-        string[] v7Ranking = v7.Probabilities.OrderByDescending(x => x.Value).ThenBy(x => x.Key)
-            .Select(x => x.Key).ToArray();
-        AutoLearningSnapshot auto = AutoLearningSnapshotBuilder.BuildFromBasePredictions(
-            targetPeriod, saved, memory, v7Ranking);
-        string autoScores = string.Join(";", auto.Result.Ranking.Select(item => $"{item.Zodiac}:{item.Probability:F4}"));
-        DatabaseHelper.SavePrediction(targetPeriod,
-            string.Join(",", auto.Result.Ranking.Take(3).Select(item => item.Zodiac)),
-            string.Join(",", auto.Result.Ranking.Take(6).Select(item => item.Zodiac)), "",
-            ExperimentModels.AutoLearning, AutoLearningHistoryKey,
-            $"{autoScores}|{colorDetails}|{colorSnapshot}", learningDetails,
-            auto.FinalRankingJson, auto.BaseModelScoresJson, auto.FeatureSnapshotJson, auto.WeightSnapshotJson);
-        return new AutoLearningFormalPrediction(auto, color);
-    }
-
-    public static bool HasCompleteV65BaseSnapshots(string targetPeriod,
-        IReadOnlyList<DatabaseHelper.PredictionRecord> records) =>
-        records.Where(row => row.Issue == targetPeriod &&
-                new[] { ExperimentModels.Period50, ExperimentModels.Period100, ExperimentModels.AllHistory }
-                    .Contains(ExperimentModels.Canonicalize(row.ModelVersion, row.AnalysisPeriods)))
-            .Select(row => ExperimentModels.ForPeriods(row.AnalysisPeriods))
-            .Distinct(StringComparer.Ordinal)
-            .Count() == 3;
 
     private static void SaveIntelligentAutoLearning(string targetPeriod,
         IReadOnlyList<DatabaseHelper.HistoryRecord> history, ColorPredictionResult color, string learningDetails)

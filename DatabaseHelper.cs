@@ -1325,10 +1325,7 @@ namespace 六合分析软件
                     updateCmd.Parameters.AddWithValue("@id", item.id);
                     updateCmd.ExecuteNonQuery();
 
-                    // 仅第四条“自动学习”预测在开奖后更新其在线记忆。
-                    // 基础三模型使用各自独立的滚动校准，不消费元模型快照。
-                    if (string.Equals(item.modelVersion, "V6.5 AutoLearning", StringComparison.OrdinalIgnoreCase) ||
-                        string.Equals(item.modelVersion, "V7 AutoLearning", StringComparison.OrdinalIgnoreCase))
+                    if (ExperimentModels.Canonicalize(item.modelVersion) == ExperimentModels.V7Auto)
                     {
                         PredictionTraceLearningState beforeLearning = GetTraceLearningState();
                         LearningOutcome outcome = ApplyAutomaticLearningForPrediction(item.id, actualZodiac);
