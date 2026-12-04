@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026338",
+  "state": "collecting_effectively",
+  "run_id": "47330323971",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330323971",
+  "updated_at": "2026-12-04T12:16:45.432783+00:00",
+  "error": null,
+  "valid_materials": 156,
+  "valid_authors": 156,
+  "successful_post_opens": 673,
+  "article_details": {
+    "featured": {
+      "queued": 160,
+      "attempted": 160,
+      "opened": 160,
+      "extracted": 160,
+      "completed": 160
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 514,
+      "opened": 513,
+      "extracted": 513,
+      "completed": 513
+    }
+  },
+  "article_texts_extracted": 673,
+  "article_details_completed": 673,
+  "last_verified_post": {
+    "author": "神农道君",
+    "url": "https://49217.com/#/corpusdetail?id=43113654&type=3",
+    "verified_at": "2026-12-04T12:16:43.927296+00:00",
+    "text_length": 35,
+    "text_sha256": "2dc8357d5158aed39ff7143690a510a93c719ca4906ea02ce16c87a88f098fd0"
+  },
+  "last_attempted_post": {
+    "author": "精通输码人",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43113668&type=3",
+    "attempt_index": 674
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-04T12:08:33.294890+00:00",
+      "featured_queued": 160,
+      "featured_attempted": 160,
+      "featured_completed": 160
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 673,
+  "stage": "detail: 精通输码人 338期特",
+  "progress_updated_at": "2026-12-04T12:16:44.569500+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
