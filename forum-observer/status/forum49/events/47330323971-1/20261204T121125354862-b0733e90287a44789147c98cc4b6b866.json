@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026338",
+  "state": "collecting_effectively",
+  "run_id": "47330323971",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330323971",
+  "updated_at": "2026-12-04T12:11:25.354862+00:00",
+  "error": null,
+  "valid_materials": 80,
+  "valid_authors": 80,
+  "successful_post_opens": 374,
+  "article_details": {
+    "featured": {
+      "queued": 160,
+      "attempted": 160,
+      "opened": 160,
+      "extracted": 160,
+      "completed": 160
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 215,
+      "opened": 214,
+      "extracted": 214,
+      "completed": 214
+    }
+  },
+  "article_texts_extracted": 374,
+  "article_details_completed": 374,
+  "last_verified_post": {
+    "author": "臻義打输出",
+    "url": "https://49217.com/#/corpusdetail?id=43115797&type=3",
+    "verified_at": "2026-12-04T12:11:24.873727+00:00",
+    "text_length": 98,
+    "text_sha256": "524db73f37dfcbd7291b4d3ea602d6c9679b129c4fbb8e154699ad677ba768e0"
+  },
+  "last_attempted_post": {
+    "author": "锋锋爱平特",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43115790&type=3",
+    "attempt_index": 375
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-04T12:08:33.294890+00:00",
+      "featured_queued": 160,
+      "featured_attempted": 160,
+      "featured_completed": 160
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 374,
+  "stage": "detail: 锋锋爱平特 338期平特一肖",
+  "progress_updated_at": "2026-12-04T12:11:25.294352+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
