@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026338",
+  "state": "collecting_effectively",
+  "run_id": "47330323971",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330323971",
+  "updated_at": "2026-12-04T12:15:41.905891+00:00",
+  "error": null,
+  "valid_materials": 138,
+  "valid_authors": 138,
+  "successful_post_opens": 619,
+  "article_details": {
+    "featured": {
+      "queued": 160,
+      "attempted": 160,
+      "opened": 160,
+      "extracted": 160,
+      "completed": 160
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 460,
+      "opened": 459,
+      "extracted": 459,
+      "completed": 459
+    }
+  },
+  "article_texts_extracted": 619,
+  "article_details_completed": 619,
+  "last_verified_post": {
+    "author": "六合小蔡",
+    "url": "https://49217.com/#/corpusdetail?id=43108522&type=3",
+    "verified_at": "2026-12-04T12:15:40.732056+00:00",
+    "text_length": 14,
+    "text_sha256": "a3062b47b4ae71c02d18160022232d257f2ebd0a031def169936fca211d2713f"
+  },
+  "last_attempted_post": {
+    "author": "愛我別膩",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43108435&type=3",
+    "attempt_index": 620
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-04T12:08:33.294890+00:00",
+      "featured_queued": 160,
+      "featured_attempted": 160,
+      "featured_completed": 160
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 619,
+  "stage": "detail: 愛我別膩 殺、殺、殺",
+  "progress_updated_at": "2026-12-04T12:15:41.339255+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
