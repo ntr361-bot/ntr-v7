@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026338",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "47330323971",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330323971",
-  "updated_at": "2026-12-04T12:22:02.497052+00:00",
+  "updated_at": "2026-12-04T12:23:02.594188+00:00",
   "error": null,
   "valid_materials": 191,
   "valid_authors": 191,
-  "successful_post_opens": 924,
+  "successful_post_opens": 968,
   "article_details": {
     "featured": {
       "queued": 160,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 808,
-      "attempted": 765,
-      "opened": 764,
-      "extracted": 764,
-      "completed": 764
+      "attempted": 808,
+      "opened": 808,
+      "extracted": 808,
+      "completed": 808
     }
   },
-  "article_texts_extracted": 924,
-  "article_details_completed": 924,
+  "article_texts_extracted": 968,
+  "article_details_completed": 968,
   "last_verified_post": {
-    "author": "好小孩",
-    "url": "https://49217.com/#/corpusdetail?id=43113181&type=3",
-    "verified_at": "2026-12-04T12:22:00.971941+00:00",
-    "text_length": 274,
-    "text_sha256": "1ebb2cccef44ac99e3abaf869d5fda4efab31e4506bea31d6361f1c8ed7b4e5e"
+    "author": "放肆微笑",
+    "url": "https://49217.com/#/corpusdetail?id=43113195&type=3",
+    "verified_at": "2026-12-04T12:22:59.964858+00:00",
+    "text_length": 641,
+    "text_sha256": "16fecfd1e1389ae35b2a80d6b3e7feb833bcf38331d2db3ab3cdf592af2caff7"
   },
   "last_attempted_post": {
-    "author": "朝槿温雾",
+    "author": "放肆微笑",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43113242&type=3",
-    "attempt_index": 925
+    "url": "https://49217.com/#/corpusdetail?id=43113195&type=3",
+    "attempt_index": 968
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 924,
-  "stage": "detail: 朝槿温雾 平特一肖",
-  "progress_updated_at": "2026-12-04T12:22:01.744517+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 968,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-04T12:23:01.264950+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
