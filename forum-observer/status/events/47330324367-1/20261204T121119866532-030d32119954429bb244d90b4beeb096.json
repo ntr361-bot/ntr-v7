@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026338",
+  "state": "collecting_effectively",
+  "run_id": "47330324367",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330324367",
+  "updated_at": "2026-12-04T12:11:19.866532+00:00",
+  "error": null,
+  "valid_materials": 84,
+  "valid_authors": 84,
+  "successful_post_opens": 488,
+  "article_details": {
+    "featured": {
+      "queued": 54,
+      "attempted": 54,
+      "opened": 54,
+      "extracted": 54,
+      "completed": 54
+    },
+    "ordinary": {
+      "queued": 480,
+      "attempted": 435,
+      "opened": 434,
+      "extracted": 434,
+      "completed": 434
+    }
+  },
+  "article_texts_extracted": 488,
+  "article_details_completed": 488,
+  "last_verified_post": {
+    "author": "國足之魂",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11390813&type=3",
+    "verified_at": "2026-12-04T12:11:18.528685+00:00",
+    "text_length": 136,
+    "text_sha256": "b99faad1d0b42e0ea24cb84c5666129c2d39c589be93b98b67c4fdc51ed3c5d6"
+  },
+  "last_attempted_post": {
+    "author": "单身托儿所",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11390777&type=3",
+    "attempt_index": 489
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-04T12:04:28.392587+00:00",
+      "featured_queued": 54,
+      "featured_attempted": 54,
+      "featured_completed": 54
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 488,
+  "stage": "detail: 单身托儿所 平特一肖",
+  "progress_updated_at": "2026-12-04T12:11:19.323275+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
