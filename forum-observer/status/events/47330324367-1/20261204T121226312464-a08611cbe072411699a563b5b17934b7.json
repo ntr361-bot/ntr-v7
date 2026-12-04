@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026338",
+  "state": "collected",
+  "run_id": "47330324367",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330324367",
+  "updated_at": "2026-12-04T12:12:26.312464+00:00",
+  "error": null,
+  "valid_materials": 90,
+  "valid_authors": 90,
+  "successful_post_opens": 534,
+  "article_details": {
+    "featured": {
+      "queued": 54,
+      "attempted": 54,
+      "opened": 54,
+      "extracted": 54,
+      "completed": 54
+    },
+    "ordinary": {
+      "queued": 480,
+      "attempted": 480,
+      "opened": 480,
+      "extracted": 480,
+      "completed": 480
+    }
+  },
+  "article_texts_extracted": 534,
+  "article_details_completed": 534,
+  "last_verified_post": {
+    "author": "香山论坛",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11390627&type=3",
+    "verified_at": "2026-12-04T12:12:23.722309+00:00",
+    "text_length": 1161,
+    "text_sha256": "f3e43a50b10ba7d284b35ccc8a3bfb9334001450d23eeab9364654f60b94002c"
+  },
+  "last_attempted_post": {
+    "author": "香山论坛",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11390627&type=3",
+    "attempt_index": 534
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-04T12:04:28.392587+00:00",
+      "featured_queued": 54,
+      "featured_attempted": 54,
+      "featured_completed": 54
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 534,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-04T12:12:25.334579+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": false,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
+}
