@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026338",
+  "state": "collecting_effectively",
+  "run_id": "47330323971",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330323971",
+  "updated_at": "2026-12-04T12:18:52.124190+00:00",
+  "error": null,
+  "valid_materials": 176,
+  "valid_authors": 176,
+  "successful_post_opens": 777,
+  "article_details": {
+    "featured": {
+      "queued": 160,
+      "attempted": 160,
+      "opened": 160,
+      "extracted": 160,
+      "completed": 160
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 618,
+      "opened": 617,
+      "extracted": 617,
+      "completed": 617
+    }
+  },
+  "article_texts_extracted": 777,
+  "article_details_completed": 777,
+  "last_verified_post": {
+    "author": "凌末语",
+    "url": "https://49217.com/#/corpusdetail?id=43113412&type=3",
+    "verified_at": "2026-12-04T12:18:50.990862+00:00",
+    "text_length": 69,
+    "text_sha256": "7c0f644f14aea7ea3852164cb6665f5e1fa15c50b3e24be9e3026461034df615"
+  },
+  "last_attempted_post": {
+    "author": "紫菀若瀾",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43113411&type=3",
+    "attempt_index": 778
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-04T12:08:33.294890+00:00",
+      "featured_queued": 160,
+      "featured_attempted": 160,
+      "featured_completed": 160
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 777,
+  "stage": "detail: 紫菀若瀾 3中3，下注赢大钱",
+  "progress_updated_at": "2026-12-04T12:18:51.710692+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
