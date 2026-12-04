@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026338",
+  "state": "collecting_effectively",
+  "run_id": "47330323971",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330323971",
+  "updated_at": "2026-12-04T12:09:18.030149+00:00",
+  "error": null,
+  "valid_materials": 50,
+  "valid_authors": 50,
+  "successful_post_opens": 221,
+  "article_details": {
+    "featured": {
+      "queued": 160,
+      "attempted": 160,
+      "opened": 160,
+      "extracted": 160,
+      "completed": 160
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 62,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    }
+  },
+  "article_texts_extracted": 221,
+  "article_details_completed": 221,
+  "last_verified_post": {
+    "author": "广西特色",
+    "url": "https://49217.com/#/corpusdetail?id=43116408&type=3",
+    "verified_at": "2026-12-04T12:09:17.685965+00:00",
+    "text_length": 27,
+    "text_sha256": "7cdbb5b9327eede084118f35135a64311870297294287aba4e778e7c712bed9b"
+  },
+  "last_attempted_post": {
+    "author": "逍遥游丸",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43108228&type=3",
+    "attempt_index": 222
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-04T12:08:33.294890+00:00",
+      "featured_queued": 160,
+      "featured_attempted": 160,
+      "featured_completed": 160
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 221,
+  "stage": "detail: 逍遥游丸 逍遥九肖",
+  "progress_updated_at": "2026-12-04T12:09:17.922167+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
