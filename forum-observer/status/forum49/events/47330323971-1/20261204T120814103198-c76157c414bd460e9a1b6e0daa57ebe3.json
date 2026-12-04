@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026338",
+  "state": "collecting_effectively",
+  "run_id": "47330323971",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47330323971",
+  "updated_at": "2026-12-04T12:08:14.103198+00:00",
+  "error": null,
+  "valid_materials": 32,
+  "valid_authors": 32,
+  "successful_post_opens": 132,
+  "article_details": {
+    "featured": {
+      "queued": 160,
+      "attempted": 132,
+      "opened": 132,
+      "extracted": 132,
+      "completed": 132
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 132,
+  "article_details_completed": 132,
+  "last_verified_post": {
+    "author": "今日六肖",
+    "url": "https://49217.com/#/corpusdetail?id=43113663&type=3",
+    "verified_at": "2026-12-04T12:08:13.962661+00:00",
+    "text_length": 46,
+    "text_sha256": "0bb0a38f3c5d0cafdeaf087af113aa6dff8fed6ee012a5880bb5adc18bece58e"
+  },
+  "last_attempted_post": {
+    "author": "今日六肖",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43113663&type=3",
+    "attempt_index": 132
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 132,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-04T12:08:14.044131+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
