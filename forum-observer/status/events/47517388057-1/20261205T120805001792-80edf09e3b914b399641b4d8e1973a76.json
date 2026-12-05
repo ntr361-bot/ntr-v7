@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026339",
+  "state": "collecting_effectively",
+  "run_id": "47517388057",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47517388057",
+  "updated_at": "2026-12-05T12:08:05.001792+00:00",
+  "error": null,
+  "valid_materials": 57,
+  "valid_authors": 57,
+  "successful_post_opens": 336,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 459,
+      "attempted": 279,
+      "opened": 278,
+      "extracted": 278,
+      "completed": 278
+    }
+  },
+  "article_texts_extracted": 336,
+  "article_details_completed": 336,
+  "last_verified_post": {
+    "author": "恋恋风景",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11399223&type=3",
+    "verified_at": "2026-12-05T12:08:04.489844+00:00",
+    "text_length": 138,
+    "text_sha256": "56a0b4b023ffab32d4ce045896cce13451cf54f0299a805592ddaf9b17649db9"
+  },
+  "last_attempted_post": {
+    "author": "卿愿与君书",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11399222&type=3",
+    "attempt_index": 337
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-05T12:04:06.061666+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 336,
+  "stage": "detail: 卿愿与君书 339期：大小",
+  "progress_updated_at": "2026-12-05T12:08:04.980437+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
