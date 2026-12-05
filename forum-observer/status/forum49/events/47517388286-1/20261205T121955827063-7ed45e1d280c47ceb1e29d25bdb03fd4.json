@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026339",
+  "state": "report_published",
+  "run_id": "47517388286",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47517388286",
+  "updated_at": "2026-12-05T12:19:55.827063+00:00",
+  "error": null,
+  "valid_materials": 198,
+  "valid_authors": 198,
+  "successful_post_opens": 966,
+  "article_details": {
+    "featured": {
+      "queued": 191,
+      "attempted": 191,
+      "opened": 191,
+      "extracted": 191,
+      "completed": 191
+    },
+    "ordinary": {
+      "queued": 775,
+      "attempted": 775,
+      "opened": 775,
+      "extracted": 775,
+      "completed": 775
+    }
+  },
+  "article_texts_extracted": 966,
+  "article_details_completed": 966,
+  "last_verified_post": {
+    "author": "吾乃灞爷",
+    "url": "https://49217.com/#/corpusdetail?id=43120878&type=3",
+    "verified_at": "2026-12-05T12:19:45.881747+00:00",
+    "text_length": 1192,
+    "text_sha256": "10d5b35a7a251af69b9ed0dadb2fd775e25e2f318f18d5fa4fc1084bca914528"
+  },
+  "last_attempted_post": {
+    "author": "吾乃灞爷",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43120878&type=3",
+    "attempt_index": 966
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-05T12:07:41.704601+00:00",
+      "featured_queued": 191,
+      "featured_attempted": 191,
+      "featured_completed": 191
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 966,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-05T12:19:47.000103+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
