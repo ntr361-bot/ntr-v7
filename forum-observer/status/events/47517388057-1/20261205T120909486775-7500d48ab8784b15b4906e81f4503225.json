@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026339",
+  "state": "collecting_effectively",
+  "run_id": "47517388057",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47517388057",
+  "updated_at": "2026-12-05T12:09:09.486775+00:00",
+  "error": null,
+  "valid_materials": 65,
+  "valid_authors": 65,
+  "successful_post_opens": 399,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 459,
+      "attempted": 342,
+      "opened": 341,
+      "extracted": 341,
+      "completed": 341
+    }
+  },
+  "article_texts_extracted": 399,
+  "article_details_completed": 399,
+  "last_verified_post": {
+    "author": "风萧萧易水寒",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11399022&type=3",
+    "verified_at": "2026-12-05T12:09:08.820829+00:00",
+    "text_length": 217,
+    "text_sha256": "c05c3e162ea8d5b291ae4aae4b2c9583cbffdedf369b0fbc9a3c26d390b4199e"
+  },
+  "last_attempted_post": {
+    "author": "又一年",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11399021&type=3",
+    "attempt_index": 400
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-05T12:04:06.061666+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 399,
+  "stage": "detail: 又一年 339期两个半波已更新",
+  "progress_updated_at": "2026-12-05T12:09:09.350354+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
