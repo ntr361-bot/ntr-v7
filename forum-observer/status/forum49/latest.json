@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026339",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "47517388286",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47517388286",
-  "updated_at": "2026-12-05T12:04:58.552282+00:00",
+  "updated_at": "2026-12-05T12:06:03.004670+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 4,
+  "valid_authors": 4,
+  "successful_post_opens": 20,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 191,
+      "attempted": 21,
+      "opened": 20,
+      "extracted": 20,
+      "completed": 20
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 775,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 20,
+  "article_details_completed": 20,
+  "last_verified_post": {
+    "author": "勇哥是我",
+    "url": "https://49217.com/#/corpusdetail?id=43123845&type=3",
+    "verified_at": "2026-12-05T12:06:02.905919+00:00",
+    "text_length": 299,
+    "text_sha256": "3dde49a51b450696830309faf877930983f068963699761c3b7d8946f272a4f4"
+  },
+  "last_attempted_post": {
+    "author": "大佬爷",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43117381&type=3",
+    "attempt_index": 21
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 173",
-  "progress_updated_at": "2026-12-05T12:04:57.773159+00:00",
+  "raw_count": 20,
+  "stage": "detail: 大佬爷 339期:【肉菜草肖】发财猛料",
+  "progress_updated_at": "2026-12-05T12:06:02.919090+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
