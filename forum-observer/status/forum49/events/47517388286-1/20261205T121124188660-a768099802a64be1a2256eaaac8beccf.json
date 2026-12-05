@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026339",
+  "state": "collecting_effectively",
+  "run_id": "47517388286",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47517388286",
+  "updated_at": "2026-12-05T12:11:24.188660+00:00",
+  "error": null,
+  "valid_materials": 110,
+  "valid_authors": 110,
+  "successful_post_opens": 477,
+  "article_details": {
+    "featured": {
+      "queued": 191,
+      "attempted": 191,
+      "opened": 191,
+      "extracted": 191,
+      "completed": 191
+    },
+    "ordinary": {
+      "queued": 775,
+      "attempted": 286,
+      "opened": 286,
+      "extracted": 286,
+      "completed": 286
+    }
+  },
+  "article_texts_extracted": 477,
+  "article_details_completed": 477,
+  "last_verified_post": {
+    "author": "一部手机游天下",
+    "url": "https://49217.com/#/corpusdetail?id=43122986&type=3",
+    "verified_at": "2026-12-05T12:11:23.927767+00:00",
+    "text_length": 877,
+    "text_sha256": "70493c59e444054be894ff07b3ec04c3d43ca5f3d8f3de682c278e4f94704646"
+  },
+  "last_attempted_post": {
+    "author": "一部手机游天下",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43122986&type=3",
+    "attempt_index": 477
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-05T12:07:41.704601+00:00",
+      "featured_queued": 191,
+      "featured_attempted": 191,
+      "featured_completed": 191
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 477,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-05T12:11:24.111866+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
