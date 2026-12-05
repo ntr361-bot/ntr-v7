@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026339",
+  "state": "collecting_effectively",
+  "run_id": "47517388286",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47517388286",
+  "updated_at": "2026-12-05T12:16:46.101994+00:00",
+  "error": null,
+  "valid_materials": 181,
+  "valid_authors": 181,
+  "successful_post_opens": 802,
+  "article_details": {
+    "featured": {
+      "queued": 191,
+      "attempted": 191,
+      "opened": 191,
+      "extracted": 191,
+      "completed": 191
+    },
+    "ordinary": {
+      "queued": 775,
+      "attempted": 611,
+      "opened": 611,
+      "extracted": 611,
+      "completed": 611
+    }
+  },
+  "article_texts_extracted": 802,
+  "article_details_completed": 802,
+  "last_verified_post": {
+    "author": "萌妹妹",
+    "url": "https://49217.com/#/corpusdetail?id=43121198&type=3",
+    "verified_at": "2026-12-05T12:16:45.716377+00:00",
+    "text_length": 49,
+    "text_sha256": "95228d24ee3b3bde8d3a63d9d790370c8e59f6aa50027810abe83adc50188065"
+  },
+  "last_attempted_post": {
+    "author": "萌妹妹",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43121198&type=3",
+    "attempt_index": 802
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-05T12:07:41.704601+00:00",
+      "featured_queued": 191,
+      "featured_attempted": 191,
+      "featured_completed": 191
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 802,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-05T12:16:45.976910+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
