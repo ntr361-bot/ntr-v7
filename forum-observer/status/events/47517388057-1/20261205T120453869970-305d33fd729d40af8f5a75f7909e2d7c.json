@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026339",
+  "state": "collecting_effectively",
+  "run_id": "47517388057",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47517388057",
+  "updated_at": "2026-12-05T12:04:53.869970+00:00",
+  "error": null,
+  "valid_materials": 24,
+  "valid_authors": 24,
+  "successful_post_opens": 125,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 459,
+      "attempted": 68,
+      "opened": 67,
+      "extracted": 67,
+      "completed": 67
+    }
+  },
+  "article_texts_extracted": 125,
+  "article_details_completed": 125,
+  "last_verified_post": {
+    "author": "半山秋水客",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11401686&type=3",
+    "verified_at": "2026-12-05T12:04:53.017663+00:00",
+    "text_length": 19359,
+    "text_sha256": "c71b14bb4ae9a84db20642a4b96c7bc31228a183964b50b0d0482940c914cdf7"
+  },
+  "last_attempted_post": {
+    "author": "释然吖",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11401850&type=3",
+    "attempt_index": 126
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-05T12:04:06.061666+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 125,
+  "stage": "detail: 释然吖 绝杀一尾&",
+  "progress_updated_at": "2026-12-05T12:04:53.338448+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
