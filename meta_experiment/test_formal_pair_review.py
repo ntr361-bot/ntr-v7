@@ -1,55 +1,48 @@
 import copy
 import unittest
-from collections import defaultdict
 
-from dual import dual_decision
-from run import formal_pair_review
-
-ACTIVE = {'comprehensive': '龙虎猴狗鼠蛇', 'v7-auto': '兔马蛇猪鼠虎'}
-PERFORMANCE = {'comprehensive/1':[0]*30, 'comprehensive/-1':[1]*30,
-               'v7-auto/1':[1]*20+[0]*10, 'v7-auto/-1':[0]*20+[1]*10}
+from run import formal_b_review
 
 
-def review(history, issue=2026350):
-    h = defaultdict(dict, history)
-    p = defaultdict(list, PERFORMANCE)
-    report, forecasts = dual_decision(issue, ACTIVE, h, p)
-    before = copy.deepcopy(report['tracks']['meta'])
-    formal_pair_review(issue, report, forecasts, h)
-    assert report['tracks']['meta'] == before
-    return report['tracks']['model']
+def track():
+    return {
+        'top6':'鼠牛虎兔龙蛇',
+        'tracks':{'model':{'top6':'鼠牛虎兔龙蛇'}, 'meta':{
+            'top6':'鼠牛虎兔龙蛇', 'zodiac_scores':{},
+            'sources':{
+                'near1':{'weight':.24,'voted_top6':'鼠牛虎兔龙蛇'},
+                'near2':{'weight':.24,'voted_top6':'鼠牛虎兔龙蛇'},
+                'near3':{'weight':.24,'voted_top6':'鼠牛虎兔龙蛇'},
+                'other1':{'weight':.14,'voted_top6':'鼠牛虎兔羊马'},
+                'other2':{'weight':.14,'voted_top6':'鼠牛虎龙猴马'}}}},
+        'codex':{'state':'disabled'}}
 
 
-class FormalPairReviewTest(unittest.TestCase):
-    def test_sparse_trigger_is_no_clear_edge(self):
-        track = review({'comprehensive': {2026346:1, 2026347:0, 2026348:0, 2026349:0}})
-        detail = track['decision_review']
-        self.assertEqual(detail['signal'], 'prior_three_hits')
-        self.assertEqual(detail['status'], 'no_clear_edge')
-        self.assertEqual(track['strategy'], 'comprehensive/-1')
+class FormalBReviewTest(unittest.TestCase):
+    def test_discounted_duplicate_sources_allow_b_to_differ(self):
+        report = track()
+        old_a = copy.deepcopy(report['tracks']['model'])
+        formal_b_review(report)
+        b = report['tracks']['meta']
+        self.assertEqual(report['tracks']['model'], old_a)
+        self.assertEqual(b['decision_review']['source_group_count'], 3)
+        self.assertEqual(b['decision_review']['status'], 'diversified')
+        self.assertEqual(b['decision_review']['differs_from_a'], {'b_only':'马','a_only':'蛇'})
+        self.assertEqual(report['top6'], b['top6'])
 
-    def test_missing_history_breaks_streak(self):
-        result = review({'comprehensive':{2026346:0, 2026348:0, 2026349:0}})
-        self.assertEqual(result['decision_review']['signal'], 'matched_recent')
+    def test_no_change_just_to_differ_from_a(self):
+        report = track()
+        b = report['tracks']['meta']
+        b['sources'] = {'one':{'weight':1.,'voted_top6':b['top6']}}
+        old = b['top6']
+        self.assertEqual(formal_b_review(report)['tracks']['meta']['top6'], old)
+        self.assertEqual(b['decision_review']['status'],'no_clear_edge')
 
-    def test_strong_candidate_can_override_baseline(self):
-        periods = range(2026320, 2026350)
-        h = {'comprehensive':{i:1 for i in periods},
-             'v7-auto':{i: int(i!=2026349) for i in periods}}
-        result = review(h)
-        self.assertEqual(result['strategy'], 'v7-auto/1')
-        self.assertEqual(set(result['top6']), set(ACTIVE['v7-auto']))
-        self.assertEqual(result['decision_review']['status'], 'switch_supported')
-        self.assertEqual(result['decision_review']['comparison']['extra_hits'], 29)
-        self.assertEqual(result['decision_review']['comparison']['lost_hits'], 0)
-
-    def test_no_target_or_future_outcomes(self):
-        base = {'comprehensive':{2026347:0, 2026348:0, 2026349:0},
-                'v7-auto':{2026347:1, 2026348:1, 2026349:0}}
-        later = copy.deepcopy(base)
-        for m in later:
-            later[m].update({2026350:1, 2026351:0})
-        self.assertEqual(review(base)['decision_review'], review(later)['decision_review'])
+    def test_external_advisor_not_modified(self):
+        report = track()
+        report['codex']['state'] = 'used'
+        old = copy.deepcopy(report)
+        self.assertEqual(formal_b_review(report), old)
 
 
 if __name__ == '__main__':
