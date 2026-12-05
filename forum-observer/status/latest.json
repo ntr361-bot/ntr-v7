@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026339",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "47517388057",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47517388057",
-  "updated_at": "2026-12-05T12:02:46.472235+00:00",
+  "updated_at": "2026-12-05T12:03:50.242633+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 4,
+  "valid_authors": 4,
+  "successful_post_opens": 29,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 58,
+      "attempted": 30,
+      "opened": 29,
+      "extracted": 29,
+      "completed": 29
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 459,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 29,
+  "article_details_completed": 29,
+  "last_verified_post": {
+    "author": "下辈子做男人",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11398229&type=3",
+    "verified_at": "2026-12-05T12:03:50.116886+00:00",
+    "text_length": 73,
+    "text_sha256": "7dfc790cbae8bf06a2a12bf423cc919f3914961bd497ed3b732c667203595ccc"
+  },
+  "last_attempted_post": {
+    "author": "区政富",
+    "is_featured": true,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11400406&type=3",
+    "attempt_index": 30
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 72",
-  "progress_updated_at": "2026-12-05T12:02:46.403292+00:00",
+  "raw_count": 29,
+  "stage": "detail: 区政富 澳门 【9肖中特】杀2肖",
+  "progress_updated_at": "2026-12-05T12:03:50.150129+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
