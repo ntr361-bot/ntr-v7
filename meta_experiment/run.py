@@ -8,6 +8,7 @@ import tempfile
 import subprocess
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from math import comb
 
 from engine import CUTOFF, Z, bootstrap, decision, replay, stats
 from dual import dual_decision, track_stats
@@ -94,6 +95,99 @@ def history(store, issue):
     return replay(history_groups(store,issue),issue)
 
 
+def formal_pair_review(issue, report, forecasts, history):
+    """Reconsider the formal A track using only paired, previously settled data."""
+    if report['codex']['state'] == 'used':
+        return report  # Do not intercept an explicitly enabled external advisor.
+    track = report['tracks']['model']
+    baseline = track['strategy']
+    model, side = baseline.split('/')
+    baseline_positive = side == '1'
+    available = {
+        key: six for key, six in forecasts.items()
+        if key.split('/')[0] in report['models']
+        and report['models'][key.split('/')[0]]['top6']
+    }
+
+    def hit(m, positive, as_of):
+        value = history[m].get(as_of)
+        return None if value is None else int(bool(value) == positive)
+
+    def streak(before):
+        # Never bridge a gap; distinguish the first three hits from longer streaks.
+        count = 0
+        while count < 4 and hit(model, baseline_positive, before-count-1) == 1:
+            count += 1
+        if count == 3 and hit(model, baseline_positive, before-4) is None:
+            return None  # At least three, exact streak length is not observable.
+        return count
+
+    cohort = streak(issue)
+    triggered = cohort is None or cohort >= 3
+    candidates = []
+    for key, six in sorted(available.items()):
+        if key == baseline or set(six) == set(available[baseline]):
+            continue
+        alt, side = key.split('/')
+        positive = side == '1'
+        periods = sorted(i for i in history[model].keys() & history[alt].keys() if i < issue)
+        if cohort is None:
+            periods = []
+        elif triggered:
+            same = [i for i in periods if streak(i) == cohort]
+            # Avoid reusing substantially overlapping run windows for longer streaks.
+            periods = []
+            for i in same:
+                if not periods or i - periods[-1] > cohort:
+                    periods.append(i)
+        periods = periods[-30:]
+        pairs = [(hit(model, baseline_positive, i), hit(alt, positive, i)) for i in periods]
+        extra = pairs.count((0, 1))
+        lost = pairs.count((1, 0))
+        n = extra + lost
+        # One-sided exact paired test; a short or tied record cannot switch.
+        probability = sum(comb(n, i) for i in range(extra, n+1)) / (2**n) if n else 1.
+        candidates.append(dict(
+            strategy=key, paired=len(periods), last_paired_issue=periods[-1] if periods else None,
+            extra_hits=extra, lost_hits=lost, probability=probability,
+            added=''.join(z for z in six if z not in available[baseline]),
+            omitted=''.join(z for z in available[baseline] if z not in six)))
+
+    for row in candidates:
+        row['adjusted_probability'] = min(1., row['probability'] * len(candidates))
+        row['supported'] = (row['extra_hits'] > row['lost_hits']
+                            and row['extra_hits'] + row['lost_hits'] >= 12
+                            and row['adjusted_probability'] <= .05)
+    candidates.sort(key=lambda r: (
+        not r['supported'], -report['lower_bounds'][r['strategy']], r['strategy']))
+    rival = candidates[0] if candidates else None
+    selected = rival['strategy'] if rival and rival['supported'] else baseline
+    status = 'switch_supported' if selected != baseline else 'no_clear_edge'
+    signal = {None: '前三期连续命中，但此前资料缺失',
+              3: '刚达到三连中，按相似历史逐期比较',
+              4: '至少四连中，按同类不重叠历史逐期比较'}.get(cohort, '最近同期逐期比较')
+    if rival:
+        reason = (f"{signal}；替代 {rival['strategy']} 多中 {rival['extra_hits']}、"
+                  f"换丢 {rival['lost_hits']}（同场 {rival['paired']} 期）；"
+                  + ('同场证据支持切换。' if status == 'switch_supported'
+                     else '无明确优势，保留基准，不视为高信心。'))
+    else:
+        reason = f'{signal}；没有推荐有差异的有效候选，保留基准。'
+    track['decision_review'] = dict(version='formal-paired-v1', status=status,
+        signal={None:'prior_streak_length_unknown', 3:'prior_three_hits',
+                4:'prior_four_or_more_hits'}.get(cohort, 'matched_recent'),
+        baseline=baseline, selected=selected, comparison=rival, candidates=candidates,
+        baseline_top6=available[baseline], reason=reason)
+    track['basis'] = reason
+    if selected != baseline:
+        m, d = selected.split('/')
+        track.update(strategy=selected, model=m, direction='正' if d=='1' else '反',
+                     top6=available[selected], original_top6=report['models'][m]['top6'],
+                     lower_bound=report['lower_bounds'][selected],
+                     samples=report['candidate_samples'][selected])
+    return report
+
+
 def freeze(root,store,issue):
     path = store/str(issue)/'frozen.json'
     if path.exists():
@@ -138,6 +232,7 @@ def freeze(root,store,issue):
         if policy['strategy'] != 'dual-track':
             raise ValueError('Unknown active META policy')
         report,forecasts = dual_decision(issue,active,h,p,advisor=advise)
+        formal_pair_review(issue, report, forecasts, h)
         report['policy_version'] = policy['version']
     report.update(source_commit=revision,input_cutoff=cutoff.isoformat())
     end = datetime.now(BJ)
