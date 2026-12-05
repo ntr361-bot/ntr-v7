@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "issue": "2026339",
+  "attempts": 1,
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47526317162",
+  "checked_at": "2026-12-05T13:42:14.474755+00:00",
+  "last_settlement_at": "2026-12-05T13:42:14.474755+00:00",
+  "draw_confirmed": true,
+  "expected_count": 8,
+  "settled_count": 8,
+  "models": [
+    {
+      "id": "v65-all",
+      "label": "全部历史",
+      "state": "settled",
+      "actual": "蛇",
+      "special_number": "14"
+    },
+    {
+      "id": "v7",
+      "label": "整合V7",
+      "state": "settled",
+      "actual": "蛇",
+      "special_number": "14"
+    },
+    {
+      "id": "v7-auto",
+      "label": "自动学习V7",
+      "state": "settled",
+      "actual": "蛇",
+      "special_number": "14"
+    },
+    {
+      "id": "comprehensive",
+      "label": "综合评分",
+      "state": "settled",
+      "actual": "蛇",
+      "special_number": "14"
+    },
+    {
+      "id": "forum-observer",
+      "label": "118论坛模型",
+      "state": "settled",
+      "digest": "4faf50d41e65e20ab9aed287099b705c1d15f9f7c64994171b340fa54eb51c79",
+      "actual": "蛇",
+      "rank": 12,
+      "top6_hit": false,
+      "author_statistics": "settled"
+    },
+    {
+      "id": "forum49",
+      "label": "49论坛模型",
+      "state": "settled",
+      "digest": "0f8fc2ccfbb16f3b1591b7bfe82b7844e65c9b369f78d3d227581c0e5eb7a57c",
+      "actual": "蛇",
+      "rank": 12,
+      "top6_hit": false,
+      "author_statistics": "settled"
+    },
+    {
+      "id": "meta-model",
+      "label": "META A组",
+      "state": "settled",
+      "actual": "蛇",
+      "top6_hit": false
+    },
+    {
+      "id": "meta-combined",
+      "label": "META B组",
+      "state": "settled",
+      "actual": "蛇",
+      "top6_hit": false
+    }
+  ],
+  "new_forum_settlements": {
+    "forum-observer": 1,
+    "forum49": 1
+  },
+  "historical_findings": {
+    "v65-all": {
+      "2026233": "formal_snapshot_missing_or_ambiguous",
+      "2026234": "formal_snapshot_missing_or_ambiguous",
+      "2026235": "formal_snapshot_missing_or_ambiguous",
+      "2026236": "formal_snapshot_missing_or_ambiguous",
+      "2026237": "formal_snapshot_missing_or_ambiguous",
+      "2026238": "formal_snapshot_missing_or_ambiguous",
+      "2026239": "formal_snapshot_missing_or_ambiguous",
+      "2026240": "formal_snapshot_missing_or_ambiguous",
+      "2026241": "formal_snapshot_missing_or_ambiguous",
+      "2026242": "formal_snapshot_missing_or_ambiguous",
+      "2026243": "formal_snapshot_missing_or_ambiguous",
+      "2026244": "formal_snapshot_missing_or_ambiguous",
+      "2026245": "formal_snapshot_missing_or_ambiguous",
+      "2026246": "formal_snapshot_missing_or_ambiguous",
+      "2026247": "formal_snapshot_missing_or_ambiguous",
+      "2026248": "formal_snapshot_missing_or_ambiguous",
+      "2026249": "formal_snapshot_missing_or_ambiguous",
+      "2026250": "formal_snapshot_missing_or_ambiguous",
+      "2026251": "formal_snapshot_missing_or_ambiguous",
+      "2026252": "formal_snapshot_missing_or_ambiguous",
+      "2026253": "formal_snapshot_missing_or_ambiguous",
+      "2026254": "formal_snapshot_missing_or_ambiguous",
+      "2026255": "formal_snapshot_missing_or_ambiguous",
+      "2026256": "formal_snapshot_missing_or_ambiguous",
+      "2026257": "formal_snapshot_missing_or_ambiguous",
+      "2026294": "formal_snapshot_missing_or_ambiguous"
+    },
+    "v7": {
+      "2026294": "formal_snapshot_missing_or_ambiguous"
+    },
+    "v7-auto": {
+      "2026294": "formal_snapshot_missing_or_ambiguous"
+    },
+    "comprehensive": {
+      "2026294": "formal_snapshot_missing_or_ambiguous"
+    },
+    "forum-observer": {
+      "2026282": "snapshot_missing",
+      "2026283": "snapshot_missing",
+      "2026284": "snapshot_missing",
+      "2026318": "snapshot_missing",
+      "2026325": "snapshot_missing",
+      "2026326": "snapshot_missing",
+      "2026327": "snapshot_missing",
+      "2026331": "snapshot_missing",
+      "2026335": "valid_pre_draw_collection_missing"
+    },
+    "forum49": {
+      "2026316": "snapshot_missing",
+      "2026318": "snapshot_missing",
+      "2026319": "snapshot_missing",
+      "2026322": "snapshot_missing",
+      "2026325": "snapshot_missing",
+      "2026327": "snapshot_missing",
+      "2026329": "snapshot_missing",
+      "2026331": "snapshot_missing",
+      "2026335": "valid_pre_draw_collection_missing"
+    }
+  },
+  "ledger_sync": {
+    "state": "pending"
+  }
+}
