@@ -58,7 +58,7 @@ This is a manual phone-compatible pilot, not unattended dispatch or live integra
 
 `ai_daily.py` accepts the existing schema-2 official snapshot from a trusted read-only
 source checkout. It does not run the production collector, predictor, advisor or
-settler. The input cutoff is Beijing 20:40, and the experiment accepts answers only
+settler. The input cutoff is Beijing 20:30 from issue 2026341; earlier stored issues retain Beijing 20:40, and the experiment accepts answers only
 before 21:20. Settlement requires a confirmed unified receipt and time >=21:30.
 These are research acceptance gates, not changes to production or collection.
 The coordinator must verify the authoritative draw schedule and stop if earlier
@@ -105,7 +105,7 @@ and absence of inherited or direct sharing. No archive data is committed to Git.
    frozen snapshot and only earlier history. Check the official draw schedule
    and the target's draw-closed status before preparing and before accepting.
    Run `ai_daily.py prepare` and archive the prepared bundle before dispatch.
-   Do not change the 20:40 source cutoff when collection finishes late.
+   Do not move the issue-specific source cutoff when collection finishes late. Omit unavailable current-issue models and note the missing inputs in the Chinese report.
 2. Reserve the issue with a service-side compare-and-set on the coordinator
    block using a fresh revision or block hash. Verify the winner and reserve
    locally before sending. One accepted reservation per issue. Preserve it if

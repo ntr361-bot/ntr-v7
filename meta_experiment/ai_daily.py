@@ -30,11 +30,14 @@ def ts(value):
     return t.astimezone(BJ)
 
 
+from cutoff_policy import prospective_minute
+
+
 def bounds(issue):
     date = datetime.strptime(str(issue), "%Y%j").replace(tzinfo=BJ)
     if date.strftime("%Y%j") != str(issue):
         raise ValueError("invalid issue")
-    return (date.replace(hour=20, minute=40),
+    return (date.replace(hour=20, minute=prospective_minute(issue)),
             date.replace(hour=21, minute=20),
             date.replace(hour=21, minute=30))
 
