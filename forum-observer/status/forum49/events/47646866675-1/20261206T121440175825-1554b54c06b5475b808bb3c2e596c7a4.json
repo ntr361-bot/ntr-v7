@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866675",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
+  "updated_at": "2026-12-06T12:14:40.175825+00:00",
+  "error": null,
+  "valid_materials": 124,
+  "valid_authors": 124,
+  "successful_post_opens": 505,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 777,
+      "attempted": 334,
+      "opened": 333,
+      "extracted": 333,
+      "completed": 334
+    }
+  },
+  "article_texts_extracted": 505,
+  "article_details_completed": 506,
+  "last_verified_post": {
+    "author": "带你飞单双",
+    "url": "https://49217.com/#/corpusdetail?id=43132228&type=3",
+    "verified_at": "2026-12-06T12:14:39.683847+00:00",
+    "text_length": 275,
+    "text_sha256": "37fcbf845c8c3a1591e047133379049f169d072027d23d6af4a7ad987525bf8d"
+  },
+  "last_attempted_post": {
+    "author": "带你飞单双",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43132228&type=3",
+    "attempt_index": 506
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:08:46.816552+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 505,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-06T12:14:40.008184+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
