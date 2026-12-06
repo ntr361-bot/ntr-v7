@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
-  "updated_at": "2026-12-06T12:08:10.553118+00:00",
+  "updated_at": "2026-12-06T12:09:15.620392+00:00",
   "error": null,
-  "valid_materials": 27,
-  "valid_authors": 27,
-  "successful_post_opens": 126,
+  "valid_materials": 47,
+  "valid_authors": 47,
+  "successful_post_opens": 206,
   "article_details": {
     "featured": {
       "queued": 172,
-      "attempted": 127,
-      "opened": 126,
-      "extracted": 126,
-      "completed": 126
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
     },
     "ordinary": {
       "queued": 777,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 35,
+      "opened": 34,
+      "extracted": 34,
+      "completed": 34
     }
   },
-  "article_texts_extracted": 126,
-  "article_details_completed": 126,
+  "article_texts_extracted": 206,
+  "article_details_completed": 206,
   "last_verified_post": {
-    "author": "皇阿玛",
-    "url": "https://49217.com/#/corpusdetail?id=43131516&type=3",
-    "verified_at": "2026-12-06T12:08:10.232019+00:00",
-    "text_length": 635,
-    "text_sha256": "ebc64c86d60bf2e0a6763cd214b892b4fd08d8d6d263064f2f93ee0af9b84020"
+    "author": "漺子座",
+    "url": "https://49217.com/#/corpusdetail?id=43132576&type=3",
+    "verified_at": "2026-12-06T12:09:11.698624+00:00",
+    "text_length": 1950,
+    "text_sha256": "810cf24997dcff88160735c07254563e520895f73a28ef516957a4ac2e3169e3"
   },
   "last_attempted_post": {
-    "author": "奥巴码",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43131508&type=3",
-    "attempt_index": 127
+    "author": "老檀啊",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43132580&type=3",
+    "attempt_index": 207
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:08:46.816552+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 126,
-  "stage": "detail: 奥巴码 《四字平特》↔绝杀２肖.震撼六合.",
-  "progress_updated_at": "2026-12-06T12:08:10.373671+00:00",
+  "raw_count": 206,
+  "stage": "detail: 老檀啊 340期一肖🀄️",
+  "progress_updated_at": "2026-12-06T12:09:11.935047+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
