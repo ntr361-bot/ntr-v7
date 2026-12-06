@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866883",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866883",
+  "updated_at": "2026-12-06T12:07:14.445551+00:00",
+  "error": null,
+  "valid_materials": 61,
+  "valid_authors": 61,
+  "successful_post_opens": 288,
+  "article_details": {
+    "featured": {
+      "queued": 52,
+      "attempted": 52,
+      "opened": 52,
+      "extracted": 52,
+      "completed": 52
+    },
+    "ordinary": {
+      "queued": 444,
+      "attempted": 236,
+      "opened": 236,
+      "extracted": 236,
+      "completed": 236
+    }
+  },
+  "article_texts_extracted": 288,
+  "article_details_completed": 288,
+  "last_verified_post": {
+    "author": "黄曙琅",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11404109&type=3",
+    "verified_at": "2026-12-06T12:07:14.044178+00:00",
+    "text_length": 66,
+    "text_sha256": "0c5c876a51adc131b1a6f4cb9265d1711193aa627c4216cd6d0a73bcd9963c51"
+  },
+  "last_attempted_post": {
+    "author": "黄曙琅",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11404109&type=3",
+    "attempt_index": 288
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:03:56.051520+00:00",
+      "featured_queued": 52,
+      "featured_attempted": 52,
+      "featured_completed": 52
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 288,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-06T12:07:14.270792+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
