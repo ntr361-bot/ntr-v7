@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866675",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
+  "updated_at": "2026-12-06T12:13:35.716993+00:00",
+  "error": null,
+  "valid_materials": 113,
+  "valid_authors": 113,
+  "successful_post_opens": 449,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 777,
+      "attempted": 279,
+      "opened": 277,
+      "extracted": 277,
+      "completed": 278
+    }
+  },
+  "article_texts_extracted": 449,
+  "article_details_completed": 450,
+  "last_verified_post": {
+    "author": "见多识广的大表哥",
+    "url": "https://49217.com/#/corpusdetail?id=43132308&type=3",
+    "verified_at": "2026-12-06T12:13:34.506422+00:00",
+    "text_length": 63,
+    "text_sha256": "137b42210d4d34b90d94dfab9a96b6baa2d727666c3adaf629f8a31b3b12288a"
+  },
+  "last_attempted_post": {
+    "author": "澳彩蚂蟥",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43132305&type=3",
+    "attempt_index": 451
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:08:46.816552+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 449,
+  "stage": "detail: 澳彩蚂蟥 发财",
+  "progress_updated_at": "2026-12-06T12:13:35.129068+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
