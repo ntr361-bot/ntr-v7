@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866675",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
+  "updated_at": "2026-12-06T12:17:53.608111+00:00",
+  "error": null,
+  "valid_materials": 151,
+  "valid_authors": 151,
+  "successful_post_opens": 655,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 777,
+      "attempted": 485,
+      "opened": 483,
+      "extracted": 483,
+      "completed": 484
+    }
+  },
+  "article_texts_extracted": 655,
+  "article_details_completed": 656,
+  "last_verified_post": {
+    "author": "何须誓言",
+    "url": "https://49217.com/#/corpusdetail?id=43131491&type=3",
+    "verified_at": "2026-12-06T12:17:52.579771+00:00",
+    "text_length": 27,
+    "text_sha256": "750029945d990dc27abbdb57bbb880ab1ae6e07ac461d04af012f6b4767b042e"
+  },
+  "last_attempted_post": {
+    "author": "简约而简单",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43131564&type=3",
+    "attempt_index": 657
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:08:46.816552+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 655,
+  "stage": "detail: 简约而简单 澳门 340期杀三肖，准不准又是一期",
+  "progress_updated_at": "2026-12-06T12:17:53.396256+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
