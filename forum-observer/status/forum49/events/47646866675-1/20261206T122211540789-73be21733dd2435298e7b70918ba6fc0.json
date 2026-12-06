@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866675",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
+  "updated_at": "2026-12-06T12:22:11.540789+00:00",
+  "error": null,
+  "valid_materials": 185,
+  "valid_authors": 185,
+  "successful_post_opens": 838,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 777,
+      "attempted": 668,
+      "opened": 666,
+      "extracted": 666,
+      "completed": 667
+    }
+  },
+  "article_texts_extracted": 838,
+  "article_details_completed": 839,
+  "last_verified_post": {
+    "author": "撑伞伞",
+    "url": "https://49217.com/#/corpusdetail?id=43130687&type=3",
+    "verified_at": "2026-12-06T12:22:10.036518+00:00",
+    "text_length": 110,
+    "text_sha256": "bc4c53cf6e8b81d2cc61f4cfa5d67cd88c03bf3897dc18f355bbd6c1a00bc29a"
+  },
+  "last_attempted_post": {
+    "author": "马特不试水",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43130597&type=3",
+    "attempt_index": 840
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:08:46.816552+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 838,
+  "stage": "detail: 马特不试水 杀一肖，一尾",
+  "progress_updated_at": "2026-12-06T12:22:10.962831+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
