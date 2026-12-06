@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866883",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866883",
+  "updated_at": "2026-12-06T12:06:09.356127+00:00",
+  "error": null,
+  "valid_materials": 50,
+  "valid_authors": 50,
+  "successful_post_opens": 220,
+  "article_details": {
+    "featured": {
+      "queued": 52,
+      "attempted": 52,
+      "opened": 52,
+      "extracted": 52,
+      "completed": 52
+    },
+    "ordinary": {
+      "queued": 444,
+      "attempted": 169,
+      "opened": 168,
+      "extracted": 168,
+      "completed": 168
+    }
+  },
+  "article_texts_extracted": 220,
+  "article_details_completed": 220,
+  "last_verified_post": {
+    "author": "隔壁王哥",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11404218&type=3",
+    "verified_at": "2026-12-06T12:06:08.828509+00:00",
+    "text_length": 239,
+    "text_sha256": "0728669d52d854d0eee56e39bb3893e74c0bb4624d9c8ade15cdb2878e880bfb"
+  },
+  "last_attempted_post": {
+    "author": "无情哈拉少",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11404216&type=3",
+    "attempt_index": 221
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:03:56.051520+00:00",
+      "featured_queued": 52,
+      "featured_attempted": 52,
+      "featured_completed": 52
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 220,
+  "stage": "detail: 无情哈拉少 340期：红蓝绿肖中特",
+  "progress_updated_at": "2026-12-06T12:06:09.254906+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
