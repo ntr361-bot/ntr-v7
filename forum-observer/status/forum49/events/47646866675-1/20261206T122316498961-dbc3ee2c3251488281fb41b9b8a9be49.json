@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866675",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
+  "updated_at": "2026-12-06T12:23:16.498961+00:00",
+  "error": null,
+  "valid_materials": 190,
+  "valid_authors": 190,
+  "successful_post_opens": 882,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 777,
+      "attempted": 711,
+      "opened": 710,
+      "extracted": 710,
+      "completed": 711
+    }
+  },
+  "article_texts_extracted": 882,
+  "article_details_completed": 883,
+  "last_verified_post": {
+    "author": "寂静之夜",
+    "url": "https://49217.com/#/corpusdetail?id=43128422&type=3",
+    "verified_at": "2026-12-06T12:23:15.951645+00:00",
+    "text_length": 26,
+    "text_sha256": "288f15441eb22abe9ddd832fd978a00c7fa8543fb03707b980ef554a4629b788"
+  },
+  "last_attempted_post": {
+    "author": "寂静之夜",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43128422&type=3",
+    "attempt_index": 883
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:08:46.816552+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 882,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-06T12:23:16.428707+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
