@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866675",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
+  "updated_at": "2026-12-06T12:18:57.947011+00:00",
+  "error": null,
+  "valid_materials": 165,
+  "valid_authors": 165,
+  "successful_post_opens": 702,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 777,
+      "attempted": 532,
+      "opened": 530,
+      "extracted": 530,
+      "completed": 531
+    }
+  },
+  "article_texts_extracted": 702,
+  "article_details_completed": 703,
+  "last_verified_post": {
+    "author": "图海寻准",
+    "url": "https://49217.com/#/corpusdetail?id=43131432&type=3",
+    "verified_at": "2026-12-06T12:18:56.329432+00:00",
+    "text_length": 30,
+    "text_sha256": "ff6a18a3a3157ca4f108b9b2c93f3834e71459c9d37eb125bc81cda1393e068d"
+  },
+  "last_attempted_post": {
+    "author": "秋香姐姐",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43131433&type=3",
+    "attempt_index": 704
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:08:46.816552+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 702,
+  "stage": "detail: 秋香姐姐 翠花姐精杀一肖&祝你中奖",
+  "progress_updated_at": "2026-12-06T12:18:57.180268+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
