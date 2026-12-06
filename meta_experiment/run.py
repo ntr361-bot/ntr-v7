@@ -10,6 +10,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 from engine import CUTOFF, Z, bootstrap, decision, replay, stats
+from cutoff_policy import FIRST_EARLY_ISSUE, prospective_minute
 from dual import dual_decision, track_stats
 from codex_advisor import advise
 
@@ -108,9 +109,9 @@ def freeze(root,store,issue):
     if (root/f'site/data/settlement/issues/{issue}.json').exists() and read(root/f'site/data/settlement/issues/{issue}.json').get('draw_confirmed'):
         raise ValueError('已开奖')
     h,p,_ = history(store,issue)
-    cutoff = now.replace(**CUTOFF)
+    cutoff = now.replace(**{**CUTOFF, "minute": prospective_minute(issue)})
     if now < cutoff:
-        raise ValueError('尚未到20:40决策时点')
+        raise ValueError(f"尚未到{cutoff:%H:%M}决策时点")
     revision = subprocess.check_output(['git','rev-list','--first-parent','-1','--before='+cutoff.isoformat(),'HEAD'],cwd=root,text=True).strip()
     if not revision:
         raise ValueError('无法核实截止时的仓库版本')
@@ -140,6 +141,8 @@ def freeze(root,store,issue):
         report,forecasts = dual_decision(issue,active,h,p,advisor=advise)
         report['policy_version'] = policy['version']
     report.update(source_commit=revision,input_cutoff=cutoff.isoformat())
+    if issue >= FIRST_EARLY_ISSUE:
+        report["missing_at_cutoff"] = [m for m in ("forum49", "forum-observer") if m not in active]
     end = datetime.now(BJ)
     if end>deadline:
         raise ValueError('错过冻结截止时间')
@@ -227,3 +230,4 @@ if __name__=='__main__':
     else:
         result = (freeze if args.action=='freeze' else settle)(ROOT,args.store,args.issue)
     print(json.dumps(result,ensure_ascii=False,indent=2))
+
