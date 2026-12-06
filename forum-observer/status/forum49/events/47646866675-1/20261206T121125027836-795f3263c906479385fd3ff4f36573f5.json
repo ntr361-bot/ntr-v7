@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026340",
+  "state": "collecting_effectively",
+  "run_id": "47646866675",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
+  "updated_at": "2026-12-06T12:11:25.027836+00:00",
+  "error": null,
+  "valid_materials": 84,
+  "valid_authors": 84,
+  "successful_post_opens": 329,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 777,
+      "attempted": 159,
+      "opened": 157,
+      "extracted": 157,
+      "completed": 158
+    }
+  },
+  "article_texts_extracted": 329,
+  "article_details_completed": 330,
+  "last_verified_post": {
+    "author": "臭臭泥鳅",
+    "url": "https://49217.com/#/corpusdetail?id=43132457&type=3",
+    "verified_at": "2026-12-06T12:11:24.279064+00:00",
+    "text_length": 4,
+    "text_sha256": "3cadcd93dc7a60ca4cd817fcd71086b334835d16155589d259568faa5e65f5f4"
+  },
+  "last_attempted_post": {
+    "author": "开心杀一肖",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43132468&type=3",
+    "attempt_index": 331
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-06T12:08:46.816552+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 329,
+  "stage": "detail: 开心杀一肖 开心杀肖 开心杀肖",
+  "progress_updated_at": "2026-12-06T12:11:24.796652+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
