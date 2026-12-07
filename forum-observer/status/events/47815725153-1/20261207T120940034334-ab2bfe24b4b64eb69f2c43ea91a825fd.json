@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725153",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725153",
+  "updated_at": "2026-12-07T12:09:40.034334+00:00",
+  "error": null,
+  "valid_materials": 69,
+  "valid_authors": 69,
+  "successful_post_opens": 389,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 485,
+      "attempted": 331,
+      "opened": 330,
+      "extracted": 330,
+      "completed": 330
+    }
+  },
+  "article_texts_extracted": 389,
+  "article_details_completed": 389,
+  "last_verified_post": {
+    "author": "之乎者也",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11411959&type=3",
+    "verified_at": "2026-12-07T12:09:38.721237+00:00",
+    "text_length": 93,
+    "text_sha256": "9b7c5eaba8ee7de7e4bf7ff91887320df0107383cdcc03340a2f196ff054e118"
+  },
+  "last_attempted_post": {
+    "author": "明月半深秋",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11411958&type=3",
+    "attempt_index": 390
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:04:47.749618+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 389,
+  "stage": "detail: 明月半深秋 341期:特码合数",
+  "progress_updated_at": "2026-12-07T12:09:39.245145+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
