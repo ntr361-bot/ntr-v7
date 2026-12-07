@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725158",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725158",
+  "updated_at": "2026-12-07T12:19:17.618299+00:00",
+  "error": null,
+  "valid_materials": 168,
+  "valid_authors": 168,
+  "successful_post_opens": 723,
+  "article_details": {
+    "featured": {
+      "queued": 161,
+      "attempted": 161,
+      "opened": 161,
+      "extracted": 161,
+      "completed": 161
+    },
+    "ordinary": {
+      "queued": 738,
+      "attempted": 563,
+      "opened": 562,
+      "extracted": 562,
+      "completed": 562
+    }
+  },
+  "article_texts_extracted": 723,
+  "article_details_completed": 723,
+  "last_verified_post": {
+    "author": "阿一森",
+    "url": "https://49217.com/#/corpusdetail?id=43136791&type=3",
+    "verified_at": "2026-12-07T12:19:15.842433+00:00",
+    "text_length": 6,
+    "text_sha256": "92925488b28ab12584ac8fcaa8a27a0f497b2c62940c8f4fbc8ef19ebc87c43e"
+  },
+  "last_attempted_post": {
+    "author": "简约而简单",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43136807&type=3",
+    "attempt_index": 724
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:08:44.650964+00:00",
+      "featured_queued": 161,
+      "featured_attempted": 161,
+      "featured_completed": 161
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 723,
+  "stage": "detail: 简约而简单 澳门 341期杀三肖，准不准又是一期",
+  "progress_updated_at": "2026-12-07T12:19:16.720337+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
