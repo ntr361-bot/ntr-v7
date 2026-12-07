@@ -73,6 +73,7 @@ def attest(store, issue, proof, now):
     cutoff, deadline, _ = bounds(issue)
     folder = store / str(issue)
     accepted = read(folder / "accepted.json")
+    cutoff = max(cutoff, iso(read(folder / "prepared.json")["cutoff"]))
     bundle = pack(store, issue, "accepted")
     keys = {"page_id", "block_id", "block_hash", "sequence", "update_id",
             "committed_at", "bundle_sha256", "accept_sha256"}

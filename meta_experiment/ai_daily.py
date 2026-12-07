@@ -30,7 +30,7 @@ def ts(value):
     return t.astimezone(BJ)
 
 
-from cutoff_policy import prospective_minute
+from cutoff_policy import ACTUAL_START_MODE, FIRST_ACTUAL_START_ISSUE, prospective_minute
 
 
 def bounds(issue):
@@ -84,6 +84,17 @@ def model_sets(models):
     return active
 
 
+def recorded_cutoff(record, issue):
+    floor, _, draw_gate = bounds(issue)
+    cutoff = ts(record["input_cutoff"])
+    if issue >= FIRST_ACTUAL_START_ISSUE and record.get("input_snapshot_mode") == ACTUAL_START_MODE:
+        if not floor <= cutoff < draw_gate:
+            raise ValueError("invalid actual-start cutoff")
+    elif cutoff != floor:
+        raise ValueError("snapshot cutoff mismatch")
+    return cutoff
+
+
 def check_snapshot(record, issue, cutoff, observed):
     if record.get("schema_version") != 2 or int(record["issue"]) != issue:
         raise ValueError("snapshot issue/schema mismatch")
@@ -132,7 +143,7 @@ def history_rows(source, issue, cutoff):
         if int(rec["issue"]) != i or rec["actual"] not in Z or len(rec["actual"]) != 1:
             raise ValueError("invalid previous settlement")
         f = read(p.with_name("frozen.json"))
-        active = check_snapshot(f, i, own_cutoff, settled)
+        active = check_snapshot(f, i, recorded_cutoff(f, i), settled)
         if ts(f["frozen_at"]) >= draw_gate:
             raise ValueError("late historical snapshot")
         groups[i] = {"models": active, "actual": rec["actual"]}
@@ -174,6 +185,13 @@ def prepare(source, store, issue, now):
     if (target / "settled.json").exists() or (receipt.exists() and read(receipt).get("draw_confirmed")):
         raise ValueError("target already settled or draw confirmed")
     snap = read(target / "frozen.json")
+    cutoff = recorded_cutoff(snap, issue)
+    if snap.get("input_snapshot_mode") == ACTUAL_START_MODE and issue >= FIRST_ACTUAL_START_ISSUE:
+        pin = read(target / "inputs.json")
+        if any(pin.get(k) != snap.get(k) for k in ("issue", "input_snapshot_mode", "input_cutoff", "source_commit")):
+            raise ValueError("input lock differs from frozen snapshot")
+        if cutoff >= deadline:
+            raise ValueError("locked input is too late for independent experiment")
     active = check_snapshot(snap, issue, cutoff, now)
     snap_hash = digest(snap)
     if existing.exists():
