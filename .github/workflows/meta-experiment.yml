@@ -1,5 +1,6 @@
 name: META experiment
-run-name: ${{ inputs.scheduler_issue && inputs.scheduler_slot && format('META ledger scheduler {0} #{1}', inputs.scheduler_issue, inputs.scheduler_slot) || (inputs.scheduler_issue && format('META ledger scheduler {0}', inputs.scheduler_issue)) || 'META experiment' }}
+run-name: >-
+  ${{ inputs.scheduler_issue && inputs.scheduler_slot && format('META ledger scheduler {0} #{1}', inputs.scheduler_issue, inputs.scheduler_slot) || (inputs.scheduler_issue && format('META ledger scheduler {0}', inputs.scheduler_issue)) || 'META experiment' }}
 on:
   schedule:
     # Backup starts after the ledger Worker attempts, never on the same slot.
