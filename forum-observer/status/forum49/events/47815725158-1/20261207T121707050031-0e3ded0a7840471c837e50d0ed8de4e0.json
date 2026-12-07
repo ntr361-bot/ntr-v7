@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725158",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725158",
+  "updated_at": "2026-12-07T12:17:07.050031+00:00",
+  "error": null,
+  "valid_materials": 146,
+  "valid_authors": 146,
+  "successful_post_opens": 629,
+  "article_details": {
+    "featured": {
+      "queued": 161,
+      "attempted": 161,
+      "opened": 161,
+      "extracted": 161,
+      "completed": 161
+    },
+    "ordinary": {
+      "queued": 738,
+      "attempted": 469,
+      "opened": 468,
+      "extracted": 468,
+      "completed": 468
+    }
+  },
+  "article_texts_extracted": 629,
+  "article_details_completed": 629,
+  "last_verified_post": {
+    "author": "福建张",
+    "url": "https://49217.com/#/corpusdetail?id=43137617&type=3",
+    "verified_at": "2026-12-07T12:17:05.527902+00:00",
+    "text_length": 29,
+    "text_sha256": "ef64583b8a30aa83ee912f366e2530a4f8322eab7fd7ad82f9a2f0c213499796"
+  },
+  "last_attempted_post": {
+    "author": "长长长长长长长长长",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43137603&type=3",
+    "attempt_index": 630
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:08:44.650964+00:00",
+      "featured_queued": 161,
+      "featured_attempted": 161,
+      "featured_completed": 161
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 629,
+  "stage": "detail: 长长长长长长长长长 开贴统计",
+  "progress_updated_at": "2026-12-07T12:17:06.348851+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
