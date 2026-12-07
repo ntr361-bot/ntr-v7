@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725158",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725158",
+  "updated_at": "2026-12-07T12:16:01.873035+00:00",
+  "error": null,
+  "valid_materials": 138,
+  "valid_authors": 138,
+  "successful_post_opens": 580,
+  "article_details": {
+    "featured": {
+      "queued": 161,
+      "attempted": 161,
+      "opened": 161,
+      "extracted": 161,
+      "completed": 161
+    },
+    "ordinary": {
+      "queued": 738,
+      "attempted": 420,
+      "opened": 419,
+      "extracted": 419,
+      "completed": 419
+    }
+  },
+  "article_texts_extracted": 580,
+  "article_details_completed": 580,
+  "last_verified_post": {
+    "author": "陈雅兰",
+    "url": "https://49217.com/#/corpusdetail?id=43138521&type=3",
+    "verified_at": "2026-12-07T12:16:00.862848+00:00",
+    "text_length": 48,
+    "text_sha256": "48200b417092da1415c63d8c46593120be52c8b1cf289b00d87fd3297570ab33"
+  },
+  "last_attempted_post": {
+    "author": "寒如雪",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43138612&type=3",
+    "attempt_index": 581
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:08:44.650964+00:00",
+      "featured_queued": 161,
+      "featured_attempted": 161,
+      "featured_completed": 161
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 580,
+  "stage": "detail: 寒如雪 341期稳定规律主杀2️⃣肖",
+  "progress_updated_at": "2026-12-07T12:16:01.616497+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
