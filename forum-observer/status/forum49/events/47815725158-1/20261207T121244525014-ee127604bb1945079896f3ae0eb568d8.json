@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725158",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725158",
+  "updated_at": "2026-12-07T12:12:44.525014+00:00",
+  "error": null,
+  "valid_materials": 97,
+  "valid_authors": 97,
+  "successful_post_opens": 417,
+  "article_details": {
+    "featured": {
+      "queued": 161,
+      "attempted": 161,
+      "opened": 161,
+      "extracted": 161,
+      "completed": 161
+    },
+    "ordinary": {
+      "queued": 738,
+      "attempted": 257,
+      "opened": 256,
+      "extracted": 256,
+      "completed": 256
+    }
+  },
+  "article_texts_extracted": 417,
+  "article_details_completed": 417,
+  "last_verified_post": {
+    "author": "小房子选澳",
+    "url": "https://49217.com/#/corpusdetail?id=43139509&type=3",
+    "verified_at": "2026-12-07T12:12:43.576580+00:00",
+    "text_length": 23,
+    "text_sha256": "fa685e539b93d7c4b0ac8ae7a281ca672bb48a02b82e1876f46456921c3559e3"
+  },
+  "last_attempted_post": {
+    "author": "弃车保帅",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43139488&type=3",
+    "attempt_index": 418
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:08:44.650964+00:00",
+      "featured_queued": 161,
+      "featured_attempted": 161,
+      "featured_completed": 161
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 417,
+  "stage": "detail: 弃车保帅 「弃车保帅」绝杀狗庄，上期4全中",
+  "progress_updated_at": "2026-12-07T12:12:44.142568+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
