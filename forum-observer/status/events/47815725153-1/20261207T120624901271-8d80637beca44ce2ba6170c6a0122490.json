@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725153",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725153",
+  "updated_at": "2026-12-07T12:06:24.901271+00:00",
+  "error": null,
+  "valid_materials": 36,
+  "valid_authors": 36,
+  "successful_post_opens": 187,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 485,
+      "attempted": 128,
+      "opened": 128,
+      "extracted": 128,
+      "completed": 128
+    }
+  },
+  "article_texts_extracted": 187,
+  "article_details_completed": 187,
+  "last_verified_post": {
+    "author": "早起的鸟",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11412549&type=3",
+    "verified_at": "2026-12-07T12:06:24.714052+00:00",
+    "text_length": 368,
+    "text_sha256": "94d113436957ce9b75c495da9d99c85b9fc57400d71b0b51b7ac194e77f0375e"
+  },
+  "last_attempted_post": {
+    "author": "早起的鸟",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11412549&type=3",
+    "attempt_index": 187
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:04:47.749618+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 187,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-07T12:06:24.890103+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
