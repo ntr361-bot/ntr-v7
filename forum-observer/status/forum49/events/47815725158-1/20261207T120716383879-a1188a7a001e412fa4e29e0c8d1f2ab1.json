@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725158",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725158",
+  "updated_at": "2026-12-07T12:07:16.383879+00:00",
+  "error": null,
+  "valid_materials": 10,
+  "valid_authors": 10,
+  "successful_post_opens": 32,
+  "article_details": {
+    "featured": {
+      "queued": 161,
+      "attempted": 33,
+      "opened": 32,
+      "extracted": 32,
+      "completed": 32
+    },
+    "ordinary": {
+      "queued": 738,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 32,
+  "article_details_completed": 32,
+  "last_verified_post": {
+    "author": "半颗糖的忧伤",
+    "url": "https://49217.com/#/corpusdetail?id=43133972&type=3",
+    "verified_at": "2026-12-07T12:07:15.917257+00:00",
+    "text_length": 2536,
+    "text_sha256": "6d1d14e1544783811594f5ab03b9bed624e4f3f3689a2aebb43493e489cff3c3"
+  },
+  "last_attempted_post": {
+    "author": "那就逆天而行吧",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43133355&type=3",
+    "attempt_index": 33
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 32,
+  "stage": "detail: 那就逆天而行吧 无情九肖🀄🀄🀄",
+  "progress_updated_at": "2026-12-07T12:07:15.967350+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
