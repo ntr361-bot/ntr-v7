@@ -10,7 +10,7 @@ from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
 from cutoff_policy import prospective_minute
-from run import freeze
+from run import freeze, pin_inputs
 
 
 class CutoffTest(unittest.TestCase):
@@ -63,3 +63,30 @@ class CutoffTest(unittest.TestCase):
                 self.assertEqual(decide.call_args.args[1], {"v65-all": "鼠牛虎兔龙蛇"})
                 self.assertEqual(forum.latest.call_count, 2)
                 self.assertTrue(all(c.args[2].minute == 30 for c in forum.latest.call_args_list))
+
+    def test_actual_start_pin_stays_fixed_when_data_arrives_later(self):
+        issue = 2026342
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            subprocess.run(["git","init","-q",tmp],check=True)
+            f=root/"fixture.txt"
+            f.write_text("available at first start")
+            (root/"site/data/daily-records").mkdir(parents=True)
+            (root/f"site/data/daily-records/{issue}.json").write_text("{}")
+            (root/"site/data/runtime-state.json").write_text("{}")
+            def commit(at):
+                subprocess.run(["git","-C",tmp,"add","."],check=True)
+                subprocess.run(["git","-C",tmp,"-c","user.name=Test","-c","user.email=test@example.invalid",
+                    "commit","-qm","fixture"],check=True,env={**os.environ,"GIT_AUTHOR_DATE":at,"GIT_COMMITTER_DATE":at})
+                return subprocess.check_output(["git","-C",tmp,"rev-parse","HEAD"],text=True).strip()
+            first=commit("2026-12-08T20:33:00+08:00")
+            with patch("run.datetime") as clock:
+                clock.fromisoformat.side_effect=datetime.fromisoformat
+                clock.now.return_value=datetime.fromisoformat("2026-12-08T20:34:00+08:00")
+                pin=pin_inputs(root,root/"journal",issue)
+                self.assertEqual(pin["source_commit"],first)
+                self.assertEqual(pin["input_cutoff"],"2026-12-08T20:34:00+08:00")
+                f.write_text("arrived after first start")
+                second=commit("2026-12-08T20:35:00+08:00")
+                clock.now.return_value=datetime.fromisoformat("2026-12-08T20:36:00+08:00")
+                self.assertEqual(pin_inputs(root,root/"journal",issue,"2026-12-08T20:36:00+08:00",second),pin)

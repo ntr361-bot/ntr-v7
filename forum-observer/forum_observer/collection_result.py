@@ -12,7 +12,7 @@ from .schedule import COLLECTION_CUTOFF, TZ
 FIRST_ISSUE = '2026334'
 
 
-def latest(root, folder, cutoff):
+def latest(root, folder, cutoff, *, revision=None):
     root, folder = Path(root), Path(folder)
     if cutoff.tzinfo is None:
         raise ValueError('cutoff requires timezone')
@@ -23,7 +23,7 @@ def latest(root, folder, cutoff):
     def git(*args):
         return subprocess.check_output(['git', *args], cwd=root)
     relative = folder.relative_to(root).as_posix()
-    revision = git('rev-list','--first-parent','-1','--before='+cutoff.isoformat(),'HEAD').decode().strip()
+    revision = revision or git('rev-list','--first-parent','-1','--before='+cutoff.isoformat(),'HEAD').decode().strip()
     if not revision:
         return None
     paths = git('ls-tree','-r','--name-only',revision,'--',relative+'/collection-runs').decode().splitlines()
