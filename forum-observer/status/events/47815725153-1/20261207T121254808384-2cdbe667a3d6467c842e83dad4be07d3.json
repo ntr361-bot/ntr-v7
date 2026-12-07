@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725153",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725153",
+  "updated_at": "2026-12-07T12:12:54.808384+00:00",
+  "error": null,
+  "valid_materials": 92,
+  "valid_authors": 92,
+  "successful_post_opens": 543,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 485,
+      "attempted": 485,
+      "opened": 484,
+      "extracted": 484,
+      "completed": 484
+    }
+  },
+  "article_texts_extracted": 543,
+  "article_details_completed": 543,
+  "last_verified_post": {
+    "author": "竹报彡多",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11410586&type=3",
+    "verified_at": "2026-12-07T12:12:53.149485+00:00",
+    "text_length": 3017,
+    "text_sha256": "9c2a5b3addbfa8f92483d548ac6f995c2e82a185bb1c6241c49803843213aab2"
+  },
+  "last_attempted_post": {
+    "author": "澳门蓝月亮",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11410585&type=3",
+    "attempt_index": 544
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:04:47.749618+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 543,
+  "stage": "detail: 澳门蓝月亮 蓝月亮论坛【六肖12码】",
+  "progress_updated_at": "2026-12-07T12:12:54.087880+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
