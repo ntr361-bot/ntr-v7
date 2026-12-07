@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026341",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "47815725153",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725153",
-  "updated_at": "2026-12-07T12:12:54.808384+00:00",
+  "updated_at": "2026-12-07T12:12:57.349135+00:00",
   "error": null,
   "valid_materials": 92,
   "valid_authors": 92,
-  "successful_post_opens": 543,
+  "successful_post_opens": 544,
   "article_details": {
     "featured": {
       "queued": 59,
@@ -24,19 +24,19 @@
     "ordinary": {
       "queued": 485,
       "attempted": 485,
-      "opened": 484,
-      "extracted": 484,
-      "completed": 484
+      "opened": 485,
+      "extracted": 485,
+      "completed": 485
     }
   },
-  "article_texts_extracted": 543,
-  "article_details_completed": 543,
+  "article_texts_extracted": 544,
+  "article_details_completed": 544,
   "last_verified_post": {
-    "author": "竹报彡多",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11410586&type=3",
-    "verified_at": "2026-12-07T12:12:53.149485+00:00",
-    "text_length": 3017,
-    "text_sha256": "9c2a5b3addbfa8f92483d548ac6f995c2e82a185bb1c6241c49803843213aab2"
+    "author": "澳门蓝月亮",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11410585&type=3",
+    "verified_at": "2026-12-07T12:12:54.617215+00:00",
+    "text_length": 346,
+    "text_sha256": "7de95c3186eea3ab1e085072a9d869a8296cd8d4a77272fa4075a963fb707bd8"
   },
   "last_attempted_post": {
     "author": "澳门蓝月亮",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 543,
-  "stage": "detail: 澳门蓝月亮 蓝月亮论坛【六肖12码】",
-  "progress_updated_at": "2026-12-07T12:12:54.087880+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 544,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-07T12:12:56.259698+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
