@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026341",
+  "state": "collecting_effectively",
+  "run_id": "47815725158",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725158",
+  "updated_at": "2026-12-07T12:18:12.451327+00:00",
+  "error": null,
+  "valid_materials": 157,
+  "valid_authors": 157,
+  "successful_post_opens": 677,
+  "article_details": {
+    "featured": {
+      "queued": 161,
+      "attempted": 161,
+      "opened": 161,
+      "extracted": 161,
+      "completed": 161
+    },
+    "ordinary": {
+      "queued": 738,
+      "attempted": 517,
+      "opened": 516,
+      "extracted": 516,
+      "completed": 516
+    }
+  },
+  "article_texts_extracted": 677,
+  "article_details_completed": 677,
+  "last_verified_post": {
+    "author": "弓虽哥欠",
+    "url": "https://49217.com/#/corpusdetail?id=43137195&type=3",
+    "verified_at": "2026-12-07T12:18:11.175325+00:00",
+    "text_length": 29,
+    "text_sha256": "05785ac331bb9d68b5d2815659b467d1baa77894f245ad3d3fa2ca7599ca195b"
+  },
+  "last_attempted_post": {
+    "author": "河清海晏",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43137193&type=3",
+    "attempt_index": 678
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:08:44.650964+00:00",
+      "featured_queued": 161,
+      "featured_attempted": 161,
+      "featured_completed": 161
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 677,
+  "stage": "detail: 河清海晏 自用杀肖，只为记录，谨慎参考",
+  "progress_updated_at": "2026-12-07T12:18:12.022440+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
