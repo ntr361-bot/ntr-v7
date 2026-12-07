@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725153",
-  "updated_at": "2026-12-07T12:04:14.920573+00:00",
+  "updated_at": "2026-12-07T12:05:19.921359+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 2,
+  "valid_materials": 16,
+  "valid_authors": 16,
+  "successful_post_opens": 107,
   "article_details": {
     "featured": {
       "queued": 59,
-      "attempted": 3,
-      "opened": 2,
-      "extracted": 2,
-      "completed": 2
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
     },
     "ordinary": {
       "queued": 485,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 49,
+      "opened": 48,
+      "extracted": 48,
+      "completed": 48
     }
   },
-  "article_texts_extracted": 2,
-  "article_details_completed": 2,
+  "article_texts_extracted": 107,
+  "article_details_completed": 107,
   "last_verified_post": {
-    "author": "蛋蛋有伤",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11410526&type=3",
-    "verified_at": "2026-12-07T12:04:14.679627+00:00",
-    "text_length": 4595,
-    "text_sha256": "ea0acf605acf7e3927304eeee71c5c4a4f6bb9975c9449d72c8721c378561468"
+    "author": "星期八八八八八八",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11415702&type=3",
+    "verified_at": "2026-12-07T12:05:19.198951+00:00",
+    "text_length": 2670,
+    "text_sha256": "3f2ac07cfa738fb2b4295bae4bd6cadc394a9ebe442a9e0689ba53fbcf7eabb3"
   },
   "last_attempted_post": {
-    "author": "贝贝丹丹",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11410865&type=3",
-    "attempt_index": 3
+    "author": "星期八八八八八八",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11415640&type=3",
+    "attempt_index": 108
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-07T12:04:47.749618+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 2,
-  "stage": "detail: 贝贝丹丹 澳门彩341期：¥贝贝丹¥特码¥",
-  "progress_updated_at": "2026-12-07T12:04:14.694279+00:00",
+  "raw_count": 107,
+  "stage": "detail: 星期八八八八八八 45组同位",
+  "progress_updated_at": "2026-12-07T12:05:19.390536+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
