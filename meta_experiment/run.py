@@ -5,12 +5,13 @@ import json
 import os
 import sys
 import tempfile
+import re
 import subprocess
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
 from engine import CUTOFF, Z, bootstrap, decision, replay, stats
-from cutoff_policy import FIRST_EARLY_ISSUE, prospective_minute
+from cutoff_policy import ACTUAL_START_MODE, FIRST_ACTUAL_START_ISSUE, FIRST_EARLY_ISSUE, prospective_minute
 from dual import dual_decision, track_stats
 from codex_advisor import advise
 
@@ -95,6 +96,44 @@ def history(store, issue):
     return replay(history_groups(store,issue),issue)
 
 
+def pin_inputs(root, store, issue, started_at=None, revision=None):
+    """Keep the first real start and source revision across job and push retries."""
+    if issue < FIRST_ACTUAL_START_ISSUE:
+        raise ValueError('历史期不使用运行时取数')
+    path = store/str(issue)/'inputs.json'
+    if path.exists():
+        row = read(path)
+    else:
+        now = datetime.now(BJ)
+        start = timestamp(started_at) if started_at else now
+        rev = revision or subprocess.check_output(['git','rev-parse','HEAD'], cwd=root, text=True).strip()
+        row = dict(issue=issue, input_snapshot_mode=ACTUAL_START_MODE, input_cutoff=start.isoformat(),
+                   source_commit=rev)
+    now = datetime.now(BJ)
+    cutoff = timestamp(row['input_cutoff']).astimezone(BJ)
+    floor = now.replace(hour=20, minute=prospective_minute(issue), second=0, microsecond=0)
+    deadline = now.replace(hour=21, minute=30, second=0, microsecond=0)
+    if (row.get('issue') != issue or row.get('input_snapshot_mode') != ACTUAL_START_MODE
+            or issue != int(now.strftime('%Y%j')) or not floor <= cutoff <= now < deadline
+            or not re.fullmatch(r'[0-9a-f]{40}', row.get('source_commit',''))):
+        raise ValueError('首次取数时点或来源无效')
+    sha = row['source_commit']
+    subprocess.run(['git','merge-base','--is-ancestor',sha,'HEAD'], cwd=root, check=True)
+    stamp = subprocess.check_output(['git','show','-s','--format=%cI',sha], cwd=root,text=True).strip()
+    if timestamp(stamp) > cutoff:
+        raise ValueError('来源提交晚于首次取数时点')
+    receipt = root/f'site/data/settlement/issues/{issue}.json'
+    if receipt.exists() and read(receipt).get('draw_confirmed'):
+        raise ValueError('已开奖')
+    if not path.exists():
+        for source in (f'site/data/daily-records/{issue}.json','site/data/runtime-state.json'):
+            try:
+                subprocess.run(['git','cat-file','-e',f'{sha}:{source}'],cwd=root,check=True,capture_output=True)
+            except subprocess.CalledProcessError as error:
+                raise ValueError('首次启动尚缺必要来源 '+source) from error
+    return persist(path,row)
+
+
 def freeze(root,store,issue):
     path = store/str(issue)/'frozen.json'
     if path.exists():
@@ -108,11 +147,14 @@ def freeze(root,store,issue):
         raise ValueError('期号或开奖前冻结窗口不符')
     if (root/f'site/data/settlement/issues/{issue}.json').exists() and read(root/f'site/data/settlement/issues/{issue}.json').get('draw_confirmed'):
         raise ValueError('已开奖')
-    h,p,_ = history(store,issue)
-    cutoff = now.replace(**{**CUTOFF, "minute": prospective_minute(issue)})
-    if now < cutoff:
-        raise ValueError(f"尚未到{cutoff:%H:%M}决策时点")
-    revision = subprocess.check_output(['git','rev-list','--first-parent','-1','--before='+cutoff.isoformat(),'HEAD'],cwd=root,text=True).strip()
+    pin = pin_inputs(root,store,issue) if issue >= FIRST_ACTUAL_START_ISSUE else None
+    if pin:
+        cutoff, revision = timestamp(pin['input_cutoff']), pin['source_commit']
+    else:
+        cutoff = now.replace(**{**CUTOFF, "minute": prospective_minute(issue)})
+        if now < cutoff:
+            raise ValueError(f"尚未到{cutoff:%H:%M}决策时点")
+        revision = subprocess.check_output(['git','rev-list','--first-parent','-1','--before='+cutoff.isoformat(),'HEAD'],cwd=root,text=True).strip()
     if not revision:
         raise ValueError('无法核实截止时的仓库版本')
     with tempfile.TemporaryDirectory() as tmp:
@@ -127,12 +169,24 @@ def freeze(root,store,issue):
                 dest = selected/name
                 dest.parent.mkdir(parents=True,exist_ok=True)
                 dest.write_bytes(result.stdout)
+        history_store = store
+        if pin:
+            history_store = selected/'meta_experiment/journal'
+            for name in subprocess.check_output(['git','ls-tree','-r','--name-only',revision,
+                    '--','meta_experiment/journal'],cwd=root,text=True).splitlines():
+                if not re.fullmatch(r'meta_experiment/journal/\d{7}/(?:settled|frozen)\.json',name):
+                    continue
+                dst = selected/name
+                dst.parent.mkdir(parents=True,exist_ok=True)
+                dst.write_bytes(subprocess.check_output(['git','show',f'{revision}:{name}'],cwd=root))
+        h,p,_ = history(history_store,issue)
         active = collect(selected,issue,cutoff)
         sys.path.insert(0,str(ROOT/'forum-observer'))
         from forum_observer import collection_result
         for folder,m in [('archive','forum-observer'),('forum49','forum49')]:
             if str(issue)>=collection_result.FIRST_ISSUE:
-                rec = collection_result.latest(root,root/f'forum-observer/{folder}/issues/{issue}',cutoff)
+                rec = collection_result.latest(root,root/f'forum-observer/{folder}/issues/{issue}',cutoff,
+                                               **({'revision': revision} if pin else {}))
                 if rec:
                     active[m] = ''.join(rec['top6'])
         policy = read(ROOT/'meta_experiment/active-policy.json')
@@ -141,6 +195,8 @@ def freeze(root,store,issue):
         report,forecasts = dual_decision(issue,active,h,p,advisor=advise)
         report['policy_version'] = policy['version']
     report.update(source_commit=revision,input_cutoff=cutoff.isoformat())
+    if pin:
+        report['input_snapshot_mode'] = ACTUAL_START_MODE
     if issue >= FIRST_EARLY_ISSUE:
         report["missing_at_cutoff"] = [m for m in ("forum49", "forum-observer") if m not in active]
     end = datetime.now(BJ)
@@ -219,11 +275,15 @@ def journal_index(store):
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('action',choices=['freeze','settle','evaluate','index'])
+    parser.add_argument('action',choices=['pin','freeze','settle','evaluate','index'])
     parser.add_argument('--issue',type=int,default=int(datetime.now(BJ).strftime('%Y%j')))
     parser.add_argument('--store',type=Path,required=True)
+    parser.add_argument('--started-at')
+    parser.add_argument('--source-commit')
     args = parser.parse_args()
-    if args.action=='evaluate':
+    if args.action=='pin':
+        result = pin_inputs(ROOT,args.store,args.issue,args.started_at,args.source_commit)
+    elif args.action=='evaluate':
         result = evaluation(args.store)
     elif args.action=='index':
         result = journal_index(args.store)

@@ -1,12 +1,17 @@
 name: META experiment
-run-name: ${{ inputs.scheduler_issue && format('META ledger scheduler {0}', inputs.scheduler_issue) || 'META experiment' }}
+run-name: ${{ inputs.scheduler_issue && inputs.scheduler_slot && format('META ledger scheduler {0} #{1}', inputs.scheduler_issue, inputs.scheduler_slot) || (inputs.scheduler_issue && format('META ledger scheduler {0}', inputs.scheduler_issue)) || 'META experiment' }}
 on:
   schedule:
-    - cron: '40,49 12 * * *'
+    # Backup starts after the ledger Worker attempts, never on the same slot.
+    - cron: '58 12 * * *'
   workflow_dispatch:
     inputs:
       scheduler_issue:
         description: Beijing issue pinned by the ledger scheduler
+        required: false
+        type: string
+      scheduler_slot:
+        description: Slot identifier for exact dispatch reconciliation
         required: false
         type: string
 permissions:
@@ -50,6 +55,27 @@ jobs:
             issue_args=(--issue "$SCHEDULER_ISSUE")
           fi
           store=meta_experiment/journal
+          issue="${SCHEDULER_ISSUE:-$(TZ=Asia/Shanghai date +%Y%j)}"
+          git fetch origin main
+          git reset --hard origin/main
+          if [[ "$issue" -ge 2026342 && ! -f "$store/$issue/frozen.json" && ! -f "$store/$issue/inputs.json" ]]; then
+            pinned_sha=$(git rev-parse HEAD)
+            pinned_at=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+            # Persist the first input lock before inferring. A later run always
+            # reuses an already committed lock instead of reading new inputs.
+            for attempt in 1 2 3 4; do
+              python meta_experiment/run.py pin --store "$store" --issue "$issue" \
+                --started-at "$pinned_at" --source-commit "$pinned_sha"
+              git add "$store/$issue/inputs.json"
+              if git diff --cached --quiet; then break; fi
+              git commit -m 'Pin META inputs at first start'
+              if git push origin HEAD:main; then break; fi
+              if [[ "$attempt" == 4 ]]; then exit 1; fi
+              git fetch origin main
+              git reset --hard origin/main
+              if [[ -f "$store/$issue/frozen.json" ]]; then exit 0; fi
+            done
+          fi
           for attempt in 1 2 3 4; do
             git fetch origin main
             git reset --hard origin/main
