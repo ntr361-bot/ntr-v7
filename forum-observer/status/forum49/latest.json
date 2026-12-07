@@ -1,68 +1,32 @@
 {
   "schema_version": 2,
-  "issue": "2026340",
-  "state": "report_published",
-  "run_id": "47646866675",
+  "issue": "2026341",
+  "state": "starting",
+  "run_id": "47815725158",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47646866675",
-  "updated_at": "2026-12-06T12:25:10.994298+00:00",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/47815725158",
+  "updated_at": "2026-12-07T12:01:43.470306+00:00",
   "error": null,
-  "valid_materials": 201,
-  "valid_authors": 201,
-  "successful_post_opens": 948,
-  "article_details": {
-    "featured": {
-      "queued": 172,
-      "attempted": 172,
-      "opened": 172,
-      "extracted": 172,
-      "completed": 172
-    },
-    "ordinary": {
-      "queued": 777,
-      "attempted": 777,
-      "opened": 776,
-      "extracted": 776,
-      "completed": 777
-    }
-  },
-  "article_texts_extracted": 948,
-  "article_details_completed": 949,
-  "last_verified_post": {
-    "author": "陈科长官",
-    "url": "https://49217.com/#/corpusdetail?id=43124539&type=3",
-    "verified_at": "2026-12-06T12:24:58.094298+00:00",
-    "text_length": 167,
-    "text_sha256": "c79383150fe08b66d906de542e3d4f0cbe1766dd1983c291ad928bac9143790e"
-  },
-  "last_attempted_post": {
-    "author": "陈科长官",
-    "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43124539&type=3",
-    "attempt_index": 949
-  },
-  "priority_audit": {
-    "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": {
-      "at": "2026-12-06T12:08:46.816552+00:00",
-      "featured_queued": 172,
-      "featured_attempted": 172,
-      "featured_completed": 172
-    },
-    "violation_count": 0,
-    "state": "verified"
-  },
-  "raw_count": 948,
-  "stage": "browser_closing",
-  "progress_updated_at": "2026-12-06T12:24:59.785049+00:00",
-  "collection_status": "ready_observation",
+  "valid_materials": null,
+  "valid_authors": null,
+  "successful_post_opens": null,
+  "article_details": null,
+  "article_texts_extracted": null,
+  "article_details_completed": null,
+  "last_verified_post": null,
+  "last_attempted_post": null,
+  "priority_audit": null,
+  "raw_count": null,
+  "stage": null,
+  "progress_updated_at": null,
+  "collection_status": null,
   "quality_summary": {
-    "detail_errors": 1,
-    "truncated": true,
-    "unextracted_current_posts": 0
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": null
   },
-  "coverage_label": "部分覆盖：超时或未完成"
+  "coverage_label": null
 }
