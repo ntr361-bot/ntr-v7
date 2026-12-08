@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026342",
+  "state": "collecting_effectively",
+  "run_id": "48055324194",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48055324194",
+  "updated_at": "2026-12-08T12:22:30.214600+00:00",
+  "error": null,
+  "valid_materials": 165,
+  "valid_authors": 165,
+  "successful_post_opens": 827,
+  "article_details": {
+    "featured": {
+      "queued": 137,
+      "attempted": 137,
+      "opened": 137,
+      "extracted": 137,
+      "completed": 137
+    },
+    "ordinary": {
+      "queued": 766,
+      "attempted": 691,
+      "opened": 690,
+      "extracted": 690,
+      "completed": 690
+    }
+  },
+  "article_texts_extracted": 827,
+  "article_details_completed": 827,
+  "last_verified_post": {
+    "author": "四十二度的酒",
+    "url": "https://49217.com/#/corpusdetail?id=43145151&type=3",
+    "verified_at": "2026-12-08T12:22:28.552053+00:00",
+    "text_length": 37,
+    "text_sha256": "7fb322e604ff83aee78008b9e45e0af6e4ef490561aaac5b66787a29be0c2d52"
+  },
+  "last_attempted_post": {
+    "author": "四十二度的酒",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43145148&type=3",
+    "attempt_index": 828
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-08T12:08:30.277429+00:00",
+      "featured_queued": 137,
+      "featured_attempted": 137,
+      "featured_completed": 137
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 827,
+  "stage": "detail: 四十二度的酒 342期：跑狗",
+  "progress_updated_at": "2026-12-08T12:22:29.506105+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
