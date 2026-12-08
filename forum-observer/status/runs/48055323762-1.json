@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48055323762",
-  "updated_at": "2026-12-08T12:04:00.938465+00:00",
+  "updated_at": "2026-12-08T12:05:05.826596+00:00",
   "error": null,
-  "valid_materials": 4,
-  "valid_authors": 4,
-  "successful_post_opens": 26,
+  "valid_materials": 21,
+  "valid_authors": 21,
+  "successful_post_opens": 128,
   "article_details": {
     "featured": {
       "queued": 59,
-      "attempted": 27,
-      "opened": 26,
-      "extracted": 26,
-      "completed": 26
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
     },
     "ordinary": {
       "queued": 444,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 70,
+      "opened": 69,
+      "extracted": 69,
+      "completed": 69
     }
   },
-  "article_texts_extracted": 26,
-  "article_details_completed": 26,
+  "article_texts_extracted": 128,
+  "article_details_completed": 128,
   "last_verified_post": {
-    "author": "宾利飞驰",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11420339&type=3",
-    "verified_at": "2026-12-08T12:04:00.630290+00:00",
-    "text_length": 16,
-    "text_sha256": "a91aea4a0fe67d87eb98d439d229fa8b8220b2d913c879b1aef888989d89c482"
+    "author": "不吃香菜的猫",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11419725&type=3",
+    "verified_at": "2026-12-08T12:05:05.186247+00:00",
+    "text_length": 69,
+    "text_sha256": "9f6503bf58773f7814ce430f0ddb1b3e00a19fe1720f4f0c751c6d3b23b5e150"
   },
   "last_attempted_post": {
-    "author": "神一笔财富",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11416754&type=3",
-    "attempt_index": 27
+    "author": "王牌杀手",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11419712&type=3",
+    "attempt_index": 129
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-08T12:04:20.308760+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 26,
-  "stage": "detail: 神一笔财富 342期统计",
-  "progress_updated_at": "2026-12-08T12:04:00.677139+00:00",
+  "raw_count": 128,
+  "stage": "detail: 王牌杀手 个人心水仅供参考，",
+  "progress_updated_at": "2026-12-08T12:05:05.351332+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
