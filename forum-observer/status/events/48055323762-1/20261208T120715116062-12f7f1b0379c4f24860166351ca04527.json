@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026342",
+  "state": "collecting_effectively",
+  "run_id": "48055323762",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48055323762",
+  "updated_at": "2026-12-08T12:07:15.116062+00:00",
+  "error": null,
+  "valid_materials": 49,
+  "valid_authors": 49,
+  "successful_post_opens": 294,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 444,
+      "attempted": 236,
+      "opened": 235,
+      "extracted": 235,
+      "completed": 235
+    }
+  },
+  "article_texts_extracted": 294,
+  "article_details_completed": 294,
+  "last_verified_post": {
+    "author": "天下第一合",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11417532&type=3",
+    "verified_at": "2026-12-08T12:07:14.534516+00:00",
+    "text_length": 91,
+    "text_sha256": "8b542a3084aac74c2c7eba4cfd8860e48aaef313db423b7f4b1c2fe5fb928fd1"
+  },
+  "last_attempted_post": {
+    "author": "司法部",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11417531&type=3",
+    "attempt_index": 295
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-08T12:04:20.308760+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 294,
+  "stage": "detail: 司法部 342期:五肖",
+  "progress_updated_at": "2026-12-08T12:07:14.843483+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
