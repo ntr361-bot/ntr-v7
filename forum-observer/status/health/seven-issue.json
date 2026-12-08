@@ -1,64 +1,8 @@
 {
   "schema_version": 1,
-  "issue": "2026340",
-  "updated_at": "2026-12-06T22:01:59.927602+00:00",
+  "issue": "2026341",
+  "updated_at": "2026-12-08T03:44:45.898131+00:00",
   "issues": {
-    "2026334": {
-      "beijing_date": "2026-11-30",
-      "models": {
-        "118": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            46415086461,
-            46354750293,
-            46344022142,
-            46308265825
-          ],
-          "verified_runs": [
-            46415086461,
-            46354750293,
-            46308265825
-          ],
-          "failures": [
-            {
-              "id": 46344022142,
-              "reason": "Workflow step failed before a specific collector error was available; inspect Actions steps"
-            }
-          ],
-          "manual_requests": 3
-        },
-        "49": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            46415095165,
-            46354755908,
-            46344027020,
-            46307831219
-          ],
-          "verified_runs": [
-            46415095165,
-            46354755908,
-            46307831219
-          ],
-          "failures": [
-            {
-              "id": 46344027020,
-              "reason": "collection_quality_failed: detail_errors=1; coverage_truncated=true; unextracted_current_posts=1"
-            }
-          ],
-          "manual_requests": 3
-        }
-      },
-      "recovery_dispatches": []
-    },
     "2026335": {
       "beijing_date": "2026-12-01",
       "models": {
@@ -244,6 +188,42 @@
         }
       },
       "recovery_dispatches": []
+    },
+    "2026341": {
+      "beijing_date": "2026-12-07",
+      "models": {
+        "118": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            47815725153
+          ],
+          "verified_runs": [
+            47815725153
+          ],
+          "failures": [],
+          "manual_requests": 1
+        },
+        "49": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            47815725158
+          ],
+          "verified_runs": [
+            47815725158
+          ],
+          "failures": [],
+          "manual_requests": 1
+        }
+      },
+      "recovery_dispatches": []
     }
   },
   "models": {
@@ -263,7 +243,7 @@
         "settled": 83.3,
         "synced": 83.3
       },
-      "manual_requests": 8
+      "manual_requests": 6
     },
     "49": {
       "observed_issues": 6,
@@ -281,17 +261,17 @@
         "settled": 83.3,
         "synced": 83.3
       },
-      "manual_requests": 8
+      "manual_requests": 6
     }
   },
   "expected_beijing_dates": [
-    "2026-11-30",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "recovery_dispatches": 0,
   "passed": false
