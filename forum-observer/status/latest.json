@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026342",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "48055323762",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48055323762",
-  "updated_at": "2026-12-08T12:08:19.762139+00:00",
+  "updated_at": "2026-12-08T12:10:46.663094+00:00",
   "error": null,
-  "valid_materials": 60,
-  "valid_authors": 60,
-  "successful_post_opens": 368,
+  "valid_materials": 78,
+  "valid_authors": 78,
+  "successful_post_opens": 503,
   "article_details": {
     "featured": {
       "queued": 59,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 444,
-      "attempted": 310,
-      "opened": 309,
-      "extracted": 309,
-      "completed": 309
+      "attempted": 444,
+      "opened": 444,
+      "extracted": 444,
+      "completed": 444
     }
   },
-  "article_texts_extracted": 368,
-  "article_details_completed": 368,
+  "article_texts_extracted": 503,
+  "article_details_completed": 503,
   "last_verified_post": {
-    "author": "故事主角",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11417303&type=3",
-    "verified_at": "2026-12-08T12:08:18.810724+00:00",
-    "text_length": 179,
-    "text_sha256": "106053ebf796becf185d4f2d2c44dd1ac0f7ee0f434911bf19022ca5107b57ce"
+    "author": "盛世唐朝",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11416647&type=3",
+    "verified_at": "2026-12-08T12:10:44.621248+00:00",
+    "text_length": 476,
+    "text_sha256": "9b455809a2c38b5a93eeea77d83d899291efe398b5e25ebfaccfc74d18bef15b"
   },
   "last_attempted_post": {
-    "author": "无边无际",
+    "author": "盛世唐朝",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11417295&type=3",
-    "attempt_index": 369
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11416647&type=3",
+    "attempt_index": 503
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 368,
-  "stage": "detail: 无边无际 342期实力打造4尾，兄弟姐妹致富的好帮手",
-  "progress_updated_at": "2026-12-08T12:08:19.174597+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 503,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-08T12:10:46.009677+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
