@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026342",
+  "state": "collecting_effectively",
+  "run_id": "48055323762",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48055323762",
+  "updated_at": "2026-12-08T12:06:10.285377+00:00",
+  "error": null,
+  "valid_materials": 39,
+  "valid_authors": 39,
+  "successful_post_opens": 215,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 444,
+      "attempted": 156,
+      "opened": 156,
+      "extracted": 156,
+      "completed": 156
+    }
+  },
+  "article_texts_extracted": 215,
+  "article_details_completed": 215,
+  "last_verified_post": {
+    "author": "大湿鸽",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11417744&type=3",
+    "verified_at": "2026-12-08T12:06:10.082159+00:00",
+    "text_length": 319,
+    "text_sha256": "0119a5dc110338aa23eb9ac60fce728013afbc35ac89fc8148558ce28bf174a5"
+  },
+  "last_attempted_post": {
+    "author": "大湿鸽",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11417744&type=3",
+    "attempt_index": 215
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-08T12:04:20.308760+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 215,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-08T12:06:10.211088+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
