@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026343",
+  "state": "collecting_effectively",
+  "run_id": "48297217951",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297217951",
+  "updated_at": "2026-12-09T12:13:11.559656+00:00",
+  "error": null,
+  "valid_materials": 122,
+  "valid_authors": 122,
+  "successful_post_opens": 510,
+  "article_details": {
+    "featured": {
+      "queued": 171,
+      "attempted": 171,
+      "opened": 171,
+      "extracted": 171,
+      "completed": 171
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 339,
+      "opened": 339,
+      "extracted": 339,
+      "completed": 339
+    }
+  },
+  "article_texts_extracted": 510,
+  "article_details_completed": 510,
+  "last_verified_post": {
+    "author": "向三爺",
+    "url": "https://49217.com/#/corpusdetail?id=43155521&type=3",
+    "verified_at": "2026-12-09T12:13:11.078001+00:00",
+    "text_length": 341,
+    "text_sha256": "222ab151d1a096cf5a62b5df1b099c09df67e5c07e1a892c8639b13a3192b9e2"
+  },
+  "last_attempted_post": {
+    "author": "向三爺",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43155521&type=3",
+    "attempt_index": 510
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-09T12:08:36.237206+00:00",
+      "featured_queued": 171,
+      "featured_attempted": 171,
+      "featured_completed": 171
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 510,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-09T12:13:11.332083+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
