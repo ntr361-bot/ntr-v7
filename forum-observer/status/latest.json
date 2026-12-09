@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026343",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "48297219153",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297219153",
-  "updated_at": "2026-12-09T12:11:43.633682+00:00",
+  "updated_at": "2026-12-09T12:12:31.527336+00:00",
   "error": null,
-  "valid_materials": 85,
-  "valid_authors": 85,
-  "successful_post_opens": 491,
+  "valid_materials": 90,
+  "valid_authors": 90,
+  "successful_post_opens": 527,
   "article_details": {
     "featured": {
       "queued": 71,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 456,
-      "attempted": 421,
-      "opened": 420,
-      "extracted": 420,
-      "completed": 420
+      "attempted": 456,
+      "opened": 456,
+      "extracted": 456,
+      "completed": 456
     }
   },
-  "article_texts_extracted": 491,
-  "article_details_completed": 491,
+  "article_texts_extracted": 527,
+  "article_details_completed": 527,
   "last_verified_post": {
-    "author": "无意恋红尘",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421942&type=3",
-    "verified_at": "2026-12-09T12:11:42.050769+00:00",
-    "text_length": 205,
-    "text_sha256": "a3f14f591d8ddb544fc0c1c63e82b63f7efc0b7d6801ea33b9ee342f7f03636a"
+    "author": "澳门蓝月亮",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421867&type=3",
+    "verified_at": "2026-12-09T12:12:29.283019+00:00",
+    "text_length": 194,
+    "text_sha256": "b095af07a7f556aa076dbe9135fdf57c999aac7d21a7496ac51c1eec316c1eee"
   },
   "last_attempted_post": {
-    "author": "叶枫阿",
+    "author": "澳门蓝月亮",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421659&type=3",
-    "attempt_index": 492
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421867&type=3",
+    "attempt_index": 527
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 491,
-  "stage": "detail: 叶枫阿 杀一尾",
-  "progress_updated_at": "2026-12-09T12:11:42.820213+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 527,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-09T12:12:30.617371+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
