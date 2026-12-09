@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026343",
+  "state": "collecting_effectively",
+  "run_id": "48297217951",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297217951",
+  "updated_at": "2026-12-09T12:21:54.765445+00:00",
+  "error": null,
+  "valid_materials": 183,
+  "valid_authors": 183,
+  "successful_post_opens": 958,
+  "article_details": {
+    "featured": {
+      "queued": 171,
+      "attempted": 171,
+      "opened": 171,
+      "extracted": 171,
+      "completed": 171
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 788,
+      "opened": 787,
+      "extracted": 787,
+      "completed": 787
+    }
+  },
+  "article_texts_extracted": 958,
+  "article_details_completed": 958,
+  "last_verified_post": {
+    "author": "香蕉不叫",
+    "url": "https://49217.com/#/corpusdetail?id=43153791&type=3",
+    "verified_at": "2026-12-09T12:21:53.167444+00:00",
+    "text_length": 256,
+    "text_sha256": "20de312e8f82cf9de388b684066de71be97935dfcb12ff333edb2f513d4c3c01"
+  },
+  "last_attempted_post": {
+    "author": "骚气蓬勃",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43153790&type=3",
+    "attempt_index": 959
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-09T12:08:36.237206+00:00",
+      "featured_queued": 171,
+      "featured_attempted": 171,
+      "featured_completed": 171
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 958,
+  "stage": "detail: 骚气蓬勃 四肖",
+  "progress_updated_at": "2026-12-09T12:21:53.910931+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
