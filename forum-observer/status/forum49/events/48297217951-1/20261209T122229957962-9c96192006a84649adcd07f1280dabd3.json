@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026343",
+  "state": "report_published",
+  "run_id": "48297217951",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297217951",
+  "updated_at": "2026-12-09T12:22:29.957962+00:00",
+  "error": null,
+  "valid_materials": 183,
+  "valid_authors": 183,
+  "successful_post_opens": 977,
+  "article_details": {
+    "featured": {
+      "queued": 171,
+      "attempted": 171,
+      "opened": 171,
+      "extracted": 171,
+      "completed": 171
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 806,
+      "opened": 806,
+      "extracted": 806,
+      "completed": 806
+    }
+  },
+  "article_texts_extracted": 977,
+  "article_details_completed": 977,
+  "last_verified_post": {
+    "author": "看看刘郎兄",
+    "url": "https://49217.com/#/corpusdetail?id=43153644&type=3",
+    "verified_at": "2026-12-09T12:22:17.069588+00:00",
+    "text_length": 47,
+    "text_sha256": "69331ab983604cb2acdca3295e806a6c1d2c75b7eea53d4a67afbd9464bdc79d"
+  },
+  "last_attempted_post": {
+    "author": "看看刘郎兄",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43153644&type=3",
+    "attempt_index": 977
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-09T12:08:36.237206+00:00",
+      "featured_queued": 171,
+      "featured_attempted": 171,
+      "featured_completed": 171
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 977,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-09T12:22:18.295768+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
