@@ -80,8 +80,119 @@
         "state": "disabled",
         "reason": "Codex未启用"
       },
-      "actual": null,
-      "settlement": {}
+      "actual": "马",
+      "settlement": {
+        "model": {
+          "hit": 0,
+          "statistics": {
+            "5": {
+              "n": 5,
+              "hits": 2,
+              "positive": 0.4,
+              "reverse": 0.6
+            },
+            "10": {
+              "n": 9,
+              "hits": 4,
+              "positive": 0.4444444444444444,
+              "reverse": 0.5555555555555556
+            },
+            "20": {
+              "n": 9,
+              "hits": 4,
+              "positive": 0.4444444444444444,
+              "reverse": 0.5555555555555556
+            },
+            "30": {
+              "n": 9,
+              "hits": 4,
+              "positive": 0.4444444444444444,
+              "reverse": 0.5555555555555556
+            },
+            "50": {
+              "n": 9,
+              "hits": 4,
+              "positive": 0.4444444444444444,
+              "reverse": 0.5555555555555556
+            },
+            "100": {
+              "n": 9,
+              "hits": 4,
+              "positive": 0.4444444444444444,
+              "reverse": 0.5555555555555556
+            },
+            "all": {
+              "n": 9,
+              "hits": 4,
+              "positive": 0.4444444444444444,
+              "reverse": 0.5555555555555556
+            },
+            "current_run": [
+              0,
+              1
+            ],
+            "max_misses": 2,
+            "trend10": null,
+            "max_hits": 2,
+            "mean_hit_interval": 1.6666666666666667
+          }
+        },
+        "meta": {
+          "hit": 1,
+          "statistics": {
+            "5": {
+              "n": 5,
+              "hits": 3,
+              "positive": 0.6,
+              "reverse": 0.4
+            },
+            "10": {
+              "n": 9,
+              "hits": 6,
+              "positive": 0.6666666666666666,
+              "reverse": 0.3333333333333333
+            },
+            "20": {
+              "n": 9,
+              "hits": 6,
+              "positive": 0.6666666666666666,
+              "reverse": 0.3333333333333333
+            },
+            "30": {
+              "n": 9,
+              "hits": 6,
+              "positive": 0.6666666666666666,
+              "reverse": 0.3333333333333333
+            },
+            "50": {
+              "n": 9,
+              "hits": 6,
+              "positive": 0.6666666666666666,
+              "reverse": 0.3333333333333333
+            },
+            "100": {
+              "n": 9,
+              "hits": 6,
+              "positive": 0.6666666666666666,
+              "reverse": 0.3333333333333333
+            },
+            "all": {
+              "n": 9,
+              "hits": 6,
+              "positive": 0.6666666666666666,
+              "reverse": 0.3333333333333333
+            },
+            "current_run": [
+              1,
+              1
+            ],
+            "max_misses": 1,
+            "trend10": null,
+            "max_hits": 3,
+            "mean_hit_interval": 1.4
+          }
+        }
+      }
     },
     {
       "issue": 2026342,
@@ -1668,49 +1779,49 @@
     "model": {
       "5": {
         "n": 5,
-        "hits": 3,
-        "positive": 0.6,
-        "reverse": 0.4
+        "hits": 2,
+        "positive": 0.4,
+        "reverse": 0.6
       },
       "10": {
-        "n": 8,
+        "n": 9,
         "hits": 4,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.4444444444444444,
+        "reverse": 0.5555555555555556
       },
       "20": {
-        "n": 8,
+        "n": 9,
         "hits": 4,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.4444444444444444,
+        "reverse": 0.5555555555555556
       },
       "30": {
-        "n": 8,
+        "n": 9,
         "hits": 4,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.4444444444444444,
+        "reverse": 0.5555555555555556
       },
       "50": {
-        "n": 8,
+        "n": 9,
         "hits": 4,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.4444444444444444,
+        "reverse": 0.5555555555555556
       },
       "100": {
-        "n": 8,
+        "n": 9,
         "hits": 4,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.4444444444444444,
+        "reverse": 0.5555555555555556
       },
       "all": {
-        "n": 8,
+        "n": 9,
         "hits": 4,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.4444444444444444,
+        "reverse": 0.5555555555555556
       },
       "current_run": [
-        1,
-        2
+        0,
+        1
       ],
       "max_misses": 2,
       "trend10": null,
@@ -1725,49 +1836,49 @@
         "reverse": 0.4
       },
       "10": {
-        "n": 8,
-        "hits": 5,
-        "positive": 0.625,
-        "reverse": 0.375
+        "n": 9,
+        "hits": 6,
+        "positive": 0.6666666666666666,
+        "reverse": 0.3333333333333333
       },
       "20": {
-        "n": 8,
-        "hits": 5,
-        "positive": 0.625,
-        "reverse": 0.375
+        "n": 9,
+        "hits": 6,
+        "positive": 0.6666666666666666,
+        "reverse": 0.3333333333333333
       },
       "30": {
-        "n": 8,
-        "hits": 5,
-        "positive": 0.625,
-        "reverse": 0.375
+        "n": 9,
+        "hits": 6,
+        "positive": 0.6666666666666666,
+        "reverse": 0.3333333333333333
       },
       "50": {
-        "n": 8,
-        "hits": 5,
-        "positive": 0.625,
-        "reverse": 0.375
+        "n": 9,
+        "hits": 6,
+        "positive": 0.6666666666666666,
+        "reverse": 0.3333333333333333
       },
       "100": {
-        "n": 8,
-        "hits": 5,
-        "positive": 0.625,
-        "reverse": 0.375
+        "n": 9,
+        "hits": 6,
+        "positive": 0.6666666666666666,
+        "reverse": 0.3333333333333333
       },
       "all": {
-        "n": 8,
-        "hits": 5,
-        "positive": 0.625,
-        "reverse": 0.375
+        "n": 9,
+        "hits": 6,
+        "positive": 0.6666666666666666,
+        "reverse": 0.3333333333333333
       },
       "current_run": [
-        0,
+        1,
         1
       ],
       "max_misses": 1,
       "trend10": null,
       "max_hits": 3,
-      "mean_hit_interval": 1.25
+      "mean_hit_interval": 1.4
     }
   }
 }

@@ -53,7 +53,8 @@
     "2026339",
     "2026340",
     "2026341",
-    "2026342"
+    "2026342",
+    "2026343"
   ],
   "skipped_issues": [
     {
@@ -69,7 +70,7 @@
       "reason": "no verified single-author equal-weight rule"
     }
   ],
-  "author_count": 280,
+  "author_count": 285,
   "authors": [
     {
       "id": "nickname-0060e208feeb0b1b89404870",
@@ -255,12 +256,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "马",
+            "蛇"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.833333,
+          "original_text": "343期杀：马蛇：送杀：鼠猴牛：在送：羊虎：开？",
+          "published_at": "2026-12-09 09:10",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11423622&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026336",
-      "last_issue": "2026342",
-      "observed_issue_count": 6,
-      "settled_issue_count": 6
+      "last_issue": "2026343",
+      "observed_issue_count": 7,
+      "settled_issue_count": 7
     },
     {
       "id": "nickname-0075f6d346b264a449d59454",
@@ -1687,12 +1718,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鼠",
+            "狗",
+            "牛",
+            "猪",
+            "猴",
+            "马"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "狗",
+            "牛",
+            "猪",
+            "猴",
+            "马"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "六肖中特 | 343期:議事亭六肖【鼠狗牛猪猴马】开？00中",
+          "published_at": "2026-12-08 22:54",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421929&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 45,
-      "settled_issue_count": 45
+      "last_issue": "2026343",
+      "observed_issue_count": 46,
+      "settled_issue_count": 46
     },
     {
       "id": "nickname-00e44fd6ee75201c6ffb792a",
@@ -3059,12 +3120,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "蛇"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期:杀蛇，开？",
+          "published_at": "2026-12-09 19:32",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428631&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026341",
-      "observed_issue_count": 44,
-      "settled_issue_count": 44
+      "last_issue": "2026343",
+      "observed_issue_count": 45,
+      "settled_issue_count": 45
     },
     {
       "id": "nickname-0269a4db744c456ebb62b068",
@@ -5562,12 +5653,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀肖",
+          "mode": "exclude",
+          "picks": [
+            "蛇"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期杀肖【蛇】",
+          "published_at": "2026-12-08 22:53",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421724&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026341",
-      "observed_issue_count": 42,
-      "settled_issue_count": 42
+      "last_issue": "2026343",
+      "observed_issue_count": 43,
+      "settled_issue_count": 43
     },
     {
       "id": "nickname-051995140e612bd38af9ae66",
@@ -6644,12 +6765,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "猴",
+            "鼠",
+            "虎",
+            "牛",
+            "马",
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "猴",
+            "鼠",
+            "虎",
+            "牛",
+            "马",
+            "兔"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期六肖中特 | 343期:💥六肖【猴鼠虎牛马兔防猪】开:發00中",
+          "published_at": "2026-12-09 17:44",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421762&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 12,
-      "settled_issue_count": 12
+      "last_issue": "2026343",
+      "observed_issue_count": 13,
+      "settled_issue_count": 13
     },
     {
       "id": "nickname-0f95a4f24b077636cafb9323",
@@ -7360,12 +7511,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "马"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343杀马✅+牛兔✅+猪虎✅",
+          "published_at": "2026-12-09 15:01",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11427020&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026320",
-      "last_issue": "2026342",
-      "observed_issue_count": 12,
-      "settled_issue_count": 12
+      "last_issue": "2026343",
+      "observed_issue_count": 13,
+      "settled_issue_count": 13
     },
     {
       "id": "nickname-11eb663ba58e5be6013308c7",
@@ -7851,12 +8032,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "蛇",
+            "龙",
+            "羊",
+            "鸡",
+            "猪",
+            "猴"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "马",
+            "狗"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "第一集 杀蛇龙羊鸡猪猴",
+          "published_at": "2026-12-09 10:05",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421680&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026319",
-      "last_issue": "2026342",
-      "observed_issue_count": 16,
-      "settled_issue_count": 16
+      "last_issue": "2026343",
+      "observed_issue_count": 17,
+      "settled_issue_count": 17
     },
     {
       "id": "nickname-12d211e5a7d26579e9ce428c",
@@ -9894,12 +10105,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "猪",
+            "猴",
+            "马",
+            "羊",
+            "鸡",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "猪",
+            "猴",
+            "马",
+            "羊",
+            "鸡",
+            "狗"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期六肖 | 343期:必中六肖【猪猴马羊鸡狗】开00准",
+          "published_at": "2026-12-09 01:24",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422497&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-13e2de284204370fdc3d22eb",
@@ -12052,12 +12293,44 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "七肖",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "兔",
+            "鸡",
+            "马",
+            "猪",
+            "蛇",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "兔",
+            "鸡",
+            "马",
+            "猪",
+            "蛇",
+            "狗"
+          ],
+          "random_hit_baseline": 0.583333,
+          "original_text": "343期:七肖中特 稳稳稳 | 343期:↑七肖中特↓【龙兔鸡马猪蛇狗】开:00准",
+          "published_at": "2026-12-09 01:47",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422595&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-165138de44ced45c454ca451",
@@ -14024,12 +14297,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "兔",
+            "蛇",
+            "牛",
+            "猴",
+            "猪",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "兔",
+            "蛇",
+            "牛",
+            "猴",
+            "猪",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期精选六肖，杀肖 | 343期 六肖兔蛇牛猴猪鸡",
+          "published_at": "2026-12-09 13:33",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421671&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026341",
-      "observed_issue_count": 38,
-      "settled_issue_count": 38
+      "last_issue": "2026343",
+      "observed_issue_count": 39,
+      "settled_issue_count": 39
     },
     {
       "id": "nickname-18693213fe75b84e5f7f41b4",
@@ -15698,12 +16001,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "猪",
+            "龙",
+            "狗",
+            "虎",
+            "蛇",
+            "马"
+          ],
+          "vote_zodiacs": [
+            "猪",
+            "龙",
+            "狗",
+            "虎",
+            "蛇",
+            "马"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期:◆精准六肖 | 343期:◆精准六肖◆【猪龙狗虎蛇马】开00准",
+          "published_at": "2026-12-09 00:56",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422367&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-1a7694097c1fae3a50c1dd14",
@@ -17119,12 +17452,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "猴",
+            "马",
+            "蛇",
+            "猪",
+            "兔",
+            "虎"
+          ],
+          "vote_zodiacs": [
+            "猴",
+            "马",
+            "蛇",
+            "猪",
+            "兔",
+            "虎"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "赚钱六肖 | 343期:赚钱六肖〔猴马蛇猪兔虎〕开：？00准",
+          "published_at": "2026-12-08 22:56",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421951&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-1b5433c4eb3cc630153aead0",
@@ -18967,12 +19330,46 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "八肖（家野组合）",
+          "mode": "include",
+          "picks": [
+            "鼠",
+            "蛇",
+            "龙",
+            "虎",
+            "猴",
+            "兔",
+            "羊",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "蛇",
+            "龙",
+            "虎",
+            "猴",
+            "兔",
+            "羊",
+            "狗"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "343期:家野两肖【野兽+羊狗】开？00中 | 家禽：猪狗牛羊鸡马 | 野兽：鼠蛇龙虎猴兔",
+          "published_at": "2026-12-08 22:55",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421947&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026298",
-      "last_issue": "2026342",
-      "observed_issue_count": 38,
-      "settled_issue_count": 38
+      "last_issue": "2026343",
+      "observed_issue_count": 39,
+      "settled_issue_count": 39
     },
     {
       "id": "nickname-21c00de4a83e53cf818843ca",
@@ -19446,12 +19843,48 @@
           "snapshot_digest": "1d2b207cbe612701fa9d15c1e1130fdf8564fee72a31706af2536214ea1ca6ac",
           "actual": "蛇",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "九肖",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "虎",
+            "猴",
+            "兔",
+            "鸡",
+            "蛇",
+            "龙",
+            "狗",
+            "羊"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "虎",
+            "猴",
+            "兔",
+            "鸡",
+            "蛇",
+            "龙",
+            "狗",
+            "羊"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "🔥🔥🔥九肖中特🔥🔥🔥 | 343期：牛,虎,猴,兔,鸡,蛇,龙,狗,羊 开？？",
+          "published_at": "2026-12-09 19:32",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428876&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026319",
-      "last_issue": "2026337",
-      "observed_issue_count": 13,
-      "settled_issue_count": 13
+      "last_issue": "2026343",
+      "observed_issue_count": 14,
+      "settled_issue_count": 14
     },
     {
       "id": "nickname-2296c327b0c75e63fd2e4e52",
@@ -20897,12 +21330,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "马",
+            "猴",
+            "狗",
+            "虎",
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "马",
+            "猴",
+            "狗",
+            "虎",
+            "兔"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期:六肖=庄死一片 | 343期:◆六肖◆【龙马猴狗虎兔】开00准",
+          "published_at": "2026-12-09 01:23",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422491&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-23389e59ac4c5cf44cdde1f5",
@@ -22471,12 +22934,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "龙",
+            "兔",
+            "鼠",
+            "猪",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "龙",
+            "兔",
+            "鼠",
+            "猪",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "【今日头条】头条六肖 | 343期今日陆肖: 牛龙兔鼠猪鸡",
+          "published_at": "2026-12-08 23:07",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422035&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 42,
-      "settled_issue_count": 42
+      "last_issue": "2026343",
+      "observed_issue_count": 43,
+      "settled_issue_count": 43
     },
     {
       "id": "nickname-2698ae08d863a30b3e5b4cdb",
@@ -24670,12 +25163,44 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "特肖",
+          "mode": "include",
+          "picks": [
+            "马",
+            "龙",
+            "兔",
+            "虎",
+            "鼠",
+            "鸡",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "马",
+            "龙",
+            "兔",
+            "虎",
+            "鼠",
+            "鸡",
+            "猪"
+          ],
+          "random_hit_baseline": 0.583333,
+          "original_text": "343期：特肖:马龙兔虎鼠鸡猪   开：？✔ ",
+          "published_at": "2026-12-09 18:06",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428059&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026303",
-      "last_issue": "2026341",
-      "observed_issue_count": 20,
-      "settled_issue_count": 20
+      "last_issue": "2026343",
+      "observed_issue_count": 21,
+      "settled_issue_count": 21
     },
     {
       "id": "nickname-2737a428d6942426d37edbbd",
@@ -25054,12 +25579,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀二肖",
+          "mode": "exclude",
+          "picks": [
+            "猪",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.833333,
+          "original_text": "343期：绝杀二肖（猪狗）",
+          "published_at": "2026-12-09 18:58",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428369&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026329",
-      "last_issue": "2026342",
-      "observed_issue_count": 11,
-      "settled_issue_count": 11
+      "last_issue": "2026343",
+      "observed_issue_count": 12,
+      "settled_issue_count": 12
     },
     {
       "id": "nickname-2803079db0cd67759b419701",
@@ -27137,12 +27692,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "鼠",
+            "猪",
+            "羊",
+            "蛇",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "鼠",
+            "猪",
+            "羊",
+            "蛇",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "六肖杀肖 | 343期：龙鼠猪羊蛇鸡（选防猴）",
+          "published_at": "2026-12-09 18:18",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421839&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026289",
-      "last_issue": "2026342",
-      "observed_issue_count": 37,
-      "settled_issue_count": 37
+      "last_issue": "2026343",
+      "observed_issue_count": 38,
+      "settled_issue_count": 38
     },
     {
       "id": "nickname-34a29876fc836980174ec3cc",
@@ -29112,12 +29697,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖（选家畜）",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "马",
+            "羊",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "马",
+            "羊",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期家野六肖【家畜】开:？00准 | 家禽：牛、马、羊、鸡、狗、猪 | 野獸：鼠、虎、兔、龙、蛇、猴",
+          "published_at": "2026-12-09 01:29",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422521&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-364bc20f362664f7acc68244",
@@ -30769,12 +31384,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鼠",
+            "虎",
+            "猪",
+            "蛇",
+            "羊",
+            "龙"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "虎",
+            "猪",
+            "蛇",
+            "羊",
+            "龙"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期:六肖 | 343期特肖：鼠虎猪蛇羊龙 开00准",
+          "published_at": "2026-12-09 01:14",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422452&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-38dd9994c0677516481d8f21",
@@ -33746,12 +34391,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "虎",
+            "狗",
+            "牛",
+            "龙",
+            "兔",
+            "猴"
+          ],
+          "vote_zodiacs": [
+            "虎",
+            "狗",
+            "牛",
+            "龙",
+            "兔",
+            "猴"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期六肖 | 343期：六肖：虎狗牛龙兔猴 开00准",
+          "published_at": "2026-12-09 00:55",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422362&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-3a885dac95d7b27922e4ce82",
@@ -35902,12 +36577,93 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "八肖（单双组合）",
+          "mode": "include",
+          "picks": [
+            "兔",
+            "牛",
+            "猪",
+            "鸡",
+            "羊",
+            "蛇",
+            "鼠",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "兔",
+            "牛",
+            "猪",
+            "鸡",
+            "羊",
+            "蛇",
+            "鼠",
+            "狗"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "343期:必中单双【双肖+鼠狗】开:？00准 | 单肖：龙虎鼠狗猴马 | 双肖：兔牛猪鸡羊蛇",
+          "published_at": "2026-12-08 23:04",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422008&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
+    },
+    {
+      "id": "nickname-44762c7a5d0206a7c0003e37",
+      "nickname": "木林泽",
+      "identity_status": "nickname_only_unverified_account",
+      "records": [
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "九肖",
+          "mode": "include",
+          "picks": [
+            "猪",
+            "鸡",
+            "蛇",
+            "猴",
+            "虎",
+            "兔",
+            "羊",
+            "马",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "猪",
+            "鸡",
+            "蛇",
+            "猴",
+            "虎",
+            "兔",
+            "羊",
+            "马",
+            "狗"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "实力九肖 | 猪鸡蛇猴虎兔羊马狗",
+          "published_at": "2026-12-09 18:45",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428323&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
+        }
+      ],
+      "first_issue": "2026343",
+      "last_issue": "2026343",
+      "observed_issue_count": 1,
+      "settled_issue_count": 1
     },
     {
       "id": "nickname-44835875dad0ecc8c3448890",
@@ -36903,12 +37659,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "鼠"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期杀【鼠】🐭",
+          "published_at": "2026-12-09 12:43",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11426928&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026303",
-      "last_issue": "2026342",
-      "observed_issue_count": 33,
-      "settled_issue_count": 33
+      "last_issue": "2026343",
+      "observed_issue_count": 34,
+      "settled_issue_count": 34
     },
     {
       "id": "nickname-463dbb5ad94f8de35655eae2",
@@ -38447,12 +39233,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "猪",
+            "猴",
+            "龙",
+            "鼠",
+            "狗",
+            "蛇"
+          ],
+          "vote_zodiacs": [
+            "猪",
+            "猴",
+            "龙",
+            "鼠",
+            "狗",
+            "蛇"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "✨六肖杀庄✨关注长期参考 | 343期猪猴龙鼠狗蛇开？",
+          "published_at": "2026-12-09 09:11",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421689&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026332",
-      "last_issue": "2026341",
-      "observed_issue_count": 7,
-      "settled_issue_count": 7
+      "last_issue": "2026343",
+      "observed_issue_count": 8,
+      "settled_issue_count": 8
     },
     {
       "id": "nickname-490951bef388c762803cf620",
@@ -39208,12 +40024,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "牛",
+            "龙",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "虎",
+            "兔",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343期：绝杀【牛龙猪】，开：鱼，准！",
+          "published_at": "2026-12-08 23:47",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422235&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026312",
-      "last_issue": "2026342",
-      "observed_issue_count": 25,
-      "settled_issue_count": 25
+      "last_issue": "2026343",
+      "observed_issue_count": 26,
+      "settled_issue_count": 26
     },
     {
       "id": "nickname-4ab91be01dd6989a7a660709",
@@ -41071,12 +41917,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀二肖",
+          "mode": "exclude",
+          "picks": [
+            "鼠",
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "虎",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.833333,
+          "original_text": "343期杀二肖:【鼠-兔】开  ？",
+          "published_at": "2026-12-08 22:53",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421732&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-4d1f2ac4f2e7b2e4d4fa8f8e",
@@ -43220,12 +44096,46 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "八肖（前后二肖）",
+          "mode": "include",
+          "picks": [
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪",
+            "龙",
+            "鼠"
+          ],
+          "vote_zodiacs": [
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪",
+            "龙",
+            "鼠"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "343期前后肖【后肖+龙鼠】开:？00准",
+          "published_at": "2026-12-08 23:03",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422003&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-4fadf0b24682c91484229426",
@@ -44783,12 +45693,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖（胆大）",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "虎",
+            "马",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "虎",
+            "马",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期胆大小肖：胆大生肖 | 胆大肖:牛虎马猴狗猪 | 胆小生肖:鼠兔龙蛇羊鸡",
+          "published_at": "2026-12-09 01:00",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422386&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-530bee9b31bf7aaf134b11a4",
@@ -46352,12 +47292,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀一肖",
+          "mode": "exclude",
+          "picks": [
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期 绝杀一肖【兔】%%开？00准",
+          "published_at": "2026-12-09 01:49",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422599&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 49,
-      "settled_issue_count": 49
+      "last_issue": "2026343",
+      "observed_issue_count": 50,
+      "settled_issue_count": 50
     },
     {
       "id": "nickname-5639103c05096db5644fc9a4",
@@ -47773,12 +48743,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖·合字组",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "蛇",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "蛇",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期(独合肖)【合肖】开00准 | 独字生肖:鼠牛虎兔马羊 合字生肖:龙蛇猴鸡狗猪",
+          "published_at": "2026-12-09 01:02",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422396&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-56a7b6277f1c4f27fb668a61",
@@ -48894,12 +49894,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": " | 343期六肖-牛蛇马羊猴鸡-⁉️",
+          "published_at": "2026-12-08 22:54",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421690&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026289",
-      "last_issue": "2026341",
-      "observed_issue_count": 37,
-      "settled_issue_count": 37
+      "last_issue": "2026343",
+      "observed_issue_count": 38,
+      "settled_issue_count": 38
     },
     {
       "id": "nickname-56c77765f5e7ca54473cae16",
@@ -51239,12 +52269,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀一肖",
+          "mode": "exclude",
+          "picks": [
+            "羊"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期乱杀一肖羊",
+          "published_at": "2026-12-09 03:36",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422608&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026298",
-      "last_issue": "2026342",
-      "observed_issue_count": 38,
-      "settled_issue_count": 38
+      "last_issue": "2026343",
+      "observed_issue_count": 39,
+      "settled_issue_count": 39
     },
     {
       "id": "nickname-5a7d35ff6c0655064d71df83",
@@ -52005,12 +53065,44 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "七肖",
+          "mode": "include",
+          "picks": [
+            "狗",
+            "鸡",
+            "虎",
+            "鼠",
+            "猴",
+            "牛",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "狗",
+            "鸡",
+            "虎",
+            "鼠",
+            "猴",
+            "牛",
+            "猪"
+          ],
+          "random_hit_baseline": 0.583333,
+          "original_text": "343期资料 | 343期〖七肖〗 狗鸡虎鼠猴牛猪",
+          "published_at": "2026-12-09 11:05",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11426116&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026311",
-      "last_issue": "2026341",
-      "observed_issue_count": 21,
-      "settled_issue_count": 21
+      "last_issue": "2026343",
+      "observed_issue_count": 22,
+      "settled_issue_count": 22
     },
     {
       "id": "nickname-5d002e79ea8834765cb10017",
@@ -55256,12 +56348,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鸡",
+            "兔",
+            "羊",
+            "猪",
+            "马",
+            "蛇"
+          ],
+          "vote_zodiacs": [
+            "鸡",
+            "兔",
+            "羊",
+            "猪",
+            "马",
+            "蛇"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期:六肖 | 343期特肖：鸡兔羊猪马蛇开00准",
+          "published_at": "2026-12-09 00:47",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422326&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-62f363d937a1d78e4480e093",
@@ -57112,12 +58234,46 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "八肖",
+          "mode": "include",
+          "picks": [
+            "蛇",
+            "龙",
+            "马",
+            "羊",
+            "鼠",
+            "猴",
+            "牛",
+            "虎"
+          ],
+          "vote_zodiacs": [
+            "蛇",
+            "龙",
+            "马",
+            "羊",
+            "鼠",
+            "猴",
+            "牛",
+            "虎"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "343期：大湿八肖中特 | 343期：蛇龙马羊鼠猴牛虎：开？？？准",
+          "published_at": "2026-12-09 01:41",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422576&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-653469a10b143ca38ff38dc0",
@@ -58270,12 +59426,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "牛"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期绝杀牛。 杀蛇猪龙。 杀3尾。 杀火单 火大",
+          "published_at": "2026-12-08 22:54",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421692&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026319",
-      "last_issue": "2026342",
-      "observed_issue_count": 18,
-      "settled_issue_count": 18
+      "last_issue": "2026343",
+      "observed_issue_count": 19,
+      "settled_issue_count": 19
     },
     {
       "id": "nickname-692ec3ecd120b62d8ccc8caf",
@@ -59912,12 +61098,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "猴",
+            "鼠",
+            "虎",
+            "龙",
+            "狗",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "猴",
+            "鼠",
+            "虎",
+            "龙",
+            "狗",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期: 六肖中特 跟我稳赚啊，铁们 | 343期:↑六肖中特↓【猴鼠虎龙狗鸡】开:？00准",
+          "published_at": "2026-12-09 00:36",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422275&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 46,
-      "settled_issue_count": 46
+      "last_issue": "2026343",
+      "observed_issue_count": 47,
+      "settled_issue_count": 47
     },
     {
       "id": "nickname-6997c42338bc8237875841b6",
@@ -61288,12 +62504,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "牛"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期绝杀【牛】",
+          "published_at": "2026-12-09 09:10",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11423831&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 37,
-      "settled_issue_count": 37
+      "last_issue": "2026343",
+      "observed_issue_count": 38,
+      "settled_issue_count": 38
     },
     {
       "id": "nickname-6d72b330d45c4e4bb2ae8296",
@@ -61501,12 +62747,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "猴",
+            "虎",
+            "狗",
+            "牛",
+            "鼠",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "猴",
+            "虎",
+            "狗",
+            "牛",
+            "鼠",
+            "猪"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期王者归来 | 6肖猴虎狗牛鼠猪",
+          "published_at": "2026-12-09 17:01",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11427542&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026342",
-      "last_issue": "2026342",
-      "observed_issue_count": 1,
-      "settled_issue_count": 1
+      "last_issue": "2026343",
+      "observed_issue_count": 2,
+      "settled_issue_count": 2
     },
     {
       "id": "nickname-6ede37d7e0a67e17f8f7d10b",
@@ -62952,12 +64228,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖·有边组",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "蛇",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "蛇",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期有无生肖： 有肖 开00准 | 有边生肖:龙蛇猴鸡狗猪 无边生肖:鼠牛虎兔马羊",
+          "published_at": "2026-12-09 01:02",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422395&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-6f3cdce2421fcc86cadfa6e7",
@@ -64418,12 +65724,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "蛇",
+            "牛",
+            "狗",
+            "马",
+            "羊",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "蛇",
+            "牛",
+            "狗",
+            "马",
+            "羊",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期：●六肖中特●‖★★你敢跟,我敢开!★★ | 343期【六肖】：蛇牛狗马羊鸡 开00准",
+          "published_at": "2026-12-09 00:52",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422352&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-710442bda6db4529252e5551",
@@ -65910,12 +67246,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖（选后肖）",
+          "mode": "include",
+          "picks": [
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期前后六肖【后肖】开:？00准 | 前六肖：鼠 牛 虎 兔 龙 蛇 | 后六肖：马 羊 猴 鸡 狗 猪",
+          "published_at": "2026-12-09 01:29",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422519&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-71588a8c080d2d3d46443717",
@@ -67361,12 +68727,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀三肖",
+          "mode": "exclude",
+          "picks": [
+            "羊",
+            "龙",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "蛇",
+            "马",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343期【绝杀三肖】【羊龙鸡】开？00准",
+          "published_at": "2026-12-09 01:48",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422598&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-71d9963fb7dd1f0ea6ecb645",
@@ -69115,12 +70511,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "龙",
+            "兔",
+            "狗",
+            "鼠",
+            "猴"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "龙",
+            "兔",
+            "狗",
+            "鼠",
+            "猴"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期:六肖，大围，供参考下注 | 343期六肖【牛龙兔狗鼠猴】开00准",
+          "published_at": "2026-12-09 01:24",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422499&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-73a2a435340edc34b2c91534",
@@ -69548,12 +70974,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "龙",
+            "猪",
+            "牛"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "虎",
+            "兔",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343期杀 龙猪牛送鸡猴",
+          "published_at": "2026-12-09 11:46",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11426671&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026308",
-      "last_issue": "2026342",
-      "observed_issue_count": 14,
-      "settled_issue_count": 14
+      "last_issue": "2026343",
+      "observed_issue_count": 15,
+      "settled_issue_count": 15
     },
     {
       "id": "nickname-7665aff008f70ec963fe485f",
@@ -70412,12 +71868,46 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "八肖",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "马",
+            "虎",
+            "蛇",
+            "牛",
+            "兔",
+            "猴",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "马",
+            "虎",
+            "蛇",
+            "牛",
+            "兔",
+            "猴",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "澳彩 | 泛选八肖     龙,马,虎,蛇,牛,兔,猴,鸡,",
+          "published_at": "2026-12-09 01:05",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422323&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 23,
-      "settled_issue_count": 23
+      "last_issue": "2026343",
+      "observed_issue_count": 24,
+      "settled_issue_count": 24
     },
     {
       "id": "nickname-7761d1a73cbf09262584b152",
@@ -70485,12 +71975,44 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "七肖",
+          "mode": "include",
+          "picks": [
+            "兔",
+            "猴",
+            "羊",
+            "鼠",
+            "马",
+            "鸡",
+            "蛇"
+          ],
+          "vote_zodiacs": [
+            "兔",
+            "猴",
+            "羊",
+            "鼠",
+            "马",
+            "鸡",
+            "蛇"
+          ],
+          "random_hit_baseline": 0.583333,
+          "original_text": "343 | 343七肖:兔猴羊鼠马鸡蛇",
+          "published_at": "2026-12-09 00:11",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422250&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026340",
-      "last_issue": "2026342",
-      "observed_issue_count": 2,
-      "settled_issue_count": 2
+      "last_issue": "2026343",
+      "observed_issue_count": 3,
+      "settled_issue_count": 3
     },
     {
       "id": "nickname-7889e16e93128823820d4751",
@@ -72830,12 +74352,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期杀:兔 杀肖类 [D序] 特行+平2行+平6行+平6头+平6波+平4合+平3段+平4码+总分尾+8  连准:1期",
+          "published_at": "2026-12-09 16:33",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11427188&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 46,
-      "settled_issue_count": 46
+      "last_issue": "2026343",
+      "observed_issue_count": 47,
+      "settled_issue_count": 47
     },
     {
       "id": "nickname-79e8e4ecdff0437444b60fca",
@@ -75552,12 +77104,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀2肖",
+          "mode": "exclude",
+          "picks": [
+            "兔",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "猪"
+          ],
+          "random_hit_baseline": 0.833333,
+          "original_text": "343期9肖【兔龙猪蛇马羊​虎猴鸡】杀2肖【兔狗】",
+          "published_at": "2026-12-09 16:33",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422760&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026303",
-      "last_issue": "2026342",
-      "observed_issue_count": 24,
-      "settled_issue_count": 24
+      "last_issue": "2026343",
+      "observed_issue_count": 25,
+      "settled_issue_count": 25
     },
     {
       "id": "nickname-804cc2be91accaf7e6cef940",
@@ -77104,12 +78686,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀三肖",
+          "mode": "exclude",
+          "picks": [
+            "鸡",
+            "龙",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "猪"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343期:绝杀三肖 【鸡龙狗】 开:？00准",
+          "published_at": "2026-12-08 22:55",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421948&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 49,
-      "settled_issue_count": 49
+      "last_issue": "2026343",
+      "observed_issue_count": 50,
+      "settled_issue_count": 50
     },
     {
       "id": "nickname-8283052af8cc2e2920e3f3d4",
@@ -77149,6 +78761,47 @@
       ],
       "first_issue": "2026332",
       "last_issue": "2026332",
+      "observed_issue_count": 1,
+      "settled_issue_count": 1
+    },
+    {
+      "id": "nickname-828c81eb5ff6c6bf129ae899",
+      "nickname": "大澳码",
+      "identity_status": "nickname_only_unverified_account",
+      "records": [
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀三肖",
+          "mode": "exclude",
+          "picks": [
+            "兔",
+            "牛",
+            "龙"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "虎",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "特杀三肖 兔牛龙",
+          "published_at": "2026-12-09 19:32",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428817&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
+        }
+      ],
+      "first_issue": "2026343",
+      "last_issue": "2026343",
       "observed_issue_count": 1,
       "settled_issue_count": 1
     },
@@ -79564,12 +81217,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "虎",
+            "鸡",
+            "鼠",
+            "狗",
+            "猪",
+            "羊"
+          ],
+          "vote_zodiacs": [
+            "虎",
+            "鸡",
+            "鼠",
+            "狗",
+            "猪",
+            "羊"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期:6肖，范围不算很大，可以下注 | 343期:＂6肖中特＂〖虎鸡鼠狗猪羊〗开00准",
+          "published_at": "2026-12-09 01:21",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422483&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-87122fb4b4eb2f1868277950",
@@ -81421,12 +83104,48 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "九肖",
+          "mode": "include",
+          "picks": [
+            "蛇",
+            "龙",
+            "马",
+            "羊",
+            "鼠",
+            "猴",
+            "牛",
+            "虎",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "蛇",
+            "龙",
+            "马",
+            "羊",
+            "鼠",
+            "猴",
+            "牛",
+            "虎",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343期:九肖中特 免费公开 | 343期:九肖中特【蛇龙马羊鼠猴牛虎鸡】开:？00准",
+          "published_at": "2026-12-09 01:48",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422597&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 49,
-      "settled_issue_count": 49
+      "last_issue": "2026343",
+      "observed_issue_count": 50,
+      "settled_issue_count": 50
     },
     {
       "id": "nickname-88de948e1049119b77357a43",
@@ -81873,6 +83592,47 @@
       ],
       "first_issue": "2026317",
       "last_issue": "2026317",
+      "observed_issue_count": 1,
+      "settled_issue_count": 1
+    },
+    {
+      "id": "nickname-8a6cc79d9c8c42f3a678eee8",
+      "nickname": "丶可乐不加冰",
+      "identity_status": "nickname_only_unverified_account",
+      "records": [
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "狗",
+            "马",
+            "鸡",
+            "猴",
+            "龙",
+            "蛇"
+          ],
+          "vote_zodiacs": [
+            "狗",
+            "马",
+            "鸡",
+            "猴",
+            "龙",
+            "蛇"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期六肖 | 343.狗马鸡猴龙蛇",
+          "published_at": "2026-12-09 00:46",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422286&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
+        }
+      ],
+      "first_issue": "2026343",
+      "last_issue": "2026343",
       "observed_issue_count": 1,
       "settled_issue_count": 1
     },
@@ -83230,12 +84990,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀一肖",
+          "mode": "exclude",
+          "picks": [
+            "猴"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343:杀一肖【猴】",
+          "published_at": "2026-12-09 09:38",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11424128&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 45,
-      "settled_issue_count": 45
+      "last_issue": "2026343",
+      "observed_issue_count": 46,
+      "settled_issue_count": 46
     },
     {
       "id": "nickname-8b2b1c1588b8a4e39c078be2",
@@ -85243,12 +87033,42 @@
           "snapshot_digest": "0e0a1f250aefb4f40f4473e17bd892aeb6a32cb78ea32d56da3fc56bfb6b11f0",
           "actual": "牛",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鸡",
+            "蛇",
+            "猴",
+            "龙",
+            "猪",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "鸡",
+            "蛇",
+            "猴",
+            "龙",
+            "猪",
+            "狗"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "六肖中特 | 343期，鸡蛇猴龙猪狗，开？",
+          "published_at": "2026-12-09 18:45",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428307&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026311",
-      "last_issue": "2026338",
-      "observed_issue_count": 19,
-      "settled_issue_count": 19
+      "last_issue": "2026343",
+      "observed_issue_count": 20,
+      "settled_issue_count": 20
     },
     {
       "id": "nickname-8eb8835b81571564c1452ea0",
@@ -87245,12 +89065,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "龙"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343杀龙",
+          "published_at": "2026-12-09 18:06",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428079&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 41,
-      "settled_issue_count": 41
+      "last_issue": "2026343",
+      "observed_issue_count": 42,
+      "settled_issue_count": 42
     },
     {
       "id": "nickname-9111bc2850373961dba8020e",
@@ -89202,12 +91052,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "🔪杀肖",
+          "mode": "exclude",
+          "picks": [
+            "鼠",
+            "马",
+            "兔",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "虎",
+            "龙",
+            "蛇",
+            "羊",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "替换版🔪鼠马兔鸡",
+          "published_at": "2026-12-09 01:05",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422381&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 44,
-      "settled_issue_count": 44
+      "last_issue": "2026343",
+      "observed_issue_count": 45,
+      "settled_issue_count": 45
     },
     {
       "id": "nickname-955748c3168a85a4a3b338db",
@@ -89285,12 +91165,48 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "九肖",
+          "mode": "include",
+          "picks": [
+            "猴",
+            "猪",
+            "龙",
+            "蛇",
+            "牛",
+            "鸡",
+            "狗",
+            "鼠",
+            "马"
+          ],
+          "vote_zodiacs": [
+            "猴",
+            "猪",
+            "龙",
+            "蛇",
+            "牛",
+            "鸡",
+            "狗",
+            "鼠",
+            "马"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "精确九肖 | 343期:⑨肖 猴猪龙蛇牛鸡狗鼠马",
+          "published_at": "2026-12-09 10:24",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11425178&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026340",
-      "last_issue": "2026342",
-      "observed_issue_count": 2,
-      "settled_issue_count": 2
+      "last_issue": "2026343",
+      "observed_issue_count": 3,
+      "settled_issue_count": 3
     },
     {
       "id": "nickname-9585c2768abd26bb9bacf638",
@@ -90660,12 +92576,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "虎",
+            "龙",
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343杀虎龙兔   25",
+          "published_at": "2026-12-09 18:49",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11427694&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026301",
-      "last_issue": "2026341",
-      "observed_issue_count": 28,
-      "settled_issue_count": 28
+      "last_issue": "2026343",
+      "observed_issue_count": 29,
+      "settled_issue_count": 29
     },
     {
       "id": "nickname-a1687b22193a92b421ea8ae3",
@@ -94717,12 +96663,46 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "八肖",
+          "mode": "include",
+          "picks": [
+            "蛇",
+            "狗",
+            "鼠",
+            "羊",
+            "虎",
+            "鸡",
+            "马",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "蛇",
+            "狗",
+            "鼠",
+            "羊",
+            "虎",
+            "鸡",
+            "马",
+            "猪"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "343期:八肖中特 | 343期:↑八肖中特↓【蛇狗鼠羊虎鸡马猪】开:？？准",
+          "published_at": "2026-12-09 01:48",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422596&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-a86f3bcfeff71e49cc01b46f",
@@ -96168,12 +98148,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "兔",
+            "马",
+            "蛇",
+            "羊",
+            "鼠",
+            "龙"
+          ],
+          "vote_zodiacs": [
+            "兔",
+            "马",
+            "蛇",
+            "羊",
+            "鼠",
+            "龙"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期：六肖中特 | 343期六肖中特『兔马蛇羊鼠龙』开:？00准",
+          "published_at": "2026-12-09 01:39",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422569&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-a87acd37e50d1d922e0e5c9d",
@@ -98072,12 +100082,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鼠",
+            "猴",
+            "蛇",
+            "马",
+            "羊",
+            "虎"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "猴",
+            "蛇",
+            "马",
+            "羊",
+            "虎"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期【六肖】看好一起来下注 | 343期:六肖【鼠猴蛇马羊虎】开00准",
+          "published_at": "2026-12-09 01:11",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422441&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-abf762611cf8b673571d64ae",
@@ -99024,12 +101064,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀二肖",
+          "mode": "exclude",
+          "picks": [
+            "猴",
+            "羊"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.833333,
+          "original_text": "343期稳杀二肖（猴羊）开",
+          "published_at": "2026-12-09 17:01",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11427714&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026306",
-      "last_issue": "2026341",
-      "observed_issue_count": 24,
-      "settled_issue_count": 24
+      "last_issue": "2026343",
+      "observed_issue_count": 25,
+      "settled_issue_count": 25
     },
     {
       "id": "nickname-ad03e507778af6ad2c480b32",
@@ -99395,12 +101465,48 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "九肖",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "鼠",
+            "蛇",
+            "羊",
+            "兔",
+            "狗",
+            "鸡",
+            "龙",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "鼠",
+            "蛇",
+            "羊",
+            "兔",
+            "狗",
+            "鸡",
+            "龙",
+            "猪"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343期；九肖中特【赢钱好料】 | 343期；牛鼠蛇羊兔狗鸡龙猪",
+          "published_at": "2026-12-09 14:14",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11426949&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026323",
-      "last_issue": "2026341",
-      "observed_issue_count": 10,
-      "settled_issue_count": 10
+      "last_issue": "2026343",
+      "observed_issue_count": 11,
+      "settled_issue_count": 11
     },
     {
       "id": "nickname-ad57a00b2a48d5d16206c53d",
@@ -101311,12 +103417,46 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "八肖（家野组合）",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "马",
+            "羊",
+            "鸡",
+            "狗",
+            "猪",
+            "蛇",
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "马",
+            "羊",
+            "鸡",
+            "狗",
+            "猪",
+            "蛇",
+            "兔"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "343期家野两肖【家禽+蛇兔】开:？00准 | 家禽：牛、马、羊、鸡、狗、猪 | 野兽：鼠、虎、兔、龙、蛇、猴",
+          "published_at": "2026-12-08 23:04",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422009&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 46,
-      "settled_issue_count": 46
+      "last_issue": "2026343",
+      "observed_issue_count": 47,
+      "settled_issue_count": 47
     },
     {
       "id": "nickname-adfc31c0033418ae5c631aa5",
@@ -103755,12 +105895,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "鼠",
+            "猪",
+            "兔",
+            "虎",
+            "猴"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "鼠",
+            "猪",
+            "兔",
+            "虎",
+            "猴"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期:高级六肖 | 343期高级六肖龙鼠猪兔虎猴 开00准",
+          "published_at": "2026-12-09 00:50",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422343&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-b15baf2212cb468829234989",
@@ -109228,12 +111398,46 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "八肖",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "马",
+            "虎",
+            "蛇",
+            "牛",
+            "兔",
+            "猴",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "马",
+            "虎",
+            "蛇",
+            "牛",
+            "兔",
+            "猴",
+            "鸡"
+          ],
+          "random_hit_baseline": 0.666667,
+          "original_text": "澳彩 | 泛选八肖     龙,马,虎,蛇,牛,兔,猴,鸡,",
+          "published_at": "2026-12-09 01:05",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422299&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 28,
-      "settled_issue_count": 28
+      "last_issue": "2026343",
+      "observed_issue_count": 29,
+      "settled_issue_count": 29
     },
     {
       "id": "nickname-b603c82acafcc14a6e8a3ad0",
@@ -111282,12 +113486,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鸡",
+            "狗",
+            "马",
+            "鼠",
+            "猴",
+            "龙"
+          ],
+          "vote_zodiacs": [
+            "鸡",
+            "狗",
+            "马",
+            "鼠",
+            "猴",
+            "龙"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期（心水六肖）对错勿怪 | 343期 六肖（鸡狗马鼠猴龙）开猫猫准",
+          "published_at": "2026-12-08 23:48",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422239&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 42,
-      "settled_issue_count": 42
+      "last_issue": "2026343",
+      "observed_issue_count": 43,
+      "settled_issue_count": 43
     },
     {
       "id": "nickname-bb56020bb3572046b9a96afd",
@@ -113493,12 +115727,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "兔",
+            "羊",
+            "猪",
+            "狗",
+            "蛇",
+            "牛"
+          ],
+          "vote_zodiacs": [
+            "兔",
+            "羊",
+            "猪",
+            "狗",
+            "蛇",
+            "牛"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期：必开六肖 | 343期:必开六肖〖兔羊猪狗蛇牛〗开:？00准",
+          "published_at": "2026-12-09 01:33",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422543&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-bca5cbe1853e37ae3c987eec",
@@ -114547,12 +116811,48 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "九肖",
+          "mode": "include",
+          "picks": [
+            "虎",
+            "猴",
+            "鼠",
+            "狗",
+            "蛇",
+            "猪",
+            "鸡",
+            "兔",
+            "牛"
+          ],
+          "vote_zodiacs": [
+            "虎",
+            "猴",
+            "鼠",
+            "狗",
+            "蛇",
+            "猪",
+            "鸡",
+            "兔",
+            "牛"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "九肖中特 | 343期:虎猴鼠狗蛇猪鸡兔牛",
+          "published_at": "2026-12-09 11:26",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11426462&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026310",
-      "last_issue": "2026342",
-      "observed_issue_count": 27,
-      "settled_issue_count": 27
+      "last_issue": "2026343",
+      "observed_issue_count": 28,
+      "settled_issue_count": 28
     },
     {
       "id": "nickname-bf535d1ddfdf1f497e203b4c",
@@ -115968,12 +118268,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "鸡",
+            "羊",
+            "鼠",
+            "猪",
+            "龙"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "鸡",
+            "羊",
+            "鼠",
+            "猪",
+            "龙"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期六肖期期准 | 343期六肖【牛鸡羊鼠猪龙】开？00准",
+          "published_at": "2026-12-09 01:07",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422421&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-bfad6aae9766c64c2be553b5",
@@ -116843,12 +119173,48 @@
           "snapshot_digest": "0bf1f169abab2369577836329ead236c73c3474155b4a7a95d83fa84173c6358",
           "actual": "鼠",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "九肖",
+          "mode": "include",
+          "picks": [
+            "龙",
+            "猴",
+            "鼠",
+            "蛇",
+            "兔",
+            "牛",
+            "鸡",
+            "猪",
+            "羊"
+          ],
+          "vote_zodiacs": [
+            "龙",
+            "猴",
+            "鼠",
+            "蛇",
+            "兔",
+            "牛",
+            "鸡",
+            "猪",
+            "羊"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "大富豪必中九肖中特～稳中之稳🀄️🀄️🀄️ | 343期九肖：（龙猴鼠蛇兔牛鸡猪羊）开中",
+          "published_at": "2026-12-09 18:11",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421794&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026289",
-      "last_issue": "2026333",
-      "observed_issue_count": 24,
-      "settled_issue_count": 24
+      "last_issue": "2026343",
+      "observed_issue_count": 25,
+      "settled_issue_count": 25
     },
     {
       "id": "nickname-c0f3c3dedba0b7457e8062dc",
@@ -117973,12 +120339,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期 杀兔肖 开           杀7尾开",
+          "published_at": "2026-12-09 00:11",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422242&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 32,
-      "settled_issue_count": 32
+      "last_issue": "2026343",
+      "observed_issue_count": 33,
+      "settled_issue_count": 33
     },
     {
       "id": "nickname-c4fb1cbbb8e676d07e1cec6b",
@@ -120083,12 +122479,48 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "九肖",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "兔",
+            "虎",
+            "猴",
+            "马",
+            "羊",
+            "狗",
+            "鼠",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "兔",
+            "虎",
+            "猴",
+            "马",
+            "羊",
+            "狗",
+            "鼠",
+            "猪"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343期：一份九肖选三肖 | 九肖:牛兔虎猴马羊狗鼠猪，六肖:牛兔虎猴马羊，三肖:牛兔虎开：？？？",
+          "published_at": "2026-12-09 00:35",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422269&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-c84451553b5bd364b64bd385",
@@ -122099,12 +124531,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鼠",
+            "羊",
+            "狗",
+            "鸡",
+            "龙",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "羊",
+            "狗",
+            "鸡",
+            "龙",
+            "猪"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期；六肖中特【精彩不断】 | 343期【鼠羊狗鸡龙猪】",
+          "published_at": "2026-12-09 19:30",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428454&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026341",
-      "observed_issue_count": 34,
-      "settled_issue_count": 34
+      "last_issue": "2026343",
+      "observed_issue_count": 35,
+      "settled_issue_count": 35
     },
     {
       "id": "nickname-d532ddf06be84c82e67765ce",
@@ -124318,12 +126780,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀一肖",
+          "mode": "exclude",
+          "picks": [
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期绝杀一肖【兔】开✅",
+          "published_at": "2026-12-09 19:32",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428419&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026298",
-      "last_issue": "2026342",
-      "observed_issue_count": 36,
-      "settled_issue_count": 36
+      "last_issue": "2026343",
+      "observed_issue_count": 37,
+      "settled_issue_count": 37
     },
     {
       "id": "nickname-d97fdc78f68533109148ff88",
@@ -124359,12 +126851,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "蛇",
+            "羊",
+            "鸡"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "马",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "杀蛇羊鸡",
+          "published_at": "2026-12-09 19:32",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11428772&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026341",
-      "last_issue": "2026341",
-      "observed_issue_count": 1,
-      "settled_issue_count": 1
+      "last_issue": "2026343",
+      "observed_issue_count": 2,
+      "settled_issue_count": 2
     },
     {
       "id": "nickname-d9a001495396ded02eb27f64",
@@ -126533,12 +129055,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鼠",
+            "龙",
+            "马",
+            "牛",
+            "羊",
+            "蛇"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "龙",
+            "马",
+            "牛",
+            "羊",
+            "蛇"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期：精品六肖 | 343期:精品六肖【鼠龙马牛羊蛇】开:？00准",
+          "published_at": "2026-12-09 00:36",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422276&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-de9fcec1028f782d9fd0c43d",
@@ -127834,12 +130386,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖（胆大）",
+          "mode": "include",
+          "picks": [
+            "牛",
+            "虎",
+            "马",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "牛",
+            "虎",
+            "马",
+            "猴",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期胆大胆小【胆大】 | 胆大：牛虎马猴狗猪 | 胆小：鼠兔龙蛇羊鸡",
+          "published_at": "2026-12-08 23:10",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422047&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 43,
-      "settled_issue_count": 43
+      "last_issue": "2026343",
+      "observed_issue_count": 44,
+      "settled_issue_count": 44
     },
     {
       "id": "nickname-e01fd7ddb771a37f46aae188",
@@ -129255,12 +131837,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "狗",
+            "马",
+            "羊",
+            "鸡",
+            "龙",
+            "鼠"
+          ],
+          "vote_zodiacs": [
+            "狗",
+            "马",
+            "羊",
+            "鸡",
+            "龙",
+            "鼠"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期：●六肖中特★可以下注，大家一起来赚钱★ | 343期：狗马羊鸡龙鼠 开00准",
+          "published_at": "2026-12-09 01:22",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422486&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 47,
-      "settled_issue_count": 47
+      "last_issue": "2026343",
+      "observed_issue_count": 48,
+      "settled_issue_count": 48
     },
     {
       "id": "nickname-e089681e6b04ee72555087b3",
@@ -129718,6 +132330,47 @@
       "last_issue": "2026334",
       "observed_issue_count": 10,
       "settled_issue_count": 10
+    },
+    {
+      "id": "nickname-e3ebe78104e5bd94a18f7f6b",
+      "nickname": "我的天宫二号",
+      "identity_status": "nickname_only_unverified_account",
+      "records": [
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀一肖",
+          "mode": "exclude",
+          "picks": [
+            "羊"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "绝杀一肖羊",
+          "published_at": "2026-12-09 17:01",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11427673&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
+        }
+      ],
+      "first_issue": "2026343",
+      "last_issue": "2026343",
+      "observed_issue_count": 1,
+      "settled_issue_count": 1
     },
     {
       "id": "nickname-e54dfe009f657d8454b0f242",
@@ -130735,12 +133388,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀一肖",
+          "mode": "exclude",
+          "picks": [
+            "牛"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "虎",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.916667,
+          "original_text": "343期绝杀一肖牛",
+          "published_at": "2026-12-09 00:11",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422251&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026295",
-      "last_issue": "2026342",
-      "observed_issue_count": 26,
-      "settled_issue_count": 26
+      "last_issue": "2026343",
+      "observed_issue_count": 27,
+      "settled_issue_count": 27
     },
     {
       "id": "nickname-e7a5d34e7d770a0d793efc84",
@@ -132291,12 +134974,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "杀",
+          "mode": "exclude",
+          "picks": [
+            "虎",
+            "羊"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "牛",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "猴",
+            "鸡",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.833333,
+          "original_text": "343。杀虎羊。开？",
+          "published_at": "2026-12-09 14:04",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421676&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 46,
-      "settled_issue_count": 46
+      "last_issue": "2026343",
+      "observed_issue_count": 47,
+      "settled_issue_count": 47
     },
     {
       "id": "nickname-e9e3409933d089f657308026",
@@ -132336,6 +135049,49 @@
       ],
       "first_issue": "2026293",
       "last_issue": "2026293",
+      "observed_issue_count": 1,
+      "settled_issue_count": 1
+    },
+    {
+      "id": "nickname-eca0e12d358266091babd976",
+      "nickname": "晓晓虾仁",
+      "identity_status": "nickname_only_unverified_account",
+      "records": [
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "七肖",
+          "mode": "include",
+          "picks": [
+            "猴",
+            "牛",
+            "鸡",
+            "兔",
+            "马",
+            "狗",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "猴",
+            "牛",
+            "鸡",
+            "兔",
+            "马",
+            "狗",
+            "猪"
+          ],
+          "random_hit_baseline": 0.583333,
+          "original_text": "大战7肖 | 七肖：猴牛鸡兔马狗猪",
+          "published_at": "2026-12-09 17:01",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11427715&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
+        }
+      ],
+      "first_issue": "2026343",
+      "last_issue": "2026343",
       "observed_issue_count": 1,
       "settled_issue_count": 1
     },
@@ -132594,12 +135350,42 @@
           "snapshot_digest": "95dbaaf9ee789e645058376365ac5a25c2e694fbb832ad6a4f92f338735bc807",
           "actual": "兔",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "🔪杀肖",
+          "mode": "exclude",
+          "picks": [
+            "虎",
+            "牛",
+            "猪"
+          ],
+          "vote_zodiacs": [
+            "鼠",
+            "兔",
+            "龙",
+            "蛇",
+            "马",
+            "羊",
+            "猴",
+            "鸡",
+            "狗"
+          ],
+          "random_hit_baseline": 0.75,
+          "original_text": "343🔪虎牛猪",
+          "published_at": "2026-12-09 00:11",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422243&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026334",
-      "last_issue": "2026341",
-      "observed_issue_count": 7,
-      "settled_issue_count": 7
+      "last_issue": "2026343",
+      "observed_issue_count": 8,
+      "settled_issue_count": 8
     },
     {
       "id": "nickname-f03eba8bb85369b98ee1b8f9",
@@ -135541,12 +138327,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "hit"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "鸡",
+            "鼠",
+            "羊",
+            "龙",
+            "虎",
+            "狗"
+          ],
+          "vote_zodiacs": [
+            "鸡",
+            "鼠",
+            "羊",
+            "龙",
+            "虎",
+            "狗"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "343期:精准六肖 | 343期:精准六肖:[鸡鼠羊龙虎狗]开00准",
+          "published_at": "2026-12-09 01:05",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422409&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "miss"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 48,
-      "settled_issue_count": 48
+      "last_issue": "2026343",
+      "observed_issue_count": 49,
+      "settled_issue_count": 49
     },
     {
       "id": "nickname-fa8a8d1f83e910d968d36e01",
@@ -137794,12 +140610,42 @@
           "snapshot_digest": "fd30c04b3a41a5efdb4fa0a9d6f5bf8ab731628473f460b3860e170cac98ff7c",
           "actual": "羊",
           "outcome": "miss"
+        },
+        {
+          "issue": "2026343",
+          "frozen_at": "2026-12-09T12:12:30.617371+00:00",
+          "quality_status": "meets_minimum_samples",
+          "play": "六肖",
+          "mode": "include",
+          "picks": [
+            "羊",
+            "猴",
+            "鸡",
+            "马",
+            "蛇",
+            "兔"
+          ],
+          "vote_zodiacs": [
+            "羊",
+            "猴",
+            "鸡",
+            "马",
+            "蛇",
+            "兔"
+          ],
+          "random_hit_baseline": 0.5,
+          "original_text": "盛世唐朝【六肖⑥码】 | 343期六肖:羊猴鸡马蛇兔\t六码:12.35.46.37.14.04",
+          "published_at": "2026-12-08 22:49",
+          "source_url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11421898&type=3",
+          "snapshot_digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+          "actual": "马",
+          "outcome": "hit"
         }
       ],
       "first_issue": "2026288",
-      "last_issue": "2026342",
-      "observed_issue_count": 46,
-      "settled_issue_count": 46
+      "last_issue": "2026343",
+      "observed_issue_count": 47,
+      "settled_issue_count": 47
     },
     {
       "id": "nickname-fd540c7dfcc7f40e0536b81f",
