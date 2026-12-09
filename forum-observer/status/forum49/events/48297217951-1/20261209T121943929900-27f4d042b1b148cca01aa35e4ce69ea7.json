@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026343",
+  "state": "collecting_effectively",
+  "run_id": "48297217951",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297217951",
+  "updated_at": "2026-12-09T12:19:43.929900+00:00",
+  "error": null,
+  "valid_materials": 175,
+  "valid_authors": 175,
+  "successful_post_opens": 853,
+  "article_details": {
+    "featured": {
+      "queued": 171,
+      "attempted": 171,
+      "opened": 171,
+      "extracted": 171,
+      "completed": 171
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 683,
+      "opened": 682,
+      "extracted": 682,
+      "completed": 682
+    }
+  },
+  "article_texts_extracted": 853,
+  "article_details_completed": 853,
+  "last_verified_post": {
+    "author": "冷酒凉心",
+    "url": "https://49217.com/#/corpusdetail?id=43154102&type=3",
+    "verified_at": "2026-12-09T12:19:42.558265+00:00",
+    "text_length": 52,
+    "text_sha256": "0b6d0cd7f54f6d06d0a29c88317f2afda2d960777517410ddb424c0158edbcb3"
+  },
+  "last_attempted_post": {
+    "author": "秋山雪月",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43154101&type=3",
+    "attempt_index": 854
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-09T12:08:36.237206+00:00",
+      "featured_queued": 171,
+      "featured_attempted": 171,
+      "featured_completed": 171
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 853,
+  "stage": "detail: 秋山雪月 四肖",
+  "progress_updated_at": "2026-12-09T12:19:43.260028+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
