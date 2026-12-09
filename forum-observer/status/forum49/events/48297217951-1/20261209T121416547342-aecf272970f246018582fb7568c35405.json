@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026343",
+  "state": "collecting_effectively",
+  "run_id": "48297217951",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297217951",
+  "updated_at": "2026-12-09T12:14:16.547342+00:00",
+  "error": null,
+  "valid_materials": 131,
+  "valid_authors": 131,
+  "successful_post_opens": 571,
+  "article_details": {
+    "featured": {
+      "queued": 171,
+      "attempted": 171,
+      "opened": 171,
+      "extracted": 171,
+      "completed": 171
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 401,
+      "opened": 400,
+      "extracted": 400,
+      "completed": 400
+    }
+  },
+  "article_texts_extracted": 571,
+  "article_details_completed": 571,
+  "last_verified_post": {
+    "author": "钱途无量者",
+    "url": "https://49217.com/#/corpusdetail?id=43154752&type=3",
+    "verified_at": "2026-12-09T12:14:15.638810+00:00",
+    "text_length": 162,
+    "text_sha256": "199236b91020fa1114d3d37285628f386d0f1f65bb7c0d0ecd41237d77f21529"
+  },
+  "last_attempted_post": {
+    "author": "福建张",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43154709&type=3",
+    "attempt_index": 572
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-09T12:08:36.237206+00:00",
+      "featured_queued": 171,
+      "featured_attempted": 171,
+      "featured_completed": 171
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 571,
+  "stage": "detail: 福建张 九尾波单双",
+  "progress_updated_at": "2026-12-09T12:14:16.195139+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
