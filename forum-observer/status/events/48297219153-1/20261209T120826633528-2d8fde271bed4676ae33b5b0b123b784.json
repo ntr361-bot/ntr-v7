@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026343",
+  "state": "collecting_effectively",
+  "run_id": "48297219153",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297219153",
+  "updated_at": "2026-12-09T12:08:26.633528+00:00",
+  "error": null,
+  "valid_materials": 61,
+  "valid_authors": 61,
+  "successful_post_opens": 325,
+  "article_details": {
+    "featured": {
+      "queued": 71,
+      "attempted": 71,
+      "opened": 71,
+      "extracted": 71,
+      "completed": 71
+    },
+    "ordinary": {
+      "queued": 456,
+      "attempted": 254,
+      "opened": 254,
+      "extracted": 254,
+      "completed": 254
+    }
+  },
+  "article_texts_extracted": 325,
+  "article_details_completed": 325,
+  "last_verified_post": {
+    "author": "吸纳的技能",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422452&type=3",
+    "verified_at": "2026-12-09T12:08:26.067220+00:00",
+    "text_length": 48,
+    "text_sha256": "1ddaceec52ea8a357d9f0f3c1365f96299488d486ff176b0260214c347729473"
+  },
+  "last_attempted_post": {
+    "author": "吸纳的技能",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11422452&type=3",
+    "attempt_index": 325
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-09T12:04:27.338699+00:00",
+      "featured_queued": 71,
+      "featured_attempted": 71,
+      "featured_completed": 71
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 325,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-09T12:08:26.369209+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
