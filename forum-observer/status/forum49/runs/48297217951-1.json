@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026343",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "48297217951",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297217951",
-  "updated_at": "2026-12-09T12:06:38.315395+00:00",
+  "updated_at": "2026-12-09T12:07:43.282279+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 21,
+  "valid_authors": 21,
+  "successful_post_opens": 88,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 171,
+      "attempted": 89,
+      "opened": 88,
+      "extracted": 88,
+      "completed": 88
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 806,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 88,
+  "article_details_completed": 88,
+  "last_verified_post": {
+    "author": "全仓梭哈只赢不输",
+    "url": "https://49217.com/#/corpusdetail?id=43149533&type=3",
+    "verified_at": "2026-12-09T12:07:43.137334+00:00",
+    "text_length": 715,
+    "text_sha256": "4d841ef0de47705db5cbe1168e3b0c3f28463bbc3db8284936aa6ed146f75980"
+  },
+  "last_attempted_post": {
+    "author": "郭哥心水",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43148400&type=3",
+    "attempt_index": 89
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 194",
-  "progress_updated_at": "2026-12-09T12:06:37.496230+00:00",
+  "raw_count": 88,
+  "stage": "detail: 郭哥心水 六肖中特（十二码）",
+  "progress_updated_at": "2026-12-09T12:07:43.239330+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
