@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026343",
+  "state": "collecting_effectively",
+  "run_id": "48297217951",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297217951",
+  "updated_at": "2026-12-09T12:15:22.422947+00:00",
+  "error": null,
+  "valid_materials": 144,
+  "valid_authors": 144,
+  "successful_post_opens": 631,
+  "article_details": {
+    "featured": {
+      "queued": 171,
+      "attempted": 171,
+      "opened": 171,
+      "extracted": 171,
+      "completed": 171
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 461,
+      "opened": 460,
+      "extracted": 460,
+      "completed": 460
+    }
+  },
+  "article_texts_extracted": 631,
+  "article_details_completed": 631,
+  "last_verified_post": {
+    "author": "带你飞单双",
+    "url": "https://49217.com/#/corpusdetail?id=43155201&type=3",
+    "verified_at": "2026-12-09T12:15:21.239401+00:00",
+    "text_length": 86,
+    "text_sha256": "22faac9339a581ad4a622114c8d19ce5bb391c37b8337ba015d5ff7a2d989bf0"
+  },
+  "last_attempted_post": {
+    "author": "超丨自丨然",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43155251&type=3",
+    "attempt_index": 632
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-09T12:08:36.237206+00:00",
+      "featured_queued": 171,
+      "featured_attempted": 171,
+      "featured_completed": 171
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 631,
+  "stage": "detail: 超丨自丨然 刹三肖",
+  "progress_updated_at": "2026-12-09T12:15:21.838865+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
