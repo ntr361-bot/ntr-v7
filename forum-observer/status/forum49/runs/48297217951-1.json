@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026343",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "48297217951",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48297217951",
-  "updated_at": "2026-12-09T12:21:54.765445+00:00",
+  "updated_at": "2026-12-09T12:22:19.557082+00:00",
   "error": null,
   "valid_materials": 183,
   "valid_authors": 183,
-  "successful_post_opens": 958,
+  "successful_post_opens": 977,
   "article_details": {
     "featured": {
       "queued": 171,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 806,
-      "attempted": 788,
-      "opened": 787,
-      "extracted": 787,
-      "completed": 787
+      "attempted": 806,
+      "opened": 806,
+      "extracted": 806,
+      "completed": 806
     }
   },
-  "article_texts_extracted": 958,
-  "article_details_completed": 958,
+  "article_texts_extracted": 977,
+  "article_details_completed": 977,
   "last_verified_post": {
-    "author": "香蕉不叫",
-    "url": "https://49217.com/#/corpusdetail?id=43153791&type=3",
-    "verified_at": "2026-12-09T12:21:53.167444+00:00",
-    "text_length": 256,
-    "text_sha256": "20de312e8f82cf9de388b684066de71be97935dfcb12ff333edb2f513d4c3c01"
+    "author": "看看刘郎兄",
+    "url": "https://49217.com/#/corpusdetail?id=43153644&type=3",
+    "verified_at": "2026-12-09T12:22:17.069588+00:00",
+    "text_length": 47,
+    "text_sha256": "69331ab983604cb2acdca3295e806a6c1d2c75b7eea53d4a67afbd9464bdc79d"
   },
   "last_attempted_post": {
-    "author": "骚气蓬勃",
+    "author": "看看刘郎兄",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43153790&type=3",
-    "attempt_index": 959
+    "url": "https://49217.com/#/corpusdetail?id=43153644&type=3",
+    "attempt_index": 977
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 958,
-  "stage": "detail: 骚气蓬勃 四肖",
-  "progress_updated_at": "2026-12-09T12:21:53.910931+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 977,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-09T12:22:18.295768+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
