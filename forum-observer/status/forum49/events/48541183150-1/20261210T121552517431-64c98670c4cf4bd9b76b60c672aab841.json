@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183150",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183150",
+  "updated_at": "2026-12-10T12:15:52.517431+00:00",
+  "error": null,
+  "valid_materials": 124,
+  "valid_authors": 124,
+  "successful_post_opens": 561,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 706,
+      "attempted": 382,
+      "opened": 381,
+      "extracted": 381,
+      "completed": 381
+    }
+  },
+  "article_texts_extracted": 561,
+  "article_details_completed": 561,
+  "last_verified_post": {
+    "author": "不容小觑",
+    "url": "https://49217.com/#/corpusdetail?id=43157912&type=3",
+    "verified_at": "2026-12-10T12:15:50.744029+00:00",
+    "text_length": 40,
+    "text_sha256": "ca2ecac8d5377a48fdedb60177c33721c78b82540b318242915c4af2f916c9a8"
+  },
+  "last_attempted_post": {
+    "author": "小童子",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43161254&type=3",
+    "attempt_index": 562
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:08:57.822150+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 561,
+  "stage": "detail: 小童子 〈六肖中特〉",
+  "progress_updated_at": "2026-12-10T12:15:51.683062+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
