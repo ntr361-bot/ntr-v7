@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183147",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183147",
+  "updated_at": "2026-12-10T12:05:10.403783+00:00",
+  "error": null,
+  "valid_materials": 20,
+  "valid_authors": 20,
+  "successful_post_opens": 103,
+  "article_details": {
+    "featured": {
+      "queued": 63,
+      "attempted": 63,
+      "opened": 63,
+      "extracted": 63,
+      "completed": 63
+    },
+    "ordinary": {
+      "queued": 458,
+      "attempted": 41,
+      "opened": 40,
+      "extracted": 40,
+      "completed": 40
+    }
+  },
+  "article_texts_extracted": 103,
+  "article_details_completed": 103,
+  "last_verified_post": {
+    "author": "快乐中彩",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11434270&type=3",
+    "verified_at": "2026-12-10T12:05:09.792152+00:00",
+    "text_length": 222,
+    "text_sha256": "6f3fb3f0605e560fac426ea022174ae21f1d6b6346d98a7484aa802c48a4f513"
+  },
+  "last_attempted_post": {
+    "author": "刘爸爸",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429235&type=3",
+    "attempt_index": 104
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:04:37.957595+00:00",
+      "featured_queued": 63,
+      "featured_attempted": 63,
+      "featured_completed": 63
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 103,
+  "stage": "detail: 刘爸爸 344期：「挑战杀肖」🐂🐎🐑🐔🐶🐷🐲🐍🐯🐭🐰🐒",
+  "progress_updated_at": "2026-12-10T12:05:10.120618+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
