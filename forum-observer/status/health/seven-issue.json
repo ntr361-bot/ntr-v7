@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "issue": "2026342",
-  "updated_at": "2026-12-09T00:56:06.970829+00:00",
+  "issue": "2026343",
+  "updated_at": "2026-12-10T05:12:50.502409+00:00",
   "issues": {
     "2026337": {
       "beijing_date": "2026-12-03",
@@ -218,17 +218,53 @@
         }
       },
       "recovery_dispatches": []
+    },
+    "2026343": {
+      "beijing_date": "2026-12-09",
+      "models": {
+        "118": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            48297219153
+          ],
+          "verified_runs": [
+            48297219153
+          ],
+          "failures": [],
+          "manual_requests": 1
+        },
+        "49": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            48297217951
+          ],
+          "verified_runs": [
+            48297217951
+          ],
+          "failures": [],
+          "manual_requests": 1
+        }
+      },
+      "recovery_dispatches": []
     }
   },
   "models": {
     "118": {
-      "observed_issues": 6,
+      "observed_issues": 7,
       "milestones": {
-        "started": 6,
-        "collected": 6,
-        "draft_saved": 6,
-        "settled": 6,
-        "synced": 6
+        "started": 7,
+        "collected": 7,
+        "draft_saved": 7,
+        "settled": 7,
+        "synced": 7
       },
       "rates_pct": {
         "started": 100.0,
@@ -237,16 +273,16 @@
         "settled": 100.0,
         "synced": 100.0
       },
-      "manual_requests": 6
+      "manual_requests": 7
     },
     "49": {
-      "observed_issues": 6,
+      "observed_issues": 7,
       "milestones": {
-        "started": 6,
-        "collected": 6,
-        "draft_saved": 6,
-        "settled": 6,
-        "synced": 6
+        "started": 7,
+        "collected": 7,
+        "draft_saved": 7,
+        "settled": 7,
+        "synced": 7
       },
       "rates_pct": {
         "started": 100.0,
@@ -255,18 +291,18 @@
         "settled": 100.0,
         "synced": 100.0
       },
-      "manual_requests": 6
+      "manual_requests": 7
     }
   },
   "expected_beijing_dates": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "recovery_dispatches": 0,
-  "passed": false
+  "passed": true
 }
