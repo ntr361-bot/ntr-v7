@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183147",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183147",
+  "updated_at": "2026-12-10T12:06:16.042323+00:00",
+  "error": null,
+  "valid_materials": 30,
+  "valid_authors": 30,
+  "successful_post_opens": 167,
+  "article_details": {
+    "featured": {
+      "queued": 63,
+      "attempted": 63,
+      "opened": 63,
+      "extracted": 63,
+      "completed": 63
+    },
+    "ordinary": {
+      "queued": 458,
+      "attempted": 105,
+      "opened": 104,
+      "extracted": 104,
+      "completed": 104
+    }
+  },
+  "article_texts_extracted": 167,
+  "article_details_completed": 167,
+  "last_verified_post": {
+    "author": "阿一森",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11433384&type=3",
+    "verified_at": "2026-12-10T12:06:15.296793+00:00",
+    "text_length": 58,
+    "text_sha256": "3505a77fffb3d135c439aa340fffedb8417e97ee410cb5e03644ce4d7b9a558d"
+  },
+  "last_attempted_post": {
+    "author": "十二妹数鸭子",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11433383&type=3",
+    "attempt_index": 168
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:04:37.957595+00:00",
+      "featured_queued": 63,
+      "featured_attempted": 63,
+      "featured_completed": 63
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 167,
+  "stage": "detail: 十二妹数鸭子 诗图综合杀4️⃣肖：",
+  "progress_updated_at": "2026-12-10T12:06:15.871968+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
