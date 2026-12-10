@@ -80,8 +80,119 @@
         "state": "disabled",
         "reason": "Codex未启用"
       },
-      "actual": null,
-      "settlement": {}
+      "actual": "马",
+      "settlement": {
+        "model": {
+          "hit": 0,
+          "statistics": {
+            "5": {
+              "n": 5,
+              "hits": 2,
+              "positive": 0.4,
+              "reverse": 0.6
+            },
+            "10": {
+              "n": 10,
+              "hits": 4,
+              "positive": 0.4,
+              "reverse": 0.6
+            },
+            "20": {
+              "n": 10,
+              "hits": 4,
+              "positive": 0.4,
+              "reverse": 0.6
+            },
+            "30": {
+              "n": 10,
+              "hits": 4,
+              "positive": 0.4,
+              "reverse": 0.6
+            },
+            "50": {
+              "n": 10,
+              "hits": 4,
+              "positive": 0.4,
+              "reverse": 0.6
+            },
+            "100": {
+              "n": 10,
+              "hits": 4,
+              "positive": 0.4,
+              "reverse": 0.6
+            },
+            "all": {
+              "n": 10,
+              "hits": 4,
+              "positive": 0.4,
+              "reverse": 0.6
+            },
+            "current_run": [
+              0,
+              2
+            ],
+            "max_misses": 2,
+            "trend10": null,
+            "max_hits": 2,
+            "mean_hit_interval": 1.6666666666666667
+          }
+        },
+        "meta": {
+          "hit": 1,
+          "statistics": {
+            "5": {
+              "n": 5,
+              "hits": 4,
+              "positive": 0.8,
+              "reverse": 0.2
+            },
+            "10": {
+              "n": 10,
+              "hits": 7,
+              "positive": 0.7,
+              "reverse": 0.3
+            },
+            "20": {
+              "n": 10,
+              "hits": 7,
+              "positive": 0.7,
+              "reverse": 0.3
+            },
+            "30": {
+              "n": 10,
+              "hits": 7,
+              "positive": 0.7,
+              "reverse": 0.3
+            },
+            "50": {
+              "n": 10,
+              "hits": 7,
+              "positive": 0.7,
+              "reverse": 0.3
+            },
+            "100": {
+              "n": 10,
+              "hits": 7,
+              "positive": 0.7,
+              "reverse": 0.3
+            },
+            "all": {
+              "n": 10,
+              "hits": 7,
+              "positive": 0.7,
+              "reverse": 0.3
+            },
+            "current_run": [
+              1,
+              2
+            ],
+            "max_misses": 1,
+            "trend10": null,
+            "max_hits": 3,
+            "mean_hit_interval": 1.3333333333333333
+          }
+        }
+      }
     },
     {
       "issue": 2026343,
@@ -1866,44 +1977,44 @@
         "reverse": 0.6
       },
       "10": {
-        "n": 9,
+        "n": 10,
         "hits": 4,
-        "positive": 0.4444444444444444,
-        "reverse": 0.5555555555555556
+        "positive": 0.4,
+        "reverse": 0.6
       },
       "20": {
-        "n": 9,
+        "n": 10,
         "hits": 4,
-        "positive": 0.4444444444444444,
-        "reverse": 0.5555555555555556
+        "positive": 0.4,
+        "reverse": 0.6
       },
       "30": {
-        "n": 9,
+        "n": 10,
         "hits": 4,
-        "positive": 0.4444444444444444,
-        "reverse": 0.5555555555555556
+        "positive": 0.4,
+        "reverse": 0.6
       },
       "50": {
-        "n": 9,
+        "n": 10,
         "hits": 4,
-        "positive": 0.4444444444444444,
-        "reverse": 0.5555555555555556
+        "positive": 0.4,
+        "reverse": 0.6
       },
       "100": {
-        "n": 9,
+        "n": 10,
         "hits": 4,
-        "positive": 0.4444444444444444,
-        "reverse": 0.5555555555555556
+        "positive": 0.4,
+        "reverse": 0.6
       },
       "all": {
-        "n": 9,
+        "n": 10,
         "hits": 4,
-        "positive": 0.4444444444444444,
-        "reverse": 0.5555555555555556
+        "positive": 0.4,
+        "reverse": 0.6
       },
       "current_run": [
         0,
-        1
+        2
       ],
       "max_misses": 2,
       "trend10": null,
@@ -1913,54 +2024,54 @@
     "meta": {
       "5": {
         "n": 5,
-        "hits": 3,
-        "positive": 0.6,
-        "reverse": 0.4
+        "hits": 4,
+        "positive": 0.8,
+        "reverse": 0.2
       },
       "10": {
-        "n": 9,
-        "hits": 6,
-        "positive": 0.6666666666666666,
-        "reverse": 0.3333333333333333
+        "n": 10,
+        "hits": 7,
+        "positive": 0.7,
+        "reverse": 0.3
       },
       "20": {
-        "n": 9,
-        "hits": 6,
-        "positive": 0.6666666666666666,
-        "reverse": 0.3333333333333333
+        "n": 10,
+        "hits": 7,
+        "positive": 0.7,
+        "reverse": 0.3
       },
       "30": {
-        "n": 9,
-        "hits": 6,
-        "positive": 0.6666666666666666,
-        "reverse": 0.3333333333333333
+        "n": 10,
+        "hits": 7,
+        "positive": 0.7,
+        "reverse": 0.3
       },
       "50": {
-        "n": 9,
-        "hits": 6,
-        "positive": 0.6666666666666666,
-        "reverse": 0.3333333333333333
+        "n": 10,
+        "hits": 7,
+        "positive": 0.7,
+        "reverse": 0.3
       },
       "100": {
-        "n": 9,
-        "hits": 6,
-        "positive": 0.6666666666666666,
-        "reverse": 0.3333333333333333
+        "n": 10,
+        "hits": 7,
+        "positive": 0.7,
+        "reverse": 0.3
       },
       "all": {
-        "n": 9,
-        "hits": 6,
-        "positive": 0.6666666666666666,
-        "reverse": 0.3333333333333333
+        "n": 10,
+        "hits": 7,
+        "positive": 0.7,
+        "reverse": 0.3
       },
       "current_run": [
         1,
-        1
+        2
       ],
       "max_misses": 1,
       "trend10": null,
       "max_hits": 3,
-      "mean_hit_interval": 1.4
+      "mean_hit_interval": 1.3333333333333333
     }
   }
 }

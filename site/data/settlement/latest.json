@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "issue": "2026343",
+  "issue": "2026344",
   "attempts": 1,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48314998900",
-  "checked_at": "2026-12-09T13:43:11.070560+00:00",
-  "last_settlement_at": "2026-12-09T13:43:11.070560+00:00",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48558948621",
+  "checked_at": "2026-12-10T13:43:09.321032+00:00",
+  "last_settlement_at": "2026-12-10T13:43:09.321032+00:00",
   "draw_confirmed": true,
   "expected_count": 8,
   "settled_count": 8,
@@ -14,36 +14,36 @@
       "label": "全部历史",
       "state": "settled",
       "actual": "马",
-      "special_number": "01"
+      "special_number": "13"
     },
     {
       "id": "v7",
       "label": "整合V7",
       "state": "settled",
       "actual": "马",
-      "special_number": "01"
+      "special_number": "13"
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
       "state": "settled",
       "actual": "马",
-      "special_number": "01"
+      "special_number": "13"
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
       "state": "settled",
       "actual": "马",
-      "special_number": "01"
+      "special_number": "13"
     },
     {
       "id": "forum-observer",
       "label": "118论坛模型",
       "state": "settled",
-      "digest": "0edde4c073d71dabb6d25c3fd55f87e64d6f900b735976178e9107e38b653319",
+      "digest": "3d86d791dac5704002e85f6cb50fa04f63958a5d049d91b0343069afd842f38e",
       "actual": "马",
-      "rank": 5,
+      "rank": 3,
       "top6_hit": true,
       "author_statistics": "settled"
     },
@@ -51,9 +51,9 @@
       "id": "forum49",
       "label": "49论坛模型",
       "state": "settled",
-      "digest": "dd2c936ec88263ea6c94ca15080dbb961fd5b6f99e0b34477012132b5cc88905",
+      "digest": "aa8b4c578999789927e9f38397c7ddecfe07505d260bc845a5be8de16d0156c7",
       "actual": "马",
-      "rank": 8,
+      "rank": 9,
       "top6_hit": false,
       "author_statistics": "settled"
     },
@@ -138,18 +138,6 @@
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-all",
-      "v7",
-      "v7-auto",
-      "comprehensive",
-      "meta-combined",
-      "meta-model"
-    ],
-    "checked_at": "2026-12-09T13:43:17.436509+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
