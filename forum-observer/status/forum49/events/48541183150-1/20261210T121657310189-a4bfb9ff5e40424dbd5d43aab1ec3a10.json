@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183150",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183150",
+  "updated_at": "2026-12-10T12:16:57.310189+00:00",
+  "error": null,
+  "valid_materials": 132,
+  "valid_authors": 132,
+  "successful_post_opens": 605,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 706,
+      "attempted": 426,
+      "opened": 425,
+      "extracted": 425,
+      "completed": 425
+    }
+  },
+  "article_texts_extracted": 605,
+  "article_details_completed": 605,
+  "last_verified_post": {
+    "author": "愛我別膩",
+    "url": "https://49217.com/#/corpusdetail?id=43157793&type=3",
+    "verified_at": "2026-12-10T12:16:56.193757+00:00",
+    "text_length": 394,
+    "text_sha256": "d19e1f45149c2aa4d381f66accd4618d205e0902c1fea6f88b66b38687b8a04a"
+  },
+  "last_attempted_post": {
+    "author": "我是雷锋",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43162951&type=3",
+    "attempt_index": 606
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:08:57.822150+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 605,
+  "stage": "detail: 我是雷锋 雷峰精准平特",
+  "progress_updated_at": "2026-12-10T12:16:57.157730+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
