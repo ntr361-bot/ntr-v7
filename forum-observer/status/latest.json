@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026344",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "48541183147",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183147",
-  "updated_at": "2026-12-10T12:02:59.254185+00:00",
+  "updated_at": "2026-12-10T12:04:04.709391+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 3,
+  "valid_authors": 3,
+  "successful_post_opens": 18,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 63,
+      "attempted": 19,
+      "opened": 18,
+      "extracted": 18,
+      "completed": 18
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 458,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 18,
+  "article_details_completed": 18,
+  "last_verified_post": {
+    "author": "下辈子做男人",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429300&type=3",
+    "verified_at": "2026-12-10T12:04:04.632584+00:00",
+    "text_length": 77,
+    "text_sha256": "193e1f6ca8a91d38e755cd61559969477b5ec9e7eee728beb04fca229e559c28"
+  },
+  "last_attempted_post": {
+    "author": "奥特只王",
+    "is_featured": true,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429503&type=3",
+    "attempt_index": 19
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 71",
-  "progress_updated_at": "2026-12-10T12:02:58.986695+00:00",
+  "raw_count": 18,
+  "stage": "detail: 奥特只王 200组数据源",
+  "progress_updated_at": "2026-12-10T12:04:04.661285+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
