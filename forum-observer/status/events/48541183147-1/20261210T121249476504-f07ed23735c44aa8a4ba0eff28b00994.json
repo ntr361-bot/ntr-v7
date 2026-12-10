@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183147",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183147",
+  "updated_at": "2026-12-10T12:12:49.476504+00:00",
+  "error": null,
+  "valid_materials": 70,
+  "valid_authors": 70,
+  "successful_post_opens": 472,
+  "article_details": {
+    "featured": {
+      "queued": 63,
+      "attempted": 63,
+      "opened": 63,
+      "extracted": 63,
+      "completed": 63
+    },
+    "ordinary": {
+      "queued": 458,
+      "attempted": 410,
+      "opened": 409,
+      "extracted": 409,
+      "completed": 409
+    }
+  },
+  "article_texts_extracted": 472,
+  "article_details_completed": 472,
+  "last_verified_post": {
+    "author": "天下无庄",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11430657&type=3",
+    "verified_at": "2026-12-10T12:12:48.249393+00:00",
+    "text_length": 916,
+    "text_sha256": "f5140d03576b502bbdf34818dc204788364c3965cb6aa07ab84a7b00d55eeaaa"
+  },
+  "last_attempted_post": {
+    "author": "天下我有",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11430656&type=3",
+    "attempt_index": 473
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:04:37.957595+00:00",
+      "featured_queued": 63,
+      "featured_attempted": 63,
+      "featured_completed": 63
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 472,
+  "stage": "detail: 天下我有 344期:世家权威20码(不信不信免费又准",
+  "progress_updated_at": "2026-12-10T12:12:49.238768+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
