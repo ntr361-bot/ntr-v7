@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183147",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183147",
+  "updated_at": "2026-12-10T12:08:27.429377+00:00",
+  "error": null,
+  "valid_materials": 48,
+  "valid_authors": 48,
+  "successful_post_opens": 279,
+  "article_details": {
+    "featured": {
+      "queued": 63,
+      "attempted": 63,
+      "opened": 63,
+      "extracted": 63,
+      "completed": 63
+    },
+    "ordinary": {
+      "queued": 458,
+      "attempted": 217,
+      "opened": 216,
+      "extracted": 216,
+      "completed": 216
+    }
+  },
+  "article_texts_extracted": 279,
+  "article_details_completed": 279,
+  "last_verified_post": {
+    "author": "古月哥欠",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11431404&type=3",
+    "verified_at": "2026-12-10T12:08:26.507243+00:00",
+    "text_length": 78,
+    "text_sha256": "4b55e414a02039783340f5b61ff04a08b419523dc896863ec36ad9965f8362bc"
+  },
+  "last_attempted_post": {
+    "author": "糖小焉",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11431403&type=3",
+    "attempt_index": 280
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:04:37.957595+00:00",
+      "featured_queued": 63,
+      "featured_attempted": 63,
+      "featured_completed": 63
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 279,
+  "stage": "detail: 糖小焉 344期：实力 杀一头一尾",
+  "progress_updated_at": "2026-12-10T12:08:27.271493+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
