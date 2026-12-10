@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183150",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183150",
+  "updated_at": "2026-12-10T12:14:47.709425+00:00",
+  "error": null,
+  "valid_materials": 113,
+  "valid_authors": 113,
+  "successful_post_opens": 516,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 706,
+      "attempted": 337,
+      "opened": 336,
+      "extracted": 336,
+      "completed": 336
+    }
+  },
+  "article_texts_extracted": 516,
+  "article_details_completed": 516,
+  "last_verified_post": {
+    "author": "重肖再来",
+    "url": "https://49217.com/#/corpusdetail?id=43163692&type=3",
+    "verified_at": "2026-12-10T12:14:45.933173+00:00",
+    "text_length": 392,
+    "text_sha256": "4f70ca698729c8f49cb0623456223e2f1086d7996c48099c41f1125e15a1c383"
+  },
+  "last_attempted_post": {
+    "author": "对方不在输入",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43163698&type=3",
+    "attempt_index": 517
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:08:57.822150+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 516,
+  "stage": "detail: 对方不在输入 四肖",
+  "progress_updated_at": "2026-12-10T12:14:46.823405+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
