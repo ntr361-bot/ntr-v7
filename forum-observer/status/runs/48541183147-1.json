@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026344",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "48541183147",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183147",
-  "updated_at": "2026-12-10T12:13:54.760433+00:00",
+  "updated_at": "2026-12-10T12:14:08.359331+00:00",
   "error": null,
-  "valid_materials": 81,
-  "valid_authors": 81,
-  "successful_post_opens": 514,
+  "valid_materials": 82,
+  "valid_authors": 82,
+  "successful_post_opens": 521,
   "article_details": {
     "featured": {
       "queued": 63,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 458,
-      "attempted": 451,
-      "opened": 451,
-      "extracted": 451,
-      "completed": 451
+      "attempted": 458,
+      "opened": 458,
+      "extracted": 458,
+      "completed": 458
     }
   },
-  "article_texts_extracted": 514,
-  "article_details_completed": 514,
+  "article_texts_extracted": 521,
+  "article_details_completed": 521,
   "last_verified_post": {
-    "author": "坤哥六合之神",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429397&type=3",
-    "verified_at": "2026-12-10T12:13:53.676935+00:00",
-    "text_length": 21,
-    "text_sha256": "2a1c0fecf2f6d22e1d5105f396d3b7a28ae9ae96f6e4c2402781d62e693814b7"
+    "author": "八闽郡王",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429444&type=3",
+    "verified_at": "2026-12-10T12:14:05.110784+00:00",
+    "text_length": 18,
+    "text_sha256": "e460c2bae4e154bd99d82b301df671205dad5ceb88a3cc0a685f124c25494ad1"
   },
   "last_attempted_post": {
-    "author": "坤哥六合之神",
+    "author": "八闽郡王",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429397&type=3",
-    "attempt_index": 514
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429444&type=3",
+    "attempt_index": 521
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 514,
-  "stage": "detail_complete",
-  "progress_updated_at": "2026-12-10T12:13:54.214973+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 521,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-10T12:14:06.987426+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
