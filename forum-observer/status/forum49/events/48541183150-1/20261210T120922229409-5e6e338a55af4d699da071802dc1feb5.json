@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183150",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183150",
+  "updated_at": "2026-12-10T12:09:22.229409+00:00",
+  "error": null,
+  "valid_materials": 49,
+  "valid_authors": 49,
+  "successful_post_opens": 209,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 706,
+      "attempted": 30,
+      "opened": 29,
+      "extracted": 29,
+      "completed": 29
+    }
+  },
+  "article_texts_extracted": 209,
+  "article_details_completed": 209,
+  "last_verified_post": {
+    "author": "赢爆巡",
+    "url": "https://49217.com/#/corpusdetail?id=43164349&type=3",
+    "verified_at": "2026-12-10T12:09:21.602176+00:00",
+    "text_length": 582,
+    "text_sha256": "e376baf6970e656f51eaa3968915ca6df6a8acd96d6b6f3673d1714bd0371da6"
+  },
+  "last_attempted_post": {
+    "author": "你好树先生",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43164339&type=3",
+    "attempt_index": 210
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:08:57.822150+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 209,
+  "stage": "detail: 你好树先生 344",
+  "progress_updated_at": "2026-12-10T12:09:21.966380+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
