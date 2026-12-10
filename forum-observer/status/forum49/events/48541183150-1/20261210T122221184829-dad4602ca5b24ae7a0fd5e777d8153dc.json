@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183150",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183150",
+  "updated_at": "2026-12-10T12:22:21.184829+00:00",
+  "error": null,
+  "valid_materials": 175,
+  "valid_authors": 175,
+  "successful_post_opens": 806,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 706,
+      "attempted": 627,
+      "opened": 626,
+      "extracted": 626,
+      "completed": 626
+    }
+  },
+  "article_texts_extracted": 806,
+  "article_details_completed": 806,
+  "last_verified_post": {
+    "author": "白白白兔",
+    "url": "https://49217.com/#/corpusdetail?id=43159766&type=3",
+    "verified_at": "2026-12-10T12:22:19.551384+00:00",
+    "text_length": 1187,
+    "text_sha256": "12ce3157f6111758450d6a62ae8d1fa42830fcf9206d21d6860a09de7eaf8099"
+  },
+  "last_attempted_post": {
+    "author": "手写笔记",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43162000&type=3",
+    "attempt_index": 807
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:08:57.822150+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 806,
+  "stage": "detail: 手写笔记 尾巴狂魔",
+  "progress_updated_at": "2026-12-10T12:22:20.724774+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
