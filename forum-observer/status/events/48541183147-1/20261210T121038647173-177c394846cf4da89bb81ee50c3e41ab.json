@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183147",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183147",
+  "updated_at": "2026-12-10T12:10:38.647173+00:00",
+  "error": null,
+  "valid_materials": 60,
+  "valid_authors": 60,
+  "successful_post_opens": 378,
+  "article_details": {
+    "featured": {
+      "queued": 63,
+      "attempted": 63,
+      "opened": 63,
+      "extracted": 63,
+      "completed": 63
+    },
+    "ordinary": {
+      "queued": 458,
+      "attempted": 316,
+      "opened": 315,
+      "extracted": 315,
+      "completed": 315
+    }
+  },
+  "article_texts_extracted": 378,
+  "article_details_completed": 378,
+  "last_verified_post": {
+    "author": "迷路的信",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11431185&type=3",
+    "verified_at": "2026-12-10T12:10:36.885742+00:00",
+    "text_length": 70,
+    "text_sha256": "cc3c1fae6d7f20fd08dcefc897bcc3cba37302d47bd93b3f6b9e54cae218bf90"
+  },
+  "last_attempted_post": {
+    "author": "旧巷里的旧少年",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11431184&type=3",
+    "attempt_index": 379
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:04:37.957595+00:00",
+      "featured_queued": 63,
+      "featured_attempted": 63,
+      "featured_completed": 63
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 378,
+  "stage": "detail: 旧巷里的旧少年 344期日夜，你跟买了吗",
+  "progress_updated_at": "2026-12-10T12:10:37.714786+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
