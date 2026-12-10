@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183147",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183147",
+  "updated_at": "2026-12-10T12:13:54.760433+00:00",
+  "error": null,
+  "valid_materials": 81,
+  "valid_authors": 81,
+  "successful_post_opens": 514,
+  "article_details": {
+    "featured": {
+      "queued": 63,
+      "attempted": 63,
+      "opened": 63,
+      "extracted": 63,
+      "completed": 63
+    },
+    "ordinary": {
+      "queued": 458,
+      "attempted": 451,
+      "opened": 451,
+      "extracted": 451,
+      "completed": 451
+    }
+  },
+  "article_texts_extracted": 514,
+  "article_details_completed": 514,
+  "last_verified_post": {
+    "author": "坤哥六合之神",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429397&type=3",
+    "verified_at": "2026-12-10T12:13:53.676935+00:00",
+    "text_length": 21,
+    "text_sha256": "2a1c0fecf2f6d22e1d5105f396d3b7a28ae9ae96f6e4c2402781d62e693814b7"
+  },
+  "last_attempted_post": {
+    "author": "坤哥六合之神",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11429397&type=3",
+    "attempt_index": 514
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:04:37.957595+00:00",
+      "featured_queued": 63,
+      "featured_attempted": 63,
+      "featured_completed": 63
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 514,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-10T12:13:54.214973+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
