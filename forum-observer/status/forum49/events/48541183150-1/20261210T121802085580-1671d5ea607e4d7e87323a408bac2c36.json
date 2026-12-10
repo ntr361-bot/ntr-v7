@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026344",
+  "state": "collecting_effectively",
+  "run_id": "48541183150",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48541183150",
+  "updated_at": "2026-12-10T12:18:02.085580+00:00",
+  "error": null,
+  "valid_materials": 143,
+  "valid_authors": 143,
+  "successful_post_opens": 647,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 706,
+      "attempted": 468,
+      "opened": 467,
+      "extracted": 467,
+      "completed": 467
+    }
+  },
+  "article_texts_extracted": 647,
+  "article_details_completed": 647,
+  "last_verified_post": {
+    "author": "山沟沟一枝花",
+    "url": "https://49217.com/#/corpusdetail?id=43163206&type=3",
+    "verified_at": "2026-12-10T12:18:00.140830+00:00",
+    "text_length": 142,
+    "text_sha256": "0664fd7dd4ba48736d2241139d58f64cff863a66d13b3796eb810ffd85c47cbe"
+  },
+  "last_attempted_post": {
+    "author": "昊昊呀",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43163190&type=3",
+    "attempt_index": 648
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-10T12:08:57.822150+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 647,
+  "stage": "detail: 昊昊呀 固定八组36码统计",
+  "progress_updated_at": "2026-12-10T12:18:01.142103+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
