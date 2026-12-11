@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "report_published",
+  "run_id": "48778387386",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
+  "updated_at": "2026-12-11T12:23:03.050617+00:00",
+  "error": null,
+  "valid_materials": 192,
+  "valid_authors": 192,
+  "successful_post_opens": 953,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 773,
+      "attempted": 773,
+      "opened": 773,
+      "extracted": 773,
+      "completed": 773
+    }
+  },
+  "article_texts_extracted": 953,
+  "article_details_completed": 953,
+  "last_verified_post": {
+    "author": "专业研究各种彩票计划",
+    "url": "https://49217.com/#/corpusdetail?id=43166489&type=3",
+    "verified_at": "2026-12-11T12:22:53.137876+00:00",
+    "text_length": 70,
+    "text_sha256": "21a5f9de80b79ad515e59d87ab72973a3d85a9d056dbfb57678ddf99cad08e78"
+  },
+  "last_attempted_post": {
+    "author": "专业研究各种彩票计划",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43166489&type=3",
+    "attempt_index": 953
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 953,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-11T12:22:54.697874+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
