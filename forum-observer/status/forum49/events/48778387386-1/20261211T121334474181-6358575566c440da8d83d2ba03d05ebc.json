@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387386",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
+  "updated_at": "2026-12-11T12:13:34.474181+00:00",
+  "error": null,
+  "valid_materials": 99,
+  "valid_authors": 99,
+  "successful_post_opens": 515,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 773,
+      "attempted": 336,
+      "opened": 335,
+      "extracted": 335,
+      "completed": 335
+    }
+  },
+  "article_texts_extracted": 515,
+  "article_details_completed": 515,
+  "last_verified_post": {
+    "author": "中了中中还中中",
+    "url": "https://49217.com/#/corpusdetail?id=43171675&type=3",
+    "verified_at": "2026-12-11T12:13:33.379820+00:00",
+    "text_length": 68,
+    "text_sha256": "2f23de60afee7faceafe8f80b23608654df22d65e65af23a0629bbe287e5e806"
+  },
+  "last_attempted_post": {
+    "author": "码上寻特",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43164712&type=3",
+    "attempt_index": 516
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 515,
+  "stage": "detail: 码上寻特 345期6肖12码中特【六肖27中19】",
+  "progress_updated_at": "2026-12-11T12:13:34.001656+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
