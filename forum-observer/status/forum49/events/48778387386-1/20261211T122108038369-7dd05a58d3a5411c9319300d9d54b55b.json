@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387386",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
+  "updated_at": "2026-12-11T12:21:08.038369+00:00",
+  "error": null,
+  "valid_materials": 175,
+  "valid_authors": 175,
+  "successful_post_opens": 877,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 773,
+      "attempted": 698,
+      "opened": 697,
+      "extracted": 697,
+      "completed": 697
+    }
+  },
+  "article_texts_extracted": 877,
+  "article_details_completed": 877,
+  "last_verified_post": {
+    "author": "初心方得",
+    "url": "https://49217.com/#/corpusdetail?id=43168235&type=3",
+    "verified_at": "2026-12-11T12:21:06.545512+00:00",
+    "text_length": 4,
+    "text_sha256": "d5145e270937afbd9daaa3aac8d65eb3c208f560de0b2db89df10c854450732a"
+  },
+  "last_attempted_post": {
+    "author": "广西大掌柜",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43168848&type=3",
+    "attempt_index": 878
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 877,
+  "stage": "detail: 广西大掌柜 345平特一肖",
+  "progress_updated_at": "2026-12-11T12:21:07.384321+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
