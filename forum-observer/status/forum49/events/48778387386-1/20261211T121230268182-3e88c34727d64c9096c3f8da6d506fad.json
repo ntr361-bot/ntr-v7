@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387386",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
+  "updated_at": "2026-12-11T12:12:30.268182+00:00",
+  "error": null,
+  "valid_materials": 87,
+  "valid_authors": 87,
+  "successful_post_opens": 457,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 773,
+      "attempted": 278,
+      "opened": 277,
+      "extracted": 277,
+      "completed": 277
+    }
+  },
+  "article_texts_extracted": 457,
+  "article_details_completed": 457,
+  "last_verified_post": {
+    "author": "追梦之人",
+    "url": "https://49217.com/#/corpusdetail?id=43172163&type=3",
+    "verified_at": "2026-12-11T12:12:28.927381+00:00",
+    "text_length": 73,
+    "text_sha256": "d932eb20a23fd953300efdb4a0cf41049ac8861609451a5ed144e76c2ad5202e"
+  },
+  "last_attempted_post": {
+    "author": "福建张",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43172317&type=3",
+    "attempt_index": 458
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 457,
+  "stage": "detail: 福建张 七肖六肖九尾",
+  "progress_updated_at": "2026-12-11T12:12:29.491993+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
