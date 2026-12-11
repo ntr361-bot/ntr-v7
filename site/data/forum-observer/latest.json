@@ -23,13 +23,36 @@
     "兔",
     "蛇"
   ],
-  "frozen": false,
-  "prediction_top3": [],
-  "prediction_top6": [],
-  "snapshot_digest": null,
-  "freeze_quality_status": null,
-  "freeze_minimum_valid_materials": null,
-  "settlement": null,
-  "settled_count": 54,
+  "frozen": true,
+  "prediction_top3": [
+    "虎",
+    "鼠",
+    "狗"
+  ],
+  "prediction_top6": [
+    "虎",
+    "鼠",
+    "狗",
+    "鸡",
+    "兔",
+    "蛇"
+  ],
+  "snapshot_digest": "d5a046d0a65c997ec71fb6f5381b320d69527da24c69caca78f94d3c7e8eaa6c",
+  "freeze_quality_status": "meets_minimum_samples",
+  "freeze_minimum_valid_materials": 25,
+  "settlement": {
+    "issue": "2026345",
+    "actual": "鸡",
+    "actual_source": "smart-ledger:/api/results",
+    "drawn_at": "2026-12-11T21:35:31+08:00",
+    "snapshot_digest": "d5a046d0a65c997ec71fb6f5381b320d69527da24c69caca78f94d3c7e8eaa6c",
+    "snapshot_at": "2026-12-11T12:13:23.525228+00:00",
+    "rank": 4,
+    "top1_hit": false,
+    "top3_hit": false,
+    "top6_hit": true,
+    "classification": "experimental_unverified_leaderboard"
+  },
+  "settled_count": 55,
   "note": "preview fields are unverified observations; only prediction fields are immutable experimental snapshots"
 }
