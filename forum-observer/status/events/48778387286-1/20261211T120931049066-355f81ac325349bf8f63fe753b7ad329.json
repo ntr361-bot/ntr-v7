@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387286",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387286",
+  "updated_at": "2026-12-11T12:09:31.049066+00:00",
+  "error": null,
+  "valid_materials": 65,
+  "valid_authors": 65,
+  "successful_post_opens": 364,
+  "article_details": {
+    "featured": {
+      "queued": 62,
+      "attempted": 62,
+      "opened": 62,
+      "extracted": 62,
+      "completed": 62
+    },
+    "ordinary": {
+      "queued": 475,
+      "attempted": 302,
+      "opened": 302,
+      "extracted": 302,
+      "completed": 302
+    }
+  },
+  "article_texts_extracted": 364,
+  "article_details_completed": 364,
+  "last_verified_post": {
+    "author": "孤芳又自赏",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11435420&type=3",
+    "verified_at": "2026-12-11T12:09:30.603678+00:00",
+    "text_length": 77,
+    "text_sha256": "bbf08062032cfdfa0feb989b70f21a155b5258a2bf3653be9cbe1fcf0e175e84"
+  },
+  "last_attempted_post": {
+    "author": "孤芳又自赏",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11435420&type=3",
+    "attempt_index": 364
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:04:30.481869+00:00",
+      "featured_queued": 62,
+      "featured_attempted": 62,
+      "featured_completed": 62
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 364,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-11T12:09:30.967861+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
