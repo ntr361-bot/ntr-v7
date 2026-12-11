@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387386",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
+  "updated_at": "2026-12-11T12:09:16.882869+00:00",
+  "error": null,
+  "valid_materials": 53,
+  "valid_authors": 53,
+  "successful_post_opens": 254,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 773,
+      "attempted": 74,
+      "opened": 74,
+      "extracted": 74,
+      "completed": 74
+    }
+  },
+  "article_texts_extracted": 254,
+  "article_details_completed": 254,
+  "last_verified_post": {
+    "author": "在玩剁手",
+    "url": "https://49217.com/#/corpusdetail?id=43173019&type=3",
+    "verified_at": "2026-12-11T12:09:16.606563+00:00",
+    "text_length": 606,
+    "text_sha256": "8baae6c9d11bdb919f4cbb57492d0844b05cc926118de39c1bb28f537bebeb0a"
+  },
+  "last_attempted_post": {
+    "author": "在玩剁手",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43173019&type=3",
+    "attempt_index": 254
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 254,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-11T12:09:16.748566+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
