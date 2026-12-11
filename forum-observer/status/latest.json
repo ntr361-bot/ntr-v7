@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387286",
-  "updated_at": "2026-12-11T12:04:06.750928+00:00",
+  "updated_at": "2026-12-11T12:05:12.188012+00:00",
   "error": null,
-  "valid_materials": 3,
-  "valid_authors": 3,
-  "successful_post_opens": 25,
+  "valid_materials": 21,
+  "valid_authors": 21,
+  "successful_post_opens": 119,
   "article_details": {
     "featured": {
       "queued": 62,
-      "attempted": 26,
-      "opened": 25,
-      "extracted": 25,
-      "completed": 25
+      "attempted": 62,
+      "opened": 62,
+      "extracted": 62,
+      "completed": 62
     },
     "ordinary": {
       "queued": 475,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 58,
+      "opened": 57,
+      "extracted": 57,
+      "completed": 57
     }
   },
-  "article_texts_extracted": 25,
-  "article_details_completed": 25,
+  "article_texts_extracted": 119,
+  "article_details_completed": 119,
   "last_verified_post": {
-    "author": "韩财神",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11434659&type=3",
-    "verified_at": "2026-12-11T12:04:06.351766+00:00",
-    "text_length": 844,
-    "text_sha256": "04f1da43c8b831a36d068329afb5377ba8c6e92cd8130ef9e30cdfa743c3a102"
+    "author": "星际黑洞",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11441125&type=3",
+    "verified_at": "2026-12-11T12:05:11.448074+00:00",
+    "text_length": 357,
+    "text_sha256": "0ca1333a09e61528e059cffe968ebb47f986e669f3700eb7e58a57d057d3a809"
   },
   "last_attempted_post": {
-    "author": "优优码皇",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11435094&type=3",
-    "attempt_index": 26
+    "author": "云淡风清",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11441047&type=3",
+    "attempt_index": 120
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:04:30.481869+00:00",
+      "featured_queued": 62,
+      "featured_attempted": 62,
+      "featured_completed": 62
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 25,
-  "stage": "detail: 优优码皇 信心十足，平特一肖",
-  "progress_updated_at": "2026-12-11T12:04:06.473231+00:00",
+  "raw_count": 119,
+  "stage": "detail: 云淡风清 统计",
+  "progress_updated_at": "2026-12-11T12:05:11.813202+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
