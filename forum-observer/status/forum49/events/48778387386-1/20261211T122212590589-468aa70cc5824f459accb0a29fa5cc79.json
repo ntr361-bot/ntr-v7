@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387386",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
+  "updated_at": "2026-12-11T12:22:12.590589+00:00",
+  "error": null,
+  "valid_materials": 187,
+  "valid_authors": 187,
+  "successful_post_opens": 924,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 773,
+      "attempted": 744,
+      "opened": 744,
+      "extracted": 744,
+      "completed": 744
+    }
+  },
+  "article_texts_extracted": 924,
+  "article_details_completed": 924,
+  "last_verified_post": {
+    "author": "九叔心水",
+    "url": "https://49217.com/#/corpusdetail?id=43166532&type=3",
+    "verified_at": "2026-12-11T12:22:11.772954+00:00",
+    "text_length": 40,
+    "text_sha256": "a2a9d863b8ec10e064fa0a0867b81d675942de1021d6f4162d8c5fdf06c521ec"
+  },
+  "last_attempted_post": {
+    "author": "九叔心水",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43166532&type=3",
+    "attempt_index": 924
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 924,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-11T12:22:12.202402+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
