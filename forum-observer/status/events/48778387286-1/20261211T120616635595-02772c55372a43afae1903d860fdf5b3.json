@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387286",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387286",
+  "updated_at": "2026-12-11T12:06:16.635595+00:00",
+  "error": null,
+  "valid_materials": 39,
+  "valid_authors": 39,
+  "successful_post_opens": 191,
+  "article_details": {
+    "featured": {
+      "queued": 62,
+      "attempted": 62,
+      "opened": 62,
+      "extracted": 62,
+      "completed": 62
+    },
+    "ordinary": {
+      "queued": 475,
+      "attempted": 129,
+      "opened": 129,
+      "extracted": 129,
+      "completed": 129
+    }
+  },
+  "article_texts_extracted": 191,
+  "article_details_completed": 191,
+  "last_verified_post": {
+    "author": "程蝶衣",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11439563&type=3",
+    "verified_at": "2026-12-11T12:06:16.379521+00:00",
+    "text_length": 6131,
+    "text_sha256": "2025c90d2bf28e05295231145361b76c23e4e19c631ad1387f5f29deee62c880"
+  },
+  "last_attempted_post": {
+    "author": "程蝶衣",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11439563&type=3",
+    "attempt_index": 191
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:04:30.481869+00:00",
+      "featured_queued": 62,
+      "featured_attempted": 62,
+      "featured_completed": 62
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 191,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-11T12:06:16.606811+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
