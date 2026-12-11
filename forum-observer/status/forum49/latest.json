@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
-  "updated_at": "2026-12-11T12:08:12.075599+00:00",
+  "updated_at": "2026-12-11T12:09:16.882869+00:00",
   "error": null,
-  "valid_materials": 42,
-  "valid_authors": 42,
-  "successful_post_opens": 175,
+  "valid_materials": 53,
+  "valid_authors": 53,
+  "successful_post_opens": 254,
   "article_details": {
     "featured": {
       "queued": 180,
-      "attempted": 176,
-      "opened": 175,
-      "extracted": 175,
-      "completed": 175
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
     },
     "ordinary": {
       "queued": 773,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 74,
+      "opened": 74,
+      "extracted": 74,
+      "completed": 74
     }
   },
-  "article_texts_extracted": 175,
-  "article_details_completed": 175,
+  "article_texts_extracted": 254,
+  "article_details_completed": 254,
   "last_verified_post": {
-    "author": "發财沙发",
-    "url": "https://49217.com/#/corpusdetail?id=43166513&type=3",
-    "verified_at": "2026-12-11T12:08:11.248346+00:00",
-    "text_length": 306,
-    "text_sha256": "1b997f99bd348a7835bbb6f483bedd698376245cf76f99b7f190c8e6054ca865"
+    "author": "在玩剁手",
+    "url": "https://49217.com/#/corpusdetail?id=43173019&type=3",
+    "verified_at": "2026-12-11T12:09:16.606563+00:00",
+    "text_length": 606,
+    "text_sha256": "8baae6c9d11bdb919f4cbb57492d0844b05cc926118de39c1bb28f537bebeb0a"
   },
   "last_attempted_post": {
-    "author": "港澳宁财神小迷弟",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43166540&type=3",
-    "attempt_index": 176
+    "author": "在玩剁手",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43173019&type=3",
+    "attempt_index": 254
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 175,
-  "stage": "detail: 港澳宁财神小迷弟 平特一肖-复试连肖",
-  "progress_updated_at": "2026-12-11T12:08:11.484606+00:00",
+  "raw_count": 254,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-11T12:09:16.748566+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
