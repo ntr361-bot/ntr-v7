@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387386",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
+  "updated_at": "2026-12-11T12:14:41.051128+00:00",
+  "error": null,
+  "valid_materials": 114,
+  "valid_authors": 114,
+  "successful_post_opens": 572,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 773,
+      "attempted": 393,
+      "opened": 392,
+      "extracted": 392,
+      "completed": 392
+    }
+  },
+  "article_texts_extracted": 572,
+  "article_details_completed": 572,
+  "last_verified_post": {
+    "author": "狼道虎式",
+    "url": "https://49217.com/#/corpusdetail?id=43171062&type=3",
+    "verified_at": "2026-12-11T12:14:39.513977+00:00",
+    "text_length": 122,
+    "text_sha256": "12a698ec5065ef7738292a1084422392fc890f1fd13b262568cd4464108fc0dd"
+  },
+  "last_attempted_post": {
+    "author": "嗨您好",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43171069&type=3",
+    "attempt_index": 573
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 572,
+  "stage": "detail: 嗨您好 345九肖➕七尾",
+  "progress_updated_at": "2026-12-11T12:14:40.183600+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
