@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026345",
+  "state": "collecting_effectively",
+  "run_id": "48778387386",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
+  "updated_at": "2026-12-11T12:10:21.274256+00:00",
+  "error": null,
+  "valid_materials": 66,
+  "valid_authors": 66,
+  "successful_post_opens": 331,
+  "article_details": {
+    "featured": {
+      "queued": 180,
+      "attempted": 180,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    },
+    "ordinary": {
+      "queued": 773,
+      "attempted": 152,
+      "opened": 151,
+      "extracted": 151,
+      "completed": 151
+    }
+  },
+  "article_texts_extracted": 331,
+  "article_details_completed": 331,
+  "last_verified_post": {
+    "author": "跟着洋哥走",
+    "url": "https://49217.com/#/corpusdetail?id=43172915&type=3",
+    "verified_at": "2026-12-11T12:10:20.850031+00:00",
+    "text_length": 732,
+    "text_sha256": "f8d7a9e6adfbad1247fabaaa912089c6b04cef2d79fac17f17fb78677d038fb9"
+  },
+  "last_attempted_post": {
+    "author": "寒烟秋月",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43172799&type=3",
+    "attempt_index": 332
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-11T12:08:15.141929+00:00",
+      "featured_queued": 180,
+      "featured_attempted": 180,
+      "featured_completed": 180
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 331,
+  "stage": "detail: 寒烟秋月 极限资料，转载料，非原创",
+  "progress_updated_at": "2026-12-11T12:10:21.224922+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
