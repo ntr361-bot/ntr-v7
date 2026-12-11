@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026345",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "48778387386",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387386",
-  "updated_at": "2026-12-11T12:22:12.590589+00:00",
+  "updated_at": "2026-12-11T12:22:55.483008+00:00",
   "error": null,
-  "valid_materials": 187,
-  "valid_authors": 187,
-  "successful_post_opens": 924,
+  "valid_materials": 192,
+  "valid_authors": 192,
+  "successful_post_opens": 953,
   "article_details": {
     "featured": {
       "queued": 180,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 773,
-      "attempted": 744,
-      "opened": 744,
-      "extracted": 744,
-      "completed": 744
+      "attempted": 773,
+      "opened": 773,
+      "extracted": 773,
+      "completed": 773
     }
   },
-  "article_texts_extracted": 924,
-  "article_details_completed": 924,
+  "article_texts_extracted": 953,
+  "article_details_completed": 953,
   "last_verified_post": {
-    "author": "九叔心水",
-    "url": "https://49217.com/#/corpusdetail?id=43166532&type=3",
-    "verified_at": "2026-12-11T12:22:11.772954+00:00",
-    "text_length": 40,
-    "text_sha256": "a2a9d863b8ec10e064fa0a0867b81d675942de1021d6f4162d8c5fdf06c521ec"
+    "author": "专业研究各种彩票计划",
+    "url": "https://49217.com/#/corpusdetail?id=43166489&type=3",
+    "verified_at": "2026-12-11T12:22:53.137876+00:00",
+    "text_length": 70,
+    "text_sha256": "21a5f9de80b79ad515e59d87ab72973a3d85a9d056dbfb57678ddf99cad08e78"
   },
   "last_attempted_post": {
-    "author": "九叔心水",
+    "author": "专业研究各种彩票计划",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43166532&type=3",
-    "attempt_index": 924
+    "url": "https://49217.com/#/corpusdetail?id=43166489&type=3",
+    "attempt_index": 953
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 924,
-  "stage": "detail_complete",
-  "progress_updated_at": "2026-12-11T12:22:12.202402+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 953,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-11T12:22:54.697874+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
