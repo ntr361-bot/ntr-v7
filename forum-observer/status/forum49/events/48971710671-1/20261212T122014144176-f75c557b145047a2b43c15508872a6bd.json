@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710671",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
+  "updated_at": "2026-12-12T12:20:14.144176+00:00",
+  "error": null,
+  "valid_materials": 186,
+  "valid_authors": 186,
+  "successful_post_opens": 883,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 745,
+      "opened": 744,
+      "extracted": 744,
+      "completed": 744
+    }
+  },
+  "article_texts_extracted": 883,
+  "article_details_completed": 883,
+  "last_verified_post": {
+    "author": "尛豆芽",
+    "url": "https://49217.com/#/corpusdetail?id=43178228&type=3",
+    "verified_at": "2026-12-12T12:20:12.856955+00:00",
+    "text_length": 41,
+    "text_sha256": "613f2f5bb9befd20da4dbc25e4a256cc52f887c3f46e95db20bc5f1e1e041ca5"
+  },
+  "last_attempted_post": {
+    "author": "游离者",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43178227&type=3",
+    "attempt_index": 884
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 883,
+  "stage": "detail: 游离者 四肖",
+  "progress_updated_at": "2026-12-12T12:20:13.573475+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
