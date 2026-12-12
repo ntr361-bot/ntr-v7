@@ -1,68 +1,32 @@
 {
   "schema_version": 2,
-  "issue": "2026345",
-  "state": "report_published",
-  "run_id": "48778387286",
+  "issue": "2026346",
+  "state": "starting",
+  "run_id": "48971710655",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48778387286",
-  "updated_at": "2026-12-11T12:13:32.565753+00:00",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710655",
+  "updated_at": "2026-12-12T12:01:16.581918+00:00",
   "error": null,
-  "valid_materials": 91,
-  "valid_authors": 91,
-  "successful_post_opens": 537,
-  "article_details": {
-    "featured": {
-      "queued": 62,
-      "attempted": 62,
-      "opened": 62,
-      "extracted": 62,
-      "completed": 62
-    },
-    "ordinary": {
-      "queued": 475,
-      "attempted": 475,
-      "opened": 475,
-      "extracted": 475,
-      "completed": 475
-    }
-  },
-  "article_texts_extracted": 537,
-  "article_details_completed": 537,
-  "last_verified_post": {
-    "author": "盛世唐朝",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11434863&type=3",
-    "verified_at": "2026-12-11T12:13:22.028913+00:00",
-    "text_length": 624,
-    "text_sha256": "03b79a42ac8da77efa79f223303d7ce040eb257117750d90bbcfd53a6ec2cf55"
-  },
-  "last_attempted_post": {
-    "author": "盛世唐朝",
-    "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11434863&type=3",
-    "attempt_index": 537
-  },
-  "priority_audit": {
-    "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": {
-      "at": "2026-12-11T12:04:30.481869+00:00",
-      "featured_queued": 62,
-      "featured_attempted": 62,
-      "featured_completed": 62
-    },
-    "violation_count": 0,
-    "state": "verified"
-  },
-  "raw_count": 537,
-  "stage": "browser_closing",
-  "progress_updated_at": "2026-12-11T12:13:23.525228+00:00",
-  "collection_status": "ready_observation",
+  "valid_materials": null,
+  "valid_authors": null,
+  "successful_post_opens": null,
+  "article_details": null,
+  "article_texts_extracted": null,
+  "article_details_completed": null,
+  "last_verified_post": null,
+  "last_attempted_post": null,
+  "priority_audit": null,
+  "raw_count": null,
+  "stage": null,
+  "progress_updated_at": null,
+  "collection_status": null,
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": false,
-    "unextracted_current_posts": 0
+    "truncated": null,
+    "unextracted_current_posts": null
   },
-  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
+  "coverage_label": null
 }
