@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-12T15:11:46.125077+08:00",
+  "updated_at": "2026-12-12T15:11:46.125077+08:00",
+  "issue": "2026345",
+  "mode": "audit",
+  "state": "attention",
+  "probes": {},
+  "archive_audit": {
+    "118": {
+      "state": "frozen_verified",
+      "report_present": true,
+      "digest_verified": true
+    },
+    "49": {
+      "state": "frozen_verified",
+      "report_present": true,
+      "digest_verified": true
+    }
+  },
+  "settlement_audit": {
+    "state": "verified",
+    "issue": "2026345",
+    "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48794425354",
+    "verified_models": [
+      "forum-observer",
+      "forum49",
+      "v65-all",
+      "v7",
+      "v7-auto",
+      "comprehensive",
+      "meta-combined",
+      "meta-model"
+    ],
+    "settled_count": 8,
+    "expected_count": 8,
+    "ledger_sync": "verified",
+    "pending": {},
+    "historical_findings": {
+      "v65-all": {
+        "2026233": "formal_snapshot_missing_or_ambiguous",
+        "2026234": "formal_snapshot_missing_or_ambiguous",
+        "2026235": "formal_snapshot_missing_or_ambiguous",
+        "2026236": "formal_snapshot_missing_or_ambiguous",
+        "2026237": "formal_snapshot_missing_or_ambiguous",
+        "2026238": "formal_snapshot_missing_or_ambiguous",
+        "2026239": "formal_snapshot_missing_or_ambiguous",
+        "2026240": "formal_snapshot_missing_or_ambiguous",
+        "2026241": "formal_snapshot_missing_or_ambiguous",
+        "2026242": "formal_snapshot_missing_or_ambiguous",
+        "2026243": "formal_snapshot_missing_or_ambiguous",
+        "2026244": "formal_snapshot_missing_or_ambiguous",
+        "2026245": "formal_snapshot_missing_or_ambiguous",
+        "2026246": "formal_snapshot_missing_or_ambiguous",
+        "2026247": "formal_snapshot_missing_or_ambiguous",
+        "2026248": "formal_snapshot_missing_or_ambiguous",
+        "2026249": "formal_snapshot_missing_or_ambiguous",
+        "2026250": "formal_snapshot_missing_or_ambiguous",
+        "2026251": "formal_snapshot_missing_or_ambiguous",
+        "2026252": "formal_snapshot_missing_or_ambiguous",
+        "2026253": "formal_snapshot_missing_or_ambiguous",
+        "2026254": "formal_snapshot_missing_or_ambiguous",
+        "2026255": "formal_snapshot_missing_or_ambiguous",
+        "2026256": "formal_snapshot_missing_or_ambiguous",
+        "2026257": "formal_snapshot_missing_or_ambiguous",
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "v7": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "v7-auto": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "comprehensive": {
+        "2026294": "formal_snapshot_missing_or_ambiguous"
+      },
+      "forum-observer": {
+        "2026282": "snapshot_missing",
+        "2026283": "snapshot_missing",
+        "2026284": "snapshot_missing",
+        "2026318": "snapshot_missing",
+        "2026325": "snapshot_missing",
+        "2026326": "snapshot_missing",
+        "2026327": "snapshot_missing",
+        "2026331": "snapshot_missing",
+        "2026335": "valid_pre_draw_collection_missing"
+      },
+      "forum49": {
+        "2026316": "snapshot_missing",
+        "2026318": "snapshot_missing",
+        "2026319": "snapshot_missing",
+        "2026322": "snapshot_missing",
+        "2026325": "snapshot_missing",
+        "2026327": "snapshot_missing",
+        "2026329": "snapshot_missing",
+        "2026331": "snapshot_missing",
+        "2026335": "valid_pre_draw_collection_missing"
+      }
+    }
+  },
+  "last_30_manual_operations": {
+    "scope": "last_30_ledger_manual_dispatches; success=parent_verified_committed_evidence",
+    "sample_size": 21,
+    "completed": 21,
+    "verified": 12,
+    "failed_or_cancelled": 9,
+    "in_progress": 0,
+    "verified_rate_pct": 57.1,
+    "mean_completed_minutes": 18.5,
+    "by_target": {
+      "both": {
+        "total": 20,
+        "verified": 12
+      },
+      "49": {
+        "total": 1,
+        "verified": 0
+      }
+    },
+    "sample_complete": false,
+    "by_model": {
+      "118": {
+        "requested": 20,
+        "started": 18,
+        "unmatched": 2,
+        "collection_attempts": 15,
+        "effective_collections": 11,
+        "archived_reports": 11,
+        "startup_rate_pct": 90.0,
+        "effective_collection_rate_pct": 73.3,
+        "report_archive_rate_pct": 73.3
+      },
+      "49": {
+        "requested": 21,
+        "started": 20,
+        "unmatched": 1,
+        "collection_attempts": 16,
+        "effective_collections": 12,
+        "archived_reports": 12,
+        "startup_rate_pct": 95.2,
+        "effective_collection_rate_pct": 75.0,
+        "report_archive_rate_pct": 75.0
+      }
+    }
+  },
+  "recovery_dispatches": [],
+  "seven_issue_review": {
+    "schema_version": 1,
+    "issue": "2026345",
+    "updated_at": "2026-12-12T07:12:05.043111+00:00",
+    "issues": {
+      "2026339": {
+        "beijing_date": "2026-12-05",
+        "models": {
+          "118": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              47517388057
+            ],
+            "verified_runs": [
+              47517388057
+            ],
+            "failures": [],
+            "manual_requests": 1
+          },
+          "49": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              47517388286
+            ],
+            "verified_runs": [
+              47517388286
+            ],
+            "failures": [],
+            "manual_requests": 1
+          }
+        },
+        "recovery_dispatches": []
+      },
+      "2026340": {
+        "beijing_date": "2026-12-06",
+        "models": {
+          "118": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              47646866883
+            ],
+            "verified_runs": [
+              47646866883
+            ],
+            "failures": [],
+            "manual_requests": 1
+          },
+          "49": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              47646866675
+            ],
+            "verified_runs": [
+              47646866675
+            ],
+            "failures": [],
+            "manual_requests": 1
+          }
+        },
+        "recovery_dispatches": []
+      },
+      "2026341": {
+        "beijing_date": "2026-12-07",
+        "models": {
+          "118": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              47815725153
+            ],
+            "verified_runs": [
+              47815725153
+            ],
+            "failures": [],
+            "manual_requests": 1
+          },
+          "49": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              47815725158
+            ],
+            "verified_runs": [
+              47815725158
+            ],
+            "failures": [],
+            "manual_requests": 1
+          }
+        },
+        "recovery_dispatches": []
+      },
+      "2026342": {
+        "beijing_date": "2026-12-08",
+        "models": {
+          "118": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              48055323762
+            ],
+            "verified_runs": [
+              48055323762
+            ],
+            "failures": [],
+            "manual_requests": 1
+          },
+          "49": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              48055324194
+            ],
+            "verified_runs": [
+              48055324194
+            ],
+            "failures": [],
+            "manual_requests": 1
+          }
+        },
+        "recovery_dispatches": []
+      },
+      "2026343": {
+        "beijing_date": "2026-12-09",
+        "models": {
+          "118": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              48297219153
+            ],
+            "verified_runs": [
+              48297219153
+            ],
+            "failures": [],
+            "manual_requests": 1
+          },
+          "49": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              48297217951
+            ],
+            "verified_runs": [
+              48297217951
+            ],
+            "failures": [],
+            "manual_requests": 1
+          }
+        },
+        "recovery_dispatches": []
+      },
+      "2026344": {
+        "beijing_date": "2026-12-10",
+        "models": {
+          "118": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              48541183147
+            ],
+            "verified_runs": [
+              48541183147
+            ],
+            "failures": [],
+            "manual_requests": 1
+          },
+          "49": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              48541183150
+            ],
+            "verified_runs": [
+              48541183150
+            ],
+            "failures": [],
+            "manual_requests": 1
+          }
+        },
+        "recovery_dispatches": []
+      },
+      "2026345": {
+        "beijing_date": "2026-12-11",
+        "models": {
+          "118": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              48778387286
+            ],
+            "verified_runs": [
+              48778387286
+            ],
+            "failures": [],
+            "manual_requests": 1
+          },
+          "49": {
+            "started": true,
+            "collected": true,
+            "draft_saved": true,
+            "settled": true,
+            "synced": true,
+            "started_runs": [
+              48778387386
+            ],
+            "verified_runs": [
+              48778387386
+            ],
+            "failures": [],
+            "manual_requests": 1
+          }
+        },
+        "recovery_dispatches": []
+      }
+    },
+    "models": {
+      "118": {
+        "observed_issues": 7,
+        "milestones": {
+          "started": 7,
+          "collected": 7,
+          "draft_saved": 7,
+          "settled": 7,
+          "synced": 7
+        },
+        "rates_pct": {
+          "started": 100.0,
+          "collected": 100.0,
+          "draft_saved": 100.0,
+          "settled": 100.0,
+          "synced": 100.0
+        },
+        "manual_requests": 7
+      },
+      "49": {
+        "observed_issues": 7,
+        "milestones": {
+          "started": 7,
+          "collected": 7,
+          "draft_saved": 7,
+          "settled": 7,
+          "synced": 7
+        },
+        "rates_pct": {
+          "started": 100.0,
+          "collected": 100.0,
+          "draft_saved": 100.0,
+          "settled": 100.0,
+          "synced": 100.0
+        },
+        "manual_requests": 7
+      }
+    },
+    "expected_beijing_dates": [
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+    ],
+    "recovery_dispatches": 0,
+    "passed": true
+  },
+  "current_check_findings": [
+    "manual_verified_rate_below_80_pct"
+  ],
+  "findings": [
+    "manual_verified_rate_below_80_pct"
+  ],
+  "notes": "Probe only checks HTTP shell, not actual DOM parsing; reliability counts only completed verified parent workflows. Scheduled runs may dispatch existing guarded recovery workflows."
+}
