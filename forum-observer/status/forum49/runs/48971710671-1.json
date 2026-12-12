@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026346",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "48971710671",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
-  "updated_at": "2026-12-12T12:06:09.957302+00:00",
+  "updated_at": "2026-12-12T12:07:14.747760+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 19,
+  "valid_authors": 19,
+  "successful_post_opens": 90,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 139,
+      "attempted": 91,
+      "opened": 90,
+      "extracted": 90,
+      "completed": 90
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 816,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 90,
+  "article_details_completed": 90,
+  "last_verified_post": {
+    "author": "沙场湫点兵",
+    "url": "https://49217.com/#/corpusdetail?id=43179257&type=3",
+    "verified_at": "2026-12-12T12:07:14.306351+00:00",
+    "text_length": 819,
+    "text_sha256": "2acf7f1e0d1d2716e0a2bb44d535a3e749c9b1d7863771fcb7ffce07c98cf4c7"
+  },
+  "last_attempted_post": {
+    "author": "树大招风",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43179215&type=3",
+    "attempt_index": 91
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 196",
-  "progress_updated_at": "2026-12-12T12:06:09.632432+00:00",
+  "raw_count": 90,
+  "stage": "detail: 树大招风 {平特１肖}单双中特★创造永恒！",
+  "progress_updated_at": "2026-12-12T12:07:14.435031+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
