@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710671",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
+  "updated_at": "2026-12-12T12:18:04.142195+00:00",
+  "error": null,
+  "valid_materials": 176,
+  "valid_authors": 176,
+  "successful_post_opens": 777,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 639,
+      "opened": 638,
+      "extracted": 638,
+      "completed": 638
+    }
+  },
+  "article_texts_extracted": 777,
+  "article_details_completed": 777,
+  "last_verified_post": {
+    "author": "往复春秋",
+    "url": "https://49217.com/#/corpusdetail?id=43178344&type=3",
+    "verified_at": "2026-12-12T12:18:03.406676+00:00",
+    "text_length": 46,
+    "text_sha256": "268a87c31b405b1a18781f7492c44879747070c35d91b95fb948b4629efb7fc0"
+  },
+  "last_attempted_post": {
+    "author": "等天亮",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43178343&type=3",
+    "attempt_index": 778
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 777,
+  "stage": "detail: 等天亮 独家四肖 与众不同版",
+  "progress_updated_at": "2026-12-12T12:18:04.080957+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
