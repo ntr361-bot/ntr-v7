@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710671",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
+  "updated_at": "2026-12-12T12:19:09.146071+00:00",
+  "error": null,
+  "valid_materials": 182,
+  "valid_authors": 182,
+  "successful_post_opens": 830,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 692,
+      "opened": 691,
+      "extracted": 691,
+      "completed": 691
+    }
+  },
+  "article_texts_extracted": 830,
+  "article_details_completed": 830,
+  "last_verified_post": {
+    "author": "来去皆江湖",
+    "url": "https://49217.com/#/corpusdetail?id=43178283&type=3",
+    "verified_at": "2026-12-12T12:19:07.592057+00:00",
+    "text_length": 69,
+    "text_sha256": "414857acb0aa1955a95e1d04673e4ad545881b8ea8cc7cba9a899e9c6166f415"
+  },
+  "last_attempted_post": {
+    "author": "淩望夜空",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43178282&type=3",
+    "attempt_index": 831
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 830,
+  "stage": "detail: 淩望夜空 8肖",
+  "progress_updated_at": "2026-12-12T12:19:08.289391+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
