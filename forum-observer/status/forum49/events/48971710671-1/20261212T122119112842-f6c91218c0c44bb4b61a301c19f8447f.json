@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710671",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
+  "updated_at": "2026-12-12T12:21:19.112842+00:00",
+  "error": null,
+  "valid_materials": 191,
+  "valid_authors": 191,
+  "successful_post_opens": 934,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 796,
+      "opened": 795,
+      "extracted": 795,
+      "completed": 795
+    }
+  },
+  "article_texts_extracted": 934,
+  "article_details_completed": 934,
+  "last_verified_post": {
+    "author": "假快樂",
+    "url": "https://49217.com/#/corpusdetail?id=43178062&type=3",
+    "verified_at": "2026-12-12T12:21:17.826812+00:00",
+    "text_length": 97,
+    "text_sha256": "277a3354300a345ae01dfbb0565581a8ac7c88793ea7be831c8aa0da80d103cd"
+  },
+  "last_attempted_post": {
+    "author": "纵横甲",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43178061&type=3",
+    "attempt_index": 935
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 934,
+  "stage": "detail: 纵横甲 〔五尾〕谢谢大家支持，兄弟们",
+  "progress_updated_at": "2026-12-12T12:21:18.564232+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
