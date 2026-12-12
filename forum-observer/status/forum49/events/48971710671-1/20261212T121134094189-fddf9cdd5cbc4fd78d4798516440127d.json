@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710671",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
+  "updated_at": "2026-12-12T12:11:34.094189+00:00",
+  "error": null,
+  "valid_materials": 100,
+  "valid_authors": 100,
+  "successful_post_opens": 416,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 278,
+      "opened": 277,
+      "extracted": 277,
+      "completed": 277
+    }
+  },
+  "article_texts_extracted": 416,
+  "article_details_completed": 416,
+  "last_verified_post": {
+    "author": "胜意随风吹",
+    "url": "https://49217.com/#/corpusdetail?id=43180167&type=3",
+    "verified_at": "2026-12-12T12:11:33.062479+00:00",
+    "text_length": 31,
+    "text_sha256": "0e227f2799181e20216f5bfee26dbedad144f9f15c564cf245e04eba87aab0f5"
+  },
+  "last_attempted_post": {
+    "author": "专搞平",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43180168&type=3",
+    "attempt_index": 417
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 416,
+  "stage": "detail: 专搞平 346期平特肖，计划投40期了平特一直盈利",
+  "progress_updated_at": "2026-12-12T12:11:33.475636+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
