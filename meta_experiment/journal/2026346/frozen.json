@@ -1,0 +1,528 @@
+{
+  "issue": 2026346,
+  "version": "meta-2-dual-2040",
+  "top6": "鸡狗猪蛇虎鼠",
+  "strategy": "mixed",
+  "models": {
+    "v65-all": {
+      "top6": "龙鼠羊马蛇牛",
+      "history": {
+        "5": {
+          "n": 5,
+          "hits": 1,
+          "positive": 0.2,
+          "reverse": 0.8
+        },
+        "10": {
+          "n": 10,
+          "hits": 3,
+          "positive": 0.3,
+          "reverse": 0.7
+        },
+        "20": {
+          "n": 20,
+          "hits": 7,
+          "positive": 0.35,
+          "reverse": 0.65
+        },
+        "30": {
+          "n": 30,
+          "hits": 14,
+          "positive": 0.4666666666666667,
+          "reverse": 0.5333333333333333
+        },
+        "50": {
+          "n": 50,
+          "hits": 25,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "100": {
+          "n": 100,
+          "hits": 41,
+          "positive": 0.41,
+          "reverse": 0.59
+        },
+        "all": {
+          "n": 122,
+          "hits": 51,
+          "positive": 0.4180327868852459,
+          "reverse": 0.5819672131147541
+        },
+        "current_run": [
+          0,
+          3
+        ],
+        "max_misses": 7,
+        "trend10": -0.10000000000000003
+      }
+    },
+    "v7": {
+      "top6": "虎猴狗猪蛇鼠",
+      "history": {
+        "5": {
+          "n": 5,
+          "hits": 2,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "10": {
+          "n": 10,
+          "hits": 5,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "20": {
+          "n": 20,
+          "hits": 12,
+          "positive": 0.6,
+          "reverse": 0.4
+        },
+        "30": {
+          "n": 30,
+          "hits": 15,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "50": {
+          "n": 50,
+          "hits": 26,
+          "positive": 0.52,
+          "reverse": 0.48
+        },
+        "100": {
+          "n": 100,
+          "hits": 54,
+          "positive": 0.54,
+          "reverse": 0.46
+        },
+        "all": {
+          "n": 110,
+          "hits": 60,
+          "positive": 0.5454545454545454,
+          "reverse": 0.45454545454545453
+        },
+        "current_run": [
+          0,
+          2
+        ],
+        "max_misses": 5,
+        "trend10": -0.19999999999999996
+      }
+    },
+    "v7-auto": {
+      "top6": "蛇马虎狗猴牛",
+      "history": {
+        "5": {
+          "n": 5,
+          "hits": 2,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "10": {
+          "n": 10,
+          "hits": 6,
+          "positive": 0.6,
+          "reverse": 0.4
+        },
+        "20": {
+          "n": 20,
+          "hits": 11,
+          "positive": 0.55,
+          "reverse": 0.45
+        },
+        "30": {
+          "n": 30,
+          "hits": 18,
+          "positive": 0.6,
+          "reverse": 0.4
+        },
+        "50": {
+          "n": 50,
+          "hits": 28,
+          "positive": 0.56,
+          "reverse": 0.44
+        },
+        "100": {
+          "n": 100,
+          "hits": 49,
+          "positive": 0.49,
+          "reverse": 0.51
+        },
+        "all": {
+          "n": 113,
+          "hits": 52,
+          "positive": 0.46017699115044247,
+          "reverse": 0.5398230088495575
+        },
+        "current_run": [
+          0,
+          3
+        ],
+        "max_misses": 5,
+        "trend10": 0.09999999999999998
+      }
+    },
+    "comprehensive": {
+      "top6": "鼠蛇龙猴狗猪",
+      "history": {
+        "5": {
+          "n": 5,
+          "hits": 1,
+          "positive": 0.2,
+          "reverse": 0.8
+        },
+        "10": {
+          "n": 10,
+          "hits": 3,
+          "positive": 0.3,
+          "reverse": 0.7
+        },
+        "20": {
+          "n": 20,
+          "hits": 7,
+          "positive": 0.35,
+          "reverse": 0.65
+        },
+        "30": {
+          "n": 30,
+          "hits": 13,
+          "positive": 0.43333333333333335,
+          "reverse": 0.5666666666666667
+        },
+        "50": {
+          "n": 50,
+          "hits": 20,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "100": {
+          "n": 100,
+          "hits": 37,
+          "positive": 0.37,
+          "reverse": 0.63
+        },
+        "all": {
+          "n": 139,
+          "hits": 60,
+          "positive": 0.4316546762589928,
+          "reverse": 0.5683453237410072
+        },
+        "current_run": [
+          0,
+          3
+        ],
+        "max_misses": 12,
+        "trend10": -0.10000000000000003
+      }
+    },
+    "forum-observer": {
+      "top6": "蛇猪鸡狗鼠龙",
+      "history": {
+        "5": {
+          "n": 5,
+          "hits": 5,
+          "positive": 1.0,
+          "reverse": 0.0
+        },
+        "10": {
+          "n": 10,
+          "hits": 8,
+          "positive": 0.8,
+          "reverse": 0.2
+        },
+        "20": {
+          "n": 17,
+          "hits": 12,
+          "positive": 0.7058823529411765,
+          "reverse": 0.29411764705882354
+        },
+        "30": {
+          "n": 17,
+          "hits": 12,
+          "positive": 0.7058823529411765,
+          "reverse": 0.29411764705882354
+        },
+        "50": {
+          "n": 17,
+          "hits": 12,
+          "positive": 0.7058823529411765,
+          "reverse": 0.29411764705882354
+        },
+        "100": {
+          "n": 17,
+          "hits": 12,
+          "positive": 0.7058823529411765,
+          "reverse": 0.29411764705882354
+        },
+        "all": {
+          "n": 17,
+          "hits": 12,
+          "positive": 0.7058823529411765,
+          "reverse": 0.29411764705882354
+        },
+        "current_run": [
+          1,
+          6
+        ],
+        "max_misses": 1,
+        "trend10": null
+      }
+    },
+    "forum49": {
+      "top6": "鼠虎猪狗牛兔",
+      "history": {
+        "5": {
+          "n": 5,
+          "hits": 2,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "10": {
+          "n": 10,
+          "hits": 5,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "20": {
+          "n": 12,
+          "hits": 6,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "30": {
+          "n": 12,
+          "hits": 6,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "50": {
+          "n": 12,
+          "hits": 6,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "100": {
+          "n": 12,
+          "hits": 6,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "all": {
+          "n": 12,
+          "hits": 6,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "current_run": [
+          1,
+          1
+        ],
+        "max_misses": 3,
+        "trend10": null
+      }
+    }
+  },
+  "pairwise": {
+    "comprehensive|forum-observer": {
+      "n": 17,
+      "phi": 0.015430334996209192,
+      "overlap": 0.8333333333333334
+    },
+    "comprehensive|forum49": {
+      "n": 12,
+      "phi": 0.1690308509457033,
+      "overlap": 0.5
+    },
+    "comprehensive|v65-all": {
+      "n": 30,
+      "phi": 0.39551460591314075,
+      "overlap": 0.5
+    },
+    "comprehensive|v7": {
+      "n": 30,
+      "phi": 0.06726727939963124,
+      "overlap": 0.8333333333333334
+    },
+    "comprehensive|v7-auto": {
+      "n": 30,
+      "phi": 0.30207927000959933,
+      "overlap": 0.5
+    },
+    "forum-observer|forum49": {
+      "n": 12,
+      "phi": 0.19245008972987526,
+      "overlap": 0.5
+    },
+    "forum-observer|v65-all": {
+      "n": 17,
+      "phi": 0.13333333333333333,
+      "overlap": 0.5
+    },
+    "forum-observer|v7": {
+      "n": 17,
+      "phi": 0.5092010548749033,
+      "overlap": 0.6666666666666666
+    },
+    "forum-observer|v7-auto": {
+      "n": 17,
+      "phi": -0.015430334996209192,
+      "overlap": 0.3333333333333333
+    },
+    "forum49|v65-all": {
+      "n": 12,
+      "phi": 0.3535533905932738,
+      "overlap": 0.3333333333333333
+    },
+    "forum49|v7": {
+      "n": 12,
+      "phi": 0.50709255283711,
+      "overlap": 0.6666666666666666
+    },
+    "forum49|v7-auto": {
+      "n": 12,
+      "phi": 0.50709255283711,
+      "overlap": 0.5
+    },
+    "v65-all|v7": {
+      "n": 30,
+      "phi": -0.2672612419124244,
+      "overlap": 0.3333333333333333
+    },
+    "v65-all|v7-auto": {
+      "n": 30,
+      "phi": -0.05455447255899809,
+      "overlap": 0.5
+    },
+    "v7|v7-auto": {
+      "n": 30,
+      "phi": 0.13608276348795434,
+      "overlap": 0.6666666666666666
+    }
+  },
+  "lower_bounds": {
+    "v65-all/1": 0.3023212722412823,
+    "v65-all/-1": 0.36142013281525043,
+    "comprehensive/1": 0.27377237430615114,
+    "comprehensive/-1": 0.39197009545408734,
+    "v7/1": 0.3315385122717376,
+    "v7/-1": 0.3315385122717376,
+    "v7-auto/1": 0.42320052498273836,
+    "v7-auto/-1": 0.24590394326083398,
+    "forum-observer/1": 0.468664666737861,
+    "forum-observer/-1": 0.13279793865556405,
+    "forum49/1": 0.2537781703934222,
+    "forum49/-1": 0.2537781703934222,
+    "combine/1": 0.27377237430615114,
+    "combine/-1": 0.27377237430615114,
+    "mixed": 0.42320052498273836
+  },
+  "candidate_samples": {
+    "v65-all/1": 30,
+    "v65-all/-1": 30,
+    "comprehensive/1": 30,
+    "comprehensive/-1": 30,
+    "v7/1": 30,
+    "v7/-1": 30,
+    "v7-auto/1": 30,
+    "v7-auto/-1": 30,
+    "forum-observer/1": 17,
+    "forum-observer/-1": 17,
+    "forum49/1": 12,
+    "forum49/-1": 12,
+    "combine/1": 30,
+    "combine/-1": 30,
+    "mixed": 30
+  },
+  "basis": "双轨独立候选池；确定性基线为最近30次样本外Wilson下界；Codex可在合法候选内独立选择",
+  "evidence": "证据不足，实验观察",
+  "schema_version": 2,
+  "tracks": {
+    "model": {
+      "strategy": "forum-observer/1",
+      "model": "forum-observer",
+      "direction": "正",
+      "top6": "鸡龙鼠蛇狗猪",
+      "original_top6": "蛇猪鸡狗鼠龙",
+      "basis": "单模型正反向候选独立选择",
+      "lower_bound": 0.468664666737861,
+      "samples": 17,
+      "candidate_count": 12
+    },
+    "meta": {
+      "strategy": "mixed",
+      "top6": "鸡狗猪蛇虎鼠",
+      "basis": "多模型综合候选独立选择",
+      "lower_bound": 0.42320052498273836,
+      "samples": 30,
+      "sources": {
+        "v65-all": {
+          "direction": "反",
+          "weight": 0.21435186923272395,
+          "original_top6": "龙鼠羊马蛇牛",
+          "voted_top6": "虎兔猴鸡狗猪"
+        },
+        "comprehensive": {
+          "direction": "反",
+          "weight": 0.25377058083722154,
+          "original_top6": "鼠蛇龙猴狗猪",
+          "voted_top6": "牛虎兔马羊鸡"
+        },
+        "v7": {
+          "direction": "正",
+          "weight": 0.020699819531450534,
+          "original_top6": "虎猴狗猪蛇鼠",
+          "voted_top6": "虎猴狗猪蛇鼠"
+        },
+        "v7-auto": {
+          "direction": "正",
+          "weight": 0.039378543247268034,
+          "original_top6": "蛇马虎狗猴牛",
+          "voted_top6": "蛇马虎狗猴牛"
+        },
+        "forum-observer": {
+          "direction": "正",
+          "weight": 0.4519291804029986,
+          "original_top6": "蛇猪鸡狗鼠龙",
+          "voted_top6": "蛇猪鸡狗鼠龙"
+        },
+        "forum49": {
+          "direction": "反",
+          "weight": 0.019870006748337284,
+          "original_top6": "鼠虎猪狗牛兔",
+          "voted_top6": "龙蛇马羊猴鸡"
+        }
+      },
+      "zodiac_scores": {
+        "鼠": 0.4726289999344491,
+        "牛": 0.29314912408448957,
+        "虎": 0.528200812848664,
+        "兔": 0.4681224500699455,
+        "龙": 0.4717991871513359,
+        "蛇": 0.5318775499300544,
+        "马": 0.31301913083282684,
+        "羊": 0.2736405875855588,
+        "猴": 0.2943002387597798,
+        "鸡": 0.9399216372212814,
+        "狗": 0.7263594124144411,
+        "猪": 0.6869808691671732
+      },
+      "candidate_count": 3
+    }
+  },
+  "codex": {
+    "state": "disabled",
+    "reason": "Codex未启用"
+  },
+  "baseline": {
+    "model_strategy": "forum-observer/1",
+    "meta_strategy": "mixed"
+  },
+  "policy_version": "research-2-dual",
+  "source_commit": "970a89f07983026465127ba45922399b30a7d972",
+  "input_cutoff": "2026-12-12T12:31:09+00:00",
+  "input_snapshot_mode": "at-start-v1",
+  "missing_at_cutoff": [],
+  "generated_at": "2026-12-12T20:31:11.230023+08:00",
+  "frozen_at": "2026-12-12T20:31:11.566736+08:00"
+}
