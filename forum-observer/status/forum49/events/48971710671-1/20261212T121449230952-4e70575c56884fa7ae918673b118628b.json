@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710671",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
+  "updated_at": "2026-12-12T12:14:49.230952+00:00",
+  "error": null,
+  "valid_materials": 137,
+  "valid_authors": 137,
+  "successful_post_opens": 609,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 471,
+      "opened": 470,
+      "extracted": 470,
+      "completed": 470
+    }
+  },
+  "article_texts_extracted": 609,
+  "article_details_completed": 609,
+  "last_verified_post": {
+    "author": "压力太大",
+    "url": "https://49217.com/#/corpusdetail?id=43174803&type=3",
+    "verified_at": "2026-12-12T12:14:48.577065+00:00",
+    "text_length": 10106,
+    "text_sha256": "b16fd266b413f9831dfd6d9dc93a2a2a948ea3eade2b82ed9b310931e738f8c1"
+  },
+  "last_attempted_post": {
+    "author": "沐子眠",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43179256&type=3",
+    "attempt_index": 610
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 609,
+  "stage": "detail: 沐子眠 个人浅见，不喜勿喷🙏🙏🙏",
+  "progress_updated_at": "2026-12-12T12:14:49.150536+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
