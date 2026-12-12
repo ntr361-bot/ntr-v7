@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710671",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
+  "updated_at": "2026-12-12T12:16:59.086584+00:00",
+  "error": null,
+  "valid_materials": 171,
+  "valid_authors": 171,
+  "successful_post_opens": 723,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 584,
+      "opened": 584,
+      "extracted": 584,
+      "completed": 584
+    }
+  },
+  "article_texts_extracted": 723,
+  "article_details_completed": 723,
+  "last_verified_post": {
+    "author": "不想吃鱼的猫",
+    "url": "https://49217.com/#/corpusdetail?id=43177378&type=3",
+    "verified_at": "2026-12-12T12:16:58.649991+00:00",
+    "text_length": 27,
+    "text_sha256": "d02868d4ea2f0bfb5afadbaafb0e69784a491797ba4d447cd5d91a6e8423f4c2"
+  },
+  "last_attempted_post": {
+    "author": "不想吃鱼的猫",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43177378&type=3",
+    "attempt_index": 723
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 723,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-12T12:16:58.965092+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
