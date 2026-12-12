@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710655",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710655",
+  "updated_at": "2026-12-12T12:04:58.350862+00:00",
+  "error": null,
+  "valid_materials": 26,
+  "valid_authors": 26,
+  "successful_post_opens": 129,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 69,
+      "opened": 68,
+      "extracted": 68,
+      "completed": 68
+    }
+  },
+  "article_texts_extracted": 129,
+  "article_details_completed": 129,
+  "last_verified_post": {
+    "author": "广西六叔公",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11446888&type=3",
+    "verified_at": "2026-12-12T12:04:57.892874+00:00",
+    "text_length": 100,
+    "text_sha256": "b2027a345f60fbebf21847a6c1618d3ea3506056b55b9e2dbedcec13e4033edb"
+  },
+  "last_attempted_post": {
+    "author": "一代肖王救心",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11446861&type=3",
+    "attempt_index": 130
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:04:11.962242+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 129,
+  "stage": "detail: 一代肖王救心 今天下午",
+  "progress_updated_at": "2026-12-12T12:04:58.093148+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
