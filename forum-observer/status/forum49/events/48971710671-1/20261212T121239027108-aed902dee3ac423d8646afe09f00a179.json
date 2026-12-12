@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026346",
+  "state": "collecting_effectively",
+  "run_id": "48971710671",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
+  "updated_at": "2026-12-12T12:12:39.027108+00:00",
+  "error": null,
+  "valid_materials": 113,
+  "valid_authors": 113,
+  "successful_post_opens": 484,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 346,
+      "opened": 345,
+      "extracted": 345,
+      "completed": 345
+    }
+  },
+  "article_texts_extracted": 484,
+  "article_details_completed": 484,
+  "last_verified_post": {
+    "author": "向三爺",
+    "url": "https://49217.com/#/corpusdetail?id=43180005&type=3",
+    "verified_at": "2026-12-12T12:12:38.114105+00:00",
+    "text_length": 393,
+    "text_sha256": "0ca0e0126a667963c3fb6c432f1622bda3e1a02a5cde9e790c1978ab0390d3c7"
+  },
+  "last_attempted_post": {
+    "author": "廖哥澳彩",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43180023&type=3",
+    "attempt_index": 485
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 484,
+  "stage": "detail: 廖哥澳彩 346期",
+  "progress_updated_at": "2026-12-12T12:12:38.576641+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
