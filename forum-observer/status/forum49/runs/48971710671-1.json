@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/48971710671",
-  "updated_at": "2026-12-12T12:07:14.747760+00:00",
+  "updated_at": "2026-12-12T12:08:19.564762+00:00",
   "error": null,
-  "valid_materials": 19,
-  "valid_authors": 19,
-  "successful_post_opens": 90,
+  "valid_materials": 43,
+  "valid_authors": 43,
+  "successful_post_opens": 184,
   "article_details": {
     "featured": {
       "queued": 139,
-      "attempted": 91,
-      "opened": 90,
-      "extracted": 90,
-      "completed": 90
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
     },
     "ordinary": {
       "queued": 816,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 45,
+      "opened": 45,
+      "extracted": 45,
+      "completed": 45
     }
   },
-  "article_texts_extracted": 90,
-  "article_details_completed": 90,
+  "article_texts_extracted": 184,
+  "article_details_completed": 184,
   "last_verified_post": {
-    "author": "沙场湫点兵",
-    "url": "https://49217.com/#/corpusdetail?id=43179257&type=3",
-    "verified_at": "2026-12-12T12:07:14.306351+00:00",
-    "text_length": 819,
-    "text_sha256": "2acf7f1e0d1d2716e0a2bb44d535a3e749c9b1d7863771fcb7ffce07c98cf4c7"
+    "author": "阿源源",
+    "url": "https://49217.com/#/corpusdetail?id=43180786&type=3",
+    "verified_at": "2026-12-12T12:08:19.438657+00:00",
+    "text_length": 77,
+    "text_sha256": "55b03e86cef6ad8bbbafd46ad4e1df6fcc9b18bf99431c32f7a85a417c68c69b"
   },
   "last_attempted_post": {
-    "author": "树大招风",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43179215&type=3",
-    "attempt_index": 91
+    "author": "阿源源",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43180786&type=3",
+    "attempt_index": 184
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-12T12:07:47.136817+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 90,
-  "stage": "detail: 树大招风 {平特１肖}单双中特★创造永恒！",
-  "progress_updated_at": "2026-12-12T12:07:14.435031+00:00",
+  "raw_count": 184,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-12T12:08:19.547447+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
