@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937886",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937886",
+  "updated_at": "2026-12-13T12:22:18.306943+00:00",
+  "error": null,
+  "valid_materials": 208,
+  "valid_authors": 208,
+  "successful_post_opens": 929,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 780,
+      "opened": 779,
+      "extracted": 779,
+      "completed": 779
+    }
+  },
+  "article_texts_extracted": 929,
+  "article_details_completed": 929,
+  "last_verified_post": {
+    "author": "萃取液",
+    "url": "https://49217.com/#/corpusdetail?id=43183122&type=3",
+    "verified_at": "2026-12-13T12:22:17.226232+00:00",
+    "text_length": 42,
+    "text_sha256": "c2385b36e224aef07646db734324b586761d4b24c15348cb21638f95c04f2db0"
+  },
+  "last_attempted_post": {
+    "author": "舟游戏",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43183121&type=3",
+    "attempt_index": 930
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:08:23.499418+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 929,
+  "stage": "detail: 舟游戏 3肖",
+  "progress_updated_at": "2026-12-13T12:22:18.080940+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
