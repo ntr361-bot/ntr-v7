@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937886",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937886",
+  "updated_at": "2026-12-13T12:19:04.261922+00:00",
+  "error": null,
+  "valid_materials": 169,
+  "valid_authors": 169,
+  "successful_post_opens": 783,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 634,
+      "opened": 633,
+      "extracted": 633,
+      "completed": 633
+    }
+  },
+  "article_texts_extracted": 783,
+  "article_details_completed": 783,
+  "last_verified_post": {
+    "author": "信缘天一合",
+    "url": "https://49217.com/#/corpusdetail?id=43186713&type=3",
+    "verified_at": "2026-12-13T12:19:03.031326+00:00",
+    "text_length": 4,
+    "text_sha256": "680c4c710a1d5159e19b3222887c111386b97a2552849b695110831896235036"
+  },
+  "last_attempted_post": {
+    "author": "阿一森",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43186719&type=3",
+    "attempt_index": 784
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:08:23.499418+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 783,
+  "stage": "detail: 阿一森 347",
+  "progress_updated_at": "2026-12-13T12:19:03.745932+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
