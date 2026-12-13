@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937886",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937886",
+  "updated_at": "2026-12-13T12:10:27.272092+00:00",
+  "error": null,
+  "valid_materials": 70,
+  "valid_authors": 70,
+  "successful_post_opens": 303,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 154,
+      "opened": 153,
+      "extracted": 153,
+      "completed": 153
+    }
+  },
+  "article_texts_extracted": 303,
+  "article_details_completed": 303,
+  "last_verified_post": {
+    "author": "大佬爷",
+    "url": "https://49217.com/#/corpusdetail?id=43181209&type=3",
+    "verified_at": "2026-12-13T12:10:26.839542+00:00",
+    "text_length": 1368,
+    "text_sha256": "e68b954aa2eadea73a2765af3fc6548e6e4c3ea8f205b13652de2bac6e06cc8a"
+  },
+  "last_attempted_post": {
+    "author": "风舞九天",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43181203&type=3",
+    "attempt_index": 304
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:08:23.499418+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 303,
+  "stage": "detail: 风舞九天 347期：五肖中特 震撼六合。。",
+  "progress_updated_at": "2026-12-13T12:10:27.202285+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
