@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937740",
-  "updated_at": "2026-12-13T12:03:54.671828+00:00",
+  "updated_at": "2026-12-13T12:04:58.687241+00:00",
   "error": null,
-  "valid_materials": 3,
-  "valid_authors": 3,
-  "successful_post_opens": 19,
+  "valid_materials": 23,
+  "valid_authors": 23,
+  "successful_post_opens": 108,
   "article_details": {
     "featured": {
       "queued": 66,
-      "attempted": 20,
-      "opened": 19,
-      "extracted": 19,
-      "completed": 19
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
     },
     "ordinary": {
       "queued": 464,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 43,
+      "opened": 42,
+      "extracted": 42,
+      "completed": 42
     }
   },
-  "article_texts_extracted": 19,
-  "article_details_completed": 19,
+  "article_texts_extracted": 108,
+  "article_details_completed": 108,
   "last_verified_post": {
-    "author": "青瓜心水",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11451154&type=3",
-    "verified_at": "2026-12-13T12:03:54.490623+00:00",
-    "text_length": 44,
-    "text_sha256": "3153b0d1a42fe677e35bbd9b28fa5a6242bcfbc99661b09f5abf828fac784060"
+    "author": "快乐中彩",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11453267&type=3",
+    "verified_at": "2026-12-13T12:04:58.374492+00:00",
+    "text_length": 358,
+    "text_sha256": "2433cd16c2a52408164eeef5e02f93bdad5a28935ee4617f359d017dbc380f6c"
   },
   "last_attempted_post": {
-    "author": "半山秋水客",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11448133&type=3",
-    "attempt_index": 20
+    "author": "铁海无崖",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11453272&type=3",
+    "attempt_index": 109
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:04:28.182376+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 19,
-  "stage": "detail: 半山秋水客 347期",
-  "progress_updated_at": "2026-12-13T12:03:54.526430+00:00",
+  "raw_count": 108,
+  "stage": "detail: 铁海无崖 347",
+  "progress_updated_at": "2026-12-13T12:04:58.601122+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
