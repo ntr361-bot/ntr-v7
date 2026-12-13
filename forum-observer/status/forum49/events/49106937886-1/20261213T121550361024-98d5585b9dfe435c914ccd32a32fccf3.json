@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937886",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937886",
+  "updated_at": "2026-12-13T12:15:50.361024+00:00",
+  "error": null,
+  "valid_materials": 146,
+  "valid_authors": 146,
+  "successful_post_opens": 620,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 470,
+      "opened": 470,
+      "extracted": 470,
+      "completed": 470
+    }
+  },
+  "article_texts_extracted": 620,
+  "article_details_completed": 620,
+  "last_verified_post": {
+    "author": "亿富贵",
+    "url": "https://49217.com/#/corpusdetail?id=43187405&type=3",
+    "verified_at": "2026-12-13T12:15:49.776474+00:00",
+    "text_length": 33,
+    "text_sha256": "e40aa268589d790253624c6b02a3169267dc569f6f5ff0d5c7f8c25ba6a7b854"
+  },
+  "last_attempted_post": {
+    "author": "亿富贵",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43187405&type=3",
+    "attempt_index": 620
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:08:23.499418+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 620,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-13T12:15:50.089909+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
