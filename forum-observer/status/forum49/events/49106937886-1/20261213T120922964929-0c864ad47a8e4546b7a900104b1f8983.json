@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937886",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937886",
+  "updated_at": "2026-12-13T12:09:22.964929+00:00",
+  "error": null,
+  "valid_materials": 57,
+  "valid_authors": 57,
+  "successful_post_opens": 226,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 77,
+      "opened": 76,
+      "extracted": 76,
+      "completed": 76
+    }
+  },
+  "article_texts_extracted": 226,
+  "article_details_completed": 226,
+  "last_verified_post": {
+    "author": "杀庄九肖",
+    "url": "https://49217.com/#/corpusdetail?id=43188609&type=3",
+    "verified_at": "2026-12-13T12:09:22.052962+00:00",
+    "text_length": 44,
+    "text_sha256": "2673c4166b7fd797e0949f839ba8ab81b50f68a0dccf0e5ef9aa728a1f94b01d"
+  },
+  "last_attempted_post": {
+    "author": "杀庄九肖",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43188613&type=3",
+    "attempt_index": 227
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:08:23.499418+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 226,
+  "stage": "detail: 杀庄九肖 第2026347期九肖30码竞猜",
+  "progress_updated_at": "2026-12-13T12:09:22.345905+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
