@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937740",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937740",
+  "updated_at": "2026-12-13T12:11:23.020760+00:00",
+  "error": null,
+  "valid_materials": 84,
+  "valid_authors": 84,
+  "successful_post_opens": 505,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 464,
+      "attempted": 440,
+      "opened": 439,
+      "extracted": 439,
+      "completed": 439
+    }
+  },
+  "article_texts_extracted": 505,
+  "article_details_completed": 505,
+  "last_verified_post": {
+    "author": "王牌杀手",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11447542&type=3",
+    "verified_at": "2026-12-13T12:11:21.438521+00:00",
+    "text_length": 326,
+    "text_sha256": "02858e7220da0865671951c5bbcf68a820964e2354f7fbfb58bd272602e887b5"
+  },
+  "last_attempted_post": {
+    "author": "橙子快跑",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11447796&type=3",
+    "attempt_index": 506
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:04:28.182376+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 505,
+  "stage": "detail: 橙子快跑 观察用！请勿参考",
+  "progress_updated_at": "2026-12-13T12:11:22.221081+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
