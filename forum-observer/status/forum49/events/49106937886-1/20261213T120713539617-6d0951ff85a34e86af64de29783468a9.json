@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937886",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937886",
+  "updated_at": "2026-12-13T12:07:13.539617+00:00",
+  "error": null,
+  "valid_materials": 13,
+  "valid_authors": 13,
+  "successful_post_opens": 39,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 40,
+      "opened": 39,
+      "extracted": 39,
+      "completed": 39
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 39,
+  "article_details_completed": 39,
+  "last_verified_post": {
+    "author": "农夫山泉有点淡",
+    "url": "https://49217.com/#/corpusdetail?id=43181162&type=3",
+    "verified_at": "2026-12-13T12:07:12.946731+00:00",
+    "text_length": 1189,
+    "text_sha256": "87753fb807e0fbd21289f6b44ca50ac842e523a8a8187e172944e639797a7c16"
+  },
+  "last_attempted_post": {
+    "author": "姐姐是高手",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43181416&type=3",
+    "attempt_index": 40
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 39,
+  "stage": "detail: 姐姐是高手 姐姐杀一波（22期错2）",
+  "progress_updated_at": "2026-12-13T12:07:13.003636+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
