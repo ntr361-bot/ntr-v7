@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937886",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937886",
+  "updated_at": "2026-12-13T12:13:41.405763+00:00",
+  "error": null,
+  "valid_materials": 117,
+  "valid_authors": 117,
+  "successful_post_opens": 503,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 354,
+      "opened": 353,
+      "extracted": 353,
+      "completed": 353
+    }
+  },
+  "article_texts_extracted": 503,
+  "article_details_completed": 503,
+  "last_verified_post": {
+    "author": "小童子",
+    "url": "https://49217.com/#/corpusdetail?id=43187527&type=3",
+    "verified_at": "2026-12-13T12:13:40.411966+00:00",
+    "text_length": 50,
+    "text_sha256": "b9a60b50c45f4ec146d1369c291613c6fbb922168c0a10f3a36b0651fb59ba3f"
+  },
+  "last_attempted_post": {
+    "author": "信就点料",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43187532&type=3",
+    "attempt_index": 504
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:08:23.499418+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 503,
+  "stage": "detail: 信就点料 澳料",
+  "progress_updated_at": "2026-12-13T12:13:40.948427+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
