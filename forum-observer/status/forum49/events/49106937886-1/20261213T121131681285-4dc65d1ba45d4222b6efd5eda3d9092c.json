@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026347",
+  "state": "collecting_effectively",
+  "run_id": "49106937886",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49106937886",
+  "updated_at": "2026-12-13T12:11:31.681285+00:00",
+  "error": null,
+  "valid_materials": 91,
+  "valid_authors": 91,
+  "successful_post_opens": 373,
+  "article_details": {
+    "featured": {
+      "queued": 150,
+      "attempted": 150,
+      "opened": 150,
+      "extracted": 150,
+      "completed": 150
+    },
+    "ordinary": {
+      "queued": 806,
+      "attempted": 224,
+      "opened": 223,
+      "extracted": 223,
+      "completed": 223
+    }
+  },
+  "article_texts_extracted": 373,
+  "article_details_completed": 373,
+  "last_verified_post": {
+    "author": "澳门霸道总裁",
+    "url": "https://49217.com/#/corpusdetail?id=43188070&type=3",
+    "verified_at": "2026-12-13T12:11:30.630852+00:00",
+    "text_length": 568,
+    "text_sha256": "0ae42579f2e24a0071f25c14486e6b35221091491f4d841ac4d7fe117201d7d4"
+  },
+  "last_attempted_post": {
+    "author": "东鹏哥",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43188067&type=3",
+    "attempt_index": 374
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-13T12:08:23.499418+00:00",
+      "featured_queued": 150,
+      "featured_attempted": 150,
+      "featured_completed": 150
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 373,
+  "stage": "detail: 东鹏哥 特围18码",
+  "progress_updated_at": "2026-12-13T12:11:31.058000+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
