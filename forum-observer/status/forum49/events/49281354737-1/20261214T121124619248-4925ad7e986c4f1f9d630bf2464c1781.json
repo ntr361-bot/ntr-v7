@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026348",
+  "state": "collecting_effectively",
+  "run_id": "49281354737",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49281354737",
+  "updated_at": "2026-12-14T12:11:24.619248+00:00",
+  "error": null,
+  "valid_materials": 116,
+  "valid_authors": 116,
+  "successful_post_opens": 513,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 377,
+      "opened": 377,
+      "extracted": 377,
+      "completed": 377
+    }
+  },
+  "article_texts_extracted": 513,
+  "article_details_completed": 513,
+  "last_verified_post": {
+    "author": "旺仔小石头",
+    "url": "https://49217.com/#/corpusdetail?id=43193787&type=3",
+    "verified_at": "2026-12-14T12:11:24.345984+00:00",
+    "text_length": 101,
+    "text_sha256": "65943ea892bd826d9febe68d4f878ebda755b8b77d3b06e72cbf156e323589fe"
+  },
+  "last_attempted_post": {
+    "author": "旺仔小石头",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43193787&type=3",
+    "attempt_index": 513
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-14T12:06:46.744650+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 513,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-14T12:11:24.514605+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
