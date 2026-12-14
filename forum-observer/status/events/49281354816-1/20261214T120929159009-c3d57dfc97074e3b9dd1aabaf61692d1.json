@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026348",
+  "state": "collecting_effectively",
+  "run_id": "49281354816",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49281354816",
+  "updated_at": "2026-12-14T12:09:29.159009+00:00",
+  "error": null,
+  "valid_materials": 86,
+  "valid_authors": 86,
+  "successful_post_opens": 500,
+  "article_details": {
+    "featured": {
+      "queued": 62,
+      "attempted": 62,
+      "opened": 62,
+      "extracted": 62,
+      "completed": 62
+    },
+    "ordinary": {
+      "queued": 445,
+      "attempted": 438,
+      "opened": 438,
+      "extracted": 438,
+      "completed": 438
+    }
+  },
+  "article_texts_extracted": 500,
+  "article_details_completed": 500,
+  "last_verified_post": {
+    "author": "男神大神",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11453944&type=3",
+    "verified_at": "2026-12-14T12:09:28.844360+00:00",
+    "text_length": 719,
+    "text_sha256": "10ff3e0a6a2f14ad589d358a14d674757f227a8ab5feaee0e3efc739bef8d964"
+  },
+  "last_attempted_post": {
+    "author": "男神大神",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11453944&type=3",
+    "attempt_index": 500
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-14T12:04:04.891003+00:00",
+      "featured_queued": 62,
+      "featured_attempted": 62,
+      "featured_completed": 62
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 500,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-14T12:09:29.046511+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
