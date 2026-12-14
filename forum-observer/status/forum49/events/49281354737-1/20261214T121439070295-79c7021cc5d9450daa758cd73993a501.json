@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026348",
+  "state": "collecting_effectively",
+  "run_id": "49281354737",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49281354737",
+  "updated_at": "2026-12-14T12:14:39.070295+00:00",
+  "error": null,
+  "valid_materials": 157,
+  "valid_authors": 157,
+  "successful_post_opens": 728,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 816,
+      "attempted": 593,
+      "opened": 592,
+      "extracted": 592,
+      "completed": 592
+    }
+  },
+  "article_texts_extracted": 728,
+  "article_details_completed": 728,
+  "last_verified_post": {
+    "author": "粪小豆",
+    "url": "https://49217.com/#/corpusdetail?id=43193497&type=3",
+    "verified_at": "2026-12-14T12:14:37.965274+00:00",
+    "text_length": 45,
+    "text_sha256": "8b2fe21292f5c4e4e1625c1d726ca9b5e5d5bd0fef7a7e8a901506f2877cd8ed"
+  },
+  "last_attempted_post": {
+    "author": "独单心事",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43193496&type=3",
+    "attempt_index": 729
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-14T12:06:46.744650+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 728,
+  "stage": "detail: 独单心事 世家权威20码(不信不信免费又准）",
+  "progress_updated_at": "2026-12-14T12:14:38.405351+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
