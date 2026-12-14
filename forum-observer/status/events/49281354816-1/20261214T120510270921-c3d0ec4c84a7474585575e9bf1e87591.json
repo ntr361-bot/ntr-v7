@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026348",
+  "state": "collecting_effectively",
+  "run_id": "49281354816",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49281354816",
+  "updated_at": "2026-12-14T12:05:10.270921+00:00",
+  "error": null,
+  "valid_materials": 35,
+  "valid_authors": 35,
+  "successful_post_opens": 165,
+  "article_details": {
+    "featured": {
+      "queued": 62,
+      "attempted": 62,
+      "opened": 62,
+      "extracted": 62,
+      "completed": 62
+    },
+    "ordinary": {
+      "queued": 445,
+      "attempted": 103,
+      "opened": 103,
+      "extracted": 103,
+      "completed": 103
+    }
+  },
+  "article_texts_extracted": 165,
+  "article_details_completed": 165,
+  "last_verified_post": {
+    "author": "湘之印",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11457022&type=3",
+    "verified_at": "2026-12-14T12:05:10.113966+00:00",
+    "text_length": 72,
+    "text_sha256": "a1fc237cf7ca1b5ca23099519a74b089fe00f6296806815f4bf87fdd04109e20"
+  },
+  "last_attempted_post": {
+    "author": "湘之印",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11457022&type=3",
+    "attempt_index": 165
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-14T12:04:04.891003+00:00",
+      "featured_queued": 62,
+      "featured_attempted": 62,
+      "featured_completed": 62
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 165,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-14T12:05:10.198989+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
