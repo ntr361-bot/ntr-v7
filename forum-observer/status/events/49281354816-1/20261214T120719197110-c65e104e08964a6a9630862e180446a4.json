@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026348",
+  "state": "collecting_effectively",
+  "run_id": "49281354816",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49281354816",
+  "updated_at": "2026-12-14T12:07:19.197110+00:00",
+  "error": null,
+  "valid_materials": 64,
+  "valid_authors": 64,
+  "successful_post_opens": 344,
+  "article_details": {
+    "featured": {
+      "queued": 62,
+      "attempted": 62,
+      "opened": 62,
+      "extracted": 62,
+      "completed": 62
+    },
+    "ordinary": {
+      "queued": 445,
+      "attempted": 283,
+      "opened": 282,
+      "extracted": 282,
+      "completed": 282
+    }
+  },
+  "article_texts_extracted": 344,
+  "article_details_completed": 344,
+  "last_verified_post": {
+    "author": "阿斯利康",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11454685&type=3",
+    "verified_at": "2026-12-14T12:07:18.682993+00:00",
+    "text_length": 111,
+    "text_sha256": "b0894ec2014ecafee009ecb83e3614ec6ed09ab6282bc2c22f5d8cfb5b65f304"
+  },
+  "last_attempted_post": {
+    "author": "明朝年间",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11454678&type=3",
+    "attempt_index": 345
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-14T12:04:04.891003+00:00",
+      "featured_queued": 62,
+      "featured_attempted": 62,
+      "featured_completed": 62
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 344,
+  "stage": "detail: 明朝年间 348期:六肖",
+  "progress_updated_at": "2026-12-14T12:07:18.981801+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
