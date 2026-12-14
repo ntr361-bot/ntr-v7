@@ -1,47 +1,63 @@
 {
   "schema_version": 2,
   "issue": "2026348",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "49281354816",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49281354816",
-  "updated_at": "2026-12-14T12:02:59.823580+00:00",
+  "updated_at": "2026-12-14T12:04:05.617435+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 7,
+  "valid_authors": 7,
+  "successful_post_opens": 63,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 62,
+      "attempted": 62,
+      "opened": 62,
+      "extracted": 62,
+      "completed": 62
     },
     "ordinary": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 445,
+      "attempted": 2,
+      "opened": 1,
+      "extracted": 1,
+      "completed": 1
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 63,
+  "article_details_completed": 63,
+  "last_verified_post": {
+    "author": "凉人暖颜凉",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11456552&type=3",
+    "verified_at": "2026-12-14T12:04:05.444820+00:00",
+    "text_length": 954,
+    "text_sha256": "033d0c05ca3cb7ace0d2928a853cea5077380f539ec3085cd740e34c528be443"
+  },
+  "last_attempted_post": {
+    "author": "平云以后",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11455051&type=3",
+    "attempt_index": 64
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-14T12:04:04.891003+00:00",
+      "featured_queued": 62,
+      "featured_attempted": 62,
+      "featured_completed": 62
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 75",
-  "progress_updated_at": "2026-12-14T12:02:59.122578+00:00",
+  "raw_count": 63,
+  "stage": "detail: 平云以后 348期 绝杀一肖 大公开",
+  "progress_updated_at": "2026-12-14T12:04:05.545580+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
