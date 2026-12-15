@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026349",
+  "state": "collecting_effectively",
+  "run_id": "49535137680",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535137680",
+  "updated_at": "2026-12-15T12:05:08.812223+00:00",
+  "error": null,
+  "valid_materials": 23,
+  "valid_authors": 23,
+  "successful_post_opens": 121,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 455,
+      "attempted": 61,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
+    }
+  },
+  "article_texts_extracted": 121,
+  "article_details_completed": 121,
+  "last_verified_post": {
+    "author": "澳門牛总",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11464382&type=3",
+    "verified_at": "2026-12-15T12:05:07.937147+00:00",
+    "text_length": 32,
+    "text_sha256": "fcc8e7bf400ecbdd2f1d57626c8feb7ffda9cba9b419c3c039d248aec427e7e9"
+  },
+  "last_attempted_post": {
+    "author": "小场面",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11464354&type=3",
+    "attempt_index": 122
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:04:18.847823+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 121,
+  "stage": "detail: 小场面 ，",
+  "progress_updated_at": "2026-12-15T12:05:08.280156+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
