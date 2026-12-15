@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026349",
+  "state": "collecting_effectively",
+  "run_id": "49535138000",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535138000",
+  "updated_at": "2026-12-15T12:12:02.978070+00:00",
+  "error": null,
+  "valid_materials": 109,
+  "valid_authors": 109,
+  "successful_post_opens": 461,
+  "article_details": {
+    "featured": {
+      "queued": 167,
+      "attempted": 167,
+      "opened": 167,
+      "extracted": 167,
+      "completed": 167
+    },
+    "ordinary": {
+      "queued": 779,
+      "attempted": 295,
+      "opened": 294,
+      "extracted": 294,
+      "completed": 294
+    }
+  },
+  "article_texts_extracted": 461,
+  "article_details_completed": 461,
+  "last_verified_post": {
+    "author": "内码尔",
+    "url": "https://49217.com/#/corpusdetail?id=43202834&type=3",
+    "verified_at": "2026-12-15T12:12:02.567742+00:00",
+    "text_length": 84,
+    "text_sha256": "3823c7524f1e05530a16ada794e2914882a6ff83aa827776e153fd19f52d8d94"
+  },
+  "last_attempted_post": {
+    "author": "群胜得",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43202830&type=3",
+    "attempt_index": 462
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:08:13.705486+00:00",
+      "featured_queued": 167,
+      "featured_attempted": 167,
+      "featured_completed": 167
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 461,
+  "stage": "detail: 群胜得 力",
+  "progress_updated_at": "2026-12-15T12:12:02.943320+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
