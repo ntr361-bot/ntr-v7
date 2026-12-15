@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026349",
+  "state": "collecting_effectively",
+  "run_id": "49535138000",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535138000",
+  "updated_at": "2026-12-15T12:10:57.630424+00:00",
+  "error": null,
+  "valid_materials": 91,
+  "valid_authors": 91,
+  "successful_post_opens": 385,
+  "article_details": {
+    "featured": {
+      "queued": 167,
+      "attempted": 167,
+      "opened": 167,
+      "extracted": 167,
+      "completed": 167
+    },
+    "ordinary": {
+      "queued": 779,
+      "attempted": 219,
+      "opened": 218,
+      "extracted": 218,
+      "completed": 218
+    }
+  },
+  "article_texts_extracted": 385,
+  "article_details_completed": 385,
+  "last_verified_post": {
+    "author": "钟国仁",
+    "url": "https://49217.com/#/corpusdetail?id=43203091&type=3",
+    "verified_at": "2026-12-15T12:10:57.018514+00:00",
+    "text_length": 78,
+    "text_sha256": "e6fcd2f0d5872c085b4940b6962e956aeb1f9e3c0b9f305b557ba41380d6f998"
+  },
+  "last_attempted_post": {
+    "author": "新满江红",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43203103&type=3",
+    "attempt_index": 386
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:08:13.705486+00:00",
+      "featured_queued": 167,
+      "featured_attempted": 167,
+      "featured_completed": 167
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 385,
+  "stage": "detail: 新满江红 澳349期自用24码",
+  "progress_updated_at": "2026-12-15T12:10:57.341506+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
