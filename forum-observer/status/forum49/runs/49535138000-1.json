@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026349",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "49535138000",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535138000",
-  "updated_at": "2026-12-15T12:20:42.413629+00:00",
+  "updated_at": "2026-12-15T12:20:56.274044+00:00",
   "error": null,
   "valid_materials": 217,
   "valid_authors": 217,
-  "successful_post_opens": 937,
+  "successful_post_opens": 946,
   "article_details": {
     "featured": {
       "queued": 167,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 779,
-      "attempted": 771,
-      "opened": 770,
-      "extracted": 770,
-      "completed": 770
+      "attempted": 779,
+      "opened": 779,
+      "extracted": 779,
+      "completed": 779
     }
   },
-  "article_texts_extracted": 937,
-  "article_details_completed": 937,
+  "article_texts_extracted": 946,
+  "article_details_completed": 946,
   "last_verified_post": {
-    "author": "老闫说码",
-    "url": "https://49217.com/#/corpusdetail?id=43198505&type=3",
-    "verified_at": "2026-12-15T12:20:41.283275+00:00",
-    "text_length": 1402,
-    "text_sha256": "1643330905e78a5d8dfc137dda10cc5fba6557bed79caf524b36edc8d8809f8d"
+    "author": "一望几重烟水",
+    "url": "https://49217.com/#/corpusdetail?id=43198574&type=3",
+    "verified_at": "2026-12-15T12:20:52.847169+00:00",
+    "text_length": 49,
+    "text_sha256": "05520aaed2d82b0f099fa3dafe1c8d588e1b5a4836801d89f239c231c40da17f"
   },
   "last_attempted_post": {
-    "author": "老闫说码",
+    "author": "一望几重烟水",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43198540&type=3",
-    "attempt_index": 938
+    "url": "https://49217.com/#/corpusdetail?id=43198574&type=3",
+    "attempt_index": 946
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 937,
-  "stage": "detail: 老闫说码 澳门单双十肖八尾",
-  "progress_updated_at": "2026-12-15T12:20:42.045212+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 946,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-15T12:20:54.112549+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
