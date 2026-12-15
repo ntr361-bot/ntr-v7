@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026349",
+  "state": "collecting_effectively",
+  "run_id": "49535138000",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535138000",
+  "updated_at": "2026-12-15T12:20:42.413629+00:00",
+  "error": null,
+  "valid_materials": 217,
+  "valid_authors": 217,
+  "successful_post_opens": 937,
+  "article_details": {
+    "featured": {
+      "queued": 167,
+      "attempted": 167,
+      "opened": 167,
+      "extracted": 167,
+      "completed": 167
+    },
+    "ordinary": {
+      "queued": 779,
+      "attempted": 771,
+      "opened": 770,
+      "extracted": 770,
+      "completed": 770
+    }
+  },
+  "article_texts_extracted": 937,
+  "article_details_completed": 937,
+  "last_verified_post": {
+    "author": "老闫说码",
+    "url": "https://49217.com/#/corpusdetail?id=43198505&type=3",
+    "verified_at": "2026-12-15T12:20:41.283275+00:00",
+    "text_length": 1402,
+    "text_sha256": "1643330905e78a5d8dfc137dda10cc5fba6557bed79caf524b36edc8d8809f8d"
+  },
+  "last_attempted_post": {
+    "author": "老闫说码",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43198540&type=3",
+    "attempt_index": 938
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:08:13.705486+00:00",
+      "featured_queued": 167,
+      "featured_attempted": 167,
+      "featured_completed": 167
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 937,
+  "stage": "detail: 老闫说码 澳门单双十肖八尾",
+  "progress_updated_at": "2026-12-15T12:20:42.045212+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
