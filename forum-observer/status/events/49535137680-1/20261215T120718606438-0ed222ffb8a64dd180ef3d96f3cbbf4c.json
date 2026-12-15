@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026349",
+  "state": "collecting_effectively",
+  "run_id": "49535137680",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535137680",
+  "updated_at": "2026-12-15T12:07:18.606438+00:00",
+  "error": null,
+  "valid_materials": 47,
+  "valid_authors": 47,
+  "successful_post_opens": 250,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 455,
+      "attempted": 189,
+      "opened": 189,
+      "extracted": 189,
+      "completed": 189
+    }
+  },
+  "article_texts_extracted": 250,
+  "article_details_completed": 250,
+  "last_verified_post": {
+    "author": "中奖很高",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11461047&type=3",
+    "verified_at": "2026-12-15T12:07:18.235073+00:00",
+    "text_length": 60,
+    "text_sha256": "6597599c5dba323e6c758d2bc987b93daec195cabcacec7232bf04e57db48e78"
+  },
+  "last_attempted_post": {
+    "author": "中奖很高",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11461047&type=3",
+    "attempt_index": 250
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:04:18.847823+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 250,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-15T12:07:18.584096+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
