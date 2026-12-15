@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535137680",
-  "updated_at": "2026-12-15T12:04:04.203228+00:00",
+  "updated_at": "2026-12-15T12:05:08.812223+00:00",
   "error": null,
-  "valid_materials": 4,
-  "valid_authors": 4,
-  "successful_post_opens": 42,
+  "valid_materials": 23,
+  "valid_authors": 23,
+  "successful_post_opens": 121,
   "article_details": {
     "featured": {
       "queued": 61,
-      "attempted": 42,
-      "opened": 42,
-      "extracted": 42,
-      "completed": 42
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
     },
     "ordinary": {
       "queued": 455,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 61,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
     }
   },
-  "article_texts_extracted": 42,
-  "article_details_completed": 42,
+  "article_texts_extracted": 121,
+  "article_details_completed": 121,
   "last_verified_post": {
-    "author": "半场开香槟",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11459754&type=3",
-    "verified_at": "2026-12-15T12:04:03.958521+00:00",
-    "text_length": 70,
-    "text_sha256": "122fa392ac7f6b962aeadba8842c9bc65cb19f6d47bb39eab5e30bddce5d9717"
+    "author": "澳門牛总",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11464382&type=3",
+    "verified_at": "2026-12-15T12:05:07.937147+00:00",
+    "text_length": 32,
+    "text_sha256": "fcc8e7bf400ecbdd2f1d57626c8feb7ffda9cba9b419c3c039d248aec427e7e9"
   },
   "last_attempted_post": {
-    "author": "半场开香槟",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11459754&type=3",
-    "attempt_index": 42
+    "author": "小场面",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11464354&type=3",
+    "attempt_index": 122
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:04:18.847823+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 42,
-  "stage": "detail_complete",
-  "progress_updated_at": "2026-12-15T12:04:04.091089+00:00",
+  "raw_count": 121,
+  "stage": "detail: 小场面 ，",
+  "progress_updated_at": "2026-12-15T12:05:08.280156+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
