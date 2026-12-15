@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535138000",
-  "updated_at": "2026-12-15T12:07:43.298157+00:00",
+  "updated_at": "2026-12-15T12:08:48.397096+00:00",
   "error": null,
-  "valid_materials": 30,
-  "valid_authors": 30,
-  "successful_post_opens": 121,
+  "valid_materials": 53,
+  "valid_authors": 53,
+  "successful_post_opens": 217,
   "article_details": {
     "featured": {
       "queued": 167,
-      "attempted": 122,
-      "opened": 121,
-      "extracted": 121,
-      "completed": 121
+      "attempted": 167,
+      "opened": 167,
+      "extracted": 167,
+      "completed": 167
     },
     "ordinary": {
       "queued": 779,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 50,
+      "opened": 50,
+      "extracted": 50,
+      "completed": 50
     }
   },
-  "article_texts_extracted": 121,
-  "article_details_completed": 121,
+  "article_texts_extracted": 217,
+  "article_details_completed": 217,
   "last_verified_post": {
-    "author": "芳心纵火范",
-    "url": "https://49217.com/#/corpusdetail?id=43201339&type=3",
-    "verified_at": "2026-12-15T12:07:43.128550+00:00",
-    "text_length": 171,
-    "text_sha256": "cbcc8d3a62ed610cddf87f1ddf5d286196533e5fa5586f81084b183ef7f042b8"
+    "author": "遮天荒",
+    "url": "https://49217.com/#/corpusdetail?id=43197147&type=3",
+    "verified_at": "2026-12-15T12:08:48.211085+00:00",
+    "text_length": 628,
+    "text_sha256": "f76b4b24f898f29840154953dad0ec480f8144a444081a748014238f083a162e"
   },
   "last_attempted_post": {
-    "author": "顶级特码",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43201338&type=3",
-    "attempt_index": 122
+    "author": "遮天荒",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43197147&type=3",
+    "attempt_index": 217
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:08:13.705486+00:00",
+      "featured_queued": 167,
+      "featured_attempted": 167,
+      "featured_completed": 167
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 121,
-  "stage": "detail: 顶级特码 【精准20码】实战精英",
-  "progress_updated_at": "2026-12-15T12:07:43.266991+00:00",
+  "raw_count": 217,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-15T12:08:48.311268+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
