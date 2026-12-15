@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026349",
+  "state": "collecting_effectively",
+  "run_id": "49535138000",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535138000",
+  "updated_at": "2026-12-15T12:14:12.016852+00:00",
+  "error": null,
+  "valid_materials": 135,
+  "valid_authors": 135,
+  "successful_post_opens": 600,
+  "article_details": {
+    "featured": {
+      "queued": 167,
+      "attempted": 167,
+      "opened": 167,
+      "extracted": 167,
+      "completed": 167
+    },
+    "ordinary": {
+      "queued": 779,
+      "attempted": 434,
+      "opened": 433,
+      "extracted": 433,
+      "completed": 433
+    }
+  },
+  "article_texts_extracted": 600,
+  "article_details_completed": 600,
+  "last_verified_post": {
+    "author": "普通公仔",
+    "url": "https://49217.com/#/corpusdetail?id=43201806&type=3",
+    "verified_at": "2026-12-15T12:14:11.431082+00:00",
+    "text_length": 1761,
+    "text_sha256": "b749e4bf7e7c8462575a4c4e2b6f5f0dc68440044d8a1597f31667825fbe1845"
+  },
+  "last_attempted_post": {
+    "author": "数据研究华哥",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43201812&type=3",
+    "attempt_index": 601
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:08:13.705486+00:00",
+      "featured_queued": 167,
+      "featured_attempted": 167,
+      "featured_completed": 167
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 600,
+  "stage": "detail: 数据研究华哥 349期（数据统计)💕跟反自由",
+  "progress_updated_at": "2026-12-15T12:14:11.919709+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
