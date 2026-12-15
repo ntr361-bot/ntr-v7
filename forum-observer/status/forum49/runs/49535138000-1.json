@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026349",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "49535138000",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535138000",
-  "updated_at": "2026-12-15T12:05:34.283311+00:00",
+  "updated_at": "2026-12-15T12:06:38.540172+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 1,
+  "valid_authors": 1,
+  "successful_post_opens": 11,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 167,
+      "attempted": 12,
+      "opened": 11,
+      "extracted": 11,
+      "completed": 11
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 779,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 11,
+  "article_details_completed": 11,
+  "last_verified_post": {
+    "author": "南安啊狗大",
+    "url": "https://49217.com/#/corpusdetail?id=43197600&type=3",
+    "verified_at": "2026-12-15T12:06:38.332308+00:00",
+    "text_length": 493,
+    "text_sha256": "4473932f52d8d954e4eeabb337aa10b64c4cfa87e46be8d08bdbe74fe9412581"
+  },
+  "last_attempted_post": {
+    "author": "陈龙稳小号",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43197396&type=3",
+    "attempt_index": 12
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 172",
-  "progress_updated_at": "2026-12-15T12:05:33.604868+00:00",
+  "raw_count": 11,
+  "stage": "detail: 陈龙稳小号 特肖+杀二肖",
+  "progress_updated_at": "2026-12-15T12:06:38.342945+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
