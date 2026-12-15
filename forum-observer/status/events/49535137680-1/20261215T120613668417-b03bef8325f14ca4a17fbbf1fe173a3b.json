@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026349",
+  "state": "collecting_effectively",
+  "run_id": "49535137680",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49535137680",
+  "updated_at": "2026-12-15T12:06:13.668417+00:00",
+  "error": null,
+  "valid_materials": 37,
+  "valid_authors": 37,
+  "successful_post_opens": 193,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 455,
+      "attempted": 133,
+      "opened": 132,
+      "extracted": 132,
+      "completed": 132
+    }
+  },
+  "article_texts_extracted": 193,
+  "article_details_completed": 193,
+  "last_verified_post": {
+    "author": "萌你一身血",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11462496&type=3",
+    "verified_at": "2026-12-15T12:06:12.335661+00:00",
+    "text_length": 97,
+    "text_sha256": "1ca0d12a6011ca78e686ba42ec28ba58ca17414a6aa5cbe279afce919c359d41"
+  },
+  "last_attempted_post": {
+    "author": "我帅我随意",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11462495&type=3",
+    "attempt_index": 194
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-15T12:04:18.847823+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 193,
+  "stage": "detail: 我帅我随意 赚钱双波",
+  "progress_updated_at": "2026-12-15T12:06:12.934626+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
