@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026350",
+  "state": "collecting_effectively",
+  "run_id": "49791645277",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49791645277",
+  "updated_at": "2026-12-16T12:12:46.394223+00:00",
+  "error": null,
+  "valid_materials": 108,
+  "valid_authors": 108,
+  "successful_post_opens": 490,
+  "article_details": {
+    "featured": {
+      "queued": 142,
+      "attempted": 142,
+      "opened": 142,
+      "extracted": 142,
+      "completed": 142
+    },
+    "ordinary": {
+      "queued": 812,
+      "attempted": 349,
+      "opened": 348,
+      "extracted": 348,
+      "completed": 348
+    }
+  },
+  "article_texts_extracted": 490,
+  "article_details_completed": 490,
+  "last_verified_post": {
+    "author": "曾经巴黎",
+    "url": "https://49217.com/#/corpusdetail?id=43212096&type=3",
+    "verified_at": "2026-12-16T12:12:45.302178+00:00",
+    "text_length": 287,
+    "text_sha256": "5941f4c39f65774e80881500b1727414d5421fbd79c7af4f46aa26d265c4b5c6"
+  },
+  "last_attempted_post": {
+    "author": "鸿兴学府",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43212088&type=3",
+    "attempt_index": 491
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-16T12:07:57.712097+00:00",
+      "featured_queued": 142,
+      "featured_attempted": 142,
+      "featured_completed": 142
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 490,
+  "stage": "detail: 鸿兴学府 350",
+  "progress_updated_at": "2026-12-16T12:12:45.755260+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
