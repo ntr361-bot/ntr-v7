@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026350",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "49791645277",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49791645277",
-  "updated_at": "2026-12-16T12:21:22.006444+00:00",
+  "updated_at": "2026-12-16T12:22:04.979493+00:00",
   "error": null,
-  "valid_materials": 181,
-  "valid_authors": 181,
-  "successful_post_opens": 923,
+  "valid_materials": 183,
+  "valid_authors": 183,
+  "successful_post_opens": 954,
   "article_details": {
     "featured": {
       "queued": 142,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 812,
-      "attempted": 782,
-      "opened": 781,
-      "extracted": 781,
-      "completed": 781
+      "attempted": 812,
+      "opened": 812,
+      "extracted": 812,
+      "completed": 812
     }
   },
-  "article_texts_extracted": 923,
-  "article_details_completed": 923,
+  "article_texts_extracted": 954,
+  "article_details_completed": 954,
   "last_verified_post": {
-    "author": "甜妹娇羞",
-    "url": "https://49217.com/#/corpusdetail?id=43209328&type=3",
-    "verified_at": "2026-12-16T12:21:20.859751+00:00",
-    "text_length": 71,
-    "text_sha256": "609279ad806a5f76d4a2c42f94958e61c84bc9f4c47e05f70be19458f7a9ce56"
+    "author": "假快樂",
+    "url": "https://49217.com/#/corpusdetail?id=43209294&type=3",
+    "verified_at": "2026-12-16T12:22:03.090263+00:00",
+    "text_length": 49,
+    "text_sha256": "ccca7bd1b799210479c7cb0e7000ef1128ffb5bbc26a957cd2fe850473a731df"
   },
   "last_attempted_post": {
-    "author": "冷画屏",
+    "author": "假快樂",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43209327&type=3",
-    "attempt_index": 924
+    "url": "https://49217.com/#/corpusdetail?id=43209294&type=3",
+    "attempt_index": 954
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 923,
-  "stage": "detail: 冷画屏 五肖",
-  "progress_updated_at": "2026-12-16T12:21:21.699450+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 954,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-16T12:22:04.556554+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
