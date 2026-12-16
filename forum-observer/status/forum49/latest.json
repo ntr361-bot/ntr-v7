@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49791645277",
-  "updated_at": "2026-12-16T12:07:22.766270+00:00",
+  "updated_at": "2026-12-16T12:08:29.528709+00:00",
   "error": null,
-  "valid_materials": 24,
-  "valid_authors": 24,
-  "successful_post_opens": 89,
+  "valid_materials": 48,
+  "valid_authors": 48,
+  "successful_post_opens": 184,
   "article_details": {
     "featured": {
       "queued": 142,
-      "attempted": 90,
-      "opened": 89,
-      "extracted": 89,
-      "completed": 89
+      "attempted": 142,
+      "opened": 142,
+      "extracted": 142,
+      "completed": 142
     },
     "ordinary": {
       "queued": 812,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 43,
+      "opened": 42,
+      "extracted": 42,
+      "completed": 42
     }
   },
-  "article_texts_extracted": 89,
-  "article_details_completed": 89,
+  "article_texts_extracted": 184,
+  "article_details_completed": 184,
   "last_verified_post": {
-    "author": "绝无神",
-    "url": "https://49217.com/#/corpusdetail?id=43210357&type=3",
-    "verified_at": "2026-12-16T12:07:22.396335+00:00",
-    "text_length": 478,
-    "text_sha256": "0af8caf8c784c6f6f398440e2728d3f2cf1767f5abd1e42b96dc4f5edcd15650"
+    "author": "铁海无崖",
+    "url": "https://49217.com/#/corpusdetail?id=43213049&type=3",
+    "verified_at": "2026-12-16T12:08:28.761629+00:00",
+    "text_length": 39,
+    "text_sha256": "f343043c41e0e94cf5128d0428b2174e382bb2181de3e520b5ebc6c091a5c562"
   },
   "last_attempted_post": {
-    "author": "绝无神",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43210387&type=3",
-    "attempt_index": 90
+    "author": "单吊仔",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43213048&type=3",
+    "attempt_index": 185
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-16T12:07:57.712097+00:00",
+      "featured_queued": 142,
+      "featured_attempted": 142,
+      "featured_completed": 142
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 89,
-  "stage": "detail: 绝无神 美中不足【必跟③头】",
-  "progress_updated_at": "2026-12-16T12:07:22.531175+00:00",
+  "raw_count": 184,
+  "stage": "detail: 单吊仔 350期三肖",
+  "progress_updated_at": "2026-12-16T12:08:28.977156+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
