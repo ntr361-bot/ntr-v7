@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026350",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "49791645277",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49791645277",
-  "updated_at": "2026-12-16T12:06:18.492230+00:00",
+  "updated_at": "2026-12-16T12:07:22.766270+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 24,
+  "valid_authors": 24,
+  "successful_post_opens": 89,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 142,
+      "attempted": 90,
+      "opened": 89,
+      "extracted": 89,
+      "completed": 89
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 812,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 89,
+  "article_details_completed": 89,
+  "last_verified_post": {
+    "author": "绝无神",
+    "url": "https://49217.com/#/corpusdetail?id=43210357&type=3",
+    "verified_at": "2026-12-16T12:07:22.396335+00:00",
+    "text_length": 478,
+    "text_sha256": "0af8caf8c784c6f6f398440e2728d3f2cf1767f5abd1e42b96dc4f5edcd15650"
+  },
+  "last_attempted_post": {
+    "author": "绝无神",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43210387&type=3",
+    "attempt_index": 90
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 195",
-  "progress_updated_at": "2026-12-16T12:06:18.309462+00:00",
+  "raw_count": 89,
+  "stage": "detail: 绝无神 美中不足【必跟③头】",
+  "progress_updated_at": "2026-12-16T12:07:22.531175+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
