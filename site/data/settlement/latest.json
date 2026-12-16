@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "issue": "2026349",
+  "issue": "2026350",
   "attempts": 1,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49553609178",
-  "checked_at": "2026-12-15T13:42:41.239335+00:00",
-  "last_settlement_at": "2026-12-15T13:42:41.239335+00:00",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49810290230",
+  "checked_at": "2026-12-16T13:42:41.189398+00:00",
+  "last_settlement_at": "2026-12-16T13:42:41.189398+00:00",
   "draw_confirmed": true,
   "expected_count": 8,
   "settled_count": 8,
@@ -13,63 +13,63 @@
       "id": "v65-all",
       "label": "全部历史",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "48"
+      "actual": "虎",
+      "special_number": "17"
     },
     {
       "id": "v7",
       "label": "整合V7",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "48"
+      "actual": "虎",
+      "special_number": "17"
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "48"
+      "actual": "虎",
+      "special_number": "17"
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
       "state": "settled",
-      "actual": "羊",
-      "special_number": "48"
+      "actual": "虎",
+      "special_number": "17"
     },
     {
       "id": "forum-observer",
       "label": "118论坛模型",
       "state": "settled",
-      "digest": "2c8f992176737bcf404f10272c8c114e226ede1c3a78ee704290d34af070142f",
-      "actual": "羊",
-      "rank": 2,
-      "top6_hit": true,
+      "digest": "5594da7da4665c3a97405d21ef3bdb5a24e9672fba40054391c8681e7fc2f41d",
+      "actual": "虎",
+      "rank": 7,
+      "top6_hit": false,
       "author_statistics": "settled"
     },
     {
       "id": "forum49",
       "label": "49论坛模型",
       "state": "settled",
-      "digest": "655b559fc992c29d7f4ada7e96ad06936193994a6c6f6b41d61aea47c41bb0fb",
-      "actual": "羊",
-      "rank": 2,
-      "top6_hit": true,
+      "digest": "02f013ada1ea2ddd759872306d4d40b5e5ffd95dc1782e57295aaaeafe0a7a23",
+      "actual": "虎",
+      "rank": 7,
+      "top6_hit": false,
       "author_statistics": "settled"
     },
     {
       "id": "meta-model",
       "label": "META A组",
       "state": "settled",
-      "actual": "羊",
+      "actual": "虎",
       "top6_hit": true
     },
     {
       "id": "meta-combined",
       "label": "META B组",
       "state": "settled",
-      "actual": "羊",
-      "top6_hit": true
+      "actual": "虎",
+      "top6_hit": false
     }
   ],
   "new_forum_settlements": {
@@ -138,18 +138,6 @@
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-all",
-      "v7",
-      "v7-auto",
-      "comprehensive",
-      "meta-combined",
-      "meta-model"
-    ],
-    "checked_at": "2026-12-15T13:43:05.614931+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
