@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026350",
+  "state": "collecting_effectively",
+  "run_id": "49791645712",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49791645712",
+  "updated_at": "2026-12-16T12:11:48.890811+00:00",
+  "error": null,
+  "valid_materials": 82,
+  "valid_authors": 82,
+  "successful_post_opens": 508,
+  "article_details": {
+    "featured": {
+      "queued": 60,
+      "attempted": 60,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
+    },
+    "ordinary": {
+      "queued": 473,
+      "attempted": 448,
+      "opened": 448,
+      "extracted": 448,
+      "completed": 448
+    }
+  },
+  "article_texts_extracted": 508,
+  "article_details_completed": 508,
+  "last_verified_post": {
+    "author": "清风不识烟雨",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11465192&type=3",
+    "verified_at": "2026-12-16T12:11:48.190302+00:00",
+    "text_length": 108,
+    "text_sha256": "8cdc81380fe33f6e2f686cc7bb48e85403962d3ef6b5bf2f5a68a85c81a3e742"
+  },
+  "last_attempted_post": {
+    "author": "清风不识烟雨",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11465192&type=3",
+    "attempt_index": 508
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-16T12:04:19.617940+00:00",
+      "featured_queued": 60,
+      "featured_attempted": 60,
+      "featured_completed": 60
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 508,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-16T12:11:48.626398+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
