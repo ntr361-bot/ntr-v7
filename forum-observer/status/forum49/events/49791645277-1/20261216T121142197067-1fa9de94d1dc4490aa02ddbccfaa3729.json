@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026350",
+  "state": "collecting_effectively",
+  "run_id": "49791645277",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49791645277",
+  "updated_at": "2026-12-16T12:11:42.197067+00:00",
+  "error": null,
+  "valid_materials": 95,
+  "valid_authors": 95,
+  "successful_post_opens": 422,
+  "article_details": {
+    "featured": {
+      "queued": 142,
+      "attempted": 142,
+      "opened": 142,
+      "extracted": 142,
+      "completed": 142
+    },
+    "ordinary": {
+      "queued": 812,
+      "attempted": 281,
+      "opened": 280,
+      "extracted": 280,
+      "completed": 280
+    }
+  },
+  "article_texts_extracted": 422,
+  "article_details_completed": 422,
+  "last_verified_post": {
+    "author": "靠澳门发家致富",
+    "url": "https://49217.com/#/corpusdetail?id=43212274&type=3",
+    "verified_at": "2026-12-16T12:11:41.568969+00:00",
+    "text_length": 349,
+    "text_sha256": "cd778e18f85f7836f341d425e76046342f1d6e86f757db44ae6cb969372b3a11"
+  },
+  "last_attempted_post": {
+    "author": "卓楚赢",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43212259&type=3",
+    "attempt_index": 423
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-16T12:07:57.712097+00:00",
+      "featured_queued": 142,
+      "featured_attempted": 142,
+      "featured_completed": 142
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 422,
+  "stage": "detail: 卓楚赢 杀码统计",
+  "progress_updated_at": "2026-12-16T12:11:41.971136+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
