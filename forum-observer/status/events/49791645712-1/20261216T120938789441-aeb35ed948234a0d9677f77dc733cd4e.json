@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026350",
+  "state": "collecting_effectively",
+  "run_id": "49791645712",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49791645712",
+  "updated_at": "2026-12-16T12:09:38.789441+00:00",
+  "error": null,
+  "valid_materials": 68,
+  "valid_authors": 68,
+  "successful_post_opens": 397,
+  "article_details": {
+    "featured": {
+      "queued": 60,
+      "attempted": 60,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
+    },
+    "ordinary": {
+      "queued": 473,
+      "attempted": 338,
+      "opened": 337,
+      "extracted": 337,
+      "completed": 337
+    }
+  },
+  "article_texts_extracted": 397,
+  "article_details_completed": 397,
+  "last_verified_post": {
+    "author": "山楂味的诗",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11465743&type=3",
+    "verified_at": "2026-12-16T12:09:37.583464+00:00",
+    "text_length": 62,
+    "text_sha256": "6cb0dc0db428c95cc6f76c0e4a6f3f18538ed38f7443f51333181a91a66bd98e"
+  },
+  "last_attempted_post": {
+    "author": "清风入梦",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11465739&type=3",
+    "attempt_index": 398
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-16T12:04:19.617940+00:00",
+      "featured_queued": 60,
+      "featured_attempted": 60,
+      "featured_completed": 60
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 397,
+  "stage": "detail: 清风入梦 350期〓〓〓〓〓 单双〓〓〓〓〓",
+  "progress_updated_at": "2026-12-16T12:09:38.186221+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
