@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026350",
+  "state": "collecting_effectively",
+  "run_id": "49791645712",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/49791645712",
+  "updated_at": "2026-12-16T12:05:10.575943+00:00",
+  "error": null,
+  "valid_materials": 25,
+  "valid_authors": 25,
+  "successful_post_opens": 129,
+  "article_details": {
+    "featured": {
+      "queued": 60,
+      "attempted": 60,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
+    },
+    "ordinary": {
+      "queued": 473,
+      "attempted": 70,
+      "opened": 69,
+      "extracted": 69,
+      "completed": 69
+    }
+  },
+  "article_texts_extracted": 129,
+  "article_details_completed": 129,
+  "last_verified_post": {
+    "author": "鲸鱼晶晶",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11471769&type=3",
+    "verified_at": "2026-12-16T12:05:09.954685+00:00",
+    "text_length": 942,
+    "text_sha256": "f5cad92dd7ce78636cea96b01b4ff9659b069fdcdabe009f5b33e1cf15ff5b87"
+  },
+  "last_attempted_post": {
+    "author": "牛料啊",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11471729&type=3",
+    "attempt_index": 130
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-16T12:04:19.617940+00:00",
+      "featured_queued": 60,
+      "featured_attempted": 60,
+      "featured_completed": 60
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 129,
+  "stage": "detail: 牛料啊 三肖中特",
+  "progress_updated_at": "2026-12-16T12:05:10.209459+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
