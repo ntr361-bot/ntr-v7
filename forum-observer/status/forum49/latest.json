@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50047902347",
-  "updated_at": "2026-12-17T12:08:10.167732+00:00",
+  "updated_at": "2026-12-17T12:09:14.253220+00:00",
   "error": null,
-  "valid_materials": 31,
-  "valid_authors": 31,
-  "successful_post_opens": 115,
+  "valid_materials": 49,
+  "valid_authors": 49,
+  "successful_post_opens": 194,
   "article_details": {
     "featured": {
       "queued": 138,
-      "attempted": 116,
-      "opened": 115,
-      "extracted": 115,
-      "completed": 115
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
     },
     "ordinary": {
       "queued": 790,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 56,
+      "opened": 56,
+      "extracted": 56,
+      "completed": 56
     }
   },
-  "article_texts_extracted": 115,
-  "article_details_completed": 115,
+  "article_texts_extracted": 194,
+  "article_details_completed": 194,
   "last_verified_post": {
-    "author": "榜一大哥",
-    "url": "https://49217.com/#/corpusdetail?id=43217692&type=3",
-    "verified_at": "2026-12-17T12:08:09.862400+00:00",
-    "text_length": 91,
-    "text_sha256": "c50168cadc060fbf4c8c3988d6e4fe0acf4bfc8ef643d36cdd51f9ca52e7616f"
+    "author": "星际黑洞",
+    "url": "https://49217.com/#/corpusdetail?id=43220117&type=3",
+    "verified_at": "2026-12-17T12:09:14.042801+00:00",
+    "text_length": 248,
+    "text_sha256": "72831250e50c5fef0a019f2f0a7eac828bdcf955cee3411e32df15dcd91f7adc"
   },
   "last_attempted_post": {
-    "author": "风起长林",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43217691&type=3",
-    "attempt_index": 116
+    "author": "星际黑洞",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43220117&type=3",
+    "attempt_index": 194
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-17T12:08:27.451595+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 115,
-  "stage": "detail: 风起长林 平特②肖 激情演绎",
-  "progress_updated_at": "2026-12-17T12:08:10.103402+00:00",
+  "raw_count": 194,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-17T12:09:14.204451+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
