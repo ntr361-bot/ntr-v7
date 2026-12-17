@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026351",
+  "state": "collecting_effectively",
+  "run_id": "50047902347",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50047902347",
+  "updated_at": "2026-12-17T12:13:31.090163+00:00",
+  "error": null,
+  "valid_materials": 113,
+  "valid_authors": 113,
+  "successful_post_opens": 455,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 790,
+      "attempted": 318,
+      "opened": 317,
+      "extracted": 317,
+      "completed": 317
+    }
+  },
+  "article_texts_extracted": 455,
+  "article_details_completed": 455,
+  "last_verified_post": {
+    "author": "九点半左右吧",
+    "url": "https://49217.com/#/corpusdetail?id=43217858&type=3",
+    "verified_at": "2026-12-17T12:13:29.869958+00:00",
+    "text_length": 909,
+    "text_sha256": "5574166643b8a912b386fc75066f3f88134ca3e535f88ee0546b0c2f0ec46935"
+  },
+  "last_attempted_post": {
+    "author": "错过的烟火",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43219650&type=3",
+    "attempt_index": 456
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-17T12:08:27.451595+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 455,
+  "stage": "detail: 错过的烟火 双波",
+  "progress_updated_at": "2026-12-17T12:13:30.486606+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
