@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026351",
+  "state": "collecting_effectively",
+  "run_id": "50047902347",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50047902347",
+  "updated_at": "2026-12-17T12:23:09.213317+00:00",
+  "error": null,
+  "valid_materials": 184,
+  "valid_authors": 184,
+  "successful_post_opens": 860,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 790,
+      "attempted": 723,
+      "opened": 722,
+      "extracted": 722,
+      "completed": 722
+    }
+  },
+  "article_texts_extracted": 860,
+  "article_details_completed": 860,
+  "last_verified_post": {
+    "author": "幽沁儿",
+    "url": "https://49217.com/#/corpusdetail?id=43217153&type=3",
+    "verified_at": "2026-12-17T12:23:07.965166+00:00",
+    "text_length": 56,
+    "text_sha256": "d2051aed6f0dd82707fa834f53c389c4bd7335c82073266d1a8cea18d401a471"
+  },
+  "last_attempted_post": {
+    "author": "做个梦",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43217151&type=3",
+    "attempt_index": 861
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-17T12:08:27.451595+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 860,
+  "stage": "detail: 做个梦 一波",
+  "progress_updated_at": "2026-12-17T12:23:09.078976+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
