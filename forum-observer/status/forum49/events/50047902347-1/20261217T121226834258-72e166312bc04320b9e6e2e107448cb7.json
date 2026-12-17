@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026351",
+  "state": "collecting_effectively",
+  "run_id": "50047902347",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50047902347",
+  "updated_at": "2026-12-17T12:12:26.834258+00:00",
+  "error": null,
+  "valid_materials": 99,
+  "valid_authors": 99,
+  "successful_post_opens": 397,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 790,
+      "attempted": 260,
+      "opened": 259,
+      "extracted": 259,
+      "completed": 259
+    }
+  },
+  "article_texts_extracted": 397,
+  "article_details_completed": 397,
+  "last_verified_post": {
+    "author": "港澳首富",
+    "url": "https://49217.com/#/corpusdetail?id=43219736&type=3",
+    "verified_at": "2026-12-17T12:12:25.519187+00:00",
+    "text_length": 8,
+    "text_sha256": "be503f92f6f0ff396ccd324c1e755cf23a3937d19a0bd232188d13abf5604d6a"
+  },
+  "last_attempted_post": {
+    "author": "柳如烟",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43219739&type=3",
+    "attempt_index": 398
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-17T12:08:27.451595+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 397,
+  "stage": "detail: 柳如烟 351",
+  "progress_updated_at": "2026-12-17T12:12:26.077013+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
