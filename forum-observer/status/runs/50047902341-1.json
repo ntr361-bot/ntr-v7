@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50047902341",
-  "updated_at": "2026-12-17T12:04:28.825248+00:00",
+  "updated_at": "2026-12-17T12:05:32.798484+00:00",
   "error": null,
-  "valid_materials": 5,
-  "valid_authors": 5,
-  "successful_post_opens": 50,
+  "valid_materials": 24,
+  "valid_authors": 24,
+  "successful_post_opens": 150,
   "article_details": {
     "featured": {
       "queued": 60,
-      "attempted": 51,
-      "opened": 50,
-      "extracted": 50,
-      "completed": 50
+      "attempted": 60,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
     },
     "ordinary": {
       "queued": 468,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 91,
+      "opened": 90,
+      "extracted": 90,
+      "completed": 90
     }
   },
-  "article_texts_extracted": 50,
-  "article_details_completed": 50,
+  "article_texts_extracted": 150,
+  "article_details_completed": 150,
   "last_verified_post": {
-    "author": "青哥哥",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11472743&type=3",
-    "verified_at": "2026-12-17T12:04:28.640561+00:00",
-    "text_length": 74,
-    "text_sha256": "940ba6f3173479350f0c1efe5e69326ebbe65b8f8d45f221a5fc4c802b7e8cac"
+    "author": "小六爷",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11476627&type=3",
+    "verified_at": "2026-12-17T12:05:32.370491+00:00",
+    "text_length": 1,
+    "text_sha256": "26092b300f84129b6254e25d5da5154b8c2ada5095d60073e02eb89b95775d62"
   },
   "last_attempted_post": {
-    "author": "精杀一肖唐",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11472770&type=3",
-    "attempt_index": 51
+    "author": "何心声",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11476675&type=3",
+    "attempt_index": 151
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-17T12:04:34.609654+00:00",
+      "featured_queued": 60,
+      "featured_attempted": 60,
+      "featured_completed": 60
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 50,
-  "stage": "detail: 精杀一肖唐 对错勿怪， 输不起你可以不跟",
-  "progress_updated_at": "2026-12-17T12:04:28.733184+00:00",
+  "raw_count": 150,
+  "stage": "detail: 何心声 351期三肖中特",
+  "progress_updated_at": "2026-12-17T12:05:32.535966+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
