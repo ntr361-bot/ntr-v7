@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026351",
+  "state": "collecting_effectively",
+  "run_id": "50047902347",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50047902347",
+  "updated_at": "2026-12-17T12:14:35.003849+00:00",
+  "error": null,
+  "valid_materials": 123,
+  "valid_authors": 123,
+  "successful_post_opens": 509,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 790,
+      "attempted": 372,
+      "opened": 371,
+      "extracted": 371,
+      "completed": 371
+    }
+  },
+  "article_texts_extracted": 509,
+  "article_details_completed": 509,
+  "last_verified_post": {
+    "author": "旺仔小石头",
+    "url": "https://49217.com/#/corpusdetail?id=43219286&type=3",
+    "verified_at": "2026-12-17T12:14:33.852145+00:00",
+    "text_length": 390,
+    "text_sha256": "494636a9176c2170be45de4d3d4181b7c62b936f761bca3e76d9ff1c5c39e671"
+  },
+  "last_attempted_post": {
+    "author": "起啦咯",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43219285&type=3",
+    "attempt_index": 510
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-17T12:08:27.451595+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 509,
+  "stage": "detail: 起啦咯 专业杀【一肖】长期关注不会让你失望🤩",
+  "progress_updated_at": "2026-12-17T12:14:34.525493+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
