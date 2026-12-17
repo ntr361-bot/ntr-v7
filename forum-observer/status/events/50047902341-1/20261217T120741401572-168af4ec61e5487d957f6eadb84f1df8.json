@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026351",
+  "state": "collecting_effectively",
+  "run_id": "50047902341",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50047902341",
+  "updated_at": "2026-12-17T12:07:41.401572+00:00",
+  "error": null,
+  "valid_materials": 49,
+  "valid_authors": 49,
+  "successful_post_opens": 301,
+  "article_details": {
+    "featured": {
+      "queued": 60,
+      "attempted": 60,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
+    },
+    "ordinary": {
+      "queued": 468,
+      "attempted": 241,
+      "opened": 241,
+      "extracted": 241,
+      "completed": 241
+    }
+  },
+  "article_texts_extracted": 301,
+  "article_details_completed": 301,
+  "last_verified_post": {
+    "author": "周星驰",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11473471&type=3",
+    "verified_at": "2026-12-17T12:07:41.168471+00:00",
+    "text_length": 125,
+    "text_sha256": "eeff0920500e411168de583c1ad3a4a86aee9caed45d96354b24bc57508784ab"
+  },
+  "last_attempted_post": {
+    "author": "周星驰",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11473471&type=3",
+    "attempt_index": 301
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-17T12:04:34.609654+00:00",
+      "featured_queued": 60,
+      "featured_attempted": 60,
+      "featured_completed": 60
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 301,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-17T12:07:41.384177+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
