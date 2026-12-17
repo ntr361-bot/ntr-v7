@@ -2,57 +2,34 @@
   "schema_version": 1,
   "model": "forum-observer",
   "classification": "experimental_unverified_leaderboard",
-  "issue": "2026350",
+  "issue": "2026351",
   "collection_status": "ready_observation",
-  "raw_count": 533,
-  "valid_materials": 86,
-  "pending_rule_question_count": 94,
+  "raw_count": 528,
+  "valid_materials": 79,
+  "pending_rule_question_count": 87,
   "article_image_audit": {},
-  "updated_at": "2026-12-16T12:12:25.844981+00:00",
-  "distinct_prediction_authors": 86,
+  "updated_at": "2026-12-17T12:11:34.062812+00:00",
+  "distinct_prediction_authors": 79,
   "preview_top3": [
-    "羊",
-    "鼠",
-    "兔"
+    "龙",
+    "马",
+    "羊"
   ],
   "preview_top6": [
+    "龙",
+    "马",
     "羊",
-    "鼠",
-    "兔",
     "鸡",
-    "猪",
-    "牛"
+    "蛇",
+    "猴"
   ],
-  "frozen": true,
-  "prediction_top3": [
-    "羊",
-    "鼠",
-    "兔"
-  ],
-  "prediction_top6": [
-    "羊",
-    "鼠",
-    "兔",
-    "鸡",
-    "猪",
-    "牛"
-  ],
-  "snapshot_digest": "5594da7da4665c3a97405d21ef3bdb5a24e9672fba40054391c8681e7fc2f41d",
-  "freeze_quality_status": "meets_minimum_samples",
-  "freeze_minimum_valid_materials": 25,
-  "settlement": {
-    "issue": "2026350",
-    "actual": "虎",
-    "actual_source": "smart-ledger:/api/results",
-    "drawn_at": "2026-12-16T21:35:32+08:00",
-    "snapshot_digest": "5594da7da4665c3a97405d21ef3bdb5a24e9672fba40054391c8681e7fc2f41d",
-    "snapshot_at": "2026-12-16T12:12:25.844981+00:00",
-    "rank": 7,
-    "top1_hit": false,
-    "top3_hit": false,
-    "top6_hit": false,
-    "classification": "experimental_unverified_leaderboard"
-  },
+  "frozen": false,
+  "prediction_top3": [],
+  "prediction_top6": [],
+  "snapshot_digest": null,
+  "freeze_quality_status": null,
+  "freeze_minimum_valid_materials": null,
+  "settlement": null,
   "settled_count": 60,
   "note": "preview fields are unverified observations; only prediction fields are immutable experimental snapshots"
 }
