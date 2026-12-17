@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026351",
+  "state": "collecting_effectively",
+  "run_id": "50047902341",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50047902341",
+  "updated_at": "2026-12-17T12:06:37.081894+00:00",
+  "error": null,
+  "valid_materials": 39,
+  "valid_authors": 39,
+  "successful_post_opens": 230,
+  "article_details": {
+    "featured": {
+      "queued": 60,
+      "attempted": 60,
+      "opened": 60,
+      "extracted": 60,
+      "completed": 60
+    },
+    "ordinary": {
+      "queued": 468,
+      "attempted": 171,
+      "opened": 170,
+      "extracted": 170,
+      "completed": 170
+    }
+  },
+  "article_texts_extracted": 230,
+  "article_details_completed": 230,
+  "last_verified_post": {
+    "author": "姹紫嫣",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11473545&type=3",
+    "verified_at": "2026-12-17T12:06:36.220375+00:00",
+    "text_length": 57,
+    "text_sha256": "1595d62defde8f1cc5224e9dc0586e80cbdb4eee3c0d7fbd05a659e745131f57"
+  },
+  "last_attempted_post": {
+    "author": "大湿鸽",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11473544&type=3",
+    "attempt_index": 231
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-17T12:04:34.609654+00:00",
+      "featured_queued": 60,
+      "featured_attempted": 60,
+      "featured_completed": 60
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 230,
+  "stage": "detail: 大湿鸽 351期：琴棋书画",
+  "progress_updated_at": "2026-12-17T12:06:36.618157+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
