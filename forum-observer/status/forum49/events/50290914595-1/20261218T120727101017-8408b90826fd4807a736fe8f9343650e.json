@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:07:27.101017+00:00",
+  "error": null,
+  "valid_materials": 6,
+  "valid_authors": 6,
+  "successful_post_opens": 21,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 22,
+      "opened": 21,
+      "extracted": 21,
+      "completed": 21
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 21,
+  "article_details_completed": 21,
+  "last_verified_post": {
+    "author": "冰美式一大杯",
+    "url": "https://49217.com/#/corpusdetail?id=43220751&type=3",
+    "verified_at": "2026-12-18T12:07:26.750502+00:00",
+    "text_length": 230,
+    "text_sha256": "342adae242caf508bbb451a581223994e0e4ef139d228c43b02691e91e81a324"
+  },
+  "last_attempted_post": {
+    "author": "稳中之稳",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43221314&type=3",
+    "attempt_index": 22
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 21,
+  "stage": "detail: 稳中之稳 352六肖中特",
+  "progress_updated_at": "2026-12-18T12:07:26.797339+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
