@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026352",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "50290914463",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914463",
-  "updated_at": "2026-12-18T12:02:53.160055+00:00",
+  "updated_at": "2026-12-18T12:03:57.811486+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 10,
+  "valid_authors": 10,
+  "successful_post_opens": 59,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 63,
+      "attempted": 60,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 434,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 59,
+  "article_details_completed": 59,
+  "last_verified_post": {
+    "author": "橙黄橘绿",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11478056&type=3",
+    "verified_at": "2026-12-18T12:03:57.513336+00:00",
+    "text_length": 54,
+    "text_sha256": "4ee803a59f8d7a40d0c145f659ddde88b12db3c18559b1ea13b1fbc377a4b149"
+  },
+  "last_attempted_post": {
+    "author": "奇花异草",
+    "is_featured": true,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11477999&type=3",
+    "attempt_index": 60
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 75",
-  "progress_updated_at": "2026-12-18T12:02:53.050183+00:00",
+  "raw_count": 59,
+  "stage": "detail: 奇花异草 港澳金元宝【吃菜草肉】",
+  "progress_updated_at": "2026-12-18T12:03:57.651521+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
