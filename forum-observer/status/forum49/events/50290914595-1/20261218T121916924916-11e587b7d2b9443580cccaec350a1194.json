@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:19:16.924916+00:00",
+  "error": null,
+  "valid_materials": 179,
+  "valid_authors": 179,
+  "successful_post_opens": 724,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 578,
+      "opened": 577,
+      "extracted": 577,
+      "completed": 577
+    }
+  },
+  "article_texts_extracted": 724,
+  "article_details_completed": 724,
+  "last_verified_post": {
+    "author": "开心红古",
+    "url": "https://49217.com/#/corpusdetail?id=43225859&type=3",
+    "verified_at": "2026-12-18T12:19:15.581036+00:00",
+    "text_length": 215,
+    "text_sha256": "bd728042b66cc315c21059dd31036f1007e80f12a00252e058646e0ef1b9a028"
+  },
+  "last_attempted_post": {
+    "author": "曾大仙算码",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43225860&type=3",
+    "attempt_index": 725
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 724,
+  "stage": "detail: 曾大仙算码 352期 必出平肖",
+  "progress_updated_at": "2026-12-18T12:19:16.496984+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
