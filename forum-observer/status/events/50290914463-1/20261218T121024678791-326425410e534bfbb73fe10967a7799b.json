@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914463",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914463",
+  "updated_at": "2026-12-18T12:10:24.678791+00:00",
+  "error": null,
+  "valid_materials": 74,
+  "valid_authors": 74,
+  "successful_post_opens": 479,
+  "article_details": {
+    "featured": {
+      "queued": 63,
+      "attempted": 63,
+      "opened": 63,
+      "extracted": 63,
+      "completed": 63
+    },
+    "ordinary": {
+      "queued": 434,
+      "attempted": 417,
+      "opened": 416,
+      "extracted": 416,
+      "completed": 416
+    }
+  },
+  "article_texts_extracted": 479,
+  "article_details_completed": 479,
+  "last_verified_post": {
+    "author": "梦幻加工厂",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11478064&type=3",
+    "verified_at": "2026-12-18T12:10:23.322401+00:00",
+    "text_length": 18523,
+    "text_sha256": "a4e421de63261de13c90eef89ba1dc0facfd680dc097bb31d713a7f80e230b52"
+  },
+  "last_attempted_post": {
+    "author": "叶枫阿",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11477912&type=3",
+    "attempt_index": 480
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:04:00.164780+00:00",
+      "featured_queued": 63,
+      "featured_attempted": 63,
+      "featured_completed": 63
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 479,
+  "stage": "detail: 叶枫阿 杀一尾",
+  "progress_updated_at": "2026-12-18T12:10:24.003464+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
