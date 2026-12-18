@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:22:30.346647+00:00",
+  "error": null,
+  "valid_materials": 195,
+  "valid_authors": 195,
+  "successful_post_opens": 842,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 696,
+      "opened": 695,
+      "extracted": 695,
+      "completed": 695
+    }
+  },
+  "article_texts_extracted": 842,
+  "article_details_completed": 842,
+  "last_verified_post": {
+    "author": "地狱审核官",
+    "url": "https://49217.com/#/corpusdetail?id=43225599&type=3",
+    "verified_at": "2026-12-18T12:22:29.181539+00:00",
+    "text_length": 61,
+    "text_sha256": "73d21ef3b6f19cd15b1cfc9d41250717b4e0cc711606f192e3c504124fd2cefa"
+  },
+  "last_attempted_post": {
+    "author": "博学多闻",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43225597&type=3",
+    "attempt_index": 843
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 842,
+  "stage": "detail: 博学多闻 单双",
+  "progress_updated_at": "2026-12-18T12:22:30.311998+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
