@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:12:49.396532+00:00",
+  "error": null,
+  "valid_materials": 100,
+  "valid_authors": 100,
+  "successful_post_opens": 406,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 260,
+      "opened": 259,
+      "extracted": 259,
+      "completed": 259
+    }
+  },
+  "article_texts_extracted": 406,
+  "article_details_completed": 406,
+  "last_verified_post": {
+    "author": "逍遥十二",
+    "url": "https://49217.com/#/corpusdetail?id=43220745&type=3",
+    "verified_at": "2026-12-18T12:12:48.205187+00:00",
+    "text_length": 136,
+    "text_sha256": "0a6820c5370f974f0e6744364f001b3a373735afc66b0a3a50c674b45f4baf51"
+  },
+  "last_attempted_post": {
+    "author": "有有有有呀",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43228218&type=3",
+    "attempt_index": 407
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 406,
+  "stage": "detail: 有有有有呀 352杀肖",
+  "progress_updated_at": "2026-12-18T12:12:48.713776+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
