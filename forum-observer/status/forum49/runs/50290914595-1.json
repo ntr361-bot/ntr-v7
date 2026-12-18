@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
-  "updated_at": "2026-12-18T12:08:31.414330+00:00",
+  "updated_at": "2026-12-18T12:09:35.817312+00:00",
   "error": null,
-  "valid_materials": 40,
-  "valid_authors": 40,
-  "successful_post_opens": 117,
+  "valid_materials": 52,
+  "valid_authors": 52,
+  "successful_post_opens": 199,
   "article_details": {
     "featured": {
       "queued": 147,
-      "attempted": 118,
-      "opened": 117,
-      "extracted": 117,
-      "completed": 117
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
     },
     "ordinary": {
       "queued": 776,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 52,
+      "opened": 52,
+      "extracted": 52,
+      "completed": 52
     }
   },
-  "article_texts_extracted": 117,
-  "article_details_completed": 117,
+  "article_texts_extracted": 199,
+  "article_details_completed": 199,
   "last_verified_post": {
-    "author": "八码神探",
-    "url": "https://49217.com/#/corpusdetail?id=43226550&type=3",
-    "verified_at": "2026-12-18T12:08:30.934940+00:00",
-    "text_length": 275,
-    "text_sha256": "ed3e0ab00f6de34bd09ed6fa84142b343586d91290c8c9b27d8ae27f1ff10439"
+    "author": "没趣啊",
+    "url": "https://49217.com/#/corpusdetail?id=43228840&type=3",
+    "verified_at": "2026-12-18T12:09:35.565886+00:00",
+    "text_length": 91,
+    "text_sha256": "13e60669ff3f36e59ae5b0f6226062b4c57cfebc14e40e0f6a7ab0c1167d089e"
   },
   "last_attempted_post": {
-    "author": "三十二分钟",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43226546&type=3",
-    "attempt_index": 118
+    "author": "没趣啊",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43228840&type=3",
+    "attempt_index": 199
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 117,
-  "stage": "detail: 三十二分钟 ≤八码中特≥全网最猛！",
-  "progress_updated_at": "2026-12-18T12:08:31.166525+00:00",
+  "raw_count": 199,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-18T12:09:35.726969+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
