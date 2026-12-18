@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:13:53.842140+00:00",
+  "error": null,
+  "valid_materials": 116,
+  "valid_authors": 116,
+  "successful_post_opens": 467,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 321,
+      "opened": 320,
+      "extracted": 320,
+      "completed": 320
+    }
+  },
+  "article_texts_extracted": 467,
+  "article_details_completed": 467,
+  "last_verified_post": {
+    "author": "澳门老大叔",
+    "url": "https://49217.com/#/corpusdetail?id=43228069&type=3",
+    "verified_at": "2026-12-18T12:13:52.618773+00:00",
+    "text_length": 39,
+    "text_sha256": "d3dfb200ce3bffb3aee8c98775464ccebd17359b7c8c6c06cbc714870cf679af"
+  },
+  "last_attempted_post": {
+    "author": "涂泡泡",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43228071&type=3",
+    "attempt_index": 468
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 467,
+  "stage": "detail: 涂泡泡 352期:三头中特 帮忙点赞评论666",
+  "progress_updated_at": "2026-12-18T12:13:53.181693+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
