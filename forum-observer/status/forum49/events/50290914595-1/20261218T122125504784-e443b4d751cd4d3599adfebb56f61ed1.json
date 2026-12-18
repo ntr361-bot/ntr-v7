@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:21:25.504784+00:00",
+  "error": null,
+  "valid_materials": 193,
+  "valid_authors": 193,
+  "successful_post_opens": 803,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 657,
+      "opened": 656,
+      "extracted": 656,
+      "completed": 656
+    }
+  },
+  "article_texts_extracted": 803,
+  "article_details_completed": 803,
+  "last_verified_post": {
+    "author": "小七情",
+    "url": "https://49217.com/#/corpusdetail?id=43225639&type=3",
+    "verified_at": "2026-12-18T12:21:23.609066+00:00",
+    "text_length": 44,
+    "text_sha256": "8222579cd5b473ba4c5bed0b516f6807265c533d3956cbfdc3e6c8675789a80d"
+  },
+  "last_attempted_post": {
+    "author": "兩夢三醒",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43225638&type=3",
+    "attempt_index": 804
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 803,
+  "stage": "detail: 兩夢三醒 三肖",
+  "progress_updated_at": "2026-12-18T12:21:24.744602+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
