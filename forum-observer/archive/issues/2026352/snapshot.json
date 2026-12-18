@@ -1,0 +1,117 @@
+{
+  "issue": "2026352",
+  "fetched_at": "2026-12-18T12:10:46.122783+00:00",
+  "ranking": [
+    {
+      "rank": 1,
+      "zodiac": "龙",
+      "score": 7.419481
+    },
+    {
+      "rank": 2,
+      "zodiac": "猴",
+      "score": 7.286905
+    },
+    {
+      "rank": 3,
+      "zodiac": "鸡",
+      "score": 7.126551
+    },
+    {
+      "rank": 4,
+      "zodiac": "狗",
+      "score": 6.686544
+    },
+    {
+      "rank": 5,
+      "zodiac": "蛇",
+      "score": 6.658694
+    },
+    {
+      "rank": 6,
+      "zodiac": "羊",
+      "score": 6.548016
+    },
+    {
+      "rank": 7,
+      "zodiac": "马",
+      "score": 6.120238
+    },
+    {
+      "rank": 8,
+      "zodiac": "鼠",
+      "score": 6.11627
+    },
+    {
+      "rank": 9,
+      "zodiac": "猪",
+      "score": 6.065079
+    },
+    {
+      "rank": 10,
+      "zodiac": "虎",
+      "score": 5.912734
+    },
+    {
+      "rank": 11,
+      "zodiac": "兔",
+      "score": 5.850036
+    },
+    {
+      "rank": 12,
+      "zodiac": "牛",
+      "score": 5.209452
+    }
+  ],
+  "top1": [
+    "龙"
+  ],
+  "top3": [
+    "龙",
+    "猴",
+    "鸡"
+  ],
+  "top6": [
+    "龙",
+    "猴",
+    "鸡",
+    "狗",
+    "蛇",
+    "羊"
+  ],
+  "valid_materials": 77,
+  "scoring_rule_version": "2026-11-06-one-author-9-8-7-6-priority-v10",
+  "scoring_rules": {
+    "minimum_recommendation_zodiacs": 6,
+    "kill_zodiac_vote": "remaining_zodiacs",
+    "kill_numbers_as_zodiacs": false,
+    "numbers_as_whole_zodiacs": false,
+    "explicit_zodiac_evidence": true,
+    "weight_per_material": 1,
+    "max_materials_per_author_per_issue": 1,
+    "independent_text_audit": true,
+    "named_group_plus_two": "same_article_verified_six_plus_two",
+    "colour_group_two_of_three": "same_article_verified_three_colour_legend_two_chosen",
+    "result_placeholder_is_not_uncertainty": true,
+    "kill_zodiac_max_count": 6,
+    "one_author_play_priority": "nine_eight_seven_six_other_recommendation_then_valid_kill",
+    "same_priority_tiebreak": "earliest_source_published_at_then_stable_source_identity",
+    "uncertain_materials": "excluded",
+    "other_issue_or_drawn_result_line": "excluded_for_all_rows",
+    "author_ratio": null
+  },
+  "material_counts": {
+    "recommend": 54,
+    "kill_zodiac": 23
+  },
+  "classification": "experimental_unverified_leaderboard",
+  "collection_status": "ready_observation",
+  "quality_status": "meets_minimum_samples",
+  "minimum_valid_materials": 25,
+  "decision_source": "collection_receipt",
+  "source_commit": "36c00fc16ed862428453bcd742a144ee0ea80587",
+  "source_draft": "forum-observer/archive/issues/2026352/rounds/round1-20261218T201046122783-50290914463/draft-status.json",
+  "source_sha256": "722f4feb3f2937c42c491dfcccfbe919d4170e494ddbce70edd7f0aad9f7546b",
+  "frozen_at": "2026-12-18T12:10:46.122783+00:00",
+  "digest": "ac94fef9807d224df33400578de4260991345c438c4aab70f252a8315acb9e7d"
+}
