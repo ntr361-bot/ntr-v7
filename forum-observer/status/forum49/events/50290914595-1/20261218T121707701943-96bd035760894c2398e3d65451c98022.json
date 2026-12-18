@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:17:07.701943+00:00",
+  "error": null,
+  "valid_materials": 158,
+  "valid_authors": 158,
+  "successful_post_opens": 632,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 485,
+      "opened": 485,
+      "extracted": 485,
+      "completed": 485
+    }
+  },
+  "article_texts_extracted": 632,
+  "article_details_completed": 632,
+  "last_verified_post": {
+    "author": "努力再努力啊",
+    "url": "https://49217.com/#/corpusdetail?id=43227078&type=3",
+    "verified_at": "2026-12-18T12:17:07.279665+00:00",
+    "text_length": 35,
+    "text_sha256": "e389a4b321b0003b5b355d493674f1a4aa88eff34fa6a7fc1aecd80d0fe67b6d"
+  },
+  "last_attempted_post": {
+    "author": "努力再努力啊",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43227078&type=3",
+    "attempt_index": 632
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 632,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-18T12:17:07.640607+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
