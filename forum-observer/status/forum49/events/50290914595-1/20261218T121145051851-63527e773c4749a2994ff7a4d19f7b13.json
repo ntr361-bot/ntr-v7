@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:11:45.051851+00:00",
+  "error": null,
+  "valid_materials": 87,
+  "valid_authors": 87,
+  "successful_post_opens": 342,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 196,
+      "opened": 195,
+      "extracted": 195,
+      "completed": 195
+    }
+  },
+  "article_texts_extracted": 342,
+  "article_details_completed": 342,
+  "last_verified_post": {
+    "author": "輸過敗過何曾怕過",
+    "url": "https://49217.com/#/corpusdetail?id=43228390&type=3",
+    "verified_at": "2026-12-18T12:11:43.892553+00:00",
+    "text_length": 483,
+    "text_sha256": "27bd60901cf2b81e6ee166b6483012539038fee4f1b43505ca2374c5348e9cb9"
+  },
+  "last_attempted_post": {
+    "author": "天生马仙小",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43220670&type=3",
+    "attempt_index": 343
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 342,
+  "stage": "detail: 天生马仙小 9肖中特",
+  "progress_updated_at": "2026-12-18T12:11:44.344880+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
