@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026352",
+  "state": "collecting_effectively",
+  "run_id": "50290914595",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50290914595",
+  "updated_at": "2026-12-18T12:20:21.249092+00:00",
+  "error": null,
+  "valid_materials": 188,
+  "valid_authors": 188,
+  "successful_post_opens": 764,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 776,
+      "attempted": 618,
+      "opened": 617,
+      "extracted": 617,
+      "completed": 617
+    }
+  },
+  "article_texts_extracted": 764,
+  "article_details_completed": 764,
+  "last_verified_post": {
+    "author": "逆游的金鱼",
+    "url": "https://49217.com/#/corpusdetail?id=43225680&type=3",
+    "verified_at": "2026-12-18T12:20:19.535943+00:00",
+    "text_length": 39,
+    "text_sha256": "0c9eb68c27e9d4fa7612d373119fff7f9b633f9b4644d0ba62b769ab6ed2e552"
+  },
+  "last_attempted_post": {
+    "author": "秋叶绚丽",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43225678&type=3",
+    "attempt_index": 765
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-18T12:08:53.873057+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 764,
+  "stage": "detail: 秋叶绚丽 一头",
+  "progress_updated_at": "2026-12-18T12:20:20.618663+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
