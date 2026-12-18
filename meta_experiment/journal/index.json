@@ -2,6 +2,88 @@
   "schema_version": 2,
   "rows": [
     {
+      "issue": 2026352,
+      "tracks": {
+        "model": {
+          "strategy": "v7-auto/1",
+          "model": "v7-auto",
+          "direction": "正",
+          "top6": "羊牛狗猪马鼠",
+          "original_top6": "马羊狗牛猪鼠",
+          "basis": "单模型正反向候选独立选择",
+          "lower_bound": 0.4877972581383026,
+          "samples": 30,
+          "candidate_count": 12
+        },
+        "meta": {
+          "strategy": "mixed",
+          "top6": "狗羊猪牛马鼠",
+          "basis": "多模型综合候选独立选择",
+          "lower_bound": 0.39197009545408734,
+          "samples": 30,
+          "sources": {
+            "v65-all": {
+              "direction": "反",
+              "weight": 0.22930378046486927,
+              "original_top6": "马猴鸡龙蛇鼠",
+              "voted_top6": "牛虎兔羊狗猪"
+            },
+            "comprehensive": {
+              "direction": "正",
+              "weight": 0.0030807830639408918,
+              "original_top6": "兔龙鼠马蛇狗",
+              "voted_top6": "兔龙鼠马蛇狗"
+            },
+            "v7": {
+              "direction": "正",
+              "weight": 0.05358301875850137,
+              "original_top6": "狗猪鼠马龙兔",
+              "voted_top6": "狗猪鼠马龙兔"
+            },
+            "v7-auto": {
+              "direction": "正",
+              "weight": 0.3335190629072095,
+              "original_top6": "马羊狗牛猪鼠",
+              "voted_top6": "马羊狗牛猪鼠"
+            },
+            "forum-observer": {
+              "direction": "正",
+              "weight": 0.26914448744621194,
+              "original_top6": "龙猴鸡狗蛇羊",
+              "voted_top6": "龙猴鸡狗蛇羊"
+            },
+            "forum49": {
+              "direction": "正",
+              "weight": 0.11136886735926703,
+              "original_top6": "鼠兔龙猪马蛇",
+              "voted_top6": "鼠兔龙猪马蛇"
+            }
+          },
+          "zodiac_scores": {
+            "鼠": 0.5015517320889188,
+            "牛": 0.5628228433720787,
+            "虎": 0.22930378046486927,
+            "兔": 0.39733644964657855,
+            "龙": 0.4371771566279212,
+            "蛇": 0.38359413786941987,
+            "马": 0.5015517320889188,
+            "羊": 0.8319673308182908,
+            "猴": 0.26914448744621194,
+            "鸡": 0.26914448744621194,
+            "狗": 0.8886311326407329,
+            "猪": 0.7277747294898471
+          },
+          "candidate_count": 3
+        }
+      },
+      "codex": {
+        "state": "disabled",
+        "reason": "Codex未启用"
+      },
+      "actual": null,
+      "settlement": {}
+    },
+    {
       "issue": 2026351,
       "tracks": {
         "model": {
