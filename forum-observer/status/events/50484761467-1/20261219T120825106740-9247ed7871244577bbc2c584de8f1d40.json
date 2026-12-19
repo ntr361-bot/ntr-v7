@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761467",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761467",
+  "updated_at": "2026-12-19T12:08:25.106740+00:00",
+  "error": null,
+  "valid_materials": 60,
+  "valid_authors": 60,
+  "successful_post_opens": 339,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 279,
+      "opened": 278,
+      "extracted": 277,
+      "completed": 278
+    }
+  },
+  "article_texts_extracted": 338,
+  "article_details_completed": 339,
+  "last_verified_post": {
+    "author": "一花一树开",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11485777&type=3",
+    "verified_at": "2026-12-19T12:08:24.107506+00:00",
+    "text_length": 207,
+    "text_sha256": "52d32998cfd89c819eda64ae54d4f5ebce1db99b9f43897fe91e304e26732b25"
+  },
+  "last_attempted_post": {
+    "author": "恋恋风景",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11485776&type=3",
+    "attempt_index": 340
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:04:31.360915+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 338,
+  "stage": "detail: 恋恋风景 353期黑白，开完奖就更新！",
+  "progress_updated_at": "2026-12-19T12:08:24.606786+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
