@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761467",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761467",
+  "updated_at": "2026-12-19T12:06:16.729403+00:00",
+  "error": null,
+  "valid_materials": 42,
+  "valid_authors": 42,
+  "successful_post_opens": 206,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 146,
+      "opened": 145,
+      "extracted": 144,
+      "completed": 145
+    }
+  },
+  "article_texts_extracted": 205,
+  "article_details_completed": 206,
+  "last_verified_post": {
+    "author": "好吧就这样",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11487820&type=3",
+    "verified_at": "2026-12-19T12:06:15.912864+00:00",
+    "text_length": 29,
+    "text_sha256": "a0e58289911fc25c9f5ef0a29c295f29d9342990d5aa2499941d5d1b0c3f2ab5"
+  },
+  "last_attempted_post": {
+    "author": "江夏堂旗舰店",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11487751&type=3",
+    "attempt_index": 207
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:04:31.360915+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 205,
+  "stage": "detail: 江夏堂旗舰店 三肖中特",
+  "progress_updated_at": "2026-12-19T12:06:16.308564+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
