@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:15:45.288976+00:00",
+  "error": null,
+  "valid_materials": 145,
+  "valid_authors": 145,
+  "successful_post_opens": 581,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 446,
+      "opened": 445,
+      "extracted": 445,
+      "completed": 445
+    }
+  },
+  "article_texts_extracted": 581,
+  "article_details_completed": 581,
+  "last_verified_post": {
+    "author": "我是小四啊",
+    "url": "https://49217.com/#/corpusdetail?id=43230579&type=3",
+    "verified_at": "2026-12-19T12:15:44.443731+00:00",
+    "text_length": 114,
+    "text_sha256": "11541799afa5e57a33a0c97d5fbe9fba47dcb0b9de0f6ba76317806d4a22c595"
+  },
+  "last_attempted_post": {
+    "author": "家肖野肖",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43234915&type=3",
+    "attempt_index": 582
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:08:23.205377+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 581,
+  "stage": "detail: 家肖野肖 三肖",
+  "progress_updated_at": "2026-12-19T12:15:45.137187+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
