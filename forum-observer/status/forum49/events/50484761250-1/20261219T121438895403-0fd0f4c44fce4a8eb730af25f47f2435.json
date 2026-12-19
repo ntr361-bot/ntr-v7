@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:14:38.895403+00:00",
+  "error": null,
+  "valid_materials": 128,
+  "valid_authors": 128,
+  "successful_post_opens": 525,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 389,
+      "opened": 389,
+      "extracted": 389,
+      "completed": 389
+    }
+  },
+  "article_texts_extracted": 525,
+  "article_details_completed": 525,
+  "last_verified_post": {
+    "author": "钱途无量者",
+    "url": "https://49217.com/#/corpusdetail?id=43234862&type=3",
+    "verified_at": "2026-12-19T12:14:38.326367+00:00",
+    "text_length": 212,
+    "text_sha256": "4554d2bd49f80c68a7682b2c1219b78b6b6c5e4ed76170a7d0ca7c9486800557"
+  },
+  "last_attempted_post": {
+    "author": "钱途无量者",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43234862&type=3",
+    "attempt_index": 525
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:08:23.205377+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 525,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-19T12:14:38.640765+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
