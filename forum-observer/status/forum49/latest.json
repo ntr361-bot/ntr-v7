@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026353",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "50484761250",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
-  "updated_at": "2026-12-19T12:23:14.172823+00:00",
+  "updated_at": "2026-12-19T12:23:36.506741+00:00",
   "error": null,
-  "valid_materials": 190,
-  "valid_authors": 190,
-  "successful_post_opens": 914,
+  "valid_materials": 191,
+  "valid_authors": 191,
+  "successful_post_opens": 928,
   "article_details": {
     "featured": {
       "queued": 136,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 792,
-      "attempted": 778,
-      "opened": 778,
-      "extracted": 777,
-      "completed": 778
+      "attempted": 792,
+      "opened": 792,
+      "extracted": 791,
+      "completed": 792
     }
   },
-  "article_texts_extracted": 913,
-  "article_details_completed": 914,
+  "article_texts_extracted": 927,
+  "article_details_completed": 928,
   "last_verified_post": {
-    "author": "冷漠哥哥",
-    "url": "https://49217.com/#/corpusdetail?id=43233796&type=3",
-    "verified_at": "2026-12-19T12:23:13.624691+00:00",
-    "text_length": 138,
-    "text_sha256": "e225e5ba5725602ee94ab812decf940ac1fffdb646173c80bd15a543c1ee8564"
+    "author": "梦荧光笔",
+    "url": "https://49217.com/#/corpusdetail?id=43233783&type=3",
+    "verified_at": "2026-12-19T12:23:33.989320+00:00",
+    "text_length": 48,
+    "text_sha256": "3359de89093df722b9c1a97e0aa0886ca7bca762d28cefb36fa43dcf84e4d12c"
   },
   "last_attempted_post": {
-    "author": "冷漠哥哥",
+    "author": "梦荧光笔",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43233796&type=3",
-    "attempt_index": 914
+    "url": "https://49217.com/#/corpusdetail?id=43233783&type=3",
+    "attempt_index": 928
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 913,
-  "stage": "detail_complete",
-  "progress_updated_at": "2026-12-19T12:23:14.071280+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 927,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-19T12:23:35.616115+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
-    "detail_errors": 0,
-    "truncated": null,
+    "detail_errors": 1,
+    "truncated": true,
     "unextracted_current_posts": 1
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
