@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:23:14.172823+00:00",
+  "error": null,
+  "valid_materials": 190,
+  "valid_authors": 190,
+  "successful_post_opens": 914,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 778,
+      "opened": 778,
+      "extracted": 777,
+      "completed": 778
+    }
+  },
+  "article_texts_extracted": 913,
+  "article_details_completed": 914,
+  "last_verified_post": {
+    "author": "冷漠哥哥",
+    "url": "https://49217.com/#/corpusdetail?id=43233796&type=3",
+    "verified_at": "2026-12-19T12:23:13.624691+00:00",
+    "text_length": 138,
+    "text_sha256": "e225e5ba5725602ee94ab812decf940ac1fffdb646173c80bd15a543c1ee8564"
+  },
+  "last_attempted_post": {
+    "author": "冷漠哥哥",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43233796&type=3",
+    "attempt_index": 914
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:08:23.205377+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 913,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-19T12:23:14.071280+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
