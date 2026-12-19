@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:12:30.416368+00:00",
+  "error": null,
+  "valid_materials": 100,
+  "valid_authors": 100,
+  "successful_post_opens": 409,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 274,
+      "opened": 273,
+      "extracted": 273,
+      "completed": 273
+    }
+  },
+  "article_texts_extracted": 409,
+  "article_details_completed": 409,
+  "last_verified_post": {
+    "author": "神来一笔",
+    "url": "https://49217.com/#/corpusdetail?id=43236353&type=3",
+    "verified_at": "2026-12-19T12:12:29.369858+00:00",
+    "text_length": 109,
+    "text_sha256": "74c5efe53f1ebf542a8b4d1cd0c43a74ad285ab6dedc34e597eca02698cd221e"
+  },
+  "last_attempted_post": {
+    "author": "无敌煤气煞",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43236354&type=3",
+    "attempt_index": 410
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:08:23.205377+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 409,
+  "stage": "detail: 无敌煤气煞 煤气煞",
+  "progress_updated_at": "2026-12-19T12:12:29.908134+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
