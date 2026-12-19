@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:08:13.956543+00:00",
+  "error": null,
+  "valid_materials": 34,
+  "valid_authors": 34,
+  "successful_post_opens": 123,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 124,
+      "opened": 123,
+      "extracted": 123,
+      "completed": 123
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 123,
+  "article_details_completed": 123,
+  "last_verified_post": {
+    "author": "芳心纵火范",
+    "url": "https://49217.com/#/corpusdetail?id=43234469&type=3",
+    "verified_at": "2026-12-19T12:08:13.462918+00:00",
+    "text_length": 117,
+    "text_sha256": "5ac4d213de91d46d4ed333a80b486e258fb5b985a372e6fa14e2dac56438a6c6"
+  },
+  "last_attempted_post": {
+    "author": "顶级特码",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43234468&type=3",
+    "attempt_index": 124
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 123,
+  "stage": "detail: 顶级特码 【精准20码】实战精英",
+  "progress_updated_at": "2026-12-19T12:08:13.672642+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
