@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761467",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761467",
+  "updated_at": "2026-12-19T12:05:12.695124+00:00",
+  "error": null,
+  "valid_materials": 27,
+  "valid_authors": 27,
+  "successful_post_opens": 124,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 64,
+      "opened": 63,
+      "extracted": 62,
+      "completed": 63
+    }
+  },
+  "article_texts_extracted": 123,
+  "article_details_completed": 124,
+  "last_verified_post": {
+    "author": "迷茫哥",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11490466&type=3",
+    "verified_at": "2026-12-19T12:05:12.349244+00:00",
+    "text_length": 4026,
+    "text_sha256": "42ca71fd05adfb76223c9b6722ff2bd7abf1b499b9bd051ecec0573672ecd8c7"
+  },
+  "last_attempted_post": {
+    "author": "小伍来了",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11490429&type=3",
+    "attempt_index": 125
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:04:31.360915+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 123,
+  "stage": "detail: 小伍来了 353.平",
+  "progress_updated_at": "2026-12-19T12:05:12.530354+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
