@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761467",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761467",
+  "updated_at": "2026-12-19T12:12:43.528802+00:00",
+  "error": null,
+  "valid_materials": 86,
+  "valid_authors": 86,
+  "successful_post_opens": 524,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 464,
+      "opened": 463,
+      "extracted": 462,
+      "completed": 463
+    }
+  },
+  "article_texts_extracted": 523,
+  "article_details_completed": 524,
+  "last_verified_post": {
+    "author": "物都是你",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11485593&type=3",
+    "verified_at": "2026-12-19T12:12:41.511178+00:00",
+    "text_length": 918,
+    "text_sha256": "2426ba1bedcfa9904844bf45801a5a09017a1504d13c0b01178edf5364a50712"
+  },
+  "last_attempted_post": {
+    "author": "干一杯烈酒",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11485592&type=3",
+    "attempt_index": 525
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:04:31.360915+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 523,
+  "stage": "detail: 干一杯烈酒 唐朝论坛三连尾",
+  "progress_updated_at": "2026-12-19T12:12:42.597226+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
