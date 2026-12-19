@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:10:22.181091+00:00",
+  "error": null,
+  "valid_materials": 71,
+  "valid_authors": 71,
+  "successful_post_opens": 278,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 143,
+      "opened": 142,
+      "extracted": 142,
+      "completed": 142
+    }
+  },
+  "article_texts_extracted": 278,
+  "article_details_completed": 278,
+  "last_verified_post": {
+    "author": "鄱阳程家人",
+    "url": "https://49217.com/#/corpusdetail?id=43237041&type=3",
+    "verified_at": "2026-12-19T12:10:21.774766+00:00",
+    "text_length": 28,
+    "text_sha256": "4a29efddf88190601a10eef72a7738a45d1564296713fbf708a612cf6671b99d"
+  },
+  "last_attempted_post": {
+    "author": "走过路过的人",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43237035&type=3",
+    "attempt_index": 279
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:08:23.205377+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 278,
+  "stage": "detail: 走过路过的人 353期尾数中特",
+  "progress_updated_at": "2026-12-19T12:10:22.159341+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
