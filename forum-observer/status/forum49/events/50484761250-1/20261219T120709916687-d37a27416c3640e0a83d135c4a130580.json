@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:07:09.916687+00:00",
+  "error": null,
+  "valid_materials": 8,
+  "valid_authors": 8,
+  "successful_post_opens": 24,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 25,
+      "opened": 24,
+      "extracted": 24,
+      "completed": 24
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 24,
+  "article_details_completed": 24,
+  "last_verified_post": {
+    "author": "一码疯子",
+    "url": "https://49217.com/#/corpusdetail?id=43231333&type=3",
+    "verified_at": "2026-12-19T12:07:09.433188+00:00",
+    "text_length": 678,
+    "text_sha256": "736278e9e1a1427a2ca43ae87d6012dfbdd5fe6ec47d4830d485bfc9e2a1617e"
+  },
+  "last_attempted_post": {
+    "author": "南安啊狗大",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43229982&type=3",
+    "attempt_index": 25
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 24,
+  "stage": "detail: 南安啊狗大 🀄️🀄️🀄️🀄️🀄️平特！----(叫你砸的 今晚砸出血了吗？)",
+  "progress_updated_at": "2026-12-19T12:07:09.477998+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
