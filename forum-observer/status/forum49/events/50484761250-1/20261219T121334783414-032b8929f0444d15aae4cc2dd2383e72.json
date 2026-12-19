@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:13:34.783414+00:00",
+  "error": null,
+  "valid_materials": 117,
+  "valid_authors": 117,
+  "successful_post_opens": 469,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 333,
+      "opened": 333,
+      "extracted": 333,
+      "completed": 333
+    }
+  },
+  "article_texts_extracted": 469,
+  "article_details_completed": 469,
+  "last_verified_post": {
+    "author": "六人一口拉拉",
+    "url": "https://49217.com/#/corpusdetail?id=43235424&type=3",
+    "verified_at": "2026-12-19T12:13:34.251561+00:00",
+    "text_length": 396,
+    "text_sha256": "6cfd141a3d7fb012f0ee3a7e6a5f52a32ca545bca369290843c56d3560383d63"
+  },
+  "last_attempted_post": {
+    "author": "六人一口拉拉",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43235424&type=3",
+    "attempt_index": 469
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:08:23.205377+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 469,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-19T12:13:34.544970+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
