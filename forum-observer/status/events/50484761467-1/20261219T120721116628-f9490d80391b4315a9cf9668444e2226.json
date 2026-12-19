@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761467",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761467",
+  "updated_at": "2026-12-19T12:07:21.116628+00:00",
+  "error": null,
+  "valid_materials": 50,
+  "valid_authors": 50,
+  "successful_post_opens": 275,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 215,
+      "opened": 214,
+      "extracted": 213,
+      "completed": 214
+    }
+  },
+  "article_texts_extracted": 274,
+  "article_details_completed": 275,
+  "last_verified_post": {
+    "author": "黄粱美梦",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11485844&type=3",
+    "verified_at": "2026-12-19T12:07:20.593776+00:00",
+    "text_length": 318,
+    "text_sha256": "def8ba08b6b21f2d15bd0e40855de8340708298f9fd2fc7d315fa96baf279f50"
+  },
+  "last_attempted_post": {
+    "author": "桑榆暮景",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11485843&type=3",
+    "attempt_index": 276
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:04:31.360915+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 274,
+  "stage": "detail: 桑榆暮景 353期：平特一尾",
+  "progress_updated_at": "2026-12-19T12:07:21.037421+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
