@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761250",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761250",
+  "updated_at": "2026-12-19T12:16:49.372235+00:00",
+  "error": null,
+  "valid_materials": 155,
+  "valid_authors": 155,
+  "successful_post_opens": 633,
+  "article_details": {
+    "featured": {
+      "queued": 136,
+      "attempted": 136,
+      "opened": 136,
+      "extracted": 136,
+      "completed": 136
+    },
+    "ordinary": {
+      "queued": 792,
+      "attempted": 498,
+      "opened": 497,
+      "extracted": 496,
+      "completed": 497
+    }
+  },
+  "article_texts_extracted": 632,
+  "article_details_completed": 633,
+  "last_verified_post": {
+    "author": "财富学院恒富",
+    "url": "https://49217.com/#/corpusdetail?id=43234497&type=3",
+    "verified_at": "2026-12-19T12:16:48.554952+00:00",
+    "text_length": 205,
+    "text_sha256": "5f8519d5341808405426999956decd5d200245b994965efa4c4598e206e1b794"
+  },
+  "last_attempted_post": {
+    "author": "杨吉光在香港",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43230974&type=3",
+    "attempt_index": 634
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:08:23.205377+00:00",
+      "featured_queued": 136,
+      "featured_attempted": 136,
+      "featured_completed": 136
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 632,
+  "stage": "detail: 杨吉光在香港 自用，禁用",
+  "progress_updated_at": "2026-12-19T12:16:49.287219+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
