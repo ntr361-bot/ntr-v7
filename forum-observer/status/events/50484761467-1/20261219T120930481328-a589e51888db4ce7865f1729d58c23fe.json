@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026353",
+  "state": "collecting_effectively",
+  "run_id": "50484761467",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50484761467",
+  "updated_at": "2026-12-19T12:09:30.481328+00:00",
+  "error": null,
+  "valid_materials": 66,
+  "valid_authors": 66,
+  "successful_post_opens": 394,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 334,
+      "opened": 333,
+      "extracted": 332,
+      "completed": 333
+    }
+  },
+  "article_texts_extracted": 393,
+  "article_details_completed": 394,
+  "last_verified_post": {
+    "author": "绝无涯",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11485726&type=3",
+    "verified_at": "2026-12-19T12:09:28.808814+00:00",
+    "text_length": 246,
+    "text_sha256": "59542ff149f87b5657a39e58e5bbe281619aa3d2e4799ce30b7b2cec5c8ab833"
+  },
+  "last_attempted_post": {
+    "author": "圆桌会议",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11485725&type=3",
+    "attempt_index": 395
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-19T12:04:31.360915+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 393,
+  "stage": "detail: 圆桌会议 353期:家野，家野家野",
+  "progress_updated_at": "2026-12-19T12:09:29.687455+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
