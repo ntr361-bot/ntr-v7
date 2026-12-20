@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333152",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333152",
+  "updated_at": "2026-12-20T12:09:18.695167+00:00",
+  "error": null,
+  "valid_materials": 65,
+  "valid_authors": 65,
+  "successful_post_opens": 386,
+  "article_details": {
+    "featured": {
+      "queued": 64,
+      "attempted": 64,
+      "opened": 64,
+      "extracted": 64,
+      "completed": 64
+    },
+    "ordinary": {
+      "queued": 461,
+      "attempted": 323,
+      "opened": 322,
+      "extracted": 322,
+      "completed": 322
+    }
+  },
+  "article_texts_extracted": 386,
+  "article_details_completed": 386,
+  "last_verified_post": {
+    "author": "江心雾",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11491745&type=3",
+    "verified_at": "2026-12-20T12:09:17.884058+00:00",
+    "text_length": 67,
+    "text_sha256": "3831cdb18846ab41d2f81b2c84c1ad742e4cb664a6bcc5e234ab6ad6388a6c6a"
+  },
+  "last_attempted_post": {
+    "author": "梦蝶语",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11491744&type=3",
+    "attempt_index": 387
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:04:08.015532+00:00",
+      "featured_queued": 64,
+      "featured_attempted": 64,
+      "featured_completed": 64
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 386,
+  "stage": "detail: 梦蝶语 354期:平特一尾",
+  "progress_updated_at": "2026-12-20T12:09:18.536702+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
