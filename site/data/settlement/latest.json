@@ -1,75 +1,87 @@
 {
   "schema_version": 1,
-  "issue": "2026353",
+  "issue": "2026354",
   "attempts": 1,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50494320400",
-  "checked_at": "2026-12-19T13:42:40.192528+00:00",
-  "last_settlement_at": "2026-12-19T13:42:40.192528+00:00",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50632577485",
+  "checked_at": "2026-12-20T13:42:45.657790+00:00",
+  "last_settlement_at": "2026-12-20T13:42:45.657790+00:00",
   "draw_confirmed": true,
   "expected_count": 8,
-  "settled_count": 8,
+  "settled_count": 4,
   "models": [
     {
       "id": "v65-all",
       "label": "全部历史",
-      "state": "settled",
-      "actual": "狗",
-      "special_number": "21"
+      "state": "failed",
+      "actual": "羊",
+      "special_number": "24",
+      "freeze_digest": "45c873da8ca9ccd116e98dbb563e824b4bdda7c6ff97586052645226d1357aee",
+      "reason": "formal_settlement_failed",
+      "detail": "Command '['dotnet', 'run', '--project', 'PredictionRunner/PredictionRunner.csproj', '--configuration', 'Release', '--no-build', '--', '--rebuild-db', '--rebuild-only']' returned non-zero exit status 1."
     },
     {
       "id": "v7",
       "label": "整合V7",
-      "state": "settled",
-      "actual": "狗",
-      "special_number": "21"
+      "state": "failed",
+      "actual": "羊",
+      "special_number": "24",
+      "freeze_digest": "be811df3207c618f345109f8361e61aa69e2cb3ad45755af8876e09b09b742f8",
+      "reason": "formal_settlement_failed",
+      "detail": "Command '['dotnet', 'run', '--project', 'PredictionRunner/PredictionRunner.csproj', '--configuration', 'Release', '--no-build', '--', '--rebuild-db', '--rebuild-only']' returned non-zero exit status 1."
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
-      "state": "settled",
-      "actual": "狗",
-      "special_number": "21"
+      "state": "failed",
+      "actual": "羊",
+      "special_number": "24",
+      "freeze_digest": "f508f443f78b8414c72d9f0f7ea160962927d607d300aae6d97b4af6c01274f7",
+      "reason": "formal_settlement_failed",
+      "detail": "Command '['dotnet', 'run', '--project', 'PredictionRunner/PredictionRunner.csproj', '--configuration', 'Release', '--no-build', '--', '--rebuild-db', '--rebuild-only']' returned non-zero exit status 1."
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
-      "state": "settled",
-      "actual": "狗",
-      "special_number": "21"
+      "state": "failed",
+      "actual": "羊",
+      "special_number": "24",
+      "freeze_digest": "322d4764b6728fcdfeabbaa16d8d92d70bf73ba7d0020c34e0d9551e729232ab",
+      "reason": "formal_settlement_failed",
+      "detail": "Command '['dotnet', 'run', '--project', 'PredictionRunner/PredictionRunner.csproj', '--configuration', 'Release', '--no-build', '--', '--rebuild-db', '--rebuild-only']' returned non-zero exit status 1."
     },
     {
       "id": "forum-observer",
       "label": "118论坛模型",
       "state": "settled",
-      "digest": "626d88e3b340b63312cd2d768d2277d053b350c5ae056a7a1888c7180809d4e5",
-      "actual": "狗",
-      "rank": 9,
-      "top6_hit": false,
+      "digest": "b7f8a8841220c03b78caec8e935516778e38218e48017bf9dda7f1a95540fc43",
+      "actual": "羊",
+      "rank": 2,
+      "top6_hit": true,
       "author_statistics": "settled"
     },
     {
       "id": "forum49",
       "label": "49论坛模型",
       "state": "settled",
-      "digest": "a0c6d3465f95060e855fbf2fd1b32ae2548b35b72bc1c1685054b51a3acc3dce",
-      "actual": "狗",
-      "rank": 3,
-      "top6_hit": true,
+      "digest": "7a91a90c96257e82f651f183f02544220adad4e33b112ccc0530de28c24233c8",
+      "actual": "羊",
+      "rank": 12,
+      "top6_hit": false,
       "author_statistics": "settled"
     },
     {
       "id": "meta-model",
       "label": "META A组",
       "state": "settled",
-      "actual": "狗",
+      "actual": "羊",
       "top6_hit": true
     },
     {
       "id": "meta-combined",
       "label": "META B组",
       "state": "settled",
-      "actual": "狗",
-      "top6_hit": true
+      "actual": "羊",
+      "top6_hit": false
     }
   ],
   "new_forum_settlements": {
@@ -103,16 +115,20 @@
       "2026255": "formal_snapshot_missing_or_ambiguous",
       "2026256": "formal_snapshot_missing_or_ambiguous",
       "2026257": "formal_snapshot_missing_or_ambiguous",
-      "2026294": "formal_snapshot_missing_or_ambiguous"
+      "2026294": "formal_snapshot_missing_or_ambiguous",
+      "2026354": "formal_settlement_failed"
     },
     "v7": {
-      "2026294": "formal_snapshot_missing_or_ambiguous"
+      "2026294": "formal_snapshot_missing_or_ambiguous",
+      "2026354": "formal_settlement_failed"
     },
     "v7-auto": {
-      "2026294": "formal_snapshot_missing_or_ambiguous"
+      "2026294": "formal_snapshot_missing_or_ambiguous",
+      "2026354": "formal_settlement_failed"
     },
     "comprehensive": {
-      "2026294": "formal_snapshot_missing_or_ambiguous"
+      "2026294": "formal_snapshot_missing_or_ambiguous",
+      "2026354": "formal_settlement_failed"
     },
     "forum-observer": {
       "2026282": "snapshot_missing",
@@ -138,18 +154,6 @@
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-all",
-      "v7",
-      "v7-auto",
-      "comprehensive",
-      "meta-combined",
-      "meta-model"
-    ],
-    "checked_at": "2026-12-19T13:42:48.883686+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
