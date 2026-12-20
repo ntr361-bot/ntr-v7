@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
-  "updated_at": "2026-12-20T12:07:44.341710+00:00",
+  "updated_at": "2026-12-20T12:08:48.319796+00:00",
   "error": null,
-  "valid_materials": 35,
-  "valid_authors": 35,
-  "successful_post_opens": 119,
+  "valid_materials": 50,
+  "valid_authors": 50,
+  "successful_post_opens": 214,
   "article_details": {
     "featured": {
       "queued": 138,
-      "attempted": 120,
-      "opened": 119,
-      "extracted": 119,
-      "completed": 119
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
     },
     "ordinary": {
       "queued": 821,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 76,
+      "opened": 76,
+      "extracted": 76,
+      "completed": 76
     }
   },
-  "article_texts_extracted": 119,
-  "article_details_completed": 119,
+  "article_texts_extracted": 214,
+  "article_details_completed": 214,
   "last_verified_post": {
-    "author": "赌神通天",
-    "url": "https://49217.com/#/corpusdetail?id=43242917&type=3",
-    "verified_at": "2026-12-20T12:07:44.000978+00:00",
-    "text_length": 318,
-    "text_sha256": "ecf83be1dbf510083f68c5400a557cf93d0b46546fa577318a4a3a9775cf6f49"
+    "author": "李金造",
+    "url": "https://49217.com/#/corpusdetail?id=43245607&type=3",
+    "verified_at": "2026-12-20T12:08:48.195693+00:00",
+    "text_length": 47,
+    "text_sha256": "bee363a593fe0186a76cd1c7e105668bdd6e9e7a832138811e1300d87109e751"
   },
   "last_attempted_post": {
-    "author": "淡述昔日情",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43242915&type=3",
-    "attempt_index": 120
+    "author": "李金造",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43245607&type=3",
+    "attempt_index": 214
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 119,
-  "stage": "detail: 淡述昔日情 【四肖中特】★独家发布",
-  "progress_updated_at": "2026-12-20T12:07:44.142676+00:00",
+  "raw_count": 214,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-20T12:08:48.299059+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
