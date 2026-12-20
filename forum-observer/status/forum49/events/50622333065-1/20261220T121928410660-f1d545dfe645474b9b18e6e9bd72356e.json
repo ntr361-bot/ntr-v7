@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:19:28.410660+00:00",
+  "error": null,
+  "valid_materials": 170,
+  "valid_authors": 170,
+  "successful_post_opens": 860,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 723,
+      "opened": 722,
+      "extracted": 722,
+      "completed": 723
+    }
+  },
+  "article_texts_extracted": 860,
+  "article_details_completed": 861,
+  "last_verified_post": {
+    "author": "李大爺",
+    "url": "https://49217.com/#/corpusdetail?id=43242145&type=3",
+    "verified_at": "2026-12-20T12:19:28.004784+00:00",
+    "text_length": 116,
+    "text_sha256": "da78882531078b9fdacfe7badd4ead0087d511b081878fc661aad05c8e7a1c1d"
+  },
+  "last_attempted_post": {
+    "author": "李大爺",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43242145&type=3",
+    "attempt_index": 861
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 860,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-20T12:19:28.315780+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
