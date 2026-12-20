@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:14:08.216490+00:00",
+  "error": null,
+  "valid_materials": 127,
+  "valid_authors": 127,
+  "successful_post_opens": 569,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 433,
+      "opened": 431,
+      "extracted": 431,
+      "completed": 432
+    }
+  },
+  "article_texts_extracted": 569,
+  "article_details_completed": 570,
+  "last_verified_post": {
+    "author": "赌徒天天买",
+    "url": "https://49217.com/#/corpusdetail?id=43243088&type=3",
+    "verified_at": "2026-12-20T12:14:07.352173+00:00",
+    "text_length": 10731,
+    "text_sha256": "43546210899f4871d2f12e2b63a8e921cac5dc1e86a38d9002bf624730792cd2"
+  },
+  "last_attempted_post": {
+    "author": "永旺值钱",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43237583&type=3",
+    "attempt_index": 571
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 569,
+  "stage": "detail: 永旺值钱 永旺值钱",
+  "progress_updated_at": "2026-12-20T12:14:07.874237+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
