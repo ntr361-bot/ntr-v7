@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:09:52.383217+00:00",
+  "error": null,
+  "valid_materials": 66,
+  "valid_authors": 66,
+  "successful_post_opens": 300,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 163,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
+    }
+  },
+  "article_texts_extracted": 300,
+  "article_details_completed": 300,
+  "last_verified_post": {
+    "author": "我瞎说的",
+    "url": "https://49217.com/#/corpusdetail?id=43245096&type=3",
+    "verified_at": "2026-12-20T12:09:51.793055+00:00",
+    "text_length": 86,
+    "text_sha256": "4188281a147f5dd50f2a22c4a27598e4dee4d9aa45120e161053786820537cf1"
+  },
+  "last_attempted_post": {
+    "author": "神算大神",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43245406&type=3",
+    "attempt_index": 301
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 300,
+  "stage": "detail: 神算大神 炎帝",
+  "progress_updated_at": "2026-12-20T12:09:52.058679+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
