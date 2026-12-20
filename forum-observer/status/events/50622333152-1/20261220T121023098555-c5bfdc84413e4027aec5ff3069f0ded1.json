@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333152",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333152",
+  "updated_at": "2026-12-20T12:10:23.098555+00:00",
+  "error": null,
+  "valid_materials": 70,
+  "valid_authors": 70,
+  "successful_post_opens": 441,
+  "article_details": {
+    "featured": {
+      "queued": 64,
+      "attempted": 64,
+      "opened": 64,
+      "extracted": 64,
+      "completed": 64
+    },
+    "ordinary": {
+      "queued": 461,
+      "attempted": 378,
+      "opened": 377,
+      "extracted": 377,
+      "completed": 377
+    }
+  },
+  "article_texts_extracted": 441,
+  "article_details_completed": 441,
+  "last_verified_post": {
+    "author": "六合奇谈",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11491685&type=3",
+    "verified_at": "2026-12-20T12:10:21.777976+00:00",
+    "text_length": 131,
+    "text_sha256": "b2f48f335760cb7ce8394650de4927404f017fe53c904e512bf79c21c362a9b1"
+  },
+  "last_attempted_post": {
+    "author": "瓜熟蒂落",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11491684&type=3",
+    "attempt_index": 442
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:04:08.015532+00:00",
+      "featured_queued": 64,
+      "featured_attempted": 64,
+      "featured_completed": 64
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 441,
+  "stage": "detail: 瓜熟蒂落 354期：精品六肖",
+  "progress_updated_at": "2026-12-20T12:10:22.445050+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
