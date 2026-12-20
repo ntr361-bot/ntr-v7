@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:10:56.430872+00:00",
+  "error": null,
+  "valid_materials": 84,
+  "valid_authors": 84,
+  "successful_post_opens": 362,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 225,
+      "opened": 224,
+      "extracted": 224,
+      "completed": 224
+    }
+  },
+  "article_texts_extracted": 362,
+  "article_details_completed": 362,
+  "last_verified_post": {
+    "author": "回忆那伤",
+    "url": "https://49217.com/#/corpusdetail?id=43244933&type=3",
+    "verified_at": "2026-12-20T12:10:40.827128+00:00",
+    "text_length": 2548,
+    "text_sha256": "061e172ae2f526b72137eba854fc7bf2988c4b9b7d29f17079c2177f3cbd2faf"
+  },
+  "last_attempted_post": {
+    "author": "向着阳光",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43244834&type=3",
+    "attempt_index": 363
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 362,
+  "stage": "detail: 向着阳光 家畜野兽+两肖",
+  "progress_updated_at": "2026-12-20T12:10:41.132620+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
