@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:20:32.755840+00:00",
+  "error": null,
+  "valid_materials": 174,
+  "valid_authors": 174,
+  "successful_post_opens": 915,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 778,
+      "opened": 777,
+      "extracted": 777,
+      "completed": 778
+    }
+  },
+  "article_texts_extracted": 915,
+  "article_details_completed": 916,
+  "last_verified_post": {
+    "author": "粟小爷",
+    "url": "https://49217.com/#/corpusdetail?id=43242019&type=3",
+    "verified_at": "2026-12-20T12:20:32.404900+00:00",
+    "text_length": 73,
+    "text_sha256": "dd33bc354a5155c5ed71dd5c741f2716ce8ad7d2a7dbe918f6f8f7dc794f81e3"
+  },
+  "last_attempted_post": {
+    "author": "粟小爷",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43242019&type=3",
+    "attempt_index": 916
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 915,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-20T12:20:32.729784+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
