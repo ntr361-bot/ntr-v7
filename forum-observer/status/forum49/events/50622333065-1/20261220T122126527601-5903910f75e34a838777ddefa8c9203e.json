@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collected",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:21:26.527601+00:00",
+  "error": null,
+  "valid_materials": 179,
+  "valid_authors": 179,
+  "successful_post_opens": 958,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 821,
+      "opened": 820,
+      "extracted": 820,
+      "completed": 821
+    }
+  },
+  "article_texts_extracted": 958,
+  "article_details_completed": 959,
+  "last_verified_post": {
+    "author": "有钳任性",
+    "url": "https://49217.com/#/corpusdetail?id=43241869&type=3",
+    "verified_at": "2026-12-20T12:21:23.767638+00:00",
+    "text_length": 44,
+    "text_sha256": "9d2e19445023245f67144305755896a6861f3e733318de16d6440be859510e74"
+  },
+  "last_attempted_post": {
+    "author": "有钳任性",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43241869&type=3",
+    "attempt_index": 959
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 958,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-20T12:21:24.904374+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 1,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
