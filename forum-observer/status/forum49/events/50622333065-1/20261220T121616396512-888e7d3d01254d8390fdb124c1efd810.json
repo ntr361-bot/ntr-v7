@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:16:16.396512+00:00",
+  "error": null,
+  "valid_materials": 154,
+  "valid_authors": 154,
+  "successful_post_opens": 689,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 553,
+      "opened": 551,
+      "extracted": 551,
+      "completed": 552
+    }
+  },
+  "article_texts_extracted": 689,
+  "article_details_completed": 690,
+  "last_verified_post": {
+    "author": "清酒桃花",
+    "url": "https://49217.com/#/corpusdetail?id=43242676&type=3",
+    "verified_at": "2026-12-20T12:16:15.544296+00:00",
+    "text_length": 90,
+    "text_sha256": "f899a5c6e6ff83b8420bba989f3277a0a2173733b07be7e4396a5f7d42486894"
+  },
+  "last_attempted_post": {
+    "author": "比你帅",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43242675&type=3",
+    "attempt_index": 691
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 689,
+  "stage": "detail: 比你帅 一波中特",
+  "progress_updated_at": "2026-12-20T12:16:16.131207+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
