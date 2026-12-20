@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:08:48.319796+00:00",
+  "error": null,
+  "valid_materials": 50,
+  "valid_authors": 50,
+  "successful_post_opens": 214,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 76,
+      "opened": 76,
+      "extracted": 76,
+      "completed": 76
+    }
+  },
+  "article_texts_extracted": 214,
+  "article_details_completed": 214,
+  "last_verified_post": {
+    "author": "李金造",
+    "url": "https://49217.com/#/corpusdetail?id=43245607&type=3",
+    "verified_at": "2026-12-20T12:08:48.195693+00:00",
+    "text_length": 47,
+    "text_sha256": "bee363a593fe0186a76cd1c7e105668bdd6e9e7a832138811e1300d87109e751"
+  },
+  "last_attempted_post": {
+    "author": "李金造",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43245607&type=3",
+    "attempt_index": 214
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 214,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-20T12:08:48.299059+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
