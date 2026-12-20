@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:06:40.056196+00:00",
+  "error": null,
+  "valid_materials": 1,
+  "valid_authors": 1,
+  "successful_post_opens": 9,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 10,
+      "opened": 9,
+      "extracted": 9,
+      "completed": 9
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 9,
+  "article_details_completed": 9,
+  "last_verified_post": {
+    "author": "随风大哥哥",
+    "url": "https://49217.com/#/corpusdetail?id=43243064&type=3",
+    "verified_at": "2026-12-20T12:06:39.836748+00:00",
+    "text_length": 16,
+    "text_sha256": "62a8756bf83ef8c2dff129c76ccb4002897721db241fd5cead254bcb8a39cfab"
+  },
+  "last_attempted_post": {
+    "author": "广东壹码神",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43237691&type=3",
+    "attempt_index": 10
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 9,
+  "stage": "detail: 广东壹码神 广东壹码神（六肖中特）",
+  "progress_updated_at": "2026-12-20T12:06:39.844907+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
