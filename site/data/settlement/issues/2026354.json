@@ -154,6 +154,14 @@
     }
   },
   "ledger_sync": {
-    "state": "pending"
+    "state": "partial",
+    "verified_models": [
+      "forum-observer",
+      "forum49",
+      "meta-combined",
+      "meta-model"
+    ],
+    "checked_at": "2026-12-20T13:42:51.050547+00:00",
+    "errors": {}
   }
 }
