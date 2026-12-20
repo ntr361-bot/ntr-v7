@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333152",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333152",
+  "updated_at": "2026-12-20T12:05:01.551362+00:00",
+  "error": null,
+  "valid_materials": 30,
+  "valid_authors": 30,
+  "successful_post_opens": 143,
+  "article_details": {
+    "featured": {
+      "queued": 64,
+      "attempted": 64,
+      "opened": 64,
+      "extracted": 64,
+      "completed": 64
+    },
+    "ordinary": {
+      "queued": 461,
+      "attempted": 80,
+      "opened": 79,
+      "extracted": 79,
+      "completed": 79
+    }
+  },
+  "article_texts_extracted": 143,
+  "article_details_completed": 143,
+  "last_verified_post": {
+    "author": "下辈子做男人",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11491340&type=3",
+    "verified_at": "2026-12-20T12:05:00.895531+00:00",
+    "text_length": 465,
+    "text_sha256": "758b163e6dd6f1c63858351c093bf91a8553ba4d8aecebb84f762daa2937180f"
+  },
+  "last_attempted_post": {
+    "author": "半山秋水客",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11496187&type=3",
+    "attempt_index": 144
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:04:08.015532+00:00",
+      "featured_queued": 64,
+      "featured_attempted": 64,
+      "featured_completed": 64
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 143,
+  "stage": "detail: 半山秋水客 测试数据 测试",
+  "progress_updated_at": "2026-12-20T12:05:01.145325+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
