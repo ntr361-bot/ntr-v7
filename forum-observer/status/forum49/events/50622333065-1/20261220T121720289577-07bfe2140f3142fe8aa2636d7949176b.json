@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026354",
+  "state": "collecting_effectively",
+  "run_id": "50622333065",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50622333065",
+  "updated_at": "2026-12-20T12:17:20.289577+00:00",
+  "error": null,
+  "valid_materials": 158,
+  "valid_authors": 158,
+  "successful_post_opens": 747,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 821,
+      "attempted": 610,
+      "opened": 609,
+      "extracted": 609,
+      "completed": 610
+    }
+  },
+  "article_texts_extracted": 747,
+  "article_details_completed": 748,
+  "last_verified_post": {
+    "author": "还如梦归",
+    "url": "https://49217.com/#/corpusdetail?id=43242473&type=3",
+    "verified_at": "2026-12-20T12:17:19.726532+00:00",
+    "text_length": 46,
+    "text_sha256": "877a8a474c37dba9e5d6eab46d75fd341d67c9e64c4106a26d929360e9f63739"
+  },
+  "last_attempted_post": {
+    "author": "还如梦归",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43242473&type=3",
+    "attempt_index": 748
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-20T12:07:56.366819+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 747,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-20T12:17:20.023023+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
