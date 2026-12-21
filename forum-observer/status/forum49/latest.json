@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026355",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "50795945932",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
-  "updated_at": "2026-12-21T12:06:19.134436+00:00",
+  "updated_at": "2026-12-21T12:07:24.549573+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 20,
+  "valid_authors": 20,
+  "successful_post_opens": 90,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 146,
+      "attempted": 90,
+      "opened": 90,
+      "extracted": 90,
+      "completed": 90
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 809,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 90,
+  "article_details_completed": 90,
+  "last_verified_post": {
+    "author": "我的任性你不懂",
+    "url": "https://49217.com/#/corpusdetail?id=43250384&type=3",
+    "verified_at": "2026-12-21T12:07:24.465092+00:00",
+    "text_length": 89,
+    "text_sha256": "b1c379e9a5672b99c904a32c0b586c284fa8c3b76c5d7a73d78b284ad86fcb58"
+  },
+  "last_attempted_post": {
+    "author": "我的任性你不懂",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43250384&type=3",
+    "attempt_index": 90
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 195",
-  "progress_updated_at": "2026-12-21T12:06:18.895772+00:00",
+  "raw_count": 90,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-21T12:07:24.512459+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
