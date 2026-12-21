@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collected",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:22:04.785715+00:00",
+  "error": null,
+  "valid_materials": 189,
+  "valid_authors": 189,
+  "successful_post_opens": 954,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 809,
+      "opened": 808,
+      "extracted": 808,
+      "completed": 809
+    }
+  },
+  "article_texts_extracted": 954,
+  "article_details_completed": 955,
+  "last_verified_post": {
+    "author": "陈科长官",
+    "url": "https://49217.com/#/corpusdetail?id=43246513&type=3",
+    "verified_at": "2026-12-21T12:22:03.013415+00:00",
+    "text_length": 193,
+    "text_sha256": "f4520e6b09d8f59ca0468d4233e6f4a27b698836decc9f57e8f6b6ad5080dd9d"
+  },
+  "last_attempted_post": {
+    "author": "陈科长官",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43246513&type=3",
+    "attempt_index": 955
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 954,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-21T12:22:04.355965+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 1,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
