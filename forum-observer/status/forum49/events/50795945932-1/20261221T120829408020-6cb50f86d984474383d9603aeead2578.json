@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:08:29.408020+00:00",
+  "error": null,
+  "valid_materials": 49,
+  "valid_authors": 49,
+  "successful_post_opens": 189,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 44,
+      "opened": 43,
+      "extracted": 43,
+      "completed": 43
+    }
+  },
+  "article_texts_extracted": 189,
+  "article_details_completed": 189,
+  "last_verified_post": {
+    "author": "鄱阳程家人",
+    "url": "https://49217.com/#/corpusdetail?id=43252373&type=3",
+    "verified_at": "2026-12-21T12:08:29.096700+00:00",
+    "text_length": 28,
+    "text_sha256": "4a29efddf88190601a10eef72a7738a45d1564296713fbf708a612cf6671b99d"
+  },
+  "last_attempted_post": {
+    "author": "奥力给七肖七尾",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43252366&type=3",
+    "attempt_index": 190
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 189,
+  "stage": "detail: 奥力给七肖七尾 心水特肖随遇而安",
+  "progress_updated_at": "2026-12-21T12:08:29.282413+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
