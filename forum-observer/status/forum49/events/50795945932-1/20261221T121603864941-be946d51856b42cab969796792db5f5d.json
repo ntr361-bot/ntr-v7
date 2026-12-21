@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:16:03.864941+00:00",
+  "error": null,
+  "valid_materials": 147,
+  "valid_authors": 147,
+  "successful_post_opens": 658,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 514,
+      "opened": 512,
+      "extracted": 512,
+      "completed": 513
+    }
+  },
+  "article_texts_extracted": 658,
+  "article_details_completed": 659,
+  "last_verified_post": {
+    "author": "大财小财",
+    "url": "https://49217.com/#/corpusdetail?id=43250256&type=3",
+    "verified_at": "2026-12-21T12:16:02.829098+00:00",
+    "text_length": 30,
+    "text_sha256": "4ee2028799b3c4a6c36ad5afd049084eed002f88368ca5409616df76fdb2b2e4"
+  },
+  "last_attempted_post": {
+    "author": "雨中的梦",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43250232&type=3",
+    "attempt_index": 660
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 658,
+  "stage": "detail: 雨中的梦 355期平特一肖",
+  "progress_updated_at": "2026-12-21T12:16:03.444374+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
