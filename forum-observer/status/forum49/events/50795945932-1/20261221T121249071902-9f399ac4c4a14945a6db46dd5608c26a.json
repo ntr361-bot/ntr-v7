@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:12:49.071902+00:00",
+  "error": null,
+  "valid_materials": 120,
+  "valid_authors": 120,
+  "successful_post_opens": 496,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 351,
+      "opened": 350,
+      "extracted": 350,
+      "completed": 350
+    }
+  },
+  "article_texts_extracted": 496,
+  "article_details_completed": 496,
+  "last_verified_post": {
+    "author": "情谊佳人",
+    "url": "https://49217.com/#/corpusdetail?id=43251584&type=3",
+    "verified_at": "2026-12-21T12:12:48.489122+00:00",
+    "text_length": 67,
+    "text_sha256": "6a77f69e2261c17b2e6494fdc280a8d9259458f3b6a265ef1c6b20f395f0a318"
+  },
+  "last_attempted_post": {
+    "author": "乐园的神",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43251760&type=3",
+    "attempt_index": 497
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 496,
+  "stage": "detail: 乐园的神 一码上岸。",
+  "progress_updated_at": "2026-12-21T12:12:48.990061+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
