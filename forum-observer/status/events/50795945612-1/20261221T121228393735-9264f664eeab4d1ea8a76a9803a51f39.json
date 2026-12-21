@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945612",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945612",
+  "updated_at": "2026-12-21T12:12:28.393735+00:00",
+  "error": null,
+  "valid_materials": 83,
+  "valid_authors": 83,
+  "successful_post_opens": 505,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 439,
+      "opened": 439,
+      "extracted": 439,
+      "completed": 439
+    }
+  },
+  "article_texts_extracted": 505,
+  "article_details_completed": 505,
+  "last_verified_post": {
+    "author": "无意恋红尘",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11498180&type=3",
+    "verified_at": "2026-12-21T12:12:27.928657+00:00",
+    "text_length": 277,
+    "text_sha256": "2f00fab09a97ef983c91ce96d037ecd21fd0f7552d876a2c329575965ae877d5"
+  },
+  "last_attempted_post": {
+    "author": "无意恋红尘",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11498180&type=3",
+    "attempt_index": 505
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:05:08.474982+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 505,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-21T12:12:28.289761+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
