@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:14:58.520136+00:00",
+  "error": null,
+  "valid_materials": 134,
+  "valid_authors": 134,
+  "successful_post_opens": 599,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 455,
+      "opened": 453,
+      "extracted": 453,
+      "completed": 454
+    }
+  },
+  "article_texts_extracted": 599,
+  "article_details_completed": 600,
+  "last_verified_post": {
+    "author": "玖拾捌",
+    "url": "https://49217.com/#/corpusdetail?id=43250485&type=3",
+    "verified_at": "2026-12-21T12:14:57.701356+00:00",
+    "text_length": 61,
+    "text_sha256": "86b504bcf00eab29710ad3a6799be428eb2c9163ab040258c1a3185c45461cd9"
+  },
+  "last_attempted_post": {
+    "author": "清风伏月",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43250350&type=3",
+    "attempt_index": 601
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 599,
+  "stage": "detail: 清风伏月 （伏月剧场）六肖中特！！！祝大家天天中奖！",
+  "progress_updated_at": "2026-12-21T12:14:58.269934+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
