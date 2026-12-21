@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:13:53.725865+00:00",
+  "error": null,
+  "valid_materials": 126,
+  "valid_authors": 126,
+  "successful_post_opens": 552,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 407,
+      "opened": 406,
+      "extracted": 406,
+      "completed": 406
+    }
+  },
+  "article_texts_extracted": 552,
+  "article_details_completed": 552,
+  "last_verified_post": {
+    "author": "马佬哥",
+    "url": "https://49217.com/#/corpusdetail?id=43251209&type=3",
+    "verified_at": "2026-12-21T12:13:46.401740+00:00",
+    "text_length": 157,
+    "text_sha256": "1e970e407b6612991db2d1734be056318d2c46304be6a9c5bb82b20069853e27"
+  },
+  "last_attempted_post": {
+    "author": "丢狗送回民工",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43251389&type=3",
+    "attempt_index": 553
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 552,
+  "stage": "detail: 丢狗送回民工 354期精准杀三肖+出六肖",
+  "progress_updated_at": "2026-12-21T12:13:46.937828+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
