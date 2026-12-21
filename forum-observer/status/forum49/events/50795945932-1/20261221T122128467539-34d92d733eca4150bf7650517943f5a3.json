@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:21:28.467539+00:00",
+  "error": null,
+  "valid_materials": 186,
+  "valid_authors": 186,
+  "successful_post_opens": 926,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 782,
+      "opened": 780,
+      "extracted": 780,
+      "completed": 781
+    }
+  },
+  "article_texts_extracted": 926,
+  "article_details_completed": 927,
+  "last_verified_post": {
+    "author": "粪小豆",
+    "url": "https://49217.com/#/corpusdetail?id=43249001&type=3",
+    "verified_at": "2026-12-21T12:21:27.016027+00:00",
+    "text_length": 45,
+    "text_sha256": "07ec397a1d7fcb2260cc6796f96e9d236a0b4a053982dbc214147dc08ba5fa21"
+  },
+  "last_attempted_post": {
+    "author": "呆傻萌",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43249000&type=3",
+    "attempt_index": 928
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 926,
+  "stage": "detail: 呆傻萌 十码，有点稳，可以跟来下注",
+  "progress_updated_at": "2026-12-21T12:21:27.757669+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
