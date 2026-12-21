@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026355",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "50795945932",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
-  "updated_at": "2026-12-21T12:21:28.467539+00:00",
+  "updated_at": "2026-12-21T12:22:04.785715+00:00",
   "error": null,
-  "valid_materials": 186,
-  "valid_authors": 186,
-  "successful_post_opens": 926,
+  "valid_materials": 189,
+  "valid_authors": 189,
+  "successful_post_opens": 954,
   "article_details": {
     "featured": {
       "queued": 146,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 809,
-      "attempted": 782,
-      "opened": 780,
-      "extracted": 780,
-      "completed": 781
+      "attempted": 809,
+      "opened": 808,
+      "extracted": 808,
+      "completed": 809
     }
   },
-  "article_texts_extracted": 926,
-  "article_details_completed": 927,
+  "article_texts_extracted": 954,
+  "article_details_completed": 955,
   "last_verified_post": {
-    "author": "粪小豆",
-    "url": "https://49217.com/#/corpusdetail?id=43249001&type=3",
-    "verified_at": "2026-12-21T12:21:27.016027+00:00",
-    "text_length": 45,
-    "text_sha256": "07ec397a1d7fcb2260cc6796f96e9d236a0b4a053982dbc214147dc08ba5fa21"
+    "author": "陈科长官",
+    "url": "https://49217.com/#/corpusdetail?id=43246513&type=3",
+    "verified_at": "2026-12-21T12:22:03.013415+00:00",
+    "text_length": 193,
+    "text_sha256": "f4520e6b09d8f59ca0468d4233e6f4a27b698836decc9f57e8f6b6ad5080dd9d"
   },
   "last_attempted_post": {
-    "author": "呆傻萌",
+    "author": "陈科长官",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43249000&type=3",
-    "attempt_index": 928
+    "url": "https://49217.com/#/corpusdetail?id=43246513&type=3",
+    "attempt_index": 955
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 926,
-  "stage": "detail: 呆傻萌 十码，有点稳，可以跟来下注",
-  "progress_updated_at": "2026-12-21T12:21:27.757669+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 954,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-21T12:22:04.355965+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
-    "detail_errors": 0,
-    "truncated": null,
+    "detail_errors": 1,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
