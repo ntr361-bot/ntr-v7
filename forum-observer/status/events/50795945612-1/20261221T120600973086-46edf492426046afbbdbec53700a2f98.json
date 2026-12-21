@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945612",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945612",
+  "updated_at": "2026-12-21T12:06:00.973086+00:00",
+  "error": null,
+  "valid_materials": 29,
+  "valid_authors": 29,
+  "successful_post_opens": 145,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 80,
+      "opened": 79,
+      "extracted": 79,
+      "completed": 79
+    }
+  },
+  "article_texts_extracted": 145,
+  "article_details_completed": 145,
+  "last_verified_post": {
+    "author": "程蝶衣",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11502455&type=3",
+    "verified_at": "2026-12-21T12:06:00.559687+00:00",
+    "text_length": 6370,
+    "text_sha256": "c20358cc5ab08d0ceecb2db2e0eb9770b335018461d319f174f597c3c09808e7"
+  },
+  "last_attempted_post": {
+    "author": "青瓜心水",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11502187&type=3",
+    "attempt_index": 146
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:05:08.474982+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 145,
+  "stage": "detail: 青瓜心水 (平特一肖)",
+  "progress_updated_at": "2026-12-21T12:06:00.741994+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
