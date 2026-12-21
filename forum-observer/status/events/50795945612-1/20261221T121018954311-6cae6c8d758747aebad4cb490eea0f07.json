@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945612",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945612",
+  "updated_at": "2026-12-21T12:10:18.954311+00:00",
+  "error": null,
+  "valid_materials": 70,
+  "valid_authors": 70,
+  "successful_post_opens": 396,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 471,
+      "attempted": 331,
+      "opened": 330,
+      "extracted": 330,
+      "completed": 330
+    }
+  },
+  "article_texts_extracted": 396,
+  "article_details_completed": 396,
+  "last_verified_post": {
+    "author": "该怎样生活",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11498503&type=3",
+    "verified_at": "2026-12-21T12:10:18.055706+00:00",
+    "text_length": 81,
+    "text_sha256": "ed6ba192f6e5a35b2f2c976fbbaaebd7a1d4a764006657b5396b6b2cfb12aaa8"
+  },
+  "last_attempted_post": {
+    "author": "一缕墨香",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11498502&type=3",
+    "attempt_index": 397
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:05:08.474982+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 396,
+  "stage": "detail: 一缕墨香 355期:单笔双笔肖",
+  "progress_updated_at": "2026-12-21T12:10:18.712094+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
