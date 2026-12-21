@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:19:18.610770+00:00",
+  "error": null,
+  "valid_materials": 178,
+  "valid_authors": 178,
+  "successful_post_opens": 823,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 678,
+      "opened": 677,
+      "extracted": 677,
+      "completed": 678
+    }
+  },
+  "article_texts_extracted": 823,
+  "article_details_completed": 824,
+  "last_verified_post": {
+    "author": "倾世繁华",
+    "url": "https://49217.com/#/corpusdetail?id=43249104&type=3",
+    "verified_at": "2026-12-21T12:19:18.041077+00:00",
+    "text_length": 42,
+    "text_sha256": "2589dd94310e05349cb6a6cca6d5943b091ea9454c7b8f6a684b15e91d1ae536"
+  },
+  "last_attempted_post": {
+    "author": "倾世繁华",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43249104&type=3",
+    "attempt_index": 824
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 823,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-21T12:19:18.393449+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
