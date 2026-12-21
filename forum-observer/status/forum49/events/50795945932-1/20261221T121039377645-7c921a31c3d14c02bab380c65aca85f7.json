@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026355",
+  "state": "collecting_effectively",
+  "run_id": "50795945932",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/50795945932",
+  "updated_at": "2026-12-21T12:10:39.377645+00:00",
+  "error": null,
+  "valid_materials": 88,
+  "valid_authors": 88,
+  "successful_post_opens": 356,
+  "article_details": {
+    "featured": {
+      "queued": 146,
+      "attempted": 146,
+      "opened": 146,
+      "extracted": 146,
+      "completed": 146
+    },
+    "ordinary": {
+      "queued": 809,
+      "attempted": 211,
+      "opened": 210,
+      "extracted": 210,
+      "completed": 210
+    }
+  },
+  "article_texts_extracted": 356,
+  "article_details_completed": 356,
+  "last_verified_post": {
+    "author": "輸過敗過何曾怕過",
+    "url": "https://49217.com/#/corpusdetail?id=43252215&type=3",
+    "verified_at": "2026-12-21T12:10:38.610998+00:00",
+    "text_length": 438,
+    "text_sha256": "d6288cb74f6d63006eb3c57f6d13d8ccf3998ff2be18426b14c3d0389cc69a1c"
+  },
+  "last_attempted_post": {
+    "author": "勾多石更",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43246218&type=3",
+    "attempt_index": 357
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-21T12:08:00.078328+00:00",
+      "featured_queued": 146,
+      "featured_attempted": 146,
+      "featured_completed": 146
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 356,
+  "stage": "detail: 勾多石更 自用记录",
+  "progress_updated_at": "2026-12-21T12:10:38.974160+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
