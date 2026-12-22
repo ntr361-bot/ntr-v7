@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026356",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "51052093835",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51052093835",
-  "updated_at": "2026-12-22T12:19:54.601860+00:00",
+  "updated_at": "2026-12-22T12:20:37.776968+00:00",
   "error": null,
-  "valid_materials": 170,
-  "valid_authors": 170,
-  "successful_post_opens": 921,
+  "valid_materials": 171,
+  "valid_authors": 171,
+  "successful_post_opens": 958,
   "article_details": {
     "featured": {
       "queued": 138,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 820,
-      "attempted": 784,
-      "opened": 783,
-      "extracted": 783,
-      "completed": 783
+      "attempted": 820,
+      "opened": 820,
+      "extracted": 820,
+      "completed": 820
     }
   },
-  "article_texts_extracted": 921,
-  "article_details_completed": 921,
+  "article_texts_extracted": 958,
+  "article_details_completed": 958,
   "last_verified_post": {
-    "author": "倾城月",
-    "url": "https://49217.com/#/corpusdetail?id=43254126&type=3",
-    "verified_at": "2026-12-22T12:19:53.541314+00:00",
-    "text_length": 47,
-    "text_sha256": "6dd9a4e196b3af4c17b6bc873ba395b4a5c2e188bfa930bbdc2a88ec9bdc0750"
+    "author": "温柔风撩人",
+    "url": "https://49217.com/#/corpusdetail?id=43254087&type=3",
+    "verified_at": "2026-12-22T12:20:34.622683+00:00",
+    "text_length": 106,
+    "text_sha256": "f630ab3162aa6c3e1121358ebbaf3442c79edb80a9cbd5cd960ca5485d2330af"
   },
   "last_attempted_post": {
-    "author": "深海夜未眠",
+    "author": "温柔风撩人",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43254125&type=3",
-    "attempt_index": 922
+    "url": "https://49217.com/#/corpusdetail?id=43254087&type=3",
+    "attempt_index": 958
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 921,
-  "stage": "detail: 深海夜未眠 五肖中特",
-  "progress_updated_at": "2026-12-22T12:19:54.135828+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 958,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-22T12:20:35.620166+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
