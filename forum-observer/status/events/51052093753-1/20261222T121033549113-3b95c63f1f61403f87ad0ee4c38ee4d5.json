@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026356",
+  "state": "collecting_effectively",
+  "run_id": "51052093753",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51052093753",
+  "updated_at": "2026-12-22T12:10:33.549113+00:00",
+  "error": null,
+  "valid_materials": 57,
+  "valid_authors": 57,
+  "successful_post_opens": 337,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 465,
+      "attempted": 272,
+      "opened": 271,
+      "extracted": 271,
+      "completed": 271
+    }
+  },
+  "article_texts_extracted": 337,
+  "article_details_completed": 337,
+  "last_verified_post": {
+    "author": "财经人生之路",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503273&type=3",
+    "verified_at": "2026-12-22T12:10:31.959831+00:00",
+    "text_length": 96,
+    "text_sha256": "e07186d47a897fa3b2001642870eb80224601dd4117cb8c7f382aa0605e7d8c5"
+  },
+  "last_attempted_post": {
+    "author": "财财财来来来",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503272&type=3",
+    "attempt_index": 338
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-22T12:04:35.344403+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 337,
+  "stage": "detail: 财财财来来来 356期十码",
+  "progress_updated_at": "2026-12-22T12:10:33.111629+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
