@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026356",
+  "state": "collecting_effectively",
+  "run_id": "51052093753",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51052093753",
+  "updated_at": "2026-12-22T12:15:57.209313+00:00",
+  "error": null,
+  "valid_materials": 81,
+  "valid_authors": 81,
+  "successful_post_opens": 518,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 465,
+      "attempted": 453,
+      "opened": 452,
+      "extracted": 452,
+      "completed": 452
+    }
+  },
+  "article_texts_extracted": 518,
+  "article_details_completed": 518,
+  "last_verified_post": {
+    "author": "微笑美眉",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503046&type=3",
+    "verified_at": "2026-12-22T12:15:54.672690+00:00",
+    "text_length": 108,
+    "text_sha256": "d27097ebf6322b82dacadd4646638f701fa12439497f85210727bb3a304bb0ac"
+  },
+  "last_attempted_post": {
+    "author": "十四码围特",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503037&type=3",
+    "attempt_index": 519
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-22T12:04:35.344403+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 518,
+  "stage": "detail: 十四码围特 已更新",
+  "progress_updated_at": "2026-12-22T12:15:56.324168+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
