@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026356",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "51052093753",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51052093753",
-  "updated_at": "2026-12-22T12:03:00.590085+00:00",
+  "updated_at": "2026-12-22T12:04:05.223744+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 3,
+  "valid_authors": 3,
+  "successful_post_opens": 16,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 66,
+      "attempted": 17,
+      "opened": 16,
+      "extracted": 16,
+      "completed": 16
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 465,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 16,
+  "article_details_completed": 16,
+  "last_verified_post": {
+    "author": "优雅小颜",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503744&type=3",
+    "verified_at": "2026-12-22T12:04:04.990180+00:00",
+    "text_length": 333,
+    "text_sha256": "3190ed27b925fd9305a165d2eb555778ccb31c9959b0d227fc29bfdd6354325e"
+  },
+  "last_attempted_post": {
+    "author": "神统一号",
+    "is_featured": true,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503306&type=3",
+    "attempt_index": 17
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 69",
-  "progress_updated_at": "2026-12-22T12:03:00.301974+00:00",
+  "raw_count": 16,
+  "stage": "detail: 神统一号 356:统计集合:精选资料~都在评论区！",
+  "progress_updated_at": "2026-12-22T12:04:05.021137+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
