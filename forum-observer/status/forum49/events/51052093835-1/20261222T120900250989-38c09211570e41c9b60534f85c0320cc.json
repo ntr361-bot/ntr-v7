@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026356",
+  "state": "collecting_effectively",
+  "run_id": "51052093835",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51052093835",
+  "updated_at": "2026-12-22T12:09:00.250989+00:00",
+  "error": null,
+  "valid_materials": 55,
+  "valid_authors": 55,
+  "successful_post_opens": 215,
+  "article_details": {
+    "featured": {
+      "queued": 138,
+      "attempted": 138,
+      "opened": 138,
+      "extracted": 138,
+      "completed": 138
+    },
+    "ordinary": {
+      "queued": 820,
+      "attempted": 78,
+      "opened": 77,
+      "extracted": 77,
+      "completed": 77
+    }
+  },
+  "article_texts_extracted": 215,
+  "article_details_completed": 215,
+  "last_verified_post": {
+    "author": "慢让简静",
+    "url": "https://49217.com/#/corpusdetail?id=43257467&type=3",
+    "verified_at": "2026-12-22T12:08:59.720635+00:00",
+    "text_length": 112,
+    "text_sha256": "800521967d909771d550789d474e36461647ba3cdb98eb616585805d78da789f"
+  },
+  "last_attempted_post": {
+    "author": "神马东西人",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43256894&type=3",
+    "attempt_index": 216
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-22T12:08:07.687536+00:00",
+      "featured_queued": 138,
+      "featured_attempted": 138,
+      "featured_completed": 138
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 215,
+  "stage": "detail: 神马东西人 356期：六肖",
+  "progress_updated_at": "2026-12-22T12:08:59.919610+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
