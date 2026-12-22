@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026356",
+  "state": "report_published",
+  "run_id": "51052093753",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51052093753",
+  "updated_at": "2026-12-22T12:16:37.422690+00:00",
+  "error": null,
+  "valid_materials": 82,
+  "valid_authors": 82,
+  "successful_post_opens": 531,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 465,
+      "attempted": 465,
+      "opened": 465,
+      "extracted": 465,
+      "completed": 465
+    }
+  },
+  "article_texts_extracted": 531,
+  "article_details_completed": 531,
+  "last_verified_post": {
+    "author": "叶枫阿",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503004&type=3",
+    "verified_at": "2026-12-22T12:16:23.278434+00:00",
+    "text_length": 64,
+    "text_sha256": "5ec8cc89c186bd9ac291499b2bbc1b95ddde782f265ffeaa4115f36cf2ceb62b"
+  },
+  "last_attempted_post": {
+    "author": "叶枫阿",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503004&type=3",
+    "attempt_index": 531
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-22T12:04:35.344403+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 531,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-22T12:16:26.026630+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": false,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
+}
