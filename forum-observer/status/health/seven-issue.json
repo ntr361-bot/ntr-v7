@@ -1,44 +1,8 @@
 {
   "schema_version": 1,
-  "issue": "2026355",
-  "updated_at": "2026-12-21T22:12:02.882624+00:00",
+  "issue": "2026356",
+  "updated_at": "2026-12-22T20:30:24.033783+00:00",
   "issues": {
-    "2026349": {
-      "beijing_date": "2026-12-15",
-      "models": {
-        "118": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            49535137680
-          ],
-          "verified_runs": [
-            49535137680
-          ],
-          "failures": [],
-          "manual_requests": 1
-        },
-        "49": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            49535138000
-          ],
-          "verified_runs": [
-            49535138000
-          ],
-          "failures": [],
-          "manual_requests": 1
-        }
-      },
-      "recovery_dispatches": []
-    },
     "2026350": {
       "beijing_date": "2026-12-16",
       "models": {
@@ -254,6 +218,42 @@
         }
       },
       "recovery_dispatches": []
+    },
+    "2026356": {
+      "beijing_date": "2026-12-22",
+      "models": {
+        "118": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            51052093753
+          ],
+          "verified_runs": [
+            51052093753
+          ],
+          "failures": [],
+          "manual_requests": 1
+        },
+        "49": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            51052093835
+          ],
+          "verified_runs": [
+            51052093835
+          ],
+          "failures": [],
+          "manual_requests": 1
+        }
+      },
+      "recovery_dispatches": []
     }
   },
   "models": {
@@ -295,13 +295,13 @@
     }
   },
   "expected_beijing_dates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "recovery_dispatches": 0,
   "passed": true
