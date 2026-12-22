@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026356",
+  "state": "collecting_effectively",
+  "run_id": "51052093753",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51052093753",
+  "updated_at": "2026-12-22T12:05:10.241637+00:00",
+  "error": null,
+  "valid_materials": 19,
+  "valid_authors": 19,
+  "successful_post_opens": 113,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 465,
+      "attempted": 48,
+      "opened": 47,
+      "extracted": 47,
+      "completed": 47
+    }
+  },
+  "article_texts_extracted": 113,
+  "article_details_completed": 113,
+  "last_verified_post": {
+    "author": "下辈子做男人",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11504137&type=3",
+    "verified_at": "2026-12-22T12:05:09.357738+00:00",
+    "text_length": 478,
+    "text_sha256": "88f72a4a406f08a203d91fe4048e232e957bd41c8c47d42611be3cba709411ea"
+  },
+  "last_attempted_post": {
+    "author": "朱砂澳狗",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503016&type=3",
+    "attempt_index": 114
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-22T12:04:35.344403+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 113,
+  "stage": "detail: 朱砂澳狗 🈲肖+大围、参考，主你自己",
+  "progress_updated_at": "2026-12-22T12:05:09.648183+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
