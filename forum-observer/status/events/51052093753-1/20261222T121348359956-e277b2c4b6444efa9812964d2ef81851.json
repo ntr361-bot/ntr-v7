@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026356",
+  "state": "collecting_effectively",
+  "run_id": "51052093753",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51052093753",
+  "updated_at": "2026-12-22T12:13:48.359956+00:00",
+  "error": null,
+  "valid_materials": 72,
+  "valid_authors": 72,
+  "successful_post_opens": 450,
+  "article_details": {
+    "featured": {
+      "queued": 66,
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 66,
+      "completed": 66
+    },
+    "ordinary": {
+      "queued": 465,
+      "attempted": 385,
+      "opened": 384,
+      "extracted": 384,
+      "completed": 384
+    }
+  },
+  "article_texts_extracted": 450,
+  "article_details_completed": 450,
+  "last_verified_post": {
+    "author": "边缘人",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503164&type=3",
+    "verified_at": "2026-12-22T12:13:46.591264+00:00",
+    "text_length": 145,
+    "text_sha256": "b016e9a44fc0955148bb25814f8ccbf2c89375c554d67856aee57135d8af3ada"
+  },
+  "last_attempted_post": {
+    "author": "之乎者也",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11503162&type=3",
+    "attempt_index": 451
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-22T12:04:35.344403+00:00",
+      "featured_queued": 66,
+      "featured_attempted": 66,
+      "featured_completed": 66
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 450,
+  "stage": "detail: 之乎者也 356期:必准单双",
+  "progress_updated_at": "2026-12-22T12:13:47.822359+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
