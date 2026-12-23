@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026357",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "51327023700",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51327023700",
-  "updated_at": "2026-12-23T12:05:00.145318+00:00",
+  "updated_at": "2026-12-23T12:06:04.852324+00:00",
   "error": null,
   "valid_materials": 0,
   "valid_authors": 0,
-  "successful_post_opens": 0,
+  "successful_post_opens": 7,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 153,
+      "attempted": 8,
+      "opened": 7,
+      "extracted": 7,
+      "completed": 7
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 785,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 7,
+  "article_details_completed": 7,
+  "last_verified_post": {
+    "author": "九叔心水",
+    "url": "https://49217.com/#/corpusdetail?id=43260833&type=3",
+    "verified_at": "2026-12-23T12:06:04.829737+00:00",
+    "text_length": 54,
+    "text_sha256": "bd884d1516f12c8bb0ff0a83a309521e4b7fb14f266537dfba4bcb8c10b2c6d0"
+  },
+  "last_attempted_post": {
+    "author": "广东壹码神",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43260022&type=3",
+    "attempt_index": 8
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 171",
-  "progress_updated_at": "2026-12-23T12:04:59.789254+00:00",
+  "raw_count": 7,
+  "stage": "detail: 广东壹码神 广东壹码神（六肖中特）",
+  "progress_updated_at": "2026-12-23T12:06:04.839560+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
