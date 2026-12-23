@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026357",
+  "state": "collecting_effectively",
+  "run_id": "51327023700",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51327023700",
+  "updated_at": "2026-12-23T12:19:01.642310+00:00",
+  "error": null,
+  "valid_materials": 206,
+  "valid_authors": 206,
+  "successful_post_opens": 887,
+  "article_details": {
+    "featured": {
+      "queued": 153,
+      "attempted": 153,
+      "opened": 153,
+      "extracted": 153,
+      "completed": 153
+    },
+    "ordinary": {
+      "queued": 785,
+      "attempted": 735,
+      "opened": 734,
+      "extracted": 734,
+      "completed": 734
+    }
+  },
+  "article_texts_extracted": 887,
+  "article_details_completed": 887,
+  "last_verified_post": {
+    "author": "夏漠秋雨",
+    "url": "https://49217.com/#/corpusdetail?id=43261913&type=3",
+    "verified_at": "2026-12-23T12:19:00.692401+00:00",
+    "text_length": 40,
+    "text_sha256": "2b88752fc48bbcbff9d38c8dd3bfced6a5704e091fae0713ee9508e33fe05df0"
+  },
+  "last_attempted_post": {
+    "author": "岁梦半尺见",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43261911&type=3",
+    "attempt_index": 888
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-23T12:07:33.057696+00:00",
+      "featured_queued": 153,
+      "featured_attempted": 153,
+      "featured_completed": 153
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 887,
+  "stage": "detail: 岁梦半尺见 六肖中特➥提前爆料",
+  "progress_updated_at": "2026-12-23T12:19:01.354050+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
