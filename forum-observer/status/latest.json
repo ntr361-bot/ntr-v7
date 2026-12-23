@@ -8,56 +8,61 @@
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51327023669",
-  "updated_at": "2026-12-23T12:04:00.528001+00:00",
+  "updated_at": "2026-12-23T12:05:05.786348+00:00",
   "error": null,
-  "valid_materials": 7,
-  "valid_authors": 7,
-  "successful_post_opens": 46,
+  "valid_materials": 26,
+  "valid_authors": 26,
+  "successful_post_opens": 125,
   "article_details": {
     "featured": {
       "queued": 59,
-      "attempted": 47,
-      "opened": 46,
-      "extracted": 46,
-      "completed": 46
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
     },
     "ordinary": {
       "queued": 444,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 66,
+      "opened": 66,
+      "extracted": 65,
+      "completed": 66
     }
   },
-  "article_texts_extracted": 46,
-  "article_details_completed": 46,
+  "article_texts_extracted": 124,
+  "article_details_completed": 125,
   "last_verified_post": {
-    "author": "發財沙发",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11509385&type=3",
-    "verified_at": "2026-12-23T12:04:00.159614+00:00",
-    "text_length": 343,
-    "text_sha256": "92b1d0cad2e643a8533be2b24cd24c17decf83c58f268474a63864faf351a4b2"
+    "author": "沐湘源",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11510990&type=3",
+    "verified_at": "2026-12-23T12:05:05.518254+00:00",
+    "text_length": 224,
+    "text_sha256": "eadc38391d43c162090c9bc09ec6df0c0483c9d45dcc55234882477e8cf43c4b"
   },
   "last_attempted_post": {
-    "author": "楼兰一九八六",
-    "is_featured": true,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11509191&type=3",
-    "attempt_index": 47
+    "author": "沐湘源",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11510990&type=3",
+    "attempt_index": 125
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-23T12:04:10.086089+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 46,
-  "stage": "detail: 楼兰一九八六 研究生【绝杀三肖+二尾】",
-  "progress_updated_at": "2026-12-23T12:04:00.413739+00:00",
+  "raw_count": 124,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-23T12:05:05.724315+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
     "truncated": null,
-    "unextracted_current_posts": 0
+    "unextracted_current_posts": 1
   },
   "coverage_label": null
 }
