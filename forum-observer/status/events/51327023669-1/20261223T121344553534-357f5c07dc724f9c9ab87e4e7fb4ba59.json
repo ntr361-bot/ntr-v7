@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026357",
+  "state": "collecting_effectively",
+  "run_id": "51327023669",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51327023669",
+  "updated_at": "2026-12-23T12:13:44.553534+00:00",
+  "error": null,
+  "valid_materials": 84,
+  "valid_authors": 84,
+  "successful_post_opens": 496,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 444,
+      "attempted": 438,
+      "opened": 437,
+      "extracted": 436,
+      "completed": 437
+    }
+  },
+  "article_texts_extracted": 495,
+  "article_details_completed": 496,
+  "last_verified_post": {
+    "author": "阁阁閤",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11508804&type=3",
+    "verified_at": "2026-12-23T12:13:42.587456+00:00",
+    "text_length": 924,
+    "text_sha256": "b45277ce2248afc211ca1c9c708496fc6714f347bb8bae453683eb08126cc76b"
+  },
+  "last_attempted_post": {
+    "author": "叶枫阿",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11508816&type=3",
+    "attempt_index": 497
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-23T12:04:10.086089+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 495,
+  "stage": "detail: 叶枫阿 杀一尾",
+  "progress_updated_at": "2026-12-23T12:13:43.872189+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
