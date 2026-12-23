@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026357",
+  "state": "collecting_effectively",
+  "run_id": "51327023700",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51327023700",
+  "updated_at": "2026-12-23T12:10:24.929488+00:00",
+  "error": null,
+  "valid_materials": 92,
+  "valid_authors": 92,
+  "successful_post_opens": 378,
+  "article_details": {
+    "featured": {
+      "queued": 153,
+      "attempted": 153,
+      "opened": 153,
+      "extracted": 153,
+      "completed": 153
+    },
+    "ordinary": {
+      "queued": 785,
+      "attempted": 225,
+      "opened": 225,
+      "extracted": 225,
+      "completed": 225
+    }
+  },
+  "article_texts_extracted": 378,
+  "article_details_completed": 378,
+  "last_verified_post": {
+    "author": "冷魂墨子",
+    "url": "https://49217.com/#/corpusdetail?id=43267932&type=3",
+    "verified_at": "2026-12-23T12:10:24.753974+00:00",
+    "text_length": 123,
+    "text_sha256": "0f92aeb0f42e8703d828dc71ea1a359612995c732b73a3388cfbe218c09e23e3"
+  },
+  "last_attempted_post": {
+    "author": "冷魂墨子",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43267932&type=3",
+    "attempt_index": 378
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-23T12:07:33.057696+00:00",
+      "featured_queued": 153,
+      "featured_attempted": 153,
+      "featured_completed": 153
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 378,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-23T12:10:24.916347+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
