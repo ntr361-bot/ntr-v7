@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026357",
+  "state": "collecting_effectively",
+  "run_id": "51327023700",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51327023700",
+  "updated_at": "2026-12-23T12:12:34.184834+00:00",
+  "error": null,
+  "valid_materials": 121,
+  "valid_authors": 121,
+  "successful_post_opens": 520,
+  "article_details": {
+    "featured": {
+      "queued": 153,
+      "attempted": 153,
+      "opened": 153,
+      "extracted": 153,
+      "completed": 153
+    },
+    "ordinary": {
+      "queued": 785,
+      "attempted": 368,
+      "opened": 367,
+      "extracted": 367,
+      "completed": 367
+    }
+  },
+  "article_texts_extracted": 520,
+  "article_details_completed": 520,
+  "last_verified_post": {
+    "author": "旺仔小石头",
+    "url": "https://49217.com/#/corpusdetail?id=43266369&type=3",
+    "verified_at": "2026-12-23T12:12:33.325197+00:00",
+    "text_length": 751,
+    "text_sha256": "362904b048e1574078bf33ae2a59d873b464bd35f70fb1234296d428b4d61e56"
+  },
+  "last_attempted_post": {
+    "author": "十几个码而已",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43260941&type=3",
+    "attempt_index": 521
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-23T12:07:33.057696+00:00",
+      "featured_queued": 153,
+      "featured_attempted": 153,
+      "featured_completed": 153
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 520,
+  "stage": "detail: 十几个码而已 357期22码期期中😂😂",
+  "progress_updated_at": "2026-12-23T12:12:33.782305+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
