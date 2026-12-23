@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026357",
+  "state": "collecting_effectively",
+  "run_id": "51327023700",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51327023700",
+  "updated_at": "2026-12-23T12:17:57.585791+00:00",
+  "error": null,
+  "valid_materials": 197,
+  "valid_authors": 197,
+  "successful_post_opens": 832,
+  "article_details": {
+    "featured": {
+      "queued": 153,
+      "attempted": 153,
+      "opened": 153,
+      "extracted": 153,
+      "completed": 153
+    },
+    "ordinary": {
+      "queued": 785,
+      "attempted": 680,
+      "opened": 679,
+      "extracted": 679,
+      "completed": 679
+    }
+  },
+  "article_texts_extracted": 832,
+  "article_details_completed": 832,
+  "last_verified_post": {
+    "author": "澳门不倒回归",
+    "url": "https://49217.com/#/corpusdetail?id=43262015&type=3",
+    "verified_at": "2026-12-23T12:17:56.297777+00:00",
+    "text_length": 96,
+    "text_sha256": "9408e8270056e0d539bdaf5177dc28d93345177b9e2f810f0b0b43ff523704fc"
+  },
+  "last_attempted_post": {
+    "author": "向钱走总会过去的",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43262011&type=3",
+    "attempt_index": 833
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-23T12:07:33.057696+00:00",
+      "featured_queued": 153,
+      "featured_attempted": 153,
+      "featured_completed": 153
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 832,
+  "stage": "detail: 向钱走总会过去的 357期：杀①头①尾",
+  "progress_updated_at": "2026-12-23T12:17:56.914674+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
