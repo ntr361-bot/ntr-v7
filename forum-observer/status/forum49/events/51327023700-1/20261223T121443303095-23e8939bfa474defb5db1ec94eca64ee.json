@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026357",
+  "state": "collecting_effectively",
+  "run_id": "51327023700",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51327023700",
+  "updated_at": "2026-12-23T12:14:43.303095+00:00",
+  "error": null,
+  "valid_materials": 151,
+  "valid_authors": 151,
+  "successful_post_opens": 652,
+  "article_details": {
+    "featured": {
+      "queued": 153,
+      "attempted": 153,
+      "opened": 153,
+      "extracted": 153,
+      "completed": 153
+    },
+    "ordinary": {
+      "queued": 785,
+      "attempted": 500,
+      "opened": 499,
+      "extracted": 499,
+      "completed": 499
+    }
+  },
+  "article_texts_extracted": 652,
+  "article_details_completed": 652,
+  "last_verified_post": {
+    "author": "祖师爺",
+    "url": "https://49217.com/#/corpusdetail?id=43262095&type=3",
+    "verified_at": "2026-12-23T12:14:42.385696+00:00",
+    "text_length": 234,
+    "text_sha256": "49c001e3c361667aaae42a8a8f30eafaae5eb31d069ee11d0ce4ea2139613ac7"
+  },
+  "last_attempted_post": {
+    "author": "玛丽莲梦兔",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43262096&type=3",
+    "attempt_index": 653
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-23T12:07:33.057696+00:00",
+      "featured_queued": 153,
+      "featured_attempted": 153,
+      "featured_completed": 153
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 652,
+  "stage": "detail: 玛丽莲梦兔 357期:精准必中波色 【经典好料】",
+  "progress_updated_at": "2026-12-23T12:14:42.885556+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
