@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "collecting_effectively",
+  "run_id": "51580605053",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605053",
+  "updated_at": "2026-12-24T12:08:12.881408+00:00",
+  "error": null,
+  "valid_materials": 61,
+  "valid_authors": 61,
+  "successful_post_opens": 239,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 145,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 95,
+      "opened": 94,
+      "extracted": 94,
+      "completed": 94
+    }
+  },
+  "article_texts_extracted": 239,
+  "article_details_completed": 239,
+  "last_verified_post": {
+    "author": "我要步步高升",
+    "url": "https://49217.com/#/corpusdetail?id=43276110&type=3",
+    "verified_at": "2026-12-24T12:08:12.557174+00:00",
+    "text_length": 23,
+    "text_sha256": "dbdf367947a53422c4f4818d66e12c45883034fa92f5b4266202c48e3fa100f3"
+  },
+  "last_attempted_post": {
+    "author": "小房子选澳",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43276111&type=3",
+    "attempt_index": 240
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-24T12:07:11.443470+00:00",
+      "featured_queued": 145,
+      "featured_attempted": 145,
+      "featured_completed": 145
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 239,
+  "stage": "detail: 小房子选澳 358期平8码",
+  "progress_updated_at": "2026-12-24T12:08:12.737712+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
