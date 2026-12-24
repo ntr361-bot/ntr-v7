@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "collecting_effectively",
+  "run_id": "51580605053",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605053",
+  "updated_at": "2026-12-24T12:10:21.295430+00:00",
+  "error": null,
+  "valid_materials": 94,
+  "valid_authors": 94,
+  "successful_post_opens": 413,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 145,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 269,
+      "opened": 268,
+      "extracted": 268,
+      "completed": 268
+    }
+  },
+  "article_texts_extracted": 413,
+  "article_details_completed": 413,
+  "last_verified_post": {
+    "author": "马佬哥",
+    "url": "https://49217.com/#/corpusdetail?id=43275726&type=3",
+    "verified_at": "2026-12-24T12:10:20.793386+00:00",
+    "text_length": 64,
+    "text_sha256": "14a9e2474ba49c59fa0c37b20399c2a3a92b191316a2d35b886485afee2f17e6"
+  },
+  "last_attempted_post": {
+    "author": "小黑猫警长",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43275744&type=3",
+    "attempt_index": 414
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-24T12:07:11.443470+00:00",
+      "featured_queued": 145,
+      "featured_attempted": 145,
+      "featured_completed": 145
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 413,
+  "stage": "detail: 小黑猫警长 六肖中",
+  "progress_updated_at": "2026-12-24T12:10:21.070323+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
