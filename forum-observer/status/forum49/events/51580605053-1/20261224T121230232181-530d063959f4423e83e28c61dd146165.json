@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "collecting_effectively",
+  "run_id": "51580605053",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605053",
+  "updated_at": "2026-12-24T12:12:30.232181+00:00",
+  "error": null,
+  "valid_materials": 136,
+  "valid_authors": 136,
+  "successful_post_opens": 567,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 145,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 422,
+      "opened": 422,
+      "extracted": 422,
+      "completed": 422
+    }
+  },
+  "article_texts_extracted": 567,
+  "article_details_completed": 567,
+  "last_verified_post": {
+    "author": "杀特王吴",
+    "url": "https://49217.com/#/corpusdetail?id=43274005&type=3",
+    "verified_at": "2026-12-24T12:12:30.027648+00:00",
+    "text_length": 7,
+    "text_sha256": "17e41221beadf86a94665f9fec325150c03313735a1def758dd521b29d21c8d0"
+  },
+  "last_attempted_post": {
+    "author": "杀特王吴",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43274005&type=3",
+    "attempt_index": 567
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-24T12:07:11.443470+00:00",
+      "featured_queued": 145,
+      "featured_attempted": 145,
+      "featured_completed": 145
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 567,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-24T12:12:30.212315+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
