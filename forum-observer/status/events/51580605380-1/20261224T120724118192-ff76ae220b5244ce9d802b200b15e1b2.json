@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "collecting_effectively",
+  "run_id": "51580605380",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605380",
+  "updated_at": "2026-12-24T12:07:24.118192+00:00",
+  "error": null,
+  "valid_materials": 44,
+  "valid_authors": 44,
+  "successful_post_opens": 272,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 455,
+      "attempted": 215,
+      "opened": 214,
+      "extracted": 214,
+      "completed": 214
+    }
+  },
+  "article_texts_extracted": 272,
+  "article_details_completed": 272,
+  "last_verified_post": {
+    "author": "赢两千万",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11516496&type=3",
+    "verified_at": "2026-12-24T12:07:23.161371+00:00",
+    "text_length": 298,
+    "text_sha256": "4456bf52b002d6aa4ea3092c40d6ab1413114ed07e6b9b37849a5aa0c6dc827c"
+  },
+  "last_attempted_post": {
+    "author": "兔子大大",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11516495&type=3",
+    "attempt_index": 273
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-24T12:04:06.463901+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 272,
+  "stage": "detail: 兔子大大 358期:六肖=庄死一片",
+  "progress_updated_at": "2026-12-24T12:07:23.796799+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
