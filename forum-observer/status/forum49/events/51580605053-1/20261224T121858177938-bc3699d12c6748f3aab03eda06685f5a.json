@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "report_published",
+  "run_id": "51580605053",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605053",
+  "updated_at": "2026-12-24T12:18:58.177938+00:00",
+  "error": null,
+  "valid_materials": 199,
+  "valid_authors": 199,
+  "successful_post_opens": 946,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 145,
+      "opened": 145,
+      "extracted": 145,
+      "completed": 145
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 801,
+      "opened": 801,
+      "extracted": 801,
+      "completed": 801
+    }
+  },
+  "article_texts_extracted": 946,
+  "article_details_completed": 946,
+  "last_verified_post": {
+    "author": "粤北马神",
+    "url": "https://49217.com/#/corpusdetail?id=43272091&type=3",
+    "verified_at": "2026-12-24T12:18:49.459793+00:00",
+    "text_length": 44,
+    "text_sha256": "3be26cff0451e79c5ebdcc2ced07c60c4e3eadea4cdfa5eee13a3f25f6d2a6e1"
+  },
+  "last_attempted_post": {
+    "author": "粤北马神",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43272091&type=3",
+    "attempt_index": 946
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-24T12:07:11.443470+00:00",
+      "featured_queued": 145,
+      "featured_attempted": 145,
+      "featured_completed": 145
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 946,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-24T12:18:50.562249+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
