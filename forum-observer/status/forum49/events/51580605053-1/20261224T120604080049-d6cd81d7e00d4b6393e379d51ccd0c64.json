@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "collecting_effectively",
+  "run_id": "51580605053",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605053",
+  "updated_at": "2026-12-24T12:06:04.080049+00:00",
+  "error": null,
+  "valid_materials": 7,
+  "valid_authors": 7,
+  "successful_post_opens": 30,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 31,
+      "opened": 30,
+      "extracted": 30,
+      "completed": 30
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 30,
+  "article_details_completed": 30,
+  "last_verified_post": {
+    "author": "青不年小号",
+    "url": "https://49217.com/#/corpusdetail?id=43269043&type=3",
+    "verified_at": "2026-12-24T12:06:03.541376+00:00",
+    "text_length": 1279,
+    "text_sha256": "f9902dee49811d5400d5aa7ba0135c986e90527354e887022b5e8757a7d0063e"
+  },
+  "last_attempted_post": {
+    "author": "敢赌敢博",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43268788&type=3",
+    "attempt_index": 31
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 30,
+  "stage": "detail: 敢赌敢博 六肖杀肖【长期跟投每月轻松赢万】",
+  "progress_updated_at": "2026-12-24T12:06:03.595873+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
