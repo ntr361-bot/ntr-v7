@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "report_published",
+  "run_id": "51580605380",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605380",
+  "updated_at": "2026-12-24T12:12:45.890260+00:00",
+  "error": null,
+  "valid_materials": 76,
+  "valid_authors": 76,
+  "successful_post_opens": 513,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 455,
+      "attempted": 455,
+      "opened": 455,
+      "extracted": 455,
+      "completed": 455
+    }
+  },
+  "article_texts_extracted": 513,
+  "article_details_completed": 513,
+  "last_verified_post": {
+    "author": "鱼鱼鱼",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11515602&type=3",
+    "verified_at": "2026-12-24T12:12:28.445480+00:00",
+    "text_length": 29,
+    "text_sha256": "50d7be501e0a4d7899c184a0968091b0e3cd92a6a53f313cbd82bb4dc156f3d6"
+  },
+  "last_attempted_post": {
+    "author": "鱼鱼鱼",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11515602&type=3",
+    "attempt_index": 513
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-24T12:04:06.463901+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 513,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-24T12:12:30.011784+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": false,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
+}
