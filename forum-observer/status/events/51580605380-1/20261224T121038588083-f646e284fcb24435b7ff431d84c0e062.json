@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "collecting_effectively",
+  "run_id": "51580605380",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605380",
+  "updated_at": "2026-12-24T12:10:38.588083+00:00",
+  "error": null,
+  "valid_materials": 63,
+  "valid_authors": 63,
+  "successful_post_opens": 435,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 455,
+      "attempted": 378,
+      "opened": 377,
+      "extracted": 377,
+      "completed": 377
+    }
+  },
+  "article_texts_extracted": 435,
+  "article_details_completed": 435,
+  "last_verified_post": {
+    "author": "橙子快跑",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11515982&type=3",
+    "verified_at": "2026-12-24T12:10:37.086822+00:00",
+    "text_length": 10016,
+    "text_sha256": "0b18ecc824db0ae2c50a082fb4bab26d87c1ac5aab662daf5358b97025fe9d8e"
+  },
+  "last_attempted_post": {
+    "author": "橙子快跑",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11515976&type=3",
+    "attempt_index": 436
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-24T12:04:06.463901+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 435,
+  "stage": "detail: 橙子快跑 观察用！请勿参考",
+  "progress_updated_at": "2026-12-24T12:10:37.921186+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
