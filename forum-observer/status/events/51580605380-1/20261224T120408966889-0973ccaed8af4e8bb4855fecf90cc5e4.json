@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "collecting_effectively",
+  "run_id": "51580605380",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605380",
+  "updated_at": "2026-12-24T12:04:08.966889+00:00",
+  "error": null,
+  "valid_materials": 10,
+  "valid_authors": 10,
+  "successful_post_opens": 62,
+  "article_details": {
+    "featured": {
+      "queued": 58,
+      "attempted": 58,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 455,
+      "attempted": 5,
+      "opened": 4,
+      "extracted": 4,
+      "completed": 4
+    }
+  },
+  "article_texts_extracted": 62,
+  "article_details_completed": 62,
+  "last_verified_post": {
+    "author": "凉人暖颜凉",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11515965&type=3",
+    "verified_at": "2026-12-24T12:04:08.785811+00:00",
+    "text_length": 1234,
+    "text_sha256": "772e8c4e5a86d8916f8b81c21b728644e4946090f200a7978be7524eb64b3aa0"
+  },
+  "last_attempted_post": {
+    "author": "阳光下的真实",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11515938&type=3",
+    "attempt_index": 63
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-24T12:04:06.463901+00:00",
+      "featured_queued": 58,
+      "featured_attempted": 58,
+      "featured_completed": 58
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 62,
+  "stage": "detail: 阳光下的真实 358期：家禽+野兽 已更新",
+  "progress_updated_at": "2026-12-24T12:04:08.875249+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
