@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026358",
+  "state": "collecting_effectively",
+  "run_id": "51580605053",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51580605053",
+  "updated_at": "2026-12-24T12:07:08.408288+00:00",
+  "error": null,
+  "valid_materials": 35,
+  "valid_authors": 35,
+  "successful_post_opens": 140,
+  "article_details": {
+    "featured": {
+      "queued": 145,
+      "attempted": 141,
+      "opened": 140,
+      "extracted": 140,
+      "completed": 140
+    },
+    "ordinary": {
+      "queued": 801,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 140,
+  "article_details_completed": 140,
+  "last_verified_post": {
+    "author": "策马奔驰",
+    "url": "https://49217.com/#/corpusdetail?id=43268852&type=3",
+    "verified_at": "2026-12-24T12:07:08.271825+00:00",
+    "text_length": 125,
+    "text_sha256": "2ec0f303296613925c29801c7c29d409101facf0ef5457d6a008275463145c77"
+  },
+  "last_attempted_post": {
+    "author": "大无间道",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43272376&type=3",
+    "attempt_index": 141
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 140,
+  "stage": "detail: 大无间道 358期",
+  "progress_updated_at": "2026-12-24T12:07:08.396767+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
