@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026359",
+  "state": "collecting_effectively",
+  "run_id": "51781740448",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51781740448",
+  "updated_at": "2026-12-25T12:23:40.222310+00:00",
+  "error": null,
+  "valid_materials": 155,
+  "valid_authors": 155,
+  "successful_post_opens": 672,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 779,
+      "attempted": 501,
+      "opened": 500,
+      "extracted": 500,
+      "completed": 500
+    }
+  },
+  "article_texts_extracted": 672,
+  "article_details_completed": 672,
+  "last_verified_post": {
+    "author": "奥特曼买奥特",
+    "url": "https://49217.com/#/corpusdetail?id=43282566&type=3",
+    "verified_at": "2026-12-25T12:23:39.300558+00:00",
+    "text_length": 33,
+    "text_sha256": "d503082076e90cd4340f956036e2ce8518886d733266379611b51890a8d7df80"
+  },
+  "last_attempted_post": {
+    "author": "愛我別膩",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43276779&type=3",
+    "attempt_index": 673
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-25T12:16:01.121020+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 672,
+  "stage": "detail: 愛我別膩 殺、殺、殺",
+  "progress_updated_at": "2026-12-25T12:23:39.922269+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
