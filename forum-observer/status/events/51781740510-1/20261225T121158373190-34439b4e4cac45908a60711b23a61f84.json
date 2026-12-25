@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026359",
+  "state": "collecting_effectively",
+  "run_id": "51781740510",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51781740510",
+  "updated_at": "2026-12-25T12:11:58.373190+00:00",
+  "error": null,
+  "valid_materials": 75,
+  "valid_authors": 75,
+  "successful_post_opens": 463,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 445,
+      "attempted": 403,
+      "opened": 402,
+      "extracted": 401,
+      "completed": 402
+    }
+  },
+  "article_texts_extracted": 462,
+  "article_details_completed": 463,
+  "last_verified_post": {
+    "author": "呆头呆脑的猪",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11522251&type=3",
+    "verified_at": "2026-12-25T12:11:57.148050+00:00",
+    "text_length": 72,
+    "text_sha256": "c48f4d8d27658246263367db90f27be1ceda82470b7db9b2f4ea6aa310ca0cd2"
+  },
+  "last_attempted_post": {
+    "author": "踩着高跷看矮子",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11522247&type=3",
+    "attempt_index": 464
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-25T12:04:29.659496+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 462,
+  "stage": "detail: 踩着高跷看矮子 香山伍肖",
+  "progress_updated_at": "2026-12-25T12:11:58.072805+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
