@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026359",
+  "state": "collecting_effectively",
+  "run_id": "51781740448",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51781740448",
+  "updated_at": "2026-12-25T12:24:44.803845+00:00",
+  "error": null,
+  "valid_materials": 159,
+  "valid_authors": 159,
+  "successful_post_opens": 729,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 779,
+      "attempted": 557,
+      "opened": 557,
+      "extracted": 557,
+      "completed": 557
+    }
+  },
+  "article_texts_extracted": 729,
+  "article_details_completed": 729,
+  "last_verified_post": {
+    "author": "无限嚣张",
+    "url": "https://49217.com/#/corpusdetail?id=43282356&type=3",
+    "verified_at": "2026-12-25T12:24:44.309862+00:00",
+    "text_length": 62,
+    "text_sha256": "bd38eab1e8f371642e3d876c7a786a87c62e1bc4538ab033a06c4d85ed95a9df"
+  },
+  "last_attempted_post": {
+    "author": "无限嚣张",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43282356&type=3",
+    "attempt_index": 729
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-25T12:16:01.121020+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 729,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-25T12:24:44.618328+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
