@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026359",
+  "state": "collecting_effectively",
+  "run_id": "51781740510",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51781740510",
+  "updated_at": "2026-12-25T12:09:50.223020+00:00",
+  "error": null,
+  "valid_materials": 63,
+  "valid_authors": 63,
+  "successful_post_opens": 366,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 445,
+      "attempted": 306,
+      "opened": 305,
+      "extracted": 304,
+      "completed": 305
+    }
+  },
+  "article_texts_extracted": 365,
+  "article_details_completed": 366,
+  "last_verified_post": {
+    "author": "明月半深秋",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11523635&type=3",
+    "verified_at": "2026-12-25T12:09:49.137526+00:00",
+    "text_length": 88,
+    "text_sha256": "6261c3ef96131ee69e0707c802c9a655b6d85bb2a9e9d5c64f68b60c27b0d896"
+  },
+  "last_attempted_post": {
+    "author": "杀神白起",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11523634&type=3",
+    "attempt_index": 367
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-25T12:04:29.659496+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 365,
+  "stage": "detail: 杀神白起 359期:TM大小，半数下注准确率高还是可以下注的",
+  "progress_updated_at": "2026-12-25T12:09:49.886764+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
