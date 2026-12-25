@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026359",
+  "state": "collecting_effectively",
+  "run_id": "51781740510",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51781740510",
+  "updated_at": "2026-12-25T12:06:37.557533+00:00",
+  "error": null,
+  "valid_materials": 41,
+  "valid_authors": 41,
+  "successful_post_opens": 207,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 61,
+      "opened": 61,
+      "extracted": 61,
+      "completed": 61
+    },
+    "ordinary": {
+      "queued": 445,
+      "attempted": 147,
+      "opened": 146,
+      "extracted": 145,
+      "completed": 146
+    }
+  },
+  "article_texts_extracted": 206,
+  "article_details_completed": 207,
+  "last_verified_post": {
+    "author": "欧拉欧拉",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11524126&type=3",
+    "verified_at": "2026-12-25T12:06:36.162649+00:00",
+    "text_length": 238,
+    "text_sha256": "15b379c8ff47e4cbcdc74b60c508331124fec521c6564850567140c742778ae3"
+  },
+  "last_attempted_post": {
+    "author": "纯洁的坦克",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11524125&type=3",
+    "attempt_index": 208
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-25T12:04:29.659496+00:00",
+      "featured_queued": 61,
+      "featured_attempted": 61,
+      "featured_completed": 61
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 206,
+  "stage": "detail: 纯洁的坦克 359期：实力三头博特",
+  "progress_updated_at": "2026-12-25T12:06:36.831485+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
