@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026359",
+  "state": "collecting_effectively",
+  "run_id": "51781740448",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51781740448",
+  "updated_at": "2026-12-25T12:27:58.297050+00:00",
+  "error": null,
+  "valid_materials": 198,
+  "valid_authors": 198,
+  "successful_post_opens": 888,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 779,
+      "attempted": 717,
+      "opened": 716,
+      "extracted": 716,
+      "completed": 716
+    }
+  },
+  "article_texts_extracted": 888,
+  "article_details_completed": 888,
+  "last_verified_post": {
+    "author": "开心就好吧哈",
+    "url": "https://49217.com/#/corpusdetail?id=43280483&type=3",
+    "verified_at": "2026-12-25T12:27:57.062135+00:00",
+    "text_length": 2,
+    "text_sha256": "c6f305e9b180323becfef75a8d67be74724d55eb89f474e33ff1a45022e84a38"
+  },
+  "last_attempted_post": {
+    "author": "真龙集团",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43280148&type=3",
+    "attempt_index": 889
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-25T12:16:01.121020+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 888,
+  "stage": "detail: 真龙集团 稳料已更新",
+  "progress_updated_at": "2026-12-25T12:27:57.825842+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
