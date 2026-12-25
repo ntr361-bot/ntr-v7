@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026359",
+  "state": "collecting_effectively",
+  "run_id": "51781740510",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51781740510",
+  "updated_at": "2026-12-25T12:04:28.332981+00:00",
+  "error": null,
+  "valid_materials": 9,
+  "valid_authors": 9,
+  "successful_post_opens": 58,
+  "article_details": {
+    "featured": {
+      "queued": 61,
+      "attempted": 59,
+      "opened": 58,
+      "extracted": 58,
+      "completed": 58
+    },
+    "ordinary": {
+      "queued": 445,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 58,
+  "article_details_completed": 58,
+  "last_verified_post": {
+    "author": "楼兰一九八六",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11522119&type=3",
+    "verified_at": "2026-12-25T12:04:27.785059+00:00",
+    "text_length": 464,
+    "text_sha256": "82661852d7d251a869acc0671f2b4edf71a1c9c1cd7666195f21e53776ad650e"
+  },
+  "last_attempted_post": {
+    "author": "青哥哥",
+    "is_featured": true,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11522017&type=3",
+    "attempt_index": 59
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 58,
+  "stage": "detail: 青哥哥 青哥哥独创杀半波(全网最早)",
+  "progress_updated_at": "2026-12-25T12:04:27.893451+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
