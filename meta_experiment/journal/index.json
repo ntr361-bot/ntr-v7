@@ -80,8 +80,119 @@
         "state": "disabled",
         "reason": "Codex未启用"
       },
-      "actual": null,
-      "settlement": {}
+      "actual": "猪",
+      "settlement": {
+        "model": {
+          "hit": 1,
+          "statistics": {
+            "5": {
+              "n": 5,
+              "hits": 3,
+              "positive": 0.6,
+              "reverse": 0.4
+            },
+            "10": {
+              "n": 10,
+              "hits": 6,
+              "positive": 0.6,
+              "reverse": 0.4
+            },
+            "20": {
+              "n": 20,
+              "hits": 10,
+              "positive": 0.5,
+              "reverse": 0.5
+            },
+            "30": {
+              "n": 25,
+              "hits": 12,
+              "positive": 0.48,
+              "reverse": 0.52
+            },
+            "50": {
+              "n": 25,
+              "hits": 12,
+              "positive": 0.48,
+              "reverse": 0.52
+            },
+            "100": {
+              "n": 25,
+              "hits": 12,
+              "positive": 0.48,
+              "reverse": 0.52
+            },
+            "all": {
+              "n": 25,
+              "hits": 12,
+              "positive": 0.48,
+              "reverse": 0.52
+            },
+            "current_run": [
+              1,
+              1
+            ],
+            "max_misses": 5,
+            "trend10": 0.19999999999999996,
+            "max_hits": 4,
+            "mean_hit_interval": 2.0
+          }
+        },
+        "meta": {
+          "hit": 0,
+          "statistics": {
+            "5": {
+              "n": 5,
+              "hits": 1,
+              "positive": 0.2,
+              "reverse": 0.8
+            },
+            "10": {
+              "n": 10,
+              "hits": 2,
+              "positive": 0.2,
+              "reverse": 0.8
+            },
+            "20": {
+              "n": 20,
+              "hits": 9,
+              "positive": 0.45,
+              "reverse": 0.55
+            },
+            "30": {
+              "n": 25,
+              "hits": 12,
+              "positive": 0.48,
+              "reverse": 0.52
+            },
+            "50": {
+              "n": 25,
+              "hits": 12,
+              "positive": 0.48,
+              "reverse": 0.52
+            },
+            "100": {
+              "n": 25,
+              "hits": 12,
+              "positive": 0.48,
+              "reverse": 0.52
+            },
+            "all": {
+              "n": 25,
+              "hits": 12,
+              "positive": 0.48,
+              "reverse": 0.52
+            },
+            "current_run": [
+              0,
+              4
+            ],
+            "max_misses": 4,
+            "trend10": -0.49999999999999994,
+            "max_hits": 3,
+            "mean_hit_interval": 1.7272727272727273
+          }
+        }
+      }
     },
     {
       "issue": 2026358,
@@ -4768,42 +4879,42 @@
       },
       "20": {
         "n": 20,
-        "hits": 9,
-        "positive": 0.45,
-        "reverse": 0.55
+        "hits": 10,
+        "positive": 0.5,
+        "reverse": 0.5
       },
       "30": {
-        "n": 24,
-        "hits": 11,
-        "positive": 0.4583333333333333,
-        "reverse": 0.5416666666666666
+        "n": 25,
+        "hits": 12,
+        "positive": 0.48,
+        "reverse": 0.52
       },
       "50": {
-        "n": 24,
-        "hits": 11,
-        "positive": 0.4583333333333333,
-        "reverse": 0.5416666666666666
+        "n": 25,
+        "hits": 12,
+        "positive": 0.48,
+        "reverse": 0.52
       },
       "100": {
-        "n": 24,
-        "hits": 11,
-        "positive": 0.4583333333333333,
-        "reverse": 0.5416666666666666
+        "n": 25,
+        "hits": 12,
+        "positive": 0.48,
+        "reverse": 0.52
       },
       "all": {
-        "n": 24,
-        "hits": 11,
-        "positive": 0.4583333333333333,
-        "reverse": 0.5416666666666666
+        "n": 25,
+        "hits": 12,
+        "positive": 0.48,
+        "reverse": 0.52
       },
       "current_run": [
-        0,
-        2
+        1,
+        1
       ],
       "max_misses": 5,
-      "trend10": 0.3,
+      "trend10": 0.19999999999999996,
       "max_hits": 4,
-      "mean_hit_interval": 1.9
+      "mean_hit_interval": 2.0
     },
     "meta": {
       "5": {
@@ -4814,9 +4925,9 @@
       },
       "10": {
         "n": 10,
-        "hits": 3,
-        "positive": 0.3,
-        "reverse": 0.7
+        "hits": 2,
+        "positive": 0.2,
+        "reverse": 0.8
       },
       "20": {
         "n": 20,
@@ -4825,35 +4936,35 @@
         "reverse": 0.55
       },
       "30": {
-        "n": 24,
+        "n": 25,
         "hits": 12,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.48,
+        "reverse": 0.52
       },
       "50": {
-        "n": 24,
+        "n": 25,
         "hits": 12,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.48,
+        "reverse": 0.52
       },
       "100": {
-        "n": 24,
+        "n": 25,
         "hits": 12,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.48,
+        "reverse": 0.52
       },
       "all": {
-        "n": 24,
+        "n": 25,
         "hits": 12,
-        "positive": 0.5,
-        "reverse": 0.5
+        "positive": 0.48,
+        "reverse": 0.52
       },
       "current_run": [
         0,
-        3
+        4
       ],
-      "max_misses": 3,
-      "trend10": -0.3,
+      "max_misses": 4,
+      "trend10": -0.49999999999999994,
       "max_hits": 3,
       "mean_hit_interval": 1.7272727272727273
     }

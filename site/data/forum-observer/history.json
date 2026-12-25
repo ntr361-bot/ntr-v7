@@ -2,9 +2,9 @@
   "schema_version": 1,
   "model": "forum-observer",
   "classification": "experimental_unverified_leaderboard",
-  "settled_count": 68,
-  "top3_hits": 22,
-  "top6_hits": 38,
+  "settled_count": 69,
+  "top3_hits": 23,
+  "top6_hits": 39,
   "settlements": [
     {
       "issue": "2026285",
@@ -1636,6 +1636,30 @@
       "frozen_at": "2026-12-24T12:12:30.011784+00:00",
       "quality_status": "meets_minimum_samples",
       "valid_materials": 76,
+      "minimum_valid_materials": 25
+    },
+    {
+      "issue": "2026359",
+      "actual": "猪",
+      "top3": [
+        "鼠",
+        "猪",
+        "狗"
+      ],
+      "top6": [
+        "鼠",
+        "猪",
+        "狗",
+        "蛇",
+        "龙",
+        "兔"
+      ],
+      "top3_hit": true,
+      "top6_hit": true,
+      "rank": 2,
+      "frozen_at": "2026-12-25T12:13:01.529409+00:00",
+      "quality_status": "meets_minimum_samples",
+      "valid_materials": 80,
       "minimum_valid_materials": 25
     }
   ]
