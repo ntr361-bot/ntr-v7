@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026359",
+  "state": "collected",
+  "run_id": "51781740448",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51781740448",
+  "updated_at": "2026-12-25T12:29:20.998691+00:00",
+  "error": null,
+  "valid_materials": 211,
+  "valid_authors": 211,
+  "successful_post_opens": 951,
+  "article_details": {
+    "featured": {
+      "queued": 172,
+      "attempted": 172,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    },
+    "ordinary": {
+      "queued": 779,
+      "attempted": 779,
+      "opened": 779,
+      "extracted": 779,
+      "completed": 779
+    }
+  },
+  "article_texts_extracted": 951,
+  "article_details_completed": 951,
+  "last_verified_post": {
+    "author": "海橡落鸡研究院",
+    "url": "https://49217.com/#/corpusdetail?id=43278989&type=3",
+    "verified_at": "2026-12-25T12:29:18.615752+00:00",
+    "text_length": 39,
+    "text_sha256": "7a8e7cafef7cd02a194812f990d538a0d73fd2fda8b0afa8eed4efd995002fdd"
+  },
+  "last_attempted_post": {
+    "author": "海橡落鸡研究院",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43278989&type=3",
+    "attempt_index": 951
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-25T12:16:01.121020+00:00",
+      "featured_queued": 172,
+      "featured_attempted": 172,
+      "featured_completed": 172
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 951,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-25T12:29:19.982277+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
