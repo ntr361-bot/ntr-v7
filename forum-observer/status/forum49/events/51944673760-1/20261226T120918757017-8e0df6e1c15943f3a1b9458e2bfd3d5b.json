@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026360",
+  "state": "collecting_effectively",
+  "run_id": "51944673760",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944673760",
+  "updated_at": "2026-12-26T12:09:18.757017+00:00",
+  "error": null,
+  "valid_materials": 66,
+  "valid_authors": 66,
+  "successful_post_opens": 240,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 826,
+      "attempted": 94,
+      "opened": 93,
+      "extracted": 93,
+      "completed": 93
+    }
+  },
+  "article_texts_extracted": 240,
+  "article_details_completed": 240,
+  "last_verified_post": {
+    "author": "稳住心态别浪",
+    "url": "https://49217.com/#/corpusdetail?id=43285401&type=3",
+    "verified_at": "2026-12-26T12:09:17.846199+00:00",
+    "text_length": 243,
+    "text_sha256": "affa06678f00bf7ac8981a5765c179cfa95b836bce7489b82c6eda4f4e3af4a0"
+  },
+  "last_attempted_post": {
+    "author": "曾大仙算码",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43292177&type=3",
+    "attempt_index": 241
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-26T12:08:09.012856+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 240,
+  "stage": "detail: 曾大仙算码 360期平特复试",
+  "progress_updated_at": "2026-12-26T12:09:18.134263+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
