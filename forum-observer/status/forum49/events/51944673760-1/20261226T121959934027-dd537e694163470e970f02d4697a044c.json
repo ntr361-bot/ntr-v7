@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026360",
+  "state": "collecting_effectively",
+  "run_id": "51944673760",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944673760",
+  "updated_at": "2026-12-26T12:19:59.934027+00:00",
+  "error": null,
+  "valid_materials": 164,
+  "valid_authors": 164,
+  "successful_post_opens": 848,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 826,
+      "attempted": 702,
+      "opened": 701,
+      "extracted": 701,
+      "completed": 701
+    }
+  },
+  "article_texts_extracted": 848,
+  "article_details_completed": 848,
+  "last_verified_post": {
+    "author": "天晴了吧",
+    "url": "https://49217.com/#/corpusdetail?id=43289022&type=3",
+    "verified_at": "2026-12-26T12:19:58.968541+00:00",
+    "text_length": 27,
+    "text_sha256": "d87d7aef3be5c5e1aac6ea391dded52237464ddaf2c460090af9f533bd47e1b0"
+  },
+  "last_attempted_post": {
+    "author": "不要管我的事",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43289033&type=3",
+    "attempt_index": 849
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-26T12:08:09.012856+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 848,
+  "stage": "detail: 不要管我的事 360 期",
+  "progress_updated_at": "2026-12-26T12:19:59.749290+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
