@@ -1,47 +1,63 @@
 {
   "schema_version": 2,
   "issue": "2026360",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "51944674371",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944674371",
-  "updated_at": "2026-12-26T12:03:03.123004+00:00",
+  "updated_at": "2026-12-26T12:04:07.231793+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 8,
+  "valid_authors": 8,
+  "successful_post_opens": 53,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 53,
+      "attempted": 53,
+      "opened": 53,
+      "extracted": 53,
+      "completed": 53
     },
     "ordinary": {
-      "queued": 0,
-      "attempted": 0,
+      "queued": 444,
+      "attempted": 1,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 53,
+  "article_details_completed": 53,
+  "last_verified_post": {
+    "author": "开花结果",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11528288&type=3",
+    "verified_at": "2026-12-26T12:04:06.972948+00:00",
+    "text_length": 209,
+    "text_sha256": "9a5ed3681d36e6e939854dda15d146131e29ee1dba95c6808db8fe95ff8bfc59"
+  },
+  "last_attempted_post": {
+    "author": "小美不美",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11528940&type=3",
+    "attempt_index": 54
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-26T12:04:07.008095+00:00",
+      "featured_queued": 53,
+      "featured_attempted": 53,
+      "featured_completed": 53
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 74",
-  "progress_updated_at": "2026-12-26T12:03:02.513837+00:00",
+  "raw_count": 53,
+  "stage": "detail: 小美不美 乱杀一肖",
+  "progress_updated_at": "2026-12-26T12:04:07.039795+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
