@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026360",
+  "state": "collecting_effectively",
+  "run_id": "51944673760",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944673760",
+  "updated_at": "2026-12-26T12:11:27.158560+00:00",
+  "error": null,
+  "valid_materials": 93,
+  "valid_authors": 93,
+  "successful_post_opens": 392,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 826,
+      "attempted": 246,
+      "opened": 245,
+      "extracted": 245,
+      "completed": 245
+    }
+  },
+  "article_texts_extracted": 392,
+  "article_details_completed": 392,
+  "last_verified_post": {
+    "author": "安俊不约",
+    "url": "https://49217.com/#/corpusdetail?id=43291586&type=3",
+    "verified_at": "2026-12-26T12:11:26.123092+00:00",
+    "text_length": 3,
+    "text_sha256": "a74f3b19c74f7e20c9a8820414d717b35e980302e06cab48207dde69f03fc6f6"
+  },
+  "last_attempted_post": {
+    "author": "码农港澳",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43291568&type=3",
+    "attempt_index": 393
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-26T12:08:09.012856+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 392,
+  "stage": "detail: 码农港澳 360期一肖一码",
+  "progress_updated_at": "2026-12-26T12:11:26.503888+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
