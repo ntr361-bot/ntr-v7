@@ -1,47 +1,58 @@
 {
   "schema_version": 2,
   "issue": "2026360",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "51944673760",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944673760",
-  "updated_at": "2026-12-26T12:06:06.313742+00:00",
+  "updated_at": "2026-12-26T12:07:10.667170+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 19,
+  "valid_authors": 19,
+  "successful_post_opens": 56,
   "article_details": {
     "featured": {
-      "queued": 0,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "queued": 147,
+      "attempted": 57,
+      "opened": 56,
+      "extracted": 56,
+      "completed": 56
     },
     "ordinary": {
-      "queued": 0,
+      "queued": 826,
       "attempted": 0,
       "opened": 0,
       "extracted": 0,
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
-  "last_attempted_post": null,
+  "article_texts_extracted": 56,
+  "article_details_completed": 56,
+  "last_verified_post": {
+    "author": "葡京花仙子",
+    "url": "https://49217.com/#/corpusdetail?id=43284931&type=3",
+    "verified_at": "2026-12-26T12:07:10.069741+00:00",
+    "text_length": 208,
+    "text_sha256": "669c20ae69b5734a07635b943866b040f0cea9a672f4f3aefda1245715a52c96"
+  },
+  "last_attempted_post": {
+    "author": "赚钱五肖",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43285379&type=3",
+    "attempt_index": 57
+  },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
     "first_ordinary_attempt": null,
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "forum_scan: 187",
-  "progress_updated_at": "2026-12-26T12:06:05.187320+00:00",
+  "raw_count": 56,
+  "stage": "detail: 赚钱五肖 360期（21🀄20杀一肖）",
+  "progress_updated_at": "2026-12-26T12:07:10.145710+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
