@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026360",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "51944674371",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944674371",
-  "updated_at": "2026-12-26T12:11:36.165269+00:00",
+  "updated_at": "2026-12-26T12:12:16.724009+00:00",
   "error": null,
-  "valid_materials": 71,
-  "valid_authors": 71,
-  "successful_post_opens": 475,
+  "valid_materials": 75,
+  "valid_authors": 75,
+  "successful_post_opens": 497,
   "article_details": {
     "featured": {
       "queued": 53,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 444,
-      "attempted": 423,
-      "opened": 422,
-      "extracted": 422,
-      "completed": 422
+      "attempted": 444,
+      "opened": 444,
+      "extracted": 444,
+      "completed": 444
     }
   },
-  "article_texts_extracted": 475,
-  "article_details_completed": 475,
+  "article_texts_extracted": 497,
+  "article_details_completed": 497,
   "last_verified_post": {
-    "author": "星缀墨宇",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11528330&type=3",
-    "verified_at": "2026-12-26T12:11:34.253725+00:00",
-    "text_length": 216,
-    "text_sha256": "73c436a853d865d740ff3393e1af56da4d4c485e880ae1d8631ca107117de095"
+    "author": "盛世唐朝",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11528295&type=3",
+    "verified_at": "2026-12-26T12:12:13.486892+00:00",
+    "text_length": 1328,
+    "text_sha256": "314405e9b43d81fa01bc9fbf7badba9d20b2b5ed0067b4d74a32f013159b607b"
   },
   "last_attempted_post": {
-    "author": "華燈初上",
+    "author": "盛世唐朝",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11528328&type=3",
-    "attempt_index": 476
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11528295&type=3",
+    "attempt_index": 497
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 475,
-  "stage": "detail: 華燈初上 三头中特",
-  "progress_updated_at": "2026-12-26T12:11:35.516811+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 497,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-26T12:12:15.608242+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
