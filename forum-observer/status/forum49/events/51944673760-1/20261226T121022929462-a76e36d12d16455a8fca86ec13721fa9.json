@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026360",
+  "state": "collecting_effectively",
+  "run_id": "51944673760",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944673760",
+  "updated_at": "2026-12-26T12:10:22.929462+00:00",
+  "error": null,
+  "valid_materials": 83,
+  "valid_authors": 83,
+  "successful_post_opens": 319,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 826,
+      "attempted": 173,
+      "opened": 172,
+      "extracted": 172,
+      "completed": 172
+    }
+  },
+  "article_texts_extracted": 319,
+  "article_details_completed": 319,
+  "last_verified_post": {
+    "author": "胖若两人",
+    "url": "https://49217.com/#/corpusdetail?id=43291883&type=3",
+    "verified_at": "2026-12-26T12:10:22.293428+00:00",
+    "text_length": 7,
+    "text_sha256": "8f9055a7a7ae1ae357e431cdb9d35fc8f01e78953d144cfdd0ac4038c1cada1b"
+  },
+  "last_attempted_post": {
+    "author": "太阳太大",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43291927&type=3",
+    "attempt_index": 320
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-26T12:08:09.012856+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 319,
+  "stage": "detail: 太阳太大 20码左右，每月稳定盈利100%",
+  "progress_updated_at": "2026-12-26T12:10:22.638432+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
