@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026360",
+  "state": "collecting_effectively",
+  "run_id": "51944673760",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944673760",
+  "updated_at": "2026-12-26T12:13:35.240655+00:00",
+  "error": null,
+  "valid_materials": 124,
+  "valid_authors": 124,
+  "successful_post_opens": 526,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 826,
+      "attempted": 380,
+      "opened": 379,
+      "extracted": 379,
+      "completed": 379
+    }
+  },
+  "article_texts_extracted": 526,
+  "article_details_completed": 526,
+  "last_verified_post": {
+    "author": "六和吴彦祖",
+    "url": "https://49217.com/#/corpusdetail?id=43289754&type=3",
+    "verified_at": "2026-12-26T12:13:34.418297+00:00",
+    "text_length": 16479,
+    "text_sha256": "3fe8be42d96028184dd9a40c73bf4da48af395b60319c2220669ffe5d8f7de41"
+  },
+  "last_attempted_post": {
+    "author": "好小孩",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43289937&type=3",
+    "attempt_index": 527
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-26T12:08:09.012856+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 526,
+  "stage": "detail: 好小孩 360期",
+  "progress_updated_at": "2026-12-26T12:13:35.013045+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
