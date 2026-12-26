@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026360",
+  "state": "collecting_effectively",
+  "run_id": "51944673760",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944673760",
+  "updated_at": "2026-12-26T12:12:31.122358+00:00",
+  "error": null,
+  "valid_materials": 108,
+  "valid_authors": 108,
+  "successful_post_opens": 461,
+  "article_details": {
+    "featured": {
+      "queued": 147,
+      "attempted": 147,
+      "opened": 147,
+      "extracted": 147,
+      "completed": 147
+    },
+    "ordinary": {
+      "queued": 826,
+      "attempted": 315,
+      "opened": 314,
+      "extracted": 314,
+      "completed": 314
+    }
+  },
+  "article_texts_extracted": 461,
+  "article_details_completed": 461,
+  "last_verified_post": {
+    "author": "好运旺子",
+    "url": "https://49217.com/#/corpusdetail?id=43290885&type=3",
+    "verified_at": "2026-12-26T12:12:30.254468+00:00",
+    "text_length": 269,
+    "text_sha256": "ad53f3d6361f9b0d75818abbc7cf79aa62caf1d68777f5923876ff8cf1f8d4d6"
+  },
+  "last_attempted_post": {
+    "author": "狂风猛雨",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43284880&type=3",
+    "attempt_index": 462
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-26T12:08:09.012856+00:00",
+      "featured_queued": 147,
+      "featured_attempted": 147,
+      "featured_completed": 147
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 461,
+  "stage": "detail: 狂风猛雨 13～14码",
+  "progress_updated_at": "2026-12-26T12:12:30.702524+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
