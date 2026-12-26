@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026360",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "51944673760",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/51944673760",
-  "updated_at": "2026-12-26T12:22:08.890180+00:00",
+  "updated_at": "2026-12-26T12:22:49.897648+00:00",
   "error": null,
-  "valid_materials": 192,
-  "valid_authors": 192,
-  "successful_post_opens": 944,
+  "valid_materials": 198,
+  "valid_authors": 198,
+  "successful_post_opens": 973,
   "article_details": {
     "featured": {
       "queued": 147,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 826,
-      "attempted": 798,
-      "opened": 797,
-      "extracted": 797,
-      "completed": 797
+      "attempted": 826,
+      "opened": 826,
+      "extracted": 826,
+      "completed": 826
     }
   },
-  "article_texts_extracted": 944,
-  "article_details_completed": 944,
+  "article_texts_extracted": 973,
+  "article_details_completed": 973,
   "last_verified_post": {
-    "author": "小兵张嘎斋藤",
-    "url": "https://49217.com/#/corpusdetail?id=43287616&type=3",
-    "verified_at": "2026-12-26T12:22:07.816821+00:00",
-    "text_length": 105,
-    "text_sha256": "eda076018eb0dab5b9ed33be29ad8507f61bea992c582e11b2c2276f51592bfd"
+    "author": "至尊连中爆料",
+    "url": "https://49217.com/#/corpusdetail?id=43286343&type=3",
+    "verified_at": "2026-12-26T12:22:48.079978+00:00",
+    "text_length": 82,
+    "text_sha256": "c9595e65a87f286ac9d6f4aed3e51ee5b943408c8ad8584f209d895aa5ec65c1"
   },
   "last_attempted_post": {
-    "author": "明月夜深深",
+    "author": "至尊连中爆料",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43287714&type=3",
-    "attempt_index": 945
+    "url": "https://49217.com/#/corpusdetail?id=43286343&type=3",
+    "attempt_index": 973
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 944,
-  "stage": "detail: 明月夜深深 专业杀特肖",
-  "progress_updated_at": "2026-12-26T12:22:08.684563+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 973,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-26T12:22:49.580757+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
