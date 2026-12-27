@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340560",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340560",
+  "updated_at": "2026-12-27T12:07:22.177728+00:00",
+  "error": null,
+  "valid_materials": 53,
+  "valid_authors": 53,
+  "successful_post_opens": 309,
+  "article_details": {
+    "featured": {
+      "queued": 57,
+      "attempted": 57,
+      "opened": 57,
+      "extracted": 57,
+      "completed": 57
+    },
+    "ordinary": {
+      "queued": 448,
+      "attempted": 253,
+      "opened": 252,
+      "extracted": 252,
+      "completed": 252
+    }
+  },
+  "article_texts_extracted": 309,
+  "article_details_completed": 309,
+  "last_verified_post": {
+    "author": "小白鼠",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11535119&type=3",
+    "verified_at": "2026-12-27T12:07:20.826192+00:00",
+    "text_length": 380,
+    "text_sha256": "f31e68384a33e5803baf3538023332098fff8670440e8096f42dfa074e82a7e3"
+  },
+  "last_attempted_post": {
+    "author": "内塞那些",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11535117&type=3",
+    "attempt_index": 310
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:04:01.575852+00:00",
+      "featured_queued": 57,
+      "featured_attempted": 57,
+      "featured_completed": 57
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 309,
+  "stage": "detail: 内塞那些 361期:20码特围",
+  "progress_updated_at": "2026-12-27T12:07:21.432030+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
