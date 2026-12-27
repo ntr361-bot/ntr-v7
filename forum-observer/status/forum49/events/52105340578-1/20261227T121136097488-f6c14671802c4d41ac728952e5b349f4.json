@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340578",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340578",
+  "updated_at": "2026-12-27T12:11:36.097488+00:00",
+  "error": null,
+  "valid_materials": 87,
+  "valid_authors": 87,
+  "successful_post_opens": 373,
+  "article_details": {
+    "featured": {
+      "queued": 162,
+      "attempted": 162,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 211,
+      "opened": 211,
+      "extracted": 211,
+      "completed": 211
+    }
+  },
+  "article_texts_extracted": 373,
+  "article_details_completed": 373,
+  "last_verified_post": {
+    "author": "泰荷技术总监",
+    "url": "https://49217.com/#/corpusdetail?id=43299005&type=3",
+    "verified_at": "2026-12-27T12:11:35.759009+00:00",
+    "text_length": 1202,
+    "text_sha256": "d7fb1fc7f9f440994ff70bfe26c84c9218a5ca0c2a2c8e9b3a4298a3c1b80ca0"
+  },
+  "last_attempted_post": {
+    "author": "泰荷技术总监",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43299005&type=3",
+    "attempt_index": 373
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:08:35.624036+00:00",
+      "featured_queued": 162,
+      "featured_attempted": 162,
+      "featured_completed": 162
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 373,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-27T12:11:35.968762+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
