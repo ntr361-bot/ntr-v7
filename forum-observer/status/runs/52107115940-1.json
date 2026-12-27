@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026361",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "52107115940",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52107115940",
-  "updated_at": "2026-12-27T12:26:52.155469+00:00",
+  "updated_at": "2026-12-27T12:26:58.535028+00:00",
   "error": null,
-  "valid_materials": 87,
-  "valid_authors": 87,
-  "successful_post_opens": 533,
+  "valid_materials": 88,
+  "valid_authors": 88,
+  "successful_post_opens": 537,
   "article_details": {
     "featured": {
       "queued": 59,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 478,
-      "attempted": 475,
-      "opened": 474,
-      "extracted": 474,
-      "completed": 474
+      "attempted": 478,
+      "opened": 478,
+      "extracted": 478,
+      "completed": 478
     }
   },
-  "article_texts_extracted": 533,
-  "article_details_completed": 533,
+  "article_texts_extracted": 537,
+  "article_details_completed": 537,
   "last_verified_post": {
-    "author": "清秀如初",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534431&type=3",
-    "verified_at": "2026-12-27T12:26:50.731785+00:00",
-    "text_length": 252,
-    "text_sha256": "fa4b5f9c7a72f62dc951beab40bd11f517f7ab9172f3d6b3beedda5299229d6e"
+    "author": "盛世唐朝",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534419&type=3",
+    "verified_at": "2026-12-27T12:26:56.250525+00:00",
+    "text_length": 1373,
+    "text_sha256": "13a5a15fceb2fe2b4dd663fc9658f4b17c2ac171cd1ca7a512578a82c67e5457"
   },
   "last_attempted_post": {
-    "author": "回眸醉倾城",
+    "author": "盛世唐朝",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534428&type=3",
-    "attempt_index": 534
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534419&type=3",
+    "attempt_index": 537
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 533,
-  "stage": "detail: 回眸醉倾城 绝杀10码",
-  "progress_updated_at": "2026-12-27T12:26:51.604409+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 537,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-27T12:26:57.790886+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
