@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340578",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340578",
+  "updated_at": "2026-12-27T12:22:25.035302+00:00",
+  "error": null,
+  "valid_materials": 182,
+  "valid_authors": 182,
+  "successful_post_opens": 916,
+  "article_details": {
+    "featured": {
+      "queued": 162,
+      "attempted": 162,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 755,
+      "opened": 754,
+      "extracted": 754,
+      "completed": 754
+    }
+  },
+  "article_texts_extracted": 916,
+  "article_details_completed": 916,
+  "last_verified_post": {
+    "author": "張添財",
+    "url": "https://49217.com/#/corpusdetail?id=43294783&type=3",
+    "verified_at": "2026-12-27T12:22:23.704079+00:00",
+    "text_length": 5,
+    "text_sha256": "c4bf1780c28161f10542b1da68668e869497e2587e9077f14a1ca2ee6cfa021a"
+  },
+  "last_attempted_post": {
+    "author": "刘哥博彩",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43295045&type=3",
+    "attempt_index": 917
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:08:35.624036+00:00",
+      "featured_queued": 162,
+      "featured_attempted": 162,
+      "featured_completed": 162
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 916,
+  "stage": "detail: 刘哥博彩 六肖中特",
+  "progress_updated_at": "2026-12-27T12:22:24.655369+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
