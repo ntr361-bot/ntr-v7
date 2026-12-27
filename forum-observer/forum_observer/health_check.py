@@ -32,6 +32,7 @@ MANUAL_TITLE = re.compile(
     r"^Manual forum (both|118|49) - (collect|freeze) · request#[0-9a-f-]{36}$", re.I)
 HEALTH_DIR = "forum-observer/status/health/"
 MAX_SAMPLES = 30
+MAX_SAMPLE_AGE_DAYS = 14
 PROBE_RETRIES = 2
 PROBE_TIMEOUT_SECONDS = 12
 
@@ -100,7 +101,7 @@ def _dt(value):
         return None
 
 
-def manual_sample(runs):
+def manual_sample(runs, now=None):
     """A successful parent is the only proven all-selected-model archive pass.
 
     Avoid counting a green collector without its committed evidence.
@@ -129,6 +130,10 @@ def manual_sample(runs):
         if run.get("status") == "completed" and run.get("conclusion") == "success":
             bucket["verified"] += 1
     denominator = len(completed)
+    now = now or datetime.now(TZ)
+    created = [_dt(r.get("created_at")) for r in selected]
+    latest = max((d for d in created if d is not None), default=None)
+    stale = latest is None or now - latest > timedelta(days=MAX_SAMPLE_AGE_DAYS)
     return {
         "scope": "last_30_ledger_manual_dispatches; success=parent_verified_committed_evidence",
         "sample_size": len(selected),
@@ -140,6 +145,7 @@ def manual_sample(runs):
         "mean_completed_minutes": round(sum(lengths) / len(lengths), 1) if lengths else None,
         "by_target": by_target,
         "sample_complete": len(selected) >= MAX_SAMPLES,
+        "stale": stale,
     }
 
 
@@ -318,7 +324,8 @@ def findings_for(mode, probes, audits, stats):
             if result["state"] not in ("frozen_verified", "collection_ready"):
                 findings.append(f"{model}_audit_{result['state']}")
     # A low rate becomes meaningful only after at least 10 completed samples.
-    if stats["completed"] >= 10 and stats["verified_rate_pct"] < 80:
+    if (stats["completed"] >= 10 and stats["verified_rate_pct"] < 80
+            and not stats.get("stale", False)):
         findings.append("manual_verified_rate_below_80_pct")
     return sorted(findings)
 
