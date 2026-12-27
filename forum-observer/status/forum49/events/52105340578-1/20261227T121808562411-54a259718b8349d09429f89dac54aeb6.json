@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340578",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340578",
+  "updated_at": "2026-12-27T12:18:08.562411+00:00",
+  "error": null,
+  "valid_materials": 163,
+  "valid_authors": 163,
+  "successful_post_opens": 728,
+  "article_details": {
+    "featured": {
+      "queued": 162,
+      "attempted": 162,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 567,
+      "opened": 566,
+      "extracted": 566,
+      "completed": 566
+    }
+  },
+  "article_texts_extracted": 728,
+  "article_details_completed": 728,
+  "last_verified_post": {
+    "author": "喜来敲门啦",
+    "url": "https://49217.com/#/corpusdetail?id=43294368&type=3",
+    "verified_at": "2026-12-27T12:18:07.365760+00:00",
+    "text_length": 241,
+    "text_sha256": "7aba500e3061e3249ddeebd5deb0c7c05030f36c8b016205a651a49eb878a0d6"
+  },
+  "last_attempted_post": {
+    "author": "嘿嘿马",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43293051&type=3",
+    "attempt_index": 729
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:08:35.624036+00:00",
+      "featured_queued": 162,
+      "featured_attempted": 162,
+      "featured_completed": 162
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 728,
+  "stage": "detail: 嘿嘿马 精杀一肖",
+  "progress_updated_at": "2026-12-27T12:18:08.109162+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
