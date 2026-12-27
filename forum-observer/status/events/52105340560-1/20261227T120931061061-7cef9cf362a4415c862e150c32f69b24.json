@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340560",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340560",
+  "updated_at": "2026-12-27T12:09:31.061061+00:00",
+  "error": null,
+  "valid_materials": 67,
+  "valid_authors": 67,
+  "successful_post_opens": 418,
+  "article_details": {
+    "featured": {
+      "queued": 57,
+      "attempted": 57,
+      "opened": 57,
+      "extracted": 57,
+      "completed": 57
+    },
+    "ordinary": {
+      "queued": 448,
+      "attempted": 361,
+      "opened": 361,
+      "extracted": 361,
+      "completed": 361
+    }
+  },
+  "article_texts_extracted": 418,
+  "article_details_completed": 418,
+  "last_verified_post": {
+    "author": "老六神算",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534918&type=3",
+    "verified_at": "2026-12-27T12:09:30.492012+00:00",
+    "text_length": 51,
+    "text_sha256": "72fd41f392dddb852b577a0143d25567a9e94588b55655ba16a268e5118ab803"
+  },
+  "last_attempted_post": {
+    "author": "老六神算",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534918&type=3",
+    "attempt_index": 418
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:04:01.575852+00:00",
+      "featured_queued": 57,
+      "featured_attempted": 57,
+      "featured_completed": 57
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 418,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-27T12:09:30.846920+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
