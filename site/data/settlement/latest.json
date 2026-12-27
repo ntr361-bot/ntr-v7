@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "issue": "2026361",
-  "attempts": 1,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52117126822",
-  "checked_at": "2026-12-27T13:42:40.063136+00:00",
+  "attempts": 2,
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52121503679",
+  "checked_at": "2026-12-27T14:18:57.801081+00:00",
   "last_settlement_at": "2026-12-27T13:42:40.063136+00:00",
   "draw_confirmed": true,
-  "expected_count": 8,
-  "settled_count": 8,
+  "expected_count": 9,
+  "settled_count": 9,
   "models": [
     {
       "id": "v65-all",
@@ -70,11 +70,31 @@
       "state": "settled",
       "actual": "牛",
       "top6_hit": true
+    },
+    {
+      "id": "nine-zodiac",
+      "label": "固定9肖",
+      "state": "settled",
+      "actual": "牛",
+      "special_number": "30",
+      "picks": [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "龙",
+        "羊",
+        "猴",
+        "狗",
+        "猪"
+      ],
+      "top9_hit": true,
+      "rule_version": "nine-v1-zodiac-year-20261227"
     }
   ],
   "new_forum_settlements": {
-    "forum-observer": 1,
-    "forum49": 1
+    "forum-observer": 0,
+    "forum49": 0
   },
   "historical_findings": {
     "v65-all": {
@@ -114,6 +134,9 @@
     "comprehensive": {
       "2026294": "formal_snapshot_missing_or_ambiguous"
     },
+    "nine-zodiac": {
+      "2026294": "nine_prediction_missing"
+    },
     "forum-observer": {
       "2026282": "snapshot_missing",
       "2026283": "snapshot_missing",
@@ -138,18 +161,6 @@
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-all",
-      "v7",
-      "v7-auto",
-      "comprehensive",
-      "meta-combined",
-      "meta-model"
-    ],
-    "checked_at": "2026-12-27T13:42:46.877733+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }

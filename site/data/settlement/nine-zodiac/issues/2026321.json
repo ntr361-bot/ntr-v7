@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "model": "nine-zodiac",
+  "label": "固定9肖",
+  "issue": 2026321,
+  "rule_version": "nine-v1-zodiac-year-20261227",
+  "picks": [
+    "鼠",
+    "兔",
+    "龙",
+    "蛇",
+    "马",
+    "羊",
+    "鸡",
+    "狗",
+    "猪"
+  ],
+  "actual": "虎",
+  "special_number": "41",
+  "hit": false,
+  "settled_at": "2026-12-27T14:18:55.465494+00:00",
+  "sources": {
+    "v7_auto": {
+      "model_version": "v7_auto",
+      "top6": [
+        "兔",
+        "鼠",
+        "蛇",
+        "鸡",
+        "狗",
+        "龙"
+      ],
+      "predict_time": "2026-11-16 23:06:53"
+    },
+    "comprehensive": {
+      "top6": [
+        "狗",
+        "鼠",
+        "牛",
+        "马",
+        "猴",
+        "虎"
+      ],
+      "generated_at": "2026-11-16T23:06:53.6550514+00:00"
+    }
+  }
+}
