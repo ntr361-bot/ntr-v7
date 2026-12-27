@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026361",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "52105340560",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340560",
-  "updated_at": "2026-12-27T12:10:35.981170+00:00",
+  "updated_at": "2026-12-27T12:11:31.639137+00:00",
   "error": null,
-  "valid_materials": 76,
-  "valid_authors": 76,
-  "successful_post_opens": 467,
+  "valid_materials": 81,
+  "valid_authors": 81,
+  "successful_post_opens": 505,
   "article_details": {
     "featured": {
       "queued": 57,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 448,
-      "attempted": 411,
-      "opened": 410,
-      "extracted": 410,
-      "completed": 410
+      "attempted": 448,
+      "opened": 448,
+      "extracted": 448,
+      "completed": 448
     }
   },
-  "article_texts_extracted": 467,
-  "article_details_completed": 467,
+  "article_texts_extracted": 505,
+  "article_details_completed": 505,
   "last_verified_post": {
-    "author": "叶枫阿",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534299&type=3",
-    "verified_at": "2026-12-27T12:10:34.455159+00:00",
-    "text_length": 119,
-    "text_sha256": "b7cb92958b2d8b8fc0c5a1bc38cc77ae4f8599dd972f628dde48855ccc41c034"
+    "author": "盛世唐朝",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534419&type=3",
+    "verified_at": "2026-12-27T12:11:28.201812+00:00",
+    "text_length": 1373,
+    "text_sha256": "13a5a15fceb2fe2b4dd663fc9658f4b17c2ac171cd1ca7a512578a82c67e5457"
   },
   "last_attempted_post": {
-    "author": "半山秋水客",
+    "author": "盛世唐朝",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534343&type=3",
-    "attempt_index": 468
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534419&type=3",
+    "attempt_index": 505
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 467,
-  "stage": "detail: 半山秋水客 361期",
-  "progress_updated_at": "2026-12-27T12:10:35.500536+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 505,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-27T12:11:29.738044+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
