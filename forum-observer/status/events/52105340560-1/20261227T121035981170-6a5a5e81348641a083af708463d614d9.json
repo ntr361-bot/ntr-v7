@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340560",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340560",
+  "updated_at": "2026-12-27T12:10:35.981170+00:00",
+  "error": null,
+  "valid_materials": 76,
+  "valid_authors": 76,
+  "successful_post_opens": 467,
+  "article_details": {
+    "featured": {
+      "queued": 57,
+      "attempted": 57,
+      "opened": 57,
+      "extracted": 57,
+      "completed": 57
+    },
+    "ordinary": {
+      "queued": 448,
+      "attempted": 411,
+      "opened": 410,
+      "extracted": 410,
+      "completed": 410
+    }
+  },
+  "article_texts_extracted": 467,
+  "article_details_completed": 467,
+  "last_verified_post": {
+    "author": "叶枫阿",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534299&type=3",
+    "verified_at": "2026-12-27T12:10:34.455159+00:00",
+    "text_length": 119,
+    "text_sha256": "b7cb92958b2d8b8fc0c5a1bc38cc77ae4f8599dd972f628dde48855ccc41c034"
+  },
+  "last_attempted_post": {
+    "author": "半山秋水客",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534343&type=3",
+    "attempt_index": 468
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:04:01.575852+00:00",
+      "featured_queued": 57,
+      "featured_attempted": 57,
+      "featured_completed": 57
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 467,
+  "stage": "detail: 半山秋水客 361期",
+  "progress_updated_at": "2026-12-27T12:10:35.500536+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
