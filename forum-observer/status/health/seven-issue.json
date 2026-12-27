@@ -1,44 +1,8 @@
 {
   "schema_version": 1,
-  "issue": "2026360",
-  "updated_at": "2026-12-26T19:02:08.544585+00:00",
+  "issue": "2026361",
+  "updated_at": "2026-12-27T19:03:03.553946+00:00",
   "issues": {
-    "2026354": {
-      "beijing_date": "2026-12-20",
-      "models": {
-        "118": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            50622333152
-          ],
-          "verified_runs": [
-            50622333152
-          ],
-          "failures": [],
-          "manual_requests": 1
-        },
-        "49": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            50622333065
-          ],
-          "verified_runs": [
-            50622333065
-          ],
-          "failures": [],
-          "manual_requests": 1
-        }
-      },
-      "recovery_dispatches": []
-    },
     "2026355": {
       "beijing_date": "2026-12-21",
       "models": {
@@ -254,6 +218,48 @@
         }
       },
       "recovery_dispatches": []
+    },
+    "2026361": {
+      "beijing_date": "2026-12-27",
+      "models": {
+        "118": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            52107115940,
+            52105340560
+          ],
+          "verified_runs": [
+            52105340560
+          ],
+          "failures": [
+            {
+              "id": 52107115940,
+              "reason": "Workflow step failed before a specific collector error was available; inspect Actions steps"
+            }
+          ],
+          "manual_requests": 2
+        },
+        "49": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            52105340578
+          ],
+          "verified_runs": [
+            52105340578
+          ],
+          "failures": [],
+          "manual_requests": 1
+        }
+      },
+      "recovery_dispatches": []
     }
   },
   "models": {
@@ -273,7 +279,7 @@
         "settled": 100.0,
         "synced": 100.0
       },
-      "manual_requests": 7
+      "manual_requests": 8
     },
     "49": {
       "observed_issues": 7,
@@ -295,13 +301,13 @@
     }
   },
   "expected_beijing_dates": [
-    "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "recovery_dispatches": 0,
   "passed": true
