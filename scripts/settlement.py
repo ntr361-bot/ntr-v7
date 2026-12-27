@@ -18,6 +18,7 @@ from forum_observer import author_profiles, cycle, live_draw, collection_result
 from forum_observer.core import ZODIACS
 import settlement_meta
 import settlement_meta_ai
+import settlement_nine_zodiac
 
 DATA = ROOT / "site" / "data"
 STATUS = DATA / "settlement" / "latest.json"
@@ -347,7 +348,7 @@ def run(args):
         except (OSError, ValueError, KeyError, TypeError) as error:
             results[model["id"]] = {target: entry("failed", "forum_projection_or_author_update_failed",
                                                    detail=str(error))}
-    formal = [model for model in models if "archive" not in model]
+    formal = [model for model in models if "archive" not in model and not model.get("derived")]
     first = config["daily_first_issue"]
     formal_results = formal_status(formal, first, config["runtime_first_issue"], issues, draws, conflicts)
     eligible = {issue for rows in formal_results.values() for issue, row in rows.items() if row["state"] == "ready"}
@@ -374,6 +375,8 @@ def run(args):
                     if row["state"] == "ready":
                         row.update(entry("failed", "formal_settlement_failed", detail=str(error)))
     results.update(formal_results)
+    nine = settlement_nine_zodiac.reconcile(ROOT, target, draws, conflicts, apply=args.apply)
+    results[settlement_nine_zodiac.MODEL_ID] = nine
     run_id = os.environ.get("GITHUB_RUN_ID")
     repository = os.environ.get("GITHUB_REPOSITORY")
     run_url = f"https://github.com/{repository}/actions/runs/{run_id}" if run_id and repository else None
@@ -382,7 +385,7 @@ def run(args):
                 for model in models}
     rows = [{"id": model["id"], "label": model["label"],
              **results[model["id"]].get(target, entry("failed", "model_not_active_for_issue"))}
-            for model in models]
+             for model in models if not model.get("derived")]
     meta = settlement_meta.reconcile(ROOT,target,draws,conflicts,apply=args.apply)
     for key in settlement_meta.expected(target):
         rows.append({"id":key,"label":settlement_meta.LABELS[key],
@@ -390,6 +393,8 @@ def run(args):
     independent = settlement_meta_ai.reconcile(ROOT, draws, conflicts, apply=args.apply)
     rows.extend({"id": key, "label": settlement_meta_ai.LABELS[key], **outcome}
                 for key, outcome in independent.get(target, {}).items())
+    rows.append({"id": settlement_nine_zodiac.MODEL_ID, "label": settlement_nine_zodiac.LABEL,
+                 **nine.get(target, entry("failed", "model_not_active_for_issue"))})
     for issue,group in [*meta.items(), *independent.items()]:
         for key,outcome in group.items():
             if outcome["state"]=="failed":
@@ -443,7 +448,8 @@ def verify_ledger(report):
                 verified.append(key)
             except (OSError, ValueError, KeyError) as error:
                 errors[key] = f"{type(error).__name__}: {error}"
-    formal = [model for model in config["models"] if "archive" not in model and model["id"] in settled]
+    formal = [model for model in config["models"]
+              if "archive" not in model and not model.get("derived") and model["id"] in settled]
     if formal:
         try:
             runtime = read_live(base + "/api/v7-sync/desktop/runtime-state")
@@ -473,6 +479,9 @@ def verify_ledger(report):
     independent_verified, independent_errors = settlement_meta_ai.verify(ROOT, issue, settled, read_live)
     verified.extend(independent_verified)
     errors.update(independent_errors)
+    nine_verified, nine_errors = settlement_nine_zodiac.verify(ROOT, issue, settled, read_live)
+    verified.extend(nine_verified)
+    errors.update(nine_errors)
     complete = all(row["state"]=="settled" for row in report["models"]) and set(verified)==settled
     return {"state": "failed" if errors else "verified" if complete else "partial",
             "verified_models": verified,"checked_at": stamp(), "errors": errors}
