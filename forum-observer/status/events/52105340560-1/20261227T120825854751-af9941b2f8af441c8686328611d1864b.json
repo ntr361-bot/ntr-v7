@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340560",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340560",
+  "updated_at": "2026-12-27T12:08:25.854751+00:00",
+  "error": null,
+  "valid_materials": 61,
+  "valid_authors": 61,
+  "successful_post_opens": 364,
+  "article_details": {
+    "featured": {
+      "queued": 57,
+      "attempted": 57,
+      "opened": 57,
+      "extracted": 57,
+      "completed": 57
+    },
+    "ordinary": {
+      "queued": 448,
+      "attempted": 308,
+      "opened": 307,
+      "extracted": 307,
+      "completed": 307
+    }
+  },
+  "article_texts_extracted": 364,
+  "article_details_completed": 364,
+  "last_verified_post": {
+    "author": "不在乎又如何",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11535059&type=3",
+    "verified_at": "2026-12-27T12:08:24.995493+00:00",
+    "text_length": 253,
+    "text_sha256": "5bd98874507649383181dc8fe916b55d159f6790c15d5e5ff85856e0ec7a6976"
+  },
+  "last_attempted_post": {
+    "author": "夏末的清风",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11535058&type=3",
+    "attempt_index": 365
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:04:01.575852+00:00",
+      "featured_queued": 57,
+      "featured_attempted": 57,
+      "featured_completed": 57
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 364,
+  "stage": "detail: 夏末的清风 361期:5肖，看好跟点",
+  "progress_updated_at": "2026-12-27T12:08:25.635711+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
