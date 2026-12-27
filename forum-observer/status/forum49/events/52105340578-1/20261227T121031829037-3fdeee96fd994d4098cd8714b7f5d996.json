@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340578",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340578",
+  "updated_at": "2026-12-27T12:10:31.829037+00:00",
+  "error": null,
+  "valid_materials": 71,
+  "valid_authors": 71,
+  "successful_post_opens": 303,
+  "article_details": {
+    "featured": {
+      "queued": 162,
+      "attempted": 162,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 142,
+      "opened": 141,
+      "extracted": 141,
+      "completed": 141
+    }
+  },
+  "article_texts_extracted": 303,
+  "article_details_completed": 303,
+  "last_verified_post": {
+    "author": "马特不试水",
+    "url": "https://49217.com/#/corpusdetail?id=43299220&type=3",
+    "verified_at": "2026-12-27T12:10:31.346905+00:00",
+    "text_length": 34,
+    "text_sha256": "9629eb019ca935e59f7e0af0111e95c4386b85cdf4cb2c01aab84e03c4a8927f"
+  },
+  "last_attempted_post": {
+    "author": "起啦咯",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43299204&type=3",
+    "attempt_index": 304
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:08:35.624036+00:00",
+      "featured_queued": 162,
+      "featured_attempted": 162,
+      "featured_completed": 162
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 303,
+  "stage": "detail: 起啦咯 职业【杀一尾】点赞 可以长期关注🤩",
+  "progress_updated_at": "2026-12-27T12:10:31.726313+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
