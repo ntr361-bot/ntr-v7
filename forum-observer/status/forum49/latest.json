@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340578",
-  "updated_at": "2026-12-27T12:08:22.374513+00:00",
+  "updated_at": "2026-12-27T12:09:27.161008+00:00",
   "error": null,
-  "valid_materials": 32,
-  "valid_authors": 32,
-  "successful_post_opens": 144,
+  "valid_materials": 50,
+  "valid_authors": 50,
+  "successful_post_opens": 227,
   "article_details": {
     "featured": {
       "queued": 162,
-      "attempted": 145,
-      "opened": 144,
-      "extracted": 144,
-      "completed": 144
+      "attempted": 162,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
     },
     "ordinary": {
       "queued": 808,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 66,
+      "opened": 65,
+      "extracted": 65,
+      "completed": 65
     }
   },
-  "article_texts_extracted": 144,
-  "article_details_completed": 144,
+  "article_texts_extracted": 227,
+  "article_details_completed": 227,
   "last_verified_post": {
-    "author": "嬴政爱美人",
-    "url": "https://49217.com/#/corpusdetail?id=43296505&type=3",
-    "verified_at": "2026-12-27T12:08:22.118338+00:00",
-    "text_length": 426,
-    "text_sha256": "3c6941bf0937f5d844f32b1e4dc8206aa0b140d69589113fa6e39317864534e5"
+    "author": "天机卒",
+    "url": "https://49217.com/#/corpusdetail?id=43299205&type=3",
+    "verified_at": "2026-12-27T12:09:26.569969+00:00",
+    "text_length": 15,
+    "text_sha256": "13a1702120c27aedaa04247c0910dd10b1f774c328c2f27e27dae273843302c3"
   },
   "last_attempted_post": {
-    "author": "奥彩常中",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43296360&type=3",
-    "attempt_index": 145
+    "author": "杂种料",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43299289&type=3",
+    "attempt_index": 228
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:08:35.624036+00:00",
+      "featured_queued": 162,
+      "featured_attempted": 162,
+      "featured_completed": 162
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 144,
-  "stage": "detail: 奥彩常中 娱乐参考料，请喷子绕道！",
-  "progress_updated_at": "2026-12-27T12:08:22.331247+00:00",
+  "raw_count": 227,
+  "stage": "detail: 杂种料 6组杀行",
+  "progress_updated_at": "2026-12-27T12:09:26.867183+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
