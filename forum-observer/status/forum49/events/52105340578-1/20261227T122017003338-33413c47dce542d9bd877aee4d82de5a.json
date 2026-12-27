@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340578",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340578",
+  "updated_at": "2026-12-27T12:20:17.003338+00:00",
+  "error": null,
+  "valid_materials": 172,
+  "valid_authors": 172,
+  "successful_post_opens": 826,
+  "article_details": {
+    "featured": {
+      "queued": 162,
+      "attempted": 162,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 665,
+      "opened": 664,
+      "extracted": 664,
+      "completed": 664
+    }
+  },
+  "article_texts_extracted": 826,
+  "article_details_completed": 826,
+  "last_verified_post": {
+    "author": "马上就赚大钱",
+    "url": "https://49217.com/#/corpusdetail?id=43296081&type=3",
+    "verified_at": "2026-12-27T12:20:15.640840+00:00",
+    "text_length": 168,
+    "text_sha256": "12b957f572dbf294b81a8843929e423431584e570b21964f3e25a064eb4c75ed"
+  },
+  "last_attempted_post": {
+    "author": "抗胆碱能奥德纳",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43296080&type=3",
+    "attempt_index": 827
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:08:35.624036+00:00",
+      "featured_queued": 162,
+      "featured_attempted": 162,
+      "featured_completed": 162
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 826,
+  "stage": "detail: 抗胆碱能奥德纳 361期：『单双特头』彩民关注",
+  "progress_updated_at": "2026-12-27T12:20:16.480673+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
