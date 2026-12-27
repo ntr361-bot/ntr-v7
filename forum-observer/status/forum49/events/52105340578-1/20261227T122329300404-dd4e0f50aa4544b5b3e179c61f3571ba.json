@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340578",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340578",
+  "updated_at": "2026-12-27T12:23:29.300404+00:00",
+  "error": null,
+  "valid_materials": 190,
+  "valid_authors": 190,
+  "successful_post_opens": 959,
+  "article_details": {
+    "featured": {
+      "queued": 162,
+      "attempted": 162,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 798,
+      "opened": 797,
+      "extracted": 797,
+      "completed": 797
+    }
+  },
+  "article_texts_extracted": 959,
+  "article_details_completed": 959,
+  "last_verified_post": {
+    "author": "平凡的岁月静好",
+    "url": "https://49217.com/#/corpusdetail?id=43294354&type=3",
+    "verified_at": "2026-12-27T12:23:27.968862+00:00",
+    "text_length": 26,
+    "text_sha256": "cb1eb2b57253e1c5a58686ebd411184319666dfdc01dbd9c903a1f381fda8a70"
+  },
+  "last_attempted_post": {
+    "author": "享乐六友",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43294358&type=3",
+    "attempt_index": 960
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:08:35.624036+00:00",
+      "featured_queued": 162,
+      "featured_attempted": 162,
+      "featured_completed": 162
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 959,
+  "stage": "detail: 享乐六友 数据3",
+  "progress_updated_at": "2026-12-27T12:23:28.921119+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
