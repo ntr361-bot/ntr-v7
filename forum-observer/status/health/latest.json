@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-27T00:34:13.208669+08:00",
-  "updated_at": "2026-12-27T00:34:13.208669+08:00",
-  "issue": "2026361",
+  "checked_at": "2026-12-28T01:03:11.585711+08:00",
+  "updated_at": "2026-12-28T01:03:11.585711+08:00",
+  "issue": "2026362",
   "mode": "probe",
   "state": "attention",
   "probes": {
@@ -21,14 +21,18 @@
   "settlement_audit": {},
   "last_30_manual_operations": {
     "scope": "last_30_ledger_manual_dispatches; success=parent_verified_committed_evidence",
-    "sample_size": 21,
-    "completed": 21,
+    "sample_size": 22,
+    "completed": 22,
     "verified": 12,
-    "failed_or_cancelled": 9,
+    "failed_or_cancelled": 10,
     "in_progress": 0,
-    "verified_rate_pct": 57.1,
-    "mean_completed_minutes": 18.5,
+    "verified_rate_pct": 54.5,
+    "mean_completed_minutes": 18.2,
     "by_target": {
+      "118": {
+        "total": 1,
+        "verified": 0
+      },
       "both": {
         "total": 20,
         "verified": 12
@@ -39,17 +43,18 @@
       }
     },
     "sample_complete": false,
+    "stale": false,
     "by_model": {
       "118": {
-        "requested": 20,
-        "started": 18,
+        "requested": 21,
+        "started": 19,
         "unmatched": 2,
-        "collection_attempts": 15,
+        "collection_attempts": 16,
         "effective_collections": 11,
         "archived_reports": 11,
-        "startup_rate_pct": 90.0,
-        "effective_collection_rate_pct": 73.3,
-        "report_archive_rate_pct": 73.3
+        "startup_rate_pct": 90.5,
+        "effective_collection_rate_pct": 68.8,
+        "report_archive_rate_pct": 68.8
       },
       "49": {
         "requested": 21,
