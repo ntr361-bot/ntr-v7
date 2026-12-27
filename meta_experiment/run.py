@@ -281,13 +281,23 @@ if __name__=='__main__':
     parser.add_argument('--started-at')
     parser.add_argument('--source-commit')
     args = parser.parse_args()
-    if args.action=='pin':
-        result = pin_inputs(ROOT,args.store,args.issue,args.started_at,args.source_commit)
-    elif args.action=='evaluate':
-        result = evaluation(args.store)
-    elif args.action=='index':
-        result = journal_index(args.store)
-    else:
-        result = (freeze if args.action=='freeze' else settle)(ROOT,args.store,args.issue)
+    try:
+        if args.action=='pin':
+            result = pin_inputs(ROOT,args.store,args.issue,args.started_at,args.source_commit)
+        elif args.action=='evaluate':
+            result = evaluation(args.store)
+        elif args.action=='index':
+            result = journal_index(args.store)
+        else:
+            result = (freeze if args.action=='freeze' else settle)(ROOT,args.store,args.issue)
+    except ValueError as error:
+        # GitHub may deliver the optional schedule backup hours late (observed
+        # outside the 20:30-21:30 Beijing window). The ledger Worker dispatches
+        # the authoritative run via workflow_dispatch, so a delayed backup must
+        # not turn into a red scheduled run: skip only that event kind.
+        if os.environ.get('GITHUB_EVENT_NAME')=='schedule' and args.action in ('pin','freeze'):
+            print(f'::notice::Scheduled META backup skipped outside its valid window: {error}')
+            raise SystemExit(0)
+        raise
     print(json.dumps(result,ensure_ascii=False,indent=2))
 
