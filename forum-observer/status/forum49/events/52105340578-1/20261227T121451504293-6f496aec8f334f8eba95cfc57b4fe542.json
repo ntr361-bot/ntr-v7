@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52105340578",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52105340578",
+  "updated_at": "2026-12-27T12:14:51.504293+00:00",
+  "error": null,
+  "valid_materials": 117,
+  "valid_authors": 117,
+  "successful_post_opens": 562,
+  "article_details": {
+    "featured": {
+      "queued": 162,
+      "attempted": 162,
+      "opened": 162,
+      "extracted": 162,
+      "completed": 162
+    },
+    "ordinary": {
+      "queued": 808,
+      "attempted": 401,
+      "opened": 400,
+      "extracted": 400,
+      "completed": 400
+    }
+  },
+  "article_texts_extracted": 562,
+  "article_details_completed": 562,
+  "last_verified_post": {
+    "author": "莫德彪",
+    "url": "https://49217.com/#/corpusdetail?id=43297573&type=3",
+    "verified_at": "2026-12-27T12:14:50.103417+00:00",
+    "text_length": 120,
+    "text_sha256": "b99447fd3addb697b2d2281575f51b4f7c368d6ddfd6a7f32084ce6466323fcb"
+  },
+  "last_attempted_post": {
+    "author": "好的不小号",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43297673&type=3",
+    "attempt_index": 563
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:08:35.624036+00:00",
+      "featured_queued": 162,
+      "featured_attempted": 162,
+      "featured_completed": 162
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 562,
+  "stage": "detail: 好的不小号 361期八肖中特",
+  "progress_updated_at": "2026-12-27T12:14:50.686650+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
