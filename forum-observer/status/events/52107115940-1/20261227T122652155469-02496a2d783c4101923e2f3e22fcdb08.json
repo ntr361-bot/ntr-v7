@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026361",
+  "state": "collecting_effectively",
+  "run_id": "52107115940",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52107115940",
+  "updated_at": "2026-12-27T12:26:52.155469+00:00",
+  "error": null,
+  "valid_materials": 87,
+  "valid_authors": 87,
+  "successful_post_opens": 533,
+  "article_details": {
+    "featured": {
+      "queued": 59,
+      "attempted": 59,
+      "opened": 59,
+      "extracted": 59,
+      "completed": 59
+    },
+    "ordinary": {
+      "queued": 478,
+      "attempted": 475,
+      "opened": 474,
+      "extracted": 474,
+      "completed": 474
+    }
+  },
+  "article_texts_extracted": 533,
+  "article_details_completed": 533,
+  "last_verified_post": {
+    "author": "清秀如初",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534431&type=3",
+    "verified_at": "2026-12-27T12:26:50.731785+00:00",
+    "text_length": 252,
+    "text_sha256": "fa4b5f9c7a72f62dc951beab40bd11f517f7ab9172f3d6b3beedda5299229d6e"
+  },
+  "last_attempted_post": {
+    "author": "回眸醉倾城",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11534428&type=3",
+    "attempt_index": 534
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-27T12:19:21.328884+00:00",
+      "featured_queued": 59,
+      "featured_attempted": 59,
+      "featured_completed": 59
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 533,
+  "stage": "detail: 回眸醉倾城 绝杀10码",
+  "progress_updated_at": "2026-12-27T12:26:51.604409+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
