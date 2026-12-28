@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026362",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "52230103838",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52230103838",
-  "updated_at": "2026-12-28T05:26:08.842419+00:00",
+  "updated_at": "2026-12-28T05:26:22.670950+00:00",
   "error": null,
-  "valid_materials": 59,
-  "valid_authors": 59,
-  "successful_post_opens": 418,
+  "valid_materials": 60,
+  "valid_authors": 60,
+  "successful_post_opens": 425,
   "article_details": {
     "featured": {
       "queued": 44,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 381,
-      "attempted": 375,
-      "opened": 374,
-      "extracted": 374,
-      "completed": 374
+      "attempted": 381,
+      "opened": 381,
+      "extracted": 381,
+      "completed": 381
     }
   },
-  "article_texts_extracted": 418,
-  "article_details_completed": 418,
+  "article_texts_extracted": 425,
+  "article_details_completed": 425,
   "last_verified_post": {
-    "author": "干一杯烈酒",
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11539616&type=3",
-    "verified_at": "2026-12-28T05:26:06.668503+00:00",
-    "text_length": 368,
-    "text_sha256": "757b483b8ec56131e5e4eae5c3bb6c9c9e4b14b65670f9a119eb54cb34fb5a11"
+    "author": "澳门蓝月亮",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11539588&type=3",
+    "verified_at": "2026-12-28T05:26:19.266694+00:00",
+    "text_length": 270,
+    "text_sha256": "373df48fb37f05e3bb82a6f1d976d8671faa91b5c752e11e3c3405edb847e9a3"
   },
   "last_attempted_post": {
-    "author": "盛世唐朝",
+    "author": "澳门蓝月亮",
     "is_featured": false,
-    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11539615&type=3",
-    "attempt_index": 419
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11539588&type=3",
+    "attempt_index": 425
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 418,
-  "stage": "detail: 盛世唐朝 盛世唐朝【六肖⑥码】",
-  "progress_updated_at": "2026-12-28T05:26:07.942530+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 425,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-28T05:26:21.376455+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
