@@ -3,7 +3,7 @@
   "model": "nine-zodiac",
   "label": "固定9肖",
   "rule_version": "nine-v1-zodiac-year-20261227",
-  "generated_at": "2026-12-27T14:18:55.503265+00:00",
+  "generated_at": "2026-12-28T13:42:57.867310+00:00",
   "records": [
     {
       "schema_version": 1,
@@ -3903,6 +3903,53 @@
             "龙"
           ],
           "generated_at": "2026-12-26T18:32:48.8001573+00:00"
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "model": "nine-zodiac",
+      "label": "固定9肖",
+      "issue": 2026362,
+      "rule_version": "nine-v1-zodiac-year-20261227",
+      "picks": [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "龙",
+        "羊",
+        "猴",
+        "狗",
+        "猪"
+      ],
+      "actual": "马",
+      "special_number": "49",
+      "hit": false,
+      "settled_at": "2026-12-28T13:42:57.855243+00:00",
+      "sources": {
+        "v7_auto": {
+          "model_version": "v7_auto",
+          "top6": [
+            "兔",
+            "狗",
+            "鼠",
+            "牛",
+            "羊",
+            "龙"
+          ],
+          "predict_time": "2026-12-27 18:39:02"
+        },
+        "comprehensive": {
+          "top6": [
+            "蛇",
+            "羊",
+            "兔",
+            "马",
+            "鸡",
+            "龙"
+          ],
+          "generated_at": "2026-12-27T18:39:02.9680166+00:00"
         }
       }
     }
