@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026362",
+  "state": "collecting_effectively",
+  "run_id": "52290525163",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52290525163",
+  "updated_at": "2026-12-28T12:09:33.530471+00:00",
+  "error": null,
+  "valid_materials": 59,
+  "valid_authors": 59,
+  "successful_post_opens": 253,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 834,
+      "attempted": 115,
+      "opened": 114,
+      "extracted": 114,
+      "completed": 114
+    }
+  },
+  "article_texts_extracted": 253,
+  "article_details_completed": 253,
+  "last_verified_post": {
+    "author": "幸运笨鸟",
+    "url": "https://49217.com/#/corpusdetail?id=43307335&type=3",
+    "verified_at": "2026-12-28T12:09:33.163560+00:00",
+    "text_length": 461,
+    "text_sha256": "735c2528faaf28d30a142bbc19804e869938615178c8f8d29c15828fe3e15b6d"
+  },
+  "last_attempted_post": {
+    "author": "依然雄风",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43307329&type=3",
+    "attempt_index": 254
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-28T12:08:11.326438+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 253,
+  "stage": "detail: 依然雄风 362期更新？",
+  "progress_updated_at": "2026-12-28T12:09:33.473473+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
