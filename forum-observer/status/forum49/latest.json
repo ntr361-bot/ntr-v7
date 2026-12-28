@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026362",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "52290525163",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52290525163",
-  "updated_at": "2026-12-28T12:22:26.047082+00:00",
+  "updated_at": "2026-12-28T12:23:03.687915+00:00",
   "error": null,
-  "valid_materials": 179,
-  "valid_authors": 179,
-  "successful_post_opens": 948,
+  "valid_materials": 180,
+  "valid_authors": 180,
+  "successful_post_opens": 973,
   "article_details": {
     "featured": {
       "queued": 139,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 834,
-      "attempted": 810,
-      "opened": 809,
-      "extracted": 809,
-      "completed": 809
+      "attempted": 834,
+      "opened": 834,
+      "extracted": 834,
+      "completed": 834
     }
   },
-  "article_texts_extracted": 948,
-  "article_details_completed": 948,
+  "article_texts_extracted": 973,
+  "article_details_completed": 973,
   "last_verified_post": {
-    "author": "金色说",
-    "url": "https://49217.com/#/corpusdetail?id=43303384&type=3",
-    "verified_at": "2026-12-28T12:22:24.520480+00:00",
-    "text_length": 101,
-    "text_sha256": "2fe08b09d5c2f4806ad44069b5aa62e3fe7e6b911efadd2e84c9fd73b2beafec"
+    "author": "我是二货",
+    "url": "https://49217.com/#/corpusdetail?id=43303356&type=3",
+    "verified_at": "2026-12-28T12:22:59.918447+00:00",
+    "text_length": 73,
+    "text_sha256": "a51626803ff3cf9443eac86c6a71473aef8b7581fe9112af3236767f038e95db"
   },
   "last_attempted_post": {
-    "author": "粟小爷",
+    "author": "我是二货",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43303383&type=3",
-    "attempt_index": 949
+    "url": "https://49217.com/#/corpusdetail?id=43303356&type=3",
+    "attempt_index": 973
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 948,
-  "stage": "detail: 粟小爷 十二碼",
-  "progress_updated_at": "2026-12-28T12:22:25.384260+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 973,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-28T12:23:01.460612+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
