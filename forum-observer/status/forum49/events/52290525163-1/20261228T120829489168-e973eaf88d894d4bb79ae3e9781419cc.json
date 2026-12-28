@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026362",
+  "state": "collecting_effectively",
+  "run_id": "52290525163",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52290525163",
+  "updated_at": "2026-12-28T12:08:29.489168+00:00",
+  "error": null,
+  "valid_materials": 38,
+  "valid_authors": 38,
+  "successful_post_opens": 165,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 834,
+      "attempted": 27,
+      "opened": 26,
+      "extracted": 26,
+      "completed": 26
+    }
+  },
+  "article_texts_extracted": 165,
+  "article_details_completed": 165,
+  "last_verified_post": {
+    "author": "风落人间一叶秋",
+    "url": "https://49217.com/#/corpusdetail?id=43307394&type=3",
+    "verified_at": "2026-12-28T12:08:29.137655+00:00",
+    "text_length": 10,
+    "text_sha256": "3bf6cae4114cfe3461bf266b88006b8d0d4f40e6a6363b97f69c53c744a3ab4d"
+  },
+  "last_attempted_post": {
+    "author": "丸石那美",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43307411&type=3",
+    "attempt_index": 166
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-28T12:08:11.326438+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 165,
+  "stage": "detail: 丸石那美 362—邀请码1914529",
+  "progress_updated_at": "2026-12-28T12:08:29.333646+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
