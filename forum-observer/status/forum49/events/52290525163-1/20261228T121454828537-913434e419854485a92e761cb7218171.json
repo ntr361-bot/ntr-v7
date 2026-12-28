@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026362",
+  "state": "collecting_effectively",
+  "run_id": "52290525163",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52290525163",
+  "updated_at": "2026-12-28T12:14:54.828537+00:00",
+  "error": null,
+  "valid_materials": 135,
+  "valid_authors": 135,
+  "successful_post_opens": 602,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 834,
+      "attempted": 464,
+      "opened": 463,
+      "extracted": 463,
+      "completed": 463
+    }
+  },
+  "article_texts_extracted": 602,
+  "article_details_completed": 602,
+  "last_verified_post": {
+    "author": "星际黑洞",
+    "url": "https://49217.com/#/corpusdetail?id=43305155&type=3",
+    "verified_at": "2026-12-28T12:14:53.722500+00:00",
+    "text_length": 321,
+    "text_sha256": "d54ad5e55d2f739dfd86217df51f9ff77e30a3e8b5b6bcbe760324fe12f2fb45"
+  },
+  "last_attempted_post": {
+    "author": "北湖租客",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43305022&type=3",
+    "attempt_index": 603
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-28T12:08:11.326438+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 602,
+  "stage": "detail: 北湖租客 362期自用记录，请勿参考，后果自负。",
+  "progress_updated_at": "2026-12-28T12:14:54.301698+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
