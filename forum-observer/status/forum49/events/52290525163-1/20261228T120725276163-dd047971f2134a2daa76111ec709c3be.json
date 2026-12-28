@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2026362",
+  "state": "collecting_effectively",
+  "run_id": "52290525163",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52290525163",
+  "updated_at": "2026-12-28T12:07:25.276163+00:00",
+  "error": null,
+  "valid_materials": 15,
+  "valid_authors": 15,
+  "successful_post_opens": 68,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 68,
+      "opened": 68,
+      "extracted": 68,
+      "completed": 68
+    },
+    "ordinary": {
+      "queued": 834,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 68,
+  "article_details_completed": 68,
+  "last_verified_post": {
+    "author": "每天一波",
+    "url": "https://49217.com/#/corpusdetail?id=43303472&type=3",
+    "verified_at": "2026-12-28T12:07:25.218968+00:00",
+    "text_length": 2470,
+    "text_sha256": "5cbcd8119f6979e74fb8de2e0b8e69d8188d6cffcf1452d87f7da89b7290b4bf"
+  },
+  "last_attempted_post": {
+    "author": "每天一波",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43303472&type=3",
+    "attempt_index": 68
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 68,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-28T12:07:25.270840+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
