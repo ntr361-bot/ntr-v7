@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026362",
+  "state": "collecting_effectively",
+  "run_id": "52290525163",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52290525163",
+  "updated_at": "2026-12-28T12:21:21.698761+00:00",
+  "error": null,
+  "valid_materials": 176,
+  "valid_authors": 176,
+  "successful_post_opens": 902,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 834,
+      "attempted": 764,
+      "opened": 763,
+      "extracted": 763,
+      "completed": 763
+    }
+  },
+  "article_texts_extracted": 902,
+  "article_details_completed": 902,
+  "last_verified_post": {
+    "author": "桃花定终生",
+    "url": "https://49217.com/#/corpusdetail?id=43303423&type=3",
+    "verified_at": "2026-12-28T12:21:20.454781+00:00",
+    "text_length": 121,
+    "text_sha256": "a15392465428c7762ceb97e5a1ea6c44ad08a26fd2bbbeea1c1c4d2fd4098c72"
+  },
+  "last_attempted_post": {
+    "author": "无恶不作",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43303422&type=3",
+    "attempt_index": 903
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-28T12:08:11.326438+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 902,
+  "stage": "detail: 无恶不作 十码，有点稳，可以跟来下注",
+  "progress_updated_at": "2026-12-28T12:21:21.298627+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
