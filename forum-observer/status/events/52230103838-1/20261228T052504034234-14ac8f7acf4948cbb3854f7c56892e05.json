@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026362",
+  "state": "collecting_effectively",
+  "run_id": "52230103838",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52230103838",
+  "updated_at": "2026-12-28T05:25:04.034234+00:00",
+  "error": null,
+  "valid_materials": 54,
+  "valid_authors": 54,
+  "successful_post_opens": 381,
+  "article_details": {
+    "featured": {
+      "queued": 44,
+      "attempted": 44,
+      "opened": 44,
+      "extracted": 44,
+      "completed": 44
+    },
+    "ordinary": {
+      "queued": 381,
+      "attempted": 338,
+      "opened": 337,
+      "extracted": 337,
+      "completed": 337
+    }
+  },
+  "article_texts_extracted": 381,
+  "article_details_completed": 381,
+  "last_verified_post": {
+    "author": "依依神爷",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11539705&type=3",
+    "verified_at": "2026-12-28T05:25:02.205395+00:00",
+    "text_length": 724,
+    "text_sha256": "e27b34a55c8f68a80c090ad5e79ae8d00a0c1eb5c797d66cac6b0b7280fad105"
+  },
+  "last_attempted_post": {
+    "author": "藍海雲天",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11539667&type=3",
+    "attempt_index": 382
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-28T05:18:18.817024+00:00",
+      "featured_queued": 44,
+      "featured_attempted": 44,
+      "featured_completed": 44
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 381,
+  "stage": "detail: 藍海雲天 大小单双",
+  "progress_updated_at": "2026-12-28T05:25:03.344482+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
