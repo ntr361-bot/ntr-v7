@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026362",
+  "state": "collecting_effectively",
+  "run_id": "52290525163",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52290525163",
+  "updated_at": "2026-12-28T12:13:50.419811+00:00",
+  "error": null,
+  "valid_materials": 131,
+  "valid_authors": 131,
+  "successful_post_opens": 541,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 834,
+      "attempted": 403,
+      "opened": 402,
+      "extracted": 402,
+      "completed": 402
+    }
+  },
+  "article_texts_extracted": 541,
+  "article_details_completed": 541,
+  "last_verified_post": {
+    "author": "泱泱星河",
+    "url": "https://49217.com/#/corpusdetail?id=43305988&type=3",
+    "verified_at": "2026-12-28T12:13:49.188290+00:00",
+    "text_length": 1349,
+    "text_sha256": "e3ef3520662fbad528e275facdaf16a853121cbdba46c894e753978f0b80ffa8"
+  },
+  "last_attempted_post": {
+    "author": "天天出彩",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43306001&type=3",
+    "attempt_index": 542
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-28T12:08:11.326438+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 541,
+  "stage": "detail: 天天出彩 走势图",
+  "progress_updated_at": "2026-12-28T12:13:49.692224+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
