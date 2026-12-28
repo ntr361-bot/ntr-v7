@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026362",
+  "state": "collecting_effectively",
+  "run_id": "52290525163",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52290525163",
+  "updated_at": "2026-12-28T12:22:26.047082+00:00",
+  "error": null,
+  "valid_materials": 179,
+  "valid_authors": 179,
+  "successful_post_opens": 948,
+  "article_details": {
+    "featured": {
+      "queued": 139,
+      "attempted": 139,
+      "opened": 139,
+      "extracted": 139,
+      "completed": 139
+    },
+    "ordinary": {
+      "queued": 834,
+      "attempted": 810,
+      "opened": 809,
+      "extracted": 809,
+      "completed": 809
+    }
+  },
+  "article_texts_extracted": 948,
+  "article_details_completed": 948,
+  "last_verified_post": {
+    "author": "金色说",
+    "url": "https://49217.com/#/corpusdetail?id=43303384&type=3",
+    "verified_at": "2026-12-28T12:22:24.520480+00:00",
+    "text_length": 101,
+    "text_sha256": "2fe08b09d5c2f4806ad44069b5aa62e3fe7e6b911efadd2e84c9fd73b2beafec"
+  },
+  "last_attempted_post": {
+    "author": "粟小爷",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43303383&type=3",
+    "attempt_index": 949
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-28T12:08:11.326438+00:00",
+      "featured_queued": 139,
+      "featured_attempted": 139,
+      "featured_completed": 139
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 948,
+  "stage": "detail: 粟小爷 十二碼",
+  "progress_updated_at": "2026-12-28T12:22:25.384260+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
