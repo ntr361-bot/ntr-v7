@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068303",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
+  "updated_at": "2026-12-29T12:08:59.085043+00:00",
+  "error": null,
+  "valid_materials": 57,
+  "valid_authors": 57,
+  "successful_post_opens": 244,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 737,
+      "attempted": 96,
+      "opened": 95,
+      "extracted": 95,
+      "completed": 95
+    }
+  },
+  "article_texts_extracted": 244,
+  "article_details_completed": 244,
+  "last_verified_post": {
+    "author": "幸运钥匙",
+    "url": "https://49217.com/#/corpusdetail?id=43313960&type=3",
+    "verified_at": "2026-12-29T12:08:58.793768+00:00",
+    "text_length": 27,
+    "text_sha256": "982d707c5f3991a8c860f0637fa4ffa4eac284444a94edb670c7deaa20548077"
+  },
+  "last_attempted_post": {
+    "author": "晚睡晚起",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43313957&type=3",
+    "attempt_index": 245
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:07:52.470509+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 244,
+  "stage": "detail: 晚睡晚起 红人馆",
+  "progress_updated_at": "2026-12-29T12:08:59.025747+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
