@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068454",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068454",
+  "updated_at": "2026-12-29T12:11:42.265159+00:00",
+  "error": null,
+  "valid_materials": 85,
+  "valid_authors": 85,
+  "successful_post_opens": 515,
+  "article_details": {
+    "featured": {
+      "queued": 52,
+      "attempted": 52,
+      "opened": 52,
+      "extracted": 52,
+      "completed": 52
+    },
+    "ordinary": {
+      "queued": 469,
+      "attempted": 463,
+      "opened": 463,
+      "extracted": 462,
+      "completed": 463
+    }
+  },
+  "article_texts_extracted": 514,
+  "article_details_completed": 515,
+  "last_verified_post": {
+    "author": "赌神不是神",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11545843&type=3",
+    "verified_at": "2026-12-29T12:11:41.577054+00:00",
+    "text_length": 29,
+    "text_sha256": "6f18e3b85507e455579fc4678423b089dde4942e016a15572f4d1bd5a79d2acd"
+  },
+  "last_attempted_post": {
+    "author": "赌神不是神",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11545843&type=3",
+    "attempt_index": 515
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:04:09.777680+00:00",
+      "featured_queued": 52,
+      "featured_attempted": 52,
+      "featured_completed": 52
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 514,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-29T12:11:42.028991+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
