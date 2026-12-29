@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068303",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
+  "updated_at": "2026-12-29T12:14:21.536783+00:00",
+  "error": null,
+  "valid_materials": 141,
+  "valid_authors": 141,
+  "successful_post_opens": 619,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 737,
+      "attempted": 471,
+      "opened": 470,
+      "extracted": 470,
+      "completed": 470
+    }
+  },
+  "article_texts_extracted": 619,
+  "article_details_completed": 619,
+  "last_verified_post": {
+    "author": "期待你的名字",
+    "url": "https://49217.com/#/corpusdetail?id=43311291&type=3",
+    "verified_at": "2026-12-29T12:14:20.347849+00:00",
+    "text_length": 45,
+    "text_sha256": "6b1dc66403d516b931f0d793974c0964aa342a8fb1fab422e3c099661c3144d9"
+  },
+  "last_attempted_post": {
+    "author": "走过路过的人",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43311295&type=3",
+    "attempt_index": 620
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:07:52.470509+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 619,
+  "stage": "detail: 走过路过的人 363期头数中特",
+  "progress_updated_at": "2026-12-29T12:14:20.819253+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
