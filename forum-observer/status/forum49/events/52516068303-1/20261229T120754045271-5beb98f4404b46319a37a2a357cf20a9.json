@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068303",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
+  "updated_at": "2026-12-29T12:07:54.045271+00:00",
+  "error": null,
+  "valid_materials": 39,
+  "valid_authors": 39,
+  "successful_post_opens": 151,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 737,
+      "attempted": 3,
+      "opened": 2,
+      "extracted": 2,
+      "completed": 2
+    }
+  },
+  "article_texts_extracted": 151,
+  "article_details_completed": 151,
+  "last_verified_post": {
+    "author": "钱多财多",
+    "url": "https://49217.com/#/corpusdetail?id=43314149&type=3",
+    "verified_at": "2026-12-29T12:07:53.714581+00:00",
+    "text_length": 48,
+    "text_sha256": "6791a2eda8da6739a26f7384c7209c1697bd404c085729607065f713a4dd309a"
+  },
+  "last_attempted_post": {
+    "author": "钱多财多",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43314147&type=3",
+    "attempt_index": 152
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:07:52.470509+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 151,
+  "stage": "detail: 钱多财多 363期:绝杀①段",
+  "progress_updated_at": "2026-12-29T12:07:53.881085+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
