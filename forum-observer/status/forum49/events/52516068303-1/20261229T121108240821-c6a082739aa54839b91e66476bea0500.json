@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068303",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
+  "updated_at": "2026-12-29T12:11:08.240821+00:00",
+  "error": null,
+  "valid_materials": 96,
+  "valid_authors": 96,
+  "successful_post_opens": 408,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 737,
+      "attempted": 260,
+      "opened": 259,
+      "extracted": 259,
+      "completed": 259
+    }
+  },
+  "article_texts_extracted": 408,
+  "article_details_completed": 408,
+  "last_verified_post": {
+    "author": "板天天发红包过来",
+    "url": "https://49217.com/#/corpusdetail?id=43313226&type=3",
+    "verified_at": "2026-12-29T12:11:07.514251+00:00",
+    "text_length": 45,
+    "text_sha256": "87d985b27d2628a14ba19db2a8961e28f4603032f065d30158c84b722e7441fa"
+  },
+  "last_attempted_post": {
+    "author": "不容小觑",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43313225&type=3",
+    "attempt_index": 409
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:07:52.470509+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 408,
+  "stage": "detail: 不容小觑 平",
+  "progress_updated_at": "2026-12-29T12:11:07.846561+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
