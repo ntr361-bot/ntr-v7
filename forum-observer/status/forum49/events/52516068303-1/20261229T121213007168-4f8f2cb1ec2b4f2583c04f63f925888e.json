@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068303",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
+  "updated_at": "2026-12-29T12:12:13.007168+00:00",
+  "error": null,
+  "valid_materials": 114,
+  "valid_authors": 114,
+  "successful_post_opens": 483,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 737,
+      "attempted": 335,
+      "opened": 334,
+      "extracted": 334,
+      "completed": 334
+    }
+  },
+  "article_texts_extracted": 483,
+  "article_details_completed": 483,
+  "last_verified_post": {
+    "author": "妖魔佛",
+    "url": "https://49217.com/#/corpusdetail?id=43312061&type=3",
+    "verified_at": "2026-12-29T12:12:12.552772+00:00",
+    "text_length": 337,
+    "text_sha256": "344078466dbe5cc8a279f61f779f049d840172421d2b2a954ef8fc5217a4d740"
+  },
+  "last_attempted_post": {
+    "author": "喜来敲门啦",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43312414&type=3",
+    "attempt_index": 484
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:07:52.470509+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 483,
+  "stage": "detail: 喜来敲门啦 （平特一肖）",
+  "progress_updated_at": "2026-12-29T12:12:12.941238+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
