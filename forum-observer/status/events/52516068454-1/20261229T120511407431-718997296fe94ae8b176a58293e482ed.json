@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068454",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068454",
+  "updated_at": "2026-12-29T12:05:11.407431+00:00",
+  "error": null,
+  "valid_materials": 34,
+  "valid_authors": 34,
+  "successful_post_opens": 149,
+  "article_details": {
+    "featured": {
+      "queued": 52,
+      "attempted": 52,
+      "opened": 52,
+      "extracted": 52,
+      "completed": 52
+    },
+    "ordinary": {
+      "queued": 469,
+      "attempted": 97,
+      "opened": 97,
+      "extracted": 97,
+      "completed": 97
+    }
+  },
+  "article_texts_extracted": 149,
+  "article_details_completed": 149,
+  "last_verified_post": {
+    "author": "优雅小颜",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11549496&type=3",
+    "verified_at": "2026-12-29T12:05:11.276661+00:00",
+    "text_length": 27,
+    "text_sha256": "79528a6ec113ff5e9fd86de3988ad9df3b4e81a809f9717a53ed1253900016cd"
+  },
+  "last_attempted_post": {
+    "author": "优雅小颜",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11549496&type=3",
+    "attempt_index": 149
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:04:09.777680+00:00",
+      "featured_queued": 52,
+      "featured_attempted": 52,
+      "featured_completed": 52
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 149,
+  "stage": "detail_complete",
+  "progress_updated_at": "2026-12-29T12:05:11.375227+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
