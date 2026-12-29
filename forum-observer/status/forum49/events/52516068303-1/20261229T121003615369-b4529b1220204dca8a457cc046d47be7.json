@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068303",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
+  "updated_at": "2026-12-29T12:10:03.615369+00:00",
+  "error": null,
+  "valid_materials": 77,
+  "valid_authors": 77,
+  "successful_post_opens": 329,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 737,
+      "attempted": 181,
+      "opened": 180,
+      "extracted": 180,
+      "completed": 180
+    }
+  },
+  "article_texts_extracted": 329,
+  "article_details_completed": 329,
+  "last_verified_post": {
+    "author": "北湖租客",
+    "url": "https://49217.com/#/corpusdetail?id=43313503&type=3",
+    "verified_at": "2026-12-29T12:10:03.108854+00:00",
+    "text_length": 82,
+    "text_sha256": "4a972322d72b0cae300e62513e44e3d98e26e8c535313228238e22110abe16a7"
+  },
+  "last_attempted_post": {
+    "author": "何大海新中彩票",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43313457&type=3",
+    "attempt_index": 330
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:07:52.470509+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 329,
+  "stage": "detail: 何大海新中彩票 363期 特码肖 纯属娱乐",
+  "progress_updated_at": "2026-12-29T12:10:03.397097+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
