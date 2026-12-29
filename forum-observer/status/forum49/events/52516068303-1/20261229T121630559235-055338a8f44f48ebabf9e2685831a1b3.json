@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068303",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
+  "updated_at": "2026-12-29T12:16:30.559235+00:00",
+  "error": null,
+  "valid_materials": 150,
+  "valid_authors": 150,
+  "successful_post_opens": 747,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 737,
+      "attempted": 599,
+      "opened": 598,
+      "extracted": 598,
+      "completed": 598
+    }
+  },
+  "article_texts_extracted": 747,
+  "article_details_completed": 747,
+  "last_verified_post": {
+    "author": "小喵酱",
+    "url": "https://49217.com/#/corpusdetail?id=43311343&type=3",
+    "verified_at": "2026-12-29T12:16:29.563026+00:00",
+    "text_length": 206,
+    "text_sha256": "1785d54296eaaee3b24beff49afc15c8d55fc5d4c302b475104225b2d00b6d12"
+  },
+  "last_attempted_post": {
+    "author": "荒城絶戀",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43311342&type=3",
+    "attempt_index": 748
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:07:52.470509+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 747,
+  "stage": "detail: 荒城絶戀 独家赢钱期期准",
+  "progress_updated_at": "2026-12-29T12:16:30.089903+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
