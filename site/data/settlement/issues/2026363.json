@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "issue": "2026363",
+  "attempts": 1,
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52532951710",
+  "checked_at": "2026-12-29T13:42:28.332318+00:00",
+  "last_settlement_at": "2026-12-29T13:42:28.332318+00:00",
+  "draw_confirmed": true,
+  "expected_count": 9,
+  "settled_count": 9,
+  "models": [
+    {
+      "id": "v65-all",
+      "label": "全部历史",
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "07"
+    },
+    {
+      "id": "v7",
+      "label": "整合V7",
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "07"
+    },
+    {
+      "id": "v7-auto",
+      "label": "自动学习V7",
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "07"
+    },
+    {
+      "id": "comprehensive",
+      "label": "综合评分",
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "07"
+    },
+    {
+      "id": "forum-observer",
+      "label": "118论坛模型",
+      "state": "settled",
+      "digest": "c975a08487f2925d9bc6d398c01d64028c0fd1d4585e3ef64113b46394db6103",
+      "actual": "鼠",
+      "rank": 6,
+      "top6_hit": true,
+      "author_statistics": "settled"
+    },
+    {
+      "id": "forum49",
+      "label": "49论坛模型",
+      "state": "settled",
+      "digest": "17d2775af02b620364d26985ff328f0712a6c7c6927a8f5ee3e1fab82c44a8a7",
+      "actual": "鼠",
+      "rank": 10,
+      "top6_hit": false,
+      "author_statistics": "settled"
+    },
+    {
+      "id": "meta-model",
+      "label": "META A组",
+      "state": "settled",
+      "actual": "鼠",
+      "top6_hit": true
+    },
+    {
+      "id": "meta-combined",
+      "label": "META B组",
+      "state": "settled",
+      "actual": "鼠",
+      "top6_hit": true
+    },
+    {
+      "id": "nine-zodiac",
+      "label": "固定9肖",
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "07",
+      "picks": [
+        "鼠",
+        "牛",
+        "虎",
+        "兔",
+        "龙",
+        "马",
+        "鸡",
+        "狗",
+        "猪"
+      ],
+      "top9_hit": true,
+      "rule_version": "nine-v1-zodiac-year-20261227"
+    }
+  ],
+  "new_forum_settlements": {
+    "forum-observer": 1,
+    "forum49": 1
+  },
+  "historical_findings": {
+    "v65-all": {
+      "2026233": "formal_snapshot_missing_or_ambiguous",
+      "2026234": "formal_snapshot_missing_or_ambiguous",
+      "2026235": "formal_snapshot_missing_or_ambiguous",
+      "2026236": "formal_snapshot_missing_or_ambiguous",
+      "2026237": "formal_snapshot_missing_or_ambiguous",
+      "2026238": "formal_snapshot_missing_or_ambiguous",
+      "2026239": "formal_snapshot_missing_or_ambiguous",
+      "2026240": "formal_snapshot_missing_or_ambiguous",
+      "2026241": "formal_snapshot_missing_or_ambiguous",
+      "2026242": "formal_snapshot_missing_or_ambiguous",
+      "2026243": "formal_snapshot_missing_or_ambiguous",
+      "2026244": "formal_snapshot_missing_or_ambiguous",
+      "2026245": "formal_snapshot_missing_or_ambiguous",
+      "2026246": "formal_snapshot_missing_or_ambiguous",
+      "2026247": "formal_snapshot_missing_or_ambiguous",
+      "2026248": "formal_snapshot_missing_or_ambiguous",
+      "2026249": "formal_snapshot_missing_or_ambiguous",
+      "2026250": "formal_snapshot_missing_or_ambiguous",
+      "2026251": "formal_snapshot_missing_or_ambiguous",
+      "2026252": "formal_snapshot_missing_or_ambiguous",
+      "2026253": "formal_snapshot_missing_or_ambiguous",
+      "2026254": "formal_snapshot_missing_or_ambiguous",
+      "2026255": "formal_snapshot_missing_or_ambiguous",
+      "2026256": "formal_snapshot_missing_or_ambiguous",
+      "2026257": "formal_snapshot_missing_or_ambiguous",
+      "2026294": "formal_snapshot_missing_or_ambiguous"
+    },
+    "v7": {
+      "2026294": "formal_snapshot_missing_or_ambiguous"
+    },
+    "v7-auto": {
+      "2026294": "formal_snapshot_missing_or_ambiguous"
+    },
+    "comprehensive": {
+      "2026294": "formal_snapshot_missing_or_ambiguous"
+    },
+    "nine-zodiac": {
+      "2026294": "nine_prediction_missing"
+    },
+    "forum-observer": {
+      "2026282": "snapshot_missing",
+      "2026283": "snapshot_missing",
+      "2026284": "snapshot_missing",
+      "2026318": "snapshot_missing",
+      "2026325": "snapshot_missing",
+      "2026326": "snapshot_missing",
+      "2026327": "snapshot_missing",
+      "2026331": "snapshot_missing",
+      "2026335": "valid_pre_draw_collection_missing"
+    },
+    "forum49": {
+      "2026316": "snapshot_missing",
+      "2026318": "snapshot_missing",
+      "2026319": "snapshot_missing",
+      "2026322": "snapshot_missing",
+      "2026325": "snapshot_missing",
+      "2026327": "snapshot_missing",
+      "2026329": "snapshot_missing",
+      "2026331": "snapshot_missing",
+      "2026335": "valid_pre_draw_collection_missing"
+    }
+  },
+  "ledger_sync": {
+    "state": "pending"
+  }
+}

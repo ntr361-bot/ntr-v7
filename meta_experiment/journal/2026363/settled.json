@@ -1,0 +1,172 @@
+{
+  "issue": 2026363,
+  "actual": "鼠",
+  "hit": 1,
+  "reverse_hit": 0,
+  "hit_run": 1,
+  "miss_run": 0,
+  "settled_at": "2026-12-29T21:42:28.165175+08:00",
+  "version": "meta-2-dual-2040",
+  "statistics": {
+    "5": {
+      "n": 5,
+      "hits": 2,
+      "positive": 0.4,
+      "reverse": 0.6
+    },
+    "10": {
+      "n": 10,
+      "hits": 3,
+      "positive": 0.3,
+      "reverse": 0.7
+    },
+    "20": {
+      "n": 20,
+      "hits": 8,
+      "positive": 0.4,
+      "reverse": 0.6
+    },
+    "30": {
+      "n": 29,
+      "hits": 14,
+      "positive": 0.4827586206896552,
+      "reverse": 0.5172413793103449
+    },
+    "50": {
+      "n": 29,
+      "hits": 14,
+      "positive": 0.4827586206896552,
+      "reverse": 0.5172413793103449
+    },
+    "100": {
+      "n": 29,
+      "hits": 14,
+      "positive": 0.4827586206896552,
+      "reverse": 0.5172413793103449
+    },
+    "all": {
+      "n": 29,
+      "hits": 14,
+      "positive": 0.4827586206896552,
+      "reverse": 0.5172413793103449
+    },
+    "current_run": [
+      1,
+      1
+    ],
+    "max_misses": 5,
+    "trend10": -0.2
+  },
+  "tracks": {
+    "model": {
+      "hit": 1,
+      "statistics": {
+        "5": {
+          "n": 5,
+          "hits": 4,
+          "positive": 0.8,
+          "reverse": 0.2
+        },
+        "10": {
+          "n": 10,
+          "hits": 7,
+          "positive": 0.7,
+          "reverse": 0.3
+        },
+        "20": {
+          "n": 20,
+          "hits": 11,
+          "positive": 0.55,
+          "reverse": 0.45
+        },
+        "30": {
+          "n": 29,
+          "hits": 15,
+          "positive": 0.5172413793103449,
+          "reverse": 0.4827586206896552
+        },
+        "50": {
+          "n": 29,
+          "hits": 15,
+          "positive": 0.5172413793103449,
+          "reverse": 0.4827586206896552
+        },
+        "100": {
+          "n": 29,
+          "hits": 15,
+          "positive": 0.5172413793103449,
+          "reverse": 0.4827586206896552
+        },
+        "all": {
+          "n": 29,
+          "hits": 15,
+          "positive": 0.5172413793103449,
+          "reverse": 0.4827586206896552
+        },
+        "current_run": [
+          1,
+          1
+        ],
+        "max_misses": 5,
+        "trend10": 0.29999999999999993,
+        "max_hits": 4,
+        "mean_hit_interval": 1.8571428571428572
+      }
+    },
+    "meta": {
+      "hit": 1,
+      "statistics": {
+        "5": {
+          "n": 5,
+          "hits": 2,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "10": {
+          "n": 10,
+          "hits": 3,
+          "positive": 0.3,
+          "reverse": 0.7
+        },
+        "20": {
+          "n": 20,
+          "hits": 8,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "30": {
+          "n": 29,
+          "hits": 14,
+          "positive": 0.4827586206896552,
+          "reverse": 0.5172413793103449
+        },
+        "50": {
+          "n": 29,
+          "hits": 14,
+          "positive": 0.4827586206896552,
+          "reverse": 0.5172413793103449
+        },
+        "100": {
+          "n": 29,
+          "hits": 14,
+          "positive": 0.4827586206896552,
+          "reverse": 0.5172413793103449
+        },
+        "all": {
+          "n": 29,
+          "hits": 14,
+          "positive": 0.4827586206896552,
+          "reverse": 0.5172413793103449
+        },
+        "current_run": [
+          1,
+          1
+        ],
+        "max_misses": 5,
+        "trend10": -0.2,
+        "max_hits": 3,
+        "mean_hit_interval": 2.076923076923077
+      }
+    }
+  }
+}
