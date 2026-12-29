@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026363",
+  "state": "collecting_effectively",
+  "run_id": "52516068303",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
+  "updated_at": "2026-12-29T12:13:17.117987+00:00",
+  "error": null,
+  "valid_materials": 131,
+  "valid_authors": 131,
+  "successful_post_opens": 552,
+  "article_details": {
+    "featured": {
+      "queued": 149,
+      "attempted": 149,
+      "opened": 149,
+      "extracted": 149,
+      "completed": 149
+    },
+    "ordinary": {
+      "queued": 737,
+      "attempted": 404,
+      "opened": 403,
+      "extracted": 403,
+      "completed": 403
+    }
+  },
+  "article_texts_extracted": 552,
+  "article_details_completed": 552,
+  "last_verified_post": {
+    "author": "一直单着",
+    "url": "https://49217.com/#/corpusdetail?id=43311639&type=3",
+    "verified_at": "2026-12-29T12:13:16.050546+00:00",
+    "text_length": 110,
+    "text_sha256": "e991eeaddefc6ef3917ad24d011633829fab426eb208e28619d74dd460940bda"
+  },
+  "last_attempted_post": {
+    "author": "陆野太场",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43311634&type=3",
+    "attempt_index": 553
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-29T12:07:52.470509+00:00",
+      "featured_queued": 149,
+      "featured_attempted": 149,
+      "featured_completed": 149
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 552,
+  "stage": "detail: 陆野太场 绝杀二肖一头二尾",
+  "progress_updated_at": "2026-12-29T12:13:16.482615+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
