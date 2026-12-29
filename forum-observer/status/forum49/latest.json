@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026363",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "52516068303",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52516068303",
-  "updated_at": "2026-12-29T12:18:39.694697+00:00",
+  "updated_at": "2026-12-29T12:19:18.555264+00:00",
   "error": null,
-  "valid_materials": 168,
-  "valid_authors": 168,
-  "successful_post_opens": 850,
+  "valid_materials": 172,
+  "valid_authors": 172,
+  "successful_post_opens": 885,
   "article_details": {
     "featured": {
       "queued": 149,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 737,
-      "attempted": 703,
-      "opened": 701,
-      "extracted": 701,
-      "completed": 702
+      "attempted": 737,
+      "opened": 736,
+      "extracted": 736,
+      "completed": 737
     }
   },
-  "article_texts_extracted": 850,
-  "article_details_completed": 851,
+  "article_texts_extracted": 885,
+  "article_details_completed": 886,
   "last_verified_post": {
-    "author": "梁宽在线",
-    "url": "https://49217.com/#/corpusdetail?id=43310894&type=3",
-    "verified_at": "2026-12-29T12:18:38.722287+00:00",
-    "text_length": 824,
-    "text_sha256": "e4108dae0d3f174c8f7c36481e8ec5807791e06f631510b3f71b88e8f881a19a"
+    "author": "福神到",
+    "url": "https://49217.com/#/corpusdetail?id=43308697&type=3",
+    "verified_at": "2026-12-29T12:19:16.870123+00:00",
+    "text_length": 117,
+    "text_sha256": "0e4c7e268294078e29992a712cdc7fa906577c9238785174920d9b5e9150f40f"
   },
   "last_attempted_post": {
-    "author": "自由的影子",
+    "author": "福神到",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43310936&type=3",
-    "attempt_index": 852
+    "url": "https://49217.com/#/corpusdetail?id=43308697&type=3",
+    "attempt_index": 886
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 850,
-  "stage": "detail: 自由的影子 影子平特一肖",
-  "progress_updated_at": "2026-12-29T12:18:39.290019+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 885,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-29T12:19:17.847305+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
-    "detail_errors": 0,
-    "truncated": null,
+    "detail_errors": 1,
+    "truncated": false,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "当期帖子正文详情：抽样检查，评论采集已关闭"
 }
