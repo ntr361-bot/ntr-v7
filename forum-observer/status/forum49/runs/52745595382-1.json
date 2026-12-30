@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026364",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "52745595382",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595382",
-  "updated_at": "2026-12-30T12:19:02.662778+00:00",
+  "updated_at": "2026-12-30T12:19:09.656371+00:00",
   "error": null,
-  "valid_materials": 197,
-  "valid_authors": 197,
-  "successful_post_opens": 956,
+  "valid_materials": 198,
+  "valid_authors": 198,
+  "successful_post_opens": 960,
   "article_details": {
     "featured": {
       "queued": 165,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 795,
-      "attempted": 792,
-      "opened": 791,
-      "extracted": 791,
-      "completed": 791
+      "attempted": 795,
+      "opened": 795,
+      "extracted": 795,
+      "completed": 795
     }
   },
-  "article_texts_extracted": 956,
-  "article_details_completed": 956,
+  "article_texts_extracted": 960,
+  "article_details_completed": 960,
   "last_verified_post": {
-    "author": "澳彩稳中六肖",
-    "url": "https://49217.com/#/corpusdetail?id=43314532&type=3",
-    "verified_at": "2026-12-30T12:19:01.939368+00:00",
-    "text_length": 288,
-    "text_sha256": "56a6dad3a1449c650d4e05f5dc8ce4fea03b9956f3eeb88464ea09d6b6dee826"
+    "author": "黄大仙救世",
+    "url": "https://49217.com/#/corpusdetail?id=43317480&type=3",
+    "verified_at": "2026-12-30T12:19:06.398547+00:00",
+    "text_length": 51,
+    "text_sha256": "b2be54e5287c2286b06c7f5cd261017c556a56fe202145a6663ab54071c4fa65"
   },
   "last_attempted_post": {
-    "author": "成佑家安",
+    "author": "黄大仙救世",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43317437&type=3",
-    "attempt_index": 957
+    "url": "https://49217.com/#/corpusdetail?id=43317480&type=3",
+    "attempt_index": 960
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 956,
-  "stage": "detail: 成佑家安 澳彩铁杀一肖",
-  "progress_updated_at": "2026-12-30T12:19:02.519795+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 960,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-30T12:19:07.493287+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
