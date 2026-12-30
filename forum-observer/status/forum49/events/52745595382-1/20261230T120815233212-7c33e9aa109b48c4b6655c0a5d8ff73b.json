@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026364",
+  "state": "collecting_effectively",
+  "run_id": "52745595382",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595382",
+  "updated_at": "2026-12-30T12:08:15.233212+00:00",
+  "error": null,
+  "valid_materials": 63,
+  "valid_authors": 63,
+  "successful_post_opens": 241,
+  "article_details": {
+    "featured": {
+      "queued": 165,
+      "attempted": 165,
+      "opened": 165,
+      "extracted": 165,
+      "completed": 165
+    },
+    "ordinary": {
+      "queued": 795,
+      "attempted": 77,
+      "opened": 76,
+      "extracted": 76,
+      "completed": 76
+    }
+  },
+  "article_texts_extracted": 241,
+  "article_details_completed": 241,
+  "last_verified_post": {
+    "author": "康少爷们",
+    "url": "https://49217.com/#/corpusdetail?id=43320676&type=3",
+    "verified_at": "2026-12-30T12:08:14.629534+00:00",
+    "text_length": 984,
+    "text_sha256": "fc59af5ab6ff3671e6272c7b83b10e7a21a24cd50d50e1af17f839ef333b34d0"
+  },
+  "last_attempted_post": {
+    "author": "遇舟渡川",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43320696&type=3",
+    "attempt_index": 242
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-30T12:07:23.425084+00:00",
+      "featured_queued": 165,
+      "featured_attempted": 165,
+      "featured_completed": 165
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 241,
+  "stage": "detail: 遇舟渡川 364期 粉丝下期不更新了",
+  "progress_updated_at": "2026-12-30T12:08:14.821357+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
