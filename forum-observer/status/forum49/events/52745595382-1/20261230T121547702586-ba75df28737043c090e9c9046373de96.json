@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026364",
+  "state": "collecting_effectively",
+  "run_id": "52745595382",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595382",
+  "updated_at": "2026-12-30T12:15:47.702586+00:00",
+  "error": null,
+  "valid_materials": 162,
+  "valid_authors": 162,
+  "successful_post_opens": 770,
+  "article_details": {
+    "featured": {
+      "queued": 165,
+      "attempted": 165,
+      "opened": 165,
+      "extracted": 165,
+      "completed": 165
+    },
+    "ordinary": {
+      "queued": 795,
+      "attempted": 606,
+      "opened": 605,
+      "extracted": 605,
+      "completed": 605
+    }
+  },
+  "article_texts_extracted": 770,
+  "article_details_completed": 770,
+  "last_verified_post": {
+    "author": "挽情深",
+    "url": "https://49217.com/#/corpusdetail?id=43318347&type=3",
+    "verified_at": "2026-12-30T12:15:47.153354+00:00",
+    "text_length": 46,
+    "text_sha256": "f6aaee6257828174d8c1c08ea8df896f615de5132d43ee29333fa748cf263763"
+  },
+  "last_attempted_post": {
+    "author": "纵横甲",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43318344&type=3",
+    "attempt_index": 771
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-30T12:07:23.425084+00:00",
+      "featured_queued": 165,
+      "featured_attempted": 165,
+      "featured_completed": 165
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 770,
+  "stage": "detail: 纵横甲 〔五尾〕谢谢大家支持，兄弟们",
+  "progress_updated_at": "2026-12-30T12:15:47.630862+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
