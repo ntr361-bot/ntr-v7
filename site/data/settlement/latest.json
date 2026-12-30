@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "issue": "2026363",
+  "issue": "2026364",
   "attempts": 1,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52532951710",
-  "checked_at": "2026-12-29T13:42:28.332318+00:00",
-  "last_settlement_at": "2026-12-29T13:42:28.332318+00:00",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52761958660",
+  "checked_at": "2026-12-30T13:42:39.789465+00:00",
+  "last_settlement_at": "2026-12-30T13:42:39.789465+00:00",
   "draw_confirmed": true,
   "expected_count": 9,
   "settled_count": 9,
@@ -13,46 +13,46 @@
       "id": "v65-all",
       "label": "全部历史",
       "state": "settled",
-      "actual": "鼠",
-      "special_number": "07"
+      "actual": "牛",
+      "special_number": "42"
     },
     {
       "id": "v7",
       "label": "整合V7",
       "state": "settled",
-      "actual": "鼠",
-      "special_number": "07"
+      "actual": "牛",
+      "special_number": "42"
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
       "state": "settled",
-      "actual": "鼠",
-      "special_number": "07"
+      "actual": "牛",
+      "special_number": "42"
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
       "state": "settled",
-      "actual": "鼠",
-      "special_number": "07"
+      "actual": "牛",
+      "special_number": "42"
     },
     {
       "id": "forum-observer",
       "label": "118论坛模型",
       "state": "settled",
-      "digest": "c975a08487f2925d9bc6d398c01d64028c0fd1d4585e3ef64113b46394db6103",
-      "actual": "鼠",
-      "rank": 6,
-      "top6_hit": true,
+      "digest": "5ce6ec7d8449a2beb37d27baa400c753afca96a4840cc80e17fe49c3f17082f6",
+      "actual": "牛",
+      "rank": 7,
+      "top6_hit": false,
       "author_statistics": "settled"
     },
     {
       "id": "forum49",
       "label": "49论坛模型",
       "state": "settled",
-      "digest": "17d2775af02b620364d26985ff328f0712a6c7c6927a8f5ee3e1fab82c44a8a7",
-      "actual": "鼠",
+      "digest": "ad5945c98f3ccd170c4a0c590103f218f5e24e3bbd2f12839d0448df5b728a26",
+      "actual": "牛",
       "rank": 10,
       "top6_hit": false,
       "author_statistics": "settled"
@@ -61,22 +61,22 @@
       "id": "meta-model",
       "label": "META A组",
       "state": "settled",
-      "actual": "鼠",
+      "actual": "牛",
       "top6_hit": true
     },
     {
       "id": "meta-combined",
       "label": "META B组",
       "state": "settled",
-      "actual": "鼠",
+      "actual": "牛",
       "top6_hit": true
     },
     {
       "id": "nine-zodiac",
       "label": "固定9肖",
       "state": "settled",
-      "actual": "鼠",
-      "special_number": "07",
+      "actual": "牛",
+      "special_number": "42",
       "picks": [
         "鼠",
         "牛",
@@ -161,19 +161,6 @@
     }
   },
   "ledger_sync": {
-    "state": "verified",
-    "verified_models": [
-      "forum-observer",
-      "forum49",
-      "v65-all",
-      "v7",
-      "v7-auto",
-      "comprehensive",
-      "meta-combined",
-      "meta-model",
-      "nine-zodiac"
-    ],
-    "checked_at": "2026-12-29T13:42:35.238918+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
