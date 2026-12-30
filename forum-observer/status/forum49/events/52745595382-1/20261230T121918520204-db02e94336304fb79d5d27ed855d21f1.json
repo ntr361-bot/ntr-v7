@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026364",
+  "state": "report_published",
+  "run_id": "52745595382",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595382",
+  "updated_at": "2026-12-30T12:19:18.520204+00:00",
+  "error": null,
+  "valid_materials": 198,
+  "valid_authors": 198,
+  "successful_post_opens": 960,
+  "article_details": {
+    "featured": {
+      "queued": 165,
+      "attempted": 165,
+      "opened": 165,
+      "extracted": 165,
+      "completed": 165
+    },
+    "ordinary": {
+      "queued": 795,
+      "attempted": 795,
+      "opened": 795,
+      "extracted": 795,
+      "completed": 795
+    }
+  },
+  "article_texts_extracted": 960,
+  "article_details_completed": 960,
+  "last_verified_post": {
+    "author": "黄大仙救世",
+    "url": "https://49217.com/#/corpusdetail?id=43317480&type=3",
+    "verified_at": "2026-12-30T12:19:06.398547+00:00",
+    "text_length": 51,
+    "text_sha256": "b2be54e5287c2286b06c7f5cd261017c556a56fe202145a6663ab54071c4fa65"
+  },
+  "last_attempted_post": {
+    "author": "黄大仙救世",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43317480&type=3",
+    "attempt_index": 960
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-30T12:07:23.425084+00:00",
+      "featured_queued": 165,
+      "featured_attempted": 165,
+      "featured_completed": 165
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 960,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-30T12:19:07.493287+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
