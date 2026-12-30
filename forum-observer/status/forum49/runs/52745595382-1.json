@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595382",
-  "updated_at": "2026-12-30T12:07:09.872212+00:00",
+  "updated_at": "2026-12-30T12:08:15.233212+00:00",
   "error": null,
-  "valid_materials": 38,
-  "valid_authors": 38,
-  "successful_post_opens": 144,
+  "valid_materials": 63,
+  "valid_authors": 63,
+  "successful_post_opens": 241,
   "article_details": {
     "featured": {
       "queued": 165,
-      "attempted": 145,
-      "opened": 144,
-      "extracted": 144,
-      "completed": 144
+      "attempted": 165,
+      "opened": 165,
+      "extracted": 165,
+      "completed": 165
     },
     "ordinary": {
       "queued": 795,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 77,
+      "opened": 76,
+      "extracted": 76,
+      "completed": 76
     }
   },
-  "article_texts_extracted": 144,
-  "article_details_completed": 144,
+  "article_texts_extracted": 241,
+  "article_details_completed": 241,
   "last_verified_post": {
-    "author": "干一杯烈酒",
-    "url": "https://49217.com/#/corpusdetail?id=43318231&type=3",
-    "verified_at": "2026-12-30T12:07:09.716943+00:00",
-    "text_length": 404,
-    "text_sha256": "6337dc25151cdaa10fdfbf1e4573c98fae2ff83e9f91ec17bcad2d451b2f6225"
+    "author": "康少爷们",
+    "url": "https://49217.com/#/corpusdetail?id=43320676&type=3",
+    "verified_at": "2026-12-30T12:08:14.629534+00:00",
+    "text_length": 984,
+    "text_sha256": "fc59af5ab6ff3671e6272c7b83b10e7a21a24cd50d50e1af17f839ef333b34d0"
   },
   "last_attempted_post": {
-    "author": "盛世唐朝",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43318229&type=3",
-    "attempt_index": 145
+    "author": "遇舟渡川",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43320696&type=3",
+    "attempt_index": 242
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-30T12:07:23.425084+00:00",
+      "featured_queued": 165,
+      "featured_attempted": 165,
+      "featured_completed": 165
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 144,
-  "stage": "detail: 盛世唐朝 盛世唐朝【六肖⑥码】",
-  "progress_updated_at": "2026-12-30T12:07:09.841771+00:00",
+  "raw_count": 241,
+  "stage": "detail: 遇舟渡川 364期 粉丝下期不更新了",
+  "progress_updated_at": "2026-12-30T12:08:14.821357+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
