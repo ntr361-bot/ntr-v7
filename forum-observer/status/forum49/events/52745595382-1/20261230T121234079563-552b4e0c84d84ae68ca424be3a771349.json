@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026364",
+  "state": "collecting_effectively",
+  "run_id": "52745595382",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595382",
+  "updated_at": "2026-12-30T12:12:34.079563+00:00",
+  "error": null,
+  "valid_materials": 139,
+  "valid_authors": 139,
+  "successful_post_opens": 568,
+  "article_details": {
+    "featured": {
+      "queued": 165,
+      "attempted": 165,
+      "opened": 165,
+      "extracted": 165,
+      "completed": 165
+    },
+    "ordinary": {
+      "queued": 795,
+      "attempted": 404,
+      "opened": 403,
+      "extracted": 403,
+      "completed": 403
+    }
+  },
+  "article_texts_extracted": 568,
+  "article_details_completed": 568,
+  "last_verified_post": {
+    "author": "暗号好",
+    "url": "https://49217.com/#/corpusdetail?id=43319088&type=3",
+    "verified_at": "2026-12-30T12:12:33.173142+00:00",
+    "text_length": 831,
+    "text_sha256": "120fee6bb13d7bd7bfb4105ed850cd2cac913117f53d7c0f1d5a60dd75a34ebb"
+  },
+  "last_attempted_post": {
+    "author": "莫问对错",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43319215&type=3",
+    "attempt_index": 569
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-30T12:07:23.425084+00:00",
+      "featured_queued": 165,
+      "featured_attempted": 165,
+      "featured_completed": 165
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 568,
+  "stage": "detail: 莫问对错 九",
+  "progress_updated_at": "2026-12-30T12:12:33.560669+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
