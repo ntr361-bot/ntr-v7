@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026364",
+  "state": "collecting_effectively",
+  "run_id": "52745595392",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595392",
+  "updated_at": "2026-12-30T12:06:21.680982+00:00",
+  "error": null,
+  "valid_materials": 40,
+  "valid_authors": 40,
+  "successful_post_opens": 216,
+  "article_details": {
+    "featured": {
+      "queued": 53,
+      "attempted": 53,
+      "opened": 53,
+      "extracted": 53,
+      "completed": 53
+    },
+    "ordinary": {
+      "queued": 456,
+      "attempted": 164,
+      "opened": 163,
+      "extracted": 163,
+      "completed": 163
+    }
+  },
+  "article_texts_extracted": 216,
+  "article_details_completed": 216,
+  "last_verified_post": {
+    "author": "心宽财自来",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11552713&type=3",
+    "verified_at": "2026-12-30T12:06:20.526775+00:00",
+    "text_length": 29,
+    "text_sha256": "e909f012c4e26b91a9a8da810e6675b555b114fd0715366d6ef755b6c9782111"
+  },
+  "last_attempted_post": {
+    "author": "归海一刀",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11552640&type=3",
+    "attempt_index": 217
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-30T12:04:13.517394+00:00",
+      "featured_queued": 53,
+      "featured_attempted": 53,
+      "featured_completed": 53
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 216,
+  "stage": "detail: 归海一刀 364期",
+  "progress_updated_at": "2026-12-30T12:06:21.188986+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
