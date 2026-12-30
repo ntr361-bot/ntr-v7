@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026364",
+  "state": "collecting_effectively",
+  "run_id": "52745595392",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595392",
+  "updated_at": "2026-12-30T12:07:25.639756+00:00",
+  "error": null,
+  "valid_materials": 49,
+  "valid_authors": 49,
+  "successful_post_opens": 270,
+  "article_details": {
+    "featured": {
+      "queued": 53,
+      "attempted": 53,
+      "opened": 53,
+      "extracted": 53,
+      "completed": 53
+    },
+    "ordinary": {
+      "queued": 456,
+      "attempted": 218,
+      "opened": 217,
+      "extracted": 217,
+      "completed": 217
+    }
+  },
+  "article_texts_extracted": 270,
+  "article_details_completed": 270,
+  "last_verified_post": {
+    "author": "枯木逢春",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11551956&type=3",
+    "verified_at": "2026-12-30T12:07:24.225220+00:00",
+    "text_length": 237,
+    "text_sha256": "ef6a97fae6bafed2efbce86083a5e9e7e1f62ff10e82c23be8e3fa2f8e8bc01e"
+  },
+  "last_attempted_post": {
+    "author": "滚瓜烂熟",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11551955&type=3",
+    "attempt_index": 271
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-30T12:04:13.517394+00:00",
+      "featured_queued": 53,
+      "featured_attempted": 53,
+      "featured_completed": 53
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 270,
+  "stage": "detail: 滚瓜烂熟 364期：大小中特",
+  "progress_updated_at": "2026-12-30T12:07:24.912741+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
