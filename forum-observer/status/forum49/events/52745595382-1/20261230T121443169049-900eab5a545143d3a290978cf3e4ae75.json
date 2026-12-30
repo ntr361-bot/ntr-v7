@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026364",
+  "state": "collecting_effectively",
+  "run_id": "52745595382",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52745595382",
+  "updated_at": "2026-12-30T12:14:43.169049+00:00",
+  "error": null,
+  "valid_materials": 158,
+  "valid_authors": 158,
+  "successful_post_opens": 704,
+  "article_details": {
+    "featured": {
+      "queued": 165,
+      "attempted": 165,
+      "opened": 165,
+      "extracted": 165,
+      "completed": 165
+    },
+    "ordinary": {
+      "queued": 795,
+      "attempted": 540,
+      "opened": 539,
+      "extracted": 539,
+      "completed": 539
+    }
+  },
+  "article_texts_extracted": 704,
+  "article_details_completed": 704,
+  "last_verified_post": {
+    "author": "常愿花色新",
+    "url": "https://49217.com/#/corpusdetail?id=43318419&type=3",
+    "verified_at": "2026-12-30T12:14:41.286779+00:00",
+    "text_length": 48,
+    "text_sha256": "05eed9b024f1d7f2fe471bd0c50d07a43a455b56ac1764476a55f3be1672ccdf"
+  },
+  "last_attempted_post": {
+    "author": "风尘君",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43318418&type=3",
+    "attempt_index": 705
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-30T12:07:23.425084+00:00",
+      "featured_queued": 165,
+      "featured_attempted": 165,
+      "featured_completed": 165
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 704,
+  "stage": "detail: 风尘君 五肖",
+  "progress_updated_at": "2026-12-30T12:14:41.740068+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
