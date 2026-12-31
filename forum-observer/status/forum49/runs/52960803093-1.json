@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
-  "updated_at": "2026-12-31T12:08:15.913908+00:00",
+  "updated_at": "2026-12-31T12:09:20.626541+00:00",
   "error": null,
-  "valid_materials": 35,
-  "valid_authors": 35,
-  "successful_post_opens": 127,
+  "valid_materials": 60,
+  "valid_authors": 60,
+  "successful_post_opens": 209,
   "article_details": {
     "featured": {
       "queued": 176,
-      "attempted": 127,
-      "opened": 127,
-      "extracted": 127,
-      "completed": 127
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
     },
     "ordinary": {
       "queued": 760,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 33,
+      "opened": 33,
+      "extracted": 33,
+      "completed": 33
     }
   },
-  "article_texts_extracted": 127,
-  "article_details_completed": 127,
+  "article_texts_extracted": 209,
+  "article_details_completed": 209,
   "last_verified_post": {
-    "author": "六肖大师",
-    "url": "https://49217.com/#/corpusdetail?id=43321091&type=3",
-    "verified_at": "2026-12-31T12:08:15.759722+00:00",
-    "text_length": 126,
-    "text_sha256": "94d3975bde17113417069dd28d3b7e1c75e38d5f13f130fb6bb6f68adb16b5cb"
+    "author": "钟有中特",
+    "url": "https://49217.com/#/corpusdetail?id=43327888&type=3",
+    "verified_at": "2026-12-31T12:09:20.394219+00:00",
+    "text_length": 662,
+    "text_sha256": "c845ef747a8ad419ed127d22bb992bca716a342115270cd996d739ba0b69cb85"
   },
   "last_attempted_post": {
-    "author": "六肖大师",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43321091&type=3",
-    "attempt_index": 127
+    "author": "钟有中特",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43327888&type=3",
+    "attempt_index": 209
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 127,
+  "raw_count": 209,
   "stage": "detail_complete",
-  "progress_updated_at": "2026-12-31T12:08:15.862808+00:00",
+  "progress_updated_at": "2026-12-31T12:09:20.579207+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
