@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "collecting_effectively",
+  "run_id": "52960803093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
+  "updated_at": "2026-12-31T12:13:36.945535+00:00",
+  "error": null,
+  "valid_materials": 122,
+  "valid_authors": 122,
+  "successful_post_opens": 464,
+  "article_details": {
+    "featured": {
+      "queued": 176,
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
+    },
+    "ordinary": {
+      "queued": 760,
+      "attempted": 289,
+      "opened": 288,
+      "extracted": 288,
+      "completed": 288
+    }
+  },
+  "article_texts_extracted": 464,
+  "article_details_completed": 464,
+  "last_verified_post": {
+    "author": "搞钱要紧坚持就是胜利",
+    "url": "https://49217.com/#/corpusdetail?id=43326953&type=3",
+    "verified_at": "2026-12-31T12:13:35.945296+00:00",
+    "text_length": 31,
+    "text_sha256": "106946ebfa33f2c2718bdb3ac772c3aee6705d3eee2e1d2195623e889ad9b05e"
+  },
+  "last_attempted_post": {
+    "author": "天天出彩",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43326961&type=3",
+    "attempt_index": 465
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 464,
+  "stage": "detail: 天天出彩 淼哥",
+  "progress_updated_at": "2026-12-31T12:13:36.553760+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
