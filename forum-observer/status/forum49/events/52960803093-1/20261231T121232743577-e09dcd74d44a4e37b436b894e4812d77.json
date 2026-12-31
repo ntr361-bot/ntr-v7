@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "collecting_effectively",
+  "run_id": "52960803093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
+  "updated_at": "2026-12-31T12:12:32.743577+00:00",
+  "error": null,
+  "valid_materials": 107,
+  "valid_authors": 107,
+  "successful_post_opens": 406,
+  "article_details": {
+    "featured": {
+      "queued": 176,
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
+    },
+    "ordinary": {
+      "queued": 760,
+      "attempted": 231,
+      "opened": 230,
+      "extracted": 230,
+      "completed": 230
+    }
+  },
+  "article_texts_extracted": 406,
+  "article_details_completed": 406,
+  "last_verified_post": {
+    "author": "机会又来了",
+    "url": "https://49217.com/#/corpusdetail?id=43327329&type=3",
+    "verified_at": "2026-12-31T12:12:31.368535+00:00",
+    "text_length": 463,
+    "text_sha256": "5dd9bec884af6644fb6d0c7094a5b0bbf4b7860acb248d12fbee70b20e73d0d1"
+  },
+  "last_attempted_post": {
+    "author": "压力太大",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43321761&type=3",
+    "attempt_index": 407
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 406,
+  "stage": "detail: 压力太大 不准的七肖，自己记录用，不必参考。",
+  "progress_updated_at": "2026-12-31T12:12:31.927222+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
