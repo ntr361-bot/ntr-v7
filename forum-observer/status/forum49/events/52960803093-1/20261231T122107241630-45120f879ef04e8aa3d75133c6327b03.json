@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "collecting_effectively",
+  "run_id": "52960803093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
+  "updated_at": "2026-12-31T12:21:07.241630+00:00",
+  "error": null,
+  "valid_materials": 197,
+  "valid_authors": 197,
+  "successful_post_opens": 802,
+  "article_details": {
+    "featured": {
+      "queued": 176,
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
+    },
+    "ordinary": {
+      "queued": 760,
+      "attempted": 627,
+      "opened": 626,
+      "extracted": 626,
+      "completed": 626
+    }
+  },
+  "article_texts_extracted": 802,
+  "article_details_completed": 802,
+  "last_verified_post": {
+    "author": "刘哥博彩",
+    "url": "https://49217.com/#/corpusdetail?id=43324531&type=3",
+    "verified_at": "2026-12-31T12:21:05.364972+00:00",
+    "text_length": 356,
+    "text_sha256": "86e703e53f5f20b8fd1616260165fa52310009d2301f86c83849ad67953de081"
+  },
+  "last_attempted_post": {
+    "author": "玉林学弟",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43324542&type=3",
+    "attempt_index": 803
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 802,
+  "stage": "detail: 玉林学弟 有缘人",
+  "progress_updated_at": "2026-12-31T12:21:06.336407+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
