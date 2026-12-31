@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "collecting_effectively",
+  "run_id": "52960803093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
+  "updated_at": "2026-12-31T12:11:28.766372+00:00",
+  "error": null,
+  "valid_materials": 93,
+  "valid_authors": 93,
+  "successful_post_opens": 345,
+  "article_details": {
+    "featured": {
+      "queued": 176,
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
+    },
+    "ordinary": {
+      "queued": 760,
+      "attempted": 170,
+      "opened": 169,
+      "extracted": 169,
+      "completed": 169
+    }
+  },
+  "article_texts_extracted": 345,
+  "article_details_completed": 345,
+  "last_verified_post": {
+    "author": "任编辑",
+    "url": "https://49217.com/#/corpusdetail?id=43326531&type=3",
+    "verified_at": "2026-12-31T12:11:27.719408+00:00",
+    "text_length": 133,
+    "text_sha256": "77238e72b851b295cdacc45e109489f5e4e4362858ef44310ad56b6963a414d8"
+  },
+  "last_attempted_post": {
+    "author": "戊戌戎戍",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43327670&type=3",
+    "attempt_index": 346
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 345,
+  "stage": "detail: 戊戌戎戍 新两面",
+  "progress_updated_at": "2026-12-31T12:11:28.205650+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
