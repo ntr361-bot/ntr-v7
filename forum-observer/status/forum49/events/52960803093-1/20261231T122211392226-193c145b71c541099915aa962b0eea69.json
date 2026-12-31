@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "collecting_effectively",
+  "run_id": "52960803093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
+  "updated_at": "2026-12-31T12:22:11.392226+00:00",
+  "error": null,
+  "valid_materials": 203,
+  "valid_authors": 203,
+  "successful_post_opens": 844,
+  "article_details": {
+    "featured": {
+      "queued": 176,
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
+    },
+    "ordinary": {
+      "queued": 760,
+      "attempted": 669,
+      "opened": 668,
+      "extracted": 668,
+      "completed": 668
+    }
+  },
+  "article_texts_extracted": 844,
+  "article_details_completed": 844,
+  "last_verified_post": {
+    "author": "狼狈为财",
+    "url": "https://49217.com/#/corpusdetail?id=43323569&type=3",
+    "verified_at": "2026-12-31T12:22:09.492858+00:00",
+    "text_length": 33,
+    "text_sha256": "96c42d243ca0d0a5e7455cf98a9a69a6a7093fe53e64b26afe46545a9dfd8c37"
+  },
+  "last_attempted_post": {
+    "author": "謝師傅",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43323675&type=3",
+    "attempt_index": 845
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 844,
+  "stage": "detail: 謝師傅 365期五不中",
+  "progress_updated_at": "2026-12-31T12:22:10.492318+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
