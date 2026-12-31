@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "report_published",
+  "run_id": "52960803093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
+  "updated_at": "2026-12-31T12:24:47.358412+00:00",
+  "error": null,
+  "valid_materials": 215,
+  "valid_authors": 215,
+  "successful_post_opens": 936,
+  "article_details": {
+    "featured": {
+      "queued": 176,
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
+    },
+    "ordinary": {
+      "queued": 760,
+      "attempted": 760,
+      "opened": 760,
+      "extracted": 760,
+      "completed": 760
+    }
+  },
+  "article_texts_extracted": 936,
+  "article_details_completed": 936,
+  "last_verified_post": {
+    "author": "专业睡管",
+    "url": "https://49217.com/#/corpusdetail?id=43322378&type=3",
+    "verified_at": "2026-12-31T12:24:37.437577+00:00",
+    "text_length": 285,
+    "text_sha256": "f3754ace3a8f19d1fa9d13b7326929dfba92255953839aa3545374477ccdc449"
+  },
+  "last_attempted_post": {
+    "author": "专业睡管",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43322378&type=3",
+    "attempt_index": 936
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 936,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-31T12:24:39.338760+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
