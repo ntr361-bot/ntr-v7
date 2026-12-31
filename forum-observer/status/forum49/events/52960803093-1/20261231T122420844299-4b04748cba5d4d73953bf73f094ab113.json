@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "collecting_effectively",
+  "run_id": "52960803093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
+  "updated_at": "2026-12-31T12:24:20.844299+00:00",
+  "error": null,
+  "valid_materials": 215,
+  "valid_authors": 215,
+  "successful_post_opens": 925,
+  "article_details": {
+    "featured": {
+      "queued": 176,
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
+    },
+    "ordinary": {
+      "queued": 760,
+      "attempted": 750,
+      "opened": 749,
+      "extracted": 749,
+      "completed": 749
+    }
+  },
+  "article_texts_extracted": 925,
+  "article_details_completed": 925,
+  "last_verified_post": {
+    "author": "奥叔公",
+    "url": "https://49217.com/#/corpusdetail?id=43322438&type=3",
+    "verified_at": "2026-12-31T12:24:19.304399+00:00",
+    "text_length": 328,
+    "text_sha256": "3af3c101cd2175f260d9fcd934a204e56a2a59106a116253465488b67a464439"
+  },
+  "last_attempted_post": {
+    "author": "醉梦人生",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43322432&type=3",
+    "attempt_index": 926
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 925,
+  "stage": "detail: 醉梦人生 【醉梦人生】☆《平特①肖》",
+  "progress_updated_at": "2026-12-31T12:24:20.424272+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
