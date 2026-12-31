@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "collecting_effectively",
+  "run_id": "52960803093",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
+  "updated_at": "2026-12-31T12:17:54.519360+00:00",
+  "error": null,
+  "valid_materials": 163,
+  "valid_authors": 163,
+  "successful_post_opens": 668,
+  "article_details": {
+    "featured": {
+      "queued": 176,
+      "attempted": 176,
+      "opened": 176,
+      "extracted": 176,
+      "completed": 176
+    },
+    "ordinary": {
+      "queued": 760,
+      "attempted": 493,
+      "opened": 492,
+      "extracted": 492,
+      "completed": 492
+    }
+  },
+  "article_texts_extracted": 668,
+  "article_details_completed": 668,
+  "last_verified_post": {
+    "author": "鑫盛和",
+    "url": "https://49217.com/#/corpusdetail?id=43324944&type=3",
+    "verified_at": "2026-12-31T12:17:52.977960+00:00",
+    "text_length": 1718,
+    "text_sha256": "d09acfdc574fc1343cb23e9c3704c3fa706beb2d4bcb4e81ce574cfa7694b896"
+  },
+  "last_attempted_post": {
+    "author": "淘气鬼鬼",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43324943&type=3",
+    "attempt_index": 669
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:08:52.992196+00:00",
+      "featured_queued": 176,
+      "featured_attempted": 176,
+      "featured_completed": 176
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 668,
+  "stage": "detail: 淘气鬼鬼 公式玖肖",
+  "progress_updated_at": "2026-12-31T12:17:53.819595+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
