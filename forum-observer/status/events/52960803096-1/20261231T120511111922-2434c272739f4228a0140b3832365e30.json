@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2026365",
+  "state": "collecting_effectively",
+  "run_id": "52960803096",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803096",
+  "updated_at": "2026-12-31T12:05:11.111922+00:00",
+  "error": null,
+  "valid_materials": 29,
+  "valid_authors": 29,
+  "successful_post_opens": 125,
+  "article_details": {
+    "featured": {
+      "queued": 51,
+      "attempted": 51,
+      "opened": 51,
+      "extracted": 51,
+      "completed": 51
+    },
+    "ordinary": {
+      "queued": 449,
+      "attempted": 75,
+      "opened": 74,
+      "extracted": 73,
+      "completed": 74
+    }
+  },
+  "article_texts_extracted": 124,
+  "article_details_completed": 125,
+  "last_verified_post": {
+    "author": "星际黑洞",
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11559126&type=3",
+    "verified_at": "2026-12-31T12:05:10.253070+00:00",
+    "text_length": 394,
+    "text_sha256": "628720f7af3ca7c15a9c25d67c023d1ab3684f317709a5013adb86799d18a6ac"
+  },
+  "last_attempted_post": {
+    "author": "赌神之神",
+    "is_featured": false,
+    "url": "https://x5k1pok.11852.com:8443/#/corpusdetail?id=11559018&type=3",
+    "attempt_index": 126
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2026-12-31T12:04:06.735335+00:00",
+      "featured_queued": 51,
+      "featured_attempted": 51,
+      "featured_completed": 51
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 124,
+  "stage": "detail: 赌神之神 好吧",
+  "progress_updated_at": "2026-12-31T12:05:10.777760+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 1
+  },
+  "coverage_label": null
+}
