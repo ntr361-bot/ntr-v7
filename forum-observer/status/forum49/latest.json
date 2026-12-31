@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2026365",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "52960803093",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/52960803093",
-  "updated_at": "2026-12-31T12:24:20.844299+00:00",
+  "updated_at": "2026-12-31T12:24:39.964059+00:00",
   "error": null,
   "valid_materials": 215,
   "valid_authors": 215,
-  "successful_post_opens": 925,
+  "successful_post_opens": 936,
   "article_details": {
     "featured": {
       "queued": 176,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 760,
-      "attempted": 750,
-      "opened": 749,
-      "extracted": 749,
-      "completed": 749
+      "attempted": 760,
+      "opened": 760,
+      "extracted": 760,
+      "completed": 760
     }
   },
-  "article_texts_extracted": 925,
-  "article_details_completed": 925,
+  "article_texts_extracted": 936,
+  "article_details_completed": 936,
   "last_verified_post": {
-    "author": "奥叔公",
-    "url": "https://49217.com/#/corpusdetail?id=43322438&type=3",
-    "verified_at": "2026-12-31T12:24:19.304399+00:00",
-    "text_length": 328,
-    "text_sha256": "3af3c101cd2175f260d9fcd934a204e56a2a59106a116253465488b67a464439"
+    "author": "专业睡管",
+    "url": "https://49217.com/#/corpusdetail?id=43322378&type=3",
+    "verified_at": "2026-12-31T12:24:37.437577+00:00",
+    "text_length": 285,
+    "text_sha256": "f3754ace3a8f19d1fa9d13b7326929dfba92255953839aa3545374477ccdc449"
   },
   "last_attempted_post": {
-    "author": "醉梦人生",
+    "author": "专业睡管",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43322432&type=3",
-    "attempt_index": 926
+    "url": "https://49217.com/#/corpusdetail?id=43322378&type=3",
+    "attempt_index": 936
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 925,
-  "stage": "detail: 醉梦人生 【醉梦人生】☆《平特①肖》",
-  "progress_updated_at": "2026-12-31T12:24:20.424272+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 936,
+  "stage": "browser_closing",
+  "progress_updated_at": "2026-12-31T12:24:39.338760+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
