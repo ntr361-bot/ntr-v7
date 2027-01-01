@@ -58,8 +58,12 @@ class CycleTests(unittest.TestCase):
               {'issue':'2026282','published_at':'2026-10-08 22:59','author':'丙','title':'预测'}]
         self.assertEqual(current_issue(docs,now),'2026282')
     def test_explicit_period_never_mixes(self):
-        self.assertEqual(_issue('第282期'),'2026282')
+        year=str(datetime.now(ZoneInfo('Asia/Shanghai')).year)
+        self.assertEqual(_issue('第282期'),year+'282')
         self.assertEqual(_issue('2026282'),'2026282')
+        self.assertEqual(_issue('1'),year+'001')
+        self.assertEqual(_issue('01'),year+'001')
+        self.assertEqual(_issue('第2期'),year+'002')
     def test_prediction_parses_semantics(self):
         p=extract_picks('推荐三肖：鼠 牛 虎；杀三肖：蛇 马 羊')
         self.assertEqual(len(p),2)
@@ -387,4 +391,3 @@ class CycleTests(unittest.TestCase):
             self.assertTrue((public/'issues'/'2026282.json').exists())
 
 if __name__=='__main__':unittest.main()
-
