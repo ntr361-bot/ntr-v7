@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027001",
+  "state": "collecting_effectively",
+  "run_id": "53135473341",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53135473341",
+  "updated_at": "2027-01-01T12:16:36.297632+00:00",
+  "error": null,
+  "valid_materials": 157,
+  "valid_authors": 157,
+  "successful_post_opens": 816,
+  "article_details": {
+    "featured": {
+      "queued": 144,
+      "attempted": 144,
+      "opened": 144,
+      "extracted": 144,
+      "completed": 144
+    },
+    "ordinary": {
+      "queued": 830,
+      "attempted": 673,
+      "opened": 672,
+      "extracted": 672,
+      "completed": 672
+    }
+  },
+  "article_texts_extracted": 816,
+  "article_details_completed": 816,
+  "last_verified_post": {
+    "author": "雨中的梦",
+    "url": "https://49217.com/#/corpusdetail?id=43332057&type=3",
+    "verified_at": "2027-01-01T12:16:35.206988+00:00",
+    "text_length": 26,
+    "text_sha256": "c2566559791d8663322cdc53b964d8a148c538b9f39eb8a35fc0e7aff0dbb737"
+  },
+  "last_attempted_post": {
+    "author": "门皇门",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43332048&type=3",
+    "attempt_index": 817
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-01T12:07:02.396567+00:00",
+      "featured_queued": 144,
+      "featured_attempted": 144,
+      "featured_completed": 144
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 816,
+  "stage": "detail: 门皇门 杀一肖",
+  "progress_updated_at": "2027-01-01T12:16:35.742042+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
