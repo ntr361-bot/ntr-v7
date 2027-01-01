@@ -1,5 +1,6 @@
 import json
 import unittest
+from datetime import datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import Mock
@@ -19,7 +20,7 @@ class ScanFailureTests(unittest.TestCase):
                  body='鼠牛虎', category='香港', href='', is_featured=True)]
         posts = _listing(page, '澳门')
         self.assertEqual(len(posts), 1)
-        self.assertEqual(posts[0]['issue'], '2026283')
+        self.assertEqual(posts[0]['issue'], f'{datetime.now().year}283')
         self.assertTrue(posts[0]['is_featured'])
         dom_script = page.locator.return_value.evaluate_all.call_args.args[0]
         self.assertIn(".title .van19 > span.up > img.icon", dom_script)

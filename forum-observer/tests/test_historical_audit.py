@@ -41,12 +41,13 @@ class HistoricalAuditTests(unittest.TestCase):
 
     def test_explicit_period_does_not_stop_at_next_period_boundary(self):
         stamp=datetime.now(LOCAL_TZ).strftime('%Y-%m-%d %H:%M')
-        rows=[dict(author=str(i),issue='2026285',published_at=stamp,title='资料') for i in range(2)]
-        rows += [dict(author=str(i),issue='2026284',published_at=stamp,title='资料') for i in range(5)]
+        year=datetime.now(LOCAL_TZ).year
+        rows=[dict(author=str(i),issue=f'{year}285',published_at=stamp,title='资料') for i in range(2)]
+        rows += [dict(author=str(i),issue=f'{year}284',published_at=stamp,title='资料') for i in range(5)]
         self.assertEqual(current_feed_boundary(rows),'current_issue_boundary_reached')
-        self.assertIsNone(current_feed_boundary(rows,'2026284'))
-        rows += [dict(author=str(i),issue='2026283',published_at=stamp,title='资料') for i in range(5)]
-        self.assertEqual(current_feed_boundary(rows,'2026284'),'current_issue_boundary_reached')
+        self.assertIsNone(current_feed_boundary(rows,f'{year}284'))
+        rows += [dict(author=str(i),issue=f'{year}283',published_at=stamp,title='资料') for i in range(5)]
+        self.assertEqual(current_feed_boundary(rows,f'{year}284'),'current_issue_boundary_reached')
 
     def test_test_output_cannot_be_ready_or_frozen(self):
         result=dict(issue='2026284',status='ready_observation',selected_count=30,
