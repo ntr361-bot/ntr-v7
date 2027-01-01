@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027001",
+  "state": "collecting_effectively",
+  "run_id": "53135473341",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53135473341",
+  "updated_at": "2027-01-01T12:18:43.941671+00:00",
+  "error": null,
+  "valid_materials": 175,
+  "valid_authors": 175,
+  "successful_post_opens": 937,
+  "article_details": {
+    "featured": {
+      "queued": 144,
+      "attempted": 144,
+      "opened": 144,
+      "extracted": 144,
+      "completed": 144
+    },
+    "ordinary": {
+      "queued": 830,
+      "attempted": 793,
+      "opened": 793,
+      "extracted": 793,
+      "completed": 793
+    }
+  },
+  "article_texts_extracted": 937,
+  "article_details_completed": 937,
+  "last_verified_post": {
+    "author": "请叫我少爷",
+    "url": "https://49217.com/#/corpusdetail?id=43330838&type=3",
+    "verified_at": "2027-01-01T12:18:43.552574+00:00",
+    "text_length": 75,
+    "text_sha256": "acdd8b65e487826de52c24dac01e773c81562ec941419e5e90c5e5c2089195f7"
+  },
+  "last_attempted_post": {
+    "author": "请叫我少爷",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43330838&type=3",
+    "attempt_index": 937
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-01T12:07:02.396567+00:00",
+      "featured_queued": 144,
+      "featured_attempted": 144,
+      "featured_completed": 144
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 937,
+  "stage": "detail_complete",
+  "progress_updated_at": "2027-01-01T12:18:43.829054+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
