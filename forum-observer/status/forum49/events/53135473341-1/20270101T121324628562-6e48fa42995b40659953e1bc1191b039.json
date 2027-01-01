@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027001",
+  "state": "collecting_effectively",
+  "run_id": "53135473341",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53135473341",
+  "updated_at": "2027-01-01T12:13:24.628562+00:00",
+  "error": null,
+  "valid_materials": 135,
+  "valid_authors": 135,
+  "successful_post_opens": 625,
+  "article_details": {
+    "featured": {
+      "queued": 144,
+      "attempted": 144,
+      "opened": 144,
+      "extracted": 144,
+      "completed": 144
+    },
+    "ordinary": {
+      "queued": 830,
+      "attempted": 482,
+      "opened": 481,
+      "extracted": 481,
+      "completed": 481
+    }
+  },
+  "article_texts_extracted": 625,
+  "article_details_completed": 625,
+  "last_verified_post": {
+    "author": "靠大家发财",
+    "url": "https://49217.com/#/corpusdetail?id=43333115&type=3",
+    "verified_at": "2027-01-01T12:13:23.826451+00:00",
+    "text_length": 61,
+    "text_sha256": "f4a2be7f7767b4f1fed313a0e3ea6a7eadeb463761374a1db620afac5f67e773"
+  },
+  "last_attempted_post": {
+    "author": "完美创造奇迹",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43333396&type=3",
+    "attempt_index": 626
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-01T12:07:02.396567+00:00",
+      "featured_queued": 144,
+      "featured_attempted": 144,
+      "featured_completed": 144
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 625,
+  "stage": "detail: 完美创造奇迹 第2027001期澳门跑狗图圖解",
+  "progress_updated_at": "2027-01-01T12:13:24.244647+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
