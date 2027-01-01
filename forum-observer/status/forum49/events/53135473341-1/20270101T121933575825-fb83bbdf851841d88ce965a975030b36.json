@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027001",
+  "state": "report_published",
+  "run_id": "53135473341",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53135473341",
+  "updated_at": "2027-01-01T12:19:33.575825+00:00",
+  "error": null,
+  "valid_materials": 181,
+  "valid_authors": 181,
+  "successful_post_opens": 974,
+  "article_details": {
+    "featured": {
+      "queued": 144,
+      "attempted": 144,
+      "opened": 144,
+      "extracted": 144,
+      "completed": 144
+    },
+    "ordinary": {
+      "queued": 830,
+      "attempted": 830,
+      "opened": 830,
+      "extracted": 830,
+      "completed": 830
+    }
+  },
+  "article_texts_extracted": 974,
+  "article_details_completed": 974,
+  "last_verified_post": {
+    "author": "永旺值钱",
+    "url": "https://49217.com/#/corpusdetail?id=43328933&type=3",
+    "verified_at": "2027-01-01T12:19:24.233134+00:00",
+    "text_length": 452,
+    "text_sha256": "a992a4817da12c2fd7cefb0fca7573a2d4331f4da247ef0cd8217a9a5a326255"
+  },
+  "last_attempted_post": {
+    "author": "永旺值钱",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43328933&type=3",
+    "attempt_index": 974
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-01T12:07:02.396567+00:00",
+      "featured_queued": 144,
+      "featured_attempted": 144,
+      "featured_completed": 144
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 974,
+  "stage": "browser_closing",
+  "progress_updated_at": "2027-01-01T12:19:25.301927+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
