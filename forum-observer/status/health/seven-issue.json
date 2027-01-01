@@ -1,44 +1,8 @@
 {
   "schema_version": 1,
-  "issue": "2026365",
-  "updated_at": "2026-12-31T21:00:15.840557+00:00",
+  "issue": "2027001",
+  "updated_at": "2027-01-01T21:26:44.418155+00:00",
   "issues": {
-    "2026359": {
-      "beijing_date": "2026-12-25",
-      "models": {
-        "118": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            51781740510
-          ],
-          "verified_runs": [
-            51781740510
-          ],
-          "failures": [],
-          "manual_requests": 1
-        },
-        "49": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            51781740448
-          ],
-          "verified_runs": [
-            51781740448
-          ],
-          "failures": [],
-          "manual_requests": 1
-        }
-      },
-      "recovery_dispatches": []
-    },
     "2026360": {
       "beijing_date": "2026-12-26",
       "models": {
@@ -260,6 +224,62 @@
         }
       },
       "recovery_dispatches": []
+    },
+    "2027001": {
+      "beijing_date": "2027-01-01",
+      "models": {
+        "118": {
+          "started": true,
+          "collected": false,
+          "draft_saved": false,
+          "settled": false,
+          "synced": false,
+          "started_runs": [
+            53142598538,
+            53141490163,
+            53137100284,
+            53135473481
+          ],
+          "verified_runs": [],
+          "failures": [
+            {
+              "id": 53142598538,
+              "reason": "no current or next-period posts for 2027001"
+            },
+            {
+              "id": 53141490163,
+              "reason": "no current or next-period posts for 2027001"
+            },
+            {
+              "id": 53137100284,
+              "reason": "no current or next-period posts for 2027001"
+            },
+            {
+              "id": 53135473481,
+              "reason": "no current or next-period posts for 2027001"
+            }
+          ],
+          "manual_requests": 4
+        },
+        "49": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            53135473341
+          ],
+          "verified_runs": [
+            53135473341
+          ],
+          "failures": [],
+          "manual_requests": 1
+        }
+      },
+      "recovery_dispatches": [
+        "unified_settlement"
+      ]
     }
   },
   "models": {
@@ -267,19 +287,19 @@
       "observed_issues": 7,
       "milestones": {
         "started": 7,
-        "collected": 7,
-        "draft_saved": 7,
-        "settled": 7,
-        "synced": 7
+        "collected": 6,
+        "draft_saved": 6,
+        "settled": 6,
+        "synced": 6
       },
       "rates_pct": {
         "started": 100.0,
-        "collected": 100.0,
-        "draft_saved": 100.0,
-        "settled": 100.0,
-        "synced": 100.0
+        "collected": 85.7,
+        "draft_saved": 85.7,
+        "settled": 85.7,
+        "synced": 85.7
       },
-      "manual_requests": 8
+      "manual_requests": 11
     },
     "49": {
       "observed_issues": 7,
@@ -301,14 +321,14 @@
     }
   },
   "expected_beijing_dates": [
-    "2026-12-25",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
-  "recovery_dispatches": 0,
-  "passed": true
+  "recovery_dispatches": 1,
+  "passed": false
 }
