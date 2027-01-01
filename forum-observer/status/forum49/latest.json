@@ -8,51 +8,56 @@
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53135473341",
-  "updated_at": "2027-01-01T12:07:00.140627+00:00",
+  "updated_at": "2027-01-01T12:08:04.142708+00:00",
   "error": null,
-  "valid_materials": 42,
-  "valid_authors": 42,
-  "successful_post_opens": 140,
+  "valid_materials": 63,
+  "valid_authors": 63,
+  "successful_post_opens": 235,
   "article_details": {
     "featured": {
       "queued": 144,
-      "attempted": 141,
-      "opened": 140,
-      "extracted": 140,
-      "completed": 140
+      "attempted": 144,
+      "opened": 144,
+      "extracted": 144,
+      "completed": 144
     },
     "ordinary": {
       "queued": 830,
-      "attempted": 0,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 92,
+      "opened": 91,
+      "extracted": 91,
+      "completed": 91
     }
   },
-  "article_texts_extracted": 140,
-  "article_details_completed": 140,
+  "article_texts_extracted": 235,
+  "article_details_completed": 235,
   "last_verified_post": {
-    "author": "旺火小福星",
-    "url": "https://49217.com/#/corpusdetail?id=43329014&type=3",
-    "verified_at": "2027-01-01T12:06:59.776433+00:00",
-    "text_length": 362,
-    "text_sha256": "b54e5594b40b7bdb6aa381cb1c5fd7a73d17cd871d75791da2b122a50b929b56"
+    "author": "小房子选澳",
+    "url": "https://49217.com/#/corpusdetail?id=43335361&type=3",
+    "verified_at": "2027-01-01T12:08:03.539430+00:00",
+    "text_length": 80,
+    "text_sha256": "fdf4662b613bacd3cbe9643e6e790c4443562637adaae2f3e058481e2595e3a1"
   },
   "last_attempted_post": {
-    "author": "队长来了",
-    "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43330808&type=3",
-    "attempt_index": 141
+    "author": "八方来财华叔",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43335370&type=3",
+    "attempt_index": 236
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
-    "first_ordinary_attempt": null,
+    "first_ordinary_attempt": {
+      "at": "2027-01-01T12:07:02.396567+00:00",
+      "featured_queued": 144,
+      "featured_attempted": 144,
+      "featured_completed": 144
+    },
     "violation_count": 0,
-    "state": "ordinary_not_started"
+    "state": "verified"
   },
-  "raw_count": 140,
-  "stage": "detail: 队长来了 精品 波色 六肖 九肖",
-  "progress_updated_at": "2027-01-01T12:06:59.903262+00:00",
+  "raw_count": 235,
+  "stage": "detail: 八方来财华叔 平特一肖",
+  "progress_updated_at": "2027-01-01T12:08:03.748989+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
