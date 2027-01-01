@@ -284,8 +284,9 @@ FEATURED_ICON_SELECTORS=['.title .van19 > span.up > img.icon']
 def _issue(label):
     m=re.search(r'(?<!\d)20\d{5}(?!\d)',str(label))
     if m:return m.group(0)
-    m=re.search(r'(?<!\d)(\d{3})(?!\d)',str(label))
-    return str(datetime.now(LOCAL_TZ).year)+m.group(1) if m else ''
+    # 118 页面卡片的期号徽标新年后显示 1/2/…/99，并不总是补足三位。
+    m=re.search(r'(?<!\d)(\d{1,3})(?!\d)',str(label))
+    return f"{datetime.now(LOCAL_TZ).year}{int(m.group(1)):03d}" if m else ''
 
 
 def _timestamp(value,now):

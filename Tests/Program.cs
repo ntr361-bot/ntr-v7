@@ -24,6 +24,7 @@ var tests = new (string Name, Action Run)[]
     ("综合评分不推荐号码", PredictionScoreDoesNotRecommendNumbers),
     ("V7使用GPT-5.6 Sol", V63UsesGpt56Sol),
     ("自动识别下一期", AutoDetectNextIssue),
+    ("跨年期号推进", CrossYearNextIssue),
     ("指定期号运行", ExplicitIssue),
     ("已存在文件时跳过", ExistingFileSkips),
     ("强制覆盖", ForceOverwrite),
@@ -438,6 +439,15 @@ void AutoDetectNextIssue()
     string output = FreshDirectory();
     PredictionRunResult result = PredictionAutomation.Run(new() { DryRun = true, OutputDirectory = output });
     Assert(result.Issue == 103, "下一期应为 103");
+}
+
+void CrossYearNextIssue()
+{
+    Assert(IssueNumber.Next(2026365) == 2027001, "2026年末下一期应为 2027001");
+    Assert(IssueNumber.Next(2027001) == 2027002, "年内下一期应正常递增");
+    Assert(IssueNumber.Next(2024366) == 2025001, "闰年末下一期应跨年");
+    Assert(IssueNumber.Next(2024365) == 2024366, "闰年未到年末不得跨年");
+    AssertThrows<ArgumentOutOfRangeException>(() => IssueNumber.Next(2026366), "不存在的年末期号应拒绝");
 }
 
 void ExplicitIssue()

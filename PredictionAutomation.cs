@@ -97,7 +97,7 @@ public static class PredictionAutomation
 
         long latestDraw = ParseIssue(history[0].Period, "最新开奖期号");
         long latestPrediction = FindLatestPredictionIssue(options.OutputDirectory);
-        long targetIssue = options.Issue ?? checked(latestDraw + 1);
+        long targetIssue = options.Issue ?? IssueNumber.Next(latestDraw);
 
         Log("INFO", $"最新开奖期号：{latestDraw}");
         Log("INFO", $"最新预测期号：{latestPrediction}");

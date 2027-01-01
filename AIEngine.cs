@@ -138,7 +138,7 @@ namespace 六合分析软件
                 if (latest.Count > 0 && !string.IsNullOrEmpty(latest[0].Period))
                 {
                     int latestNum = int.Parse(latest[0].Period);
-                    nextPeriod = (latestNum + 1).ToString();
+                    nextPeriod = checked((int)IssueNumber.Next(latestNum)).ToString();
                 }
             }
             catch { }

@@ -1558,7 +1558,7 @@ namespace 六合分析软件
                 if (HistoryIssueUpperBound.Value is long maxIssue)
                 {
                     cmd.Parameters.AddWithValue("@maxIssue", maxIssue);
-                    cmd.Parameters.AddWithValue("@nextIssue", checked(maxIssue + 1));
+                    cmd.Parameters.AddWithValue("@nextIssue", IssueNumber.Next(maxIssue));
                 }
                 using (SQLiteDataReader reader = cmd.ExecuteReader())
                 {
@@ -1653,7 +1653,7 @@ namespace 六合分析软件
             if (string.IsNullOrEmpty(latestPeriod)) return false;
             try
             {
-                int nextPeriod = int.Parse(latestPeriod) + 1;
+                int nextPeriod = checked((int)IssueNumber.Next(long.Parse(latestPeriod)));
                 return HasPredictionForIssue(nextPeriod.ToString());
             }
             catch (Exception ex) { AppLogger.Error("检查今日 AI 预测", ex); return false; }

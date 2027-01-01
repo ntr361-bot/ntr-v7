@@ -102,11 +102,12 @@ public static class DailyPredictionAutomation
             .Select(record => long.Parse(record.Period)).OrderBy(issue => issue).ToArray();
         if (draws.Length == 0) throw new InvalidDataException("历史数据为空");
 
+        long nextIssue = IssueNumber.Next(draws[^1]);
         long firstPublished = startIssue ??
-            EnumerateIssues(predictionDirectory).DefaultIfEmpty(draws[^1] + 1).Min();
+            EnumerateIssues(predictionDirectory).DefaultIfEmpty(nextIssue).Min();
         long[] targets = requestedIssue.HasValue
             ? new[] { requestedIssue.Value }
-            : draws.Where(issue => issue >= firstPublished).Append(checked(draws[^1] + 1)).Distinct().ToArray();
+            : draws.Where(issue => issue >= firstPublished).Append(nextIssue).Distinct().ToArray();
         targets = targets.Where(issue => force ||
             !File.Exists(Path.Combine(outputDirectory, $"{issue}.json")) ||
             !File.Exists(Path.Combine(predictionDirectory, $"{issue}.json"))).OrderBy(issue => issue).ToArray();

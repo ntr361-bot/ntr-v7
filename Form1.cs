@@ -1054,7 +1054,7 @@ namespace 六合分析软件
         {
             var latest = history.Select(x => x.Period).Where(x => int.TryParse(x, out _))
                 .Select(int.Parse).DefaultIfEmpty(0).Max();
-            return latest > 0 ? (latest + 1).ToString() : "下一期";
+            return latest > 0 ? IssueNumber.Next(latest).ToString() : "下一期";
         }
 
     }
