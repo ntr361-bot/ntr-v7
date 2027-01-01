@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "issue": "2027001",
+  "state": "collecting_effectively",
+  "run_id": "53135473341",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53135473341",
+  "updated_at": "2027-01-01T12:05:56.440918+00:00",
+  "error": null,
+  "valid_materials": 12,
+  "valid_authors": 12,
+  "successful_post_opens": 33,
+  "article_details": {
+    "featured": {
+      "queued": 144,
+      "attempted": 34,
+      "opened": 33,
+      "extracted": 33,
+      "completed": 33
+    },
+    "ordinary": {
+      "queued": 830,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 33,
+  "article_details_completed": 33,
+  "last_verified_post": {
+    "author": "好运佳",
+    "url": "https://49217.com/#/corpusdetail?id=43334884&type=3",
+    "verified_at": "2027-01-01T12:05:56.139697+00:00",
+    "text_length": 546,
+    "text_sha256": "f358aa280bbb09fc6f13695ee76b1b81b2f42591414c439c12708713c07dceb0"
+  },
+  "last_attempted_post": {
+    "author": "好运佳",
+    "is_featured": true,
+    "url": "https://49217.com/#/corpusdetail?id=43334887&type=3",
+    "attempt_index": 34
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 33,
+  "stage": "detail: 好运佳 新佳原创【平特一肖】",
+  "progress_updated_at": "2027-01-01T12:05:56.204093+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
