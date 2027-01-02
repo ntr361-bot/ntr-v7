@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "issue": "2027002",
-  "state": "collecting_unverified",
+  "state": "incomplete",
   "run_id": "53294385596",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "118",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385596",
-  "updated_at": "2027-01-02T12:31:00.716256+00:00",
-  "error": null,
+  "updated_at": "2027-01-02T12:31:28.325379+00:00",
+  "error": "collection_quality_failed: detail_errors=48; coverage_truncated=true; no_target_article_records",
   "valid_materials": 0,
   "valid_authors": 0,
   "successful_post_opens": 0,
@@ -19,7 +19,7 @@
       "attempted": 47,
       "opened": 0,
       "extracted": 0,
-      "completed": 46
+      "completed": 47
     },
     "ordinary": {
       "queued": 448,
@@ -30,7 +30,7 @@
     }
   },
   "article_texts_extracted": 0,
-  "article_details_completed": 46,
+  "article_details_completed": 47,
   "last_verified_post": null,
   "last_attempted_post": {
     "author": "非凡天神",
@@ -45,13 +45,13 @@
     "state": "ordinary_not_started"
   },
   "raw_count": 0,
-  "stage": "detail: 非凡天神 第002期",
-  "progress_updated_at": "2027-01-02T12:30:52.549055+00:00",
+  "stage": "browser_closing",
+  "progress_updated_at": "2027-01-02T12:31:27.693057+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
-    "detail_errors": 0,
-    "truncated": null,
+    "detail_errors": 48,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
