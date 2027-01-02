@@ -1,25 +1,25 @@
 {
   "schema_version": 2,
   "issue": "2027002",
-  "state": "collecting_unverified",
+  "state": "collecting_effectively",
   "run_id": "53294385656",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385656",
-  "updated_at": "2027-01-02T12:06:36.000625+00:00",
+  "updated_at": "2027-01-02T12:07:40.084455+00:00",
   "error": null,
-  "valid_materials": 0,
-  "valid_authors": 0,
-  "successful_post_opens": 0,
+  "valid_materials": 33,
+  "valid_authors": 33,
+  "successful_post_opens": 111,
   "article_details": {
     "featured": {
       "queued": 163,
-      "attempted": 1,
-      "opened": 0,
-      "extracted": 0,
-      "completed": 0
+      "attempted": 112,
+      "opened": 111,
+      "extracted": 111,
+      "completed": 111
     },
     "ordinary": {
       "queued": 802,
@@ -29,14 +29,20 @@
       "completed": 0
     }
   },
-  "article_texts_extracted": 0,
-  "article_details_completed": 0,
-  "last_verified_post": null,
+  "article_texts_extracted": 111,
+  "article_details_completed": 111,
+  "last_verified_post": {
+    "author": "皇阿玛",
+    "url": "https://49217.com/#/corpusdetail?id=43340205&type=3",
+    "verified_at": "2027-01-02T12:07:39.861505+00:00",
+    "text_length": 1011,
+    "text_sha256": "6b6d0f1626fb49e0b1eb8894d5c64e35cb2306b717c03c8bbb54f12efe9b7291"
+  },
   "last_attempted_post": {
-    "author": "冰美式一大杯",
+    "author": "奥巴码",
     "is_featured": true,
-    "url": "https://49217.com/#/corpusdetail?id=43336150&type=3",
-    "attempt_index": 1
+    "url": "https://49217.com/#/corpusdetail?id=43340187&type=3",
+    "attempt_index": 112
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -44,9 +50,9 @@
     "violation_count": 0,
     "state": "ordinary_not_started"
   },
-  "raw_count": 0,
-  "stage": "detail: 冰美式一大杯 💟冰美式Ⅰ三期⑯码 ⬇️资料贴…🈲评论",
-  "progress_updated_at": "2027-01-02T12:06:33.898282+00:00",
+  "raw_count": 111,
+  "stage": "detail: 奥巴码 《四字平特》↔绝杀２肖.震撼六合.",
+  "progress_updated_at": "2027-01-02T12:07:39.996548+00:00",
   "collection_status": "incomplete_observation",
   "quality_summary": {
     "detail_errors": 0,
