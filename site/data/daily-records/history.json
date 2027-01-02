@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "updated_at": "2027-01-02T13:42:43.1877459\u002B00:00",
-  "latest_issue": 2027002,
+  "updated_at": "2027-01-02T19:11:38.6810832\u002B00:00",
+  "latest_issue": 2027003,
   "predictions": [
     {
       "issue": 2026197,
@@ -116161,6 +116161,264 @@
           }
         },
         "message": "\u5DF2\u6309\u771F\u5B9E\u5F00\u5956\u7ED3\u679C\u9A8C\u7B97"
+      }
+    },
+    {
+      "issue": 2027003,
+      "generated_at": "2027-01-02T19:11:38.6620910\u002B00:00",
+      "status": "success",
+      "model_version": "AI\u751F\u8096\u9884\u6D4B V7",
+      "source_issue": 2027002,
+      "ai_zodiac": {
+        "v65_all": {
+          "analysis_periods": 1463,
+          "top3": [
+            "\u7334",
+            "\u864E",
+            "\u9A6C"
+          ],
+          "top6": [
+            "\u7334",
+            "\u864E",
+            "\u9A6C",
+            "\u732A",
+            "\u7F8A",
+            "\u725B"
+          ],
+          "numbers": [],
+          "confidence": "\u4E2D",
+          "best_model": "\u5468\u671F\u002B\u9891\u7387\u002B\u8D70\u52BF\u6A21\u578B",
+          "ranking": [
+            {
+              "zodiac": "\u7334",
+              "rank": 1,
+              "total_score": 55.35895728425657
+            },
+            {
+              "zodiac": "\u864E",
+              "rank": 2,
+              "total_score": 49.754524395529145
+            },
+            {
+              "zodiac": "\u9A6C",
+              "rank": 3,
+              "total_score": 49.24018670481752
+            },
+            {
+              "zodiac": "\u732A",
+              "rank": 4,
+              "total_score": 48.18978259744057
+            },
+            {
+              "zodiac": "\u7F8A",
+              "rank": 5,
+              "total_score": 47.10770962588108
+            },
+            {
+              "zodiac": "\u725B",
+              "rank": 6,
+              "total_score": 46.98021239906657
+            },
+            {
+              "zodiac": "\u5154",
+              "rank": 7,
+              "total_score": 45.91010289347835
+            },
+            {
+              "zodiac": "\u9F20",
+              "rank": 8,
+              "total_score": 45.69214752480126
+            },
+            {
+              "zodiac": "\u86C7",
+              "rank": 9,
+              "total_score": 43.286725919819624
+            },
+            {
+              "zodiac": "\u72D7",
+              "rank": 10,
+              "total_score": 43.24412357651272
+            },
+            {
+              "zodiac": "\u9F99",
+              "rank": 11,
+              "total_score": 41.32404339385132
+            },
+            {
+              "zodiac": "\u9E21",
+              "rank": 12,
+              "total_score": 35.23278061660575
+            }
+          ],
+          "factor_scores": {
+            "\u7334": {
+              "frequency": 100,
+              "trend": 100,
+              "omission": 46.134453781512605,
+              "hot_cold": 50,
+              "period": 9.911855383182655,
+              "consecutive": 100,
+              "eight_zodiac": 2
+            },
+            "\u864E": {
+              "frequency": 100,
+              "trend": 100,
+              "omission": 10.186335403726709,
+              "hot_cold": 50,
+              "period": 9.44701173022625,
+              "consecutive": 100,
+              "eight_zodiac": 2
+            },
+            "\u9A6C": {
+              "frequency": 99.24812030075188,
+              "trend": 100,
+              "omission": 24.84472049689441,
+              "hot_cold": 50,
+              "period": 7.680186679480528,
+              "consecutive": 100,
+              "eight_zodiac": 0
+            },
+            "\u732A": {
+              "frequency": 87.76486671223513,
+              "trend": 86.4,
+              "omission": 35.23545706371191,
+              "hot_cold": 50,
+              "period": 13.698573304250406,
+              "consecutive": 100,
+              "eight_zodiac": 0
+            },
+            "\u7F8A": {
+              "frequency": 100,
+              "trend": 55.2,
+              "omission": 56.6735679779158,
+              "hot_cold": 50,
+              "period": 5.1495421424988645,
+              "consecutive": 100,
+              "eight_zodiac": 2
+            },
+            "\u725B": {
+              "frequency": 95.14695830485304,
+              "trend": 100,
+              "omission": 14.246386785960084,
+              "hot_cold": 50,
+              "period": 2.079760534368569,
+              "consecutive": 85,
+              "eight_zodiac": 2
+            },
+            "\u5154": {
+              "frequency": 100,
+              "trend": 50.4,
+              "omission": 59.79123173277662,
+              "hot_cold": 50,
+              "period": 8.751866613997771,
+              "consecutive": 100,
+              "eight_zodiac": 0
+            },
+            "\u9F20": {
+              "frequency": 100,
+              "trend": 100,
+              "omission": 0,
+              "hot_cold": 50,
+              "period": 7.907051198999914,
+              "consecutive": 100,
+              "eight_zodiac": 0
+            },
+            "\u86C7": {
+              "frequency": 100,
+              "trend": 52.800000000000004,
+              "omission": 45.81920903954803,
+              "hot_cold": 50,
+              "period": 0,
+              "consecutive": 100,
+              "eight_zodiac": 2
+            },
+            "\u72D7": {
+              "frequency": 98.4278879015721,
+              "trend": 38.4,
+              "omission": 49.309392265193374,
+              "hot_cold": 39.55223880597015,
+              "period": 13.804352509968965,
+              "consecutive": 100,
+              "eight_zodiac": 2
+            },
+            "\u9F99": {
+              "frequency": 99.24812030075188,
+              "trend": 21.6,
+              "omission": 34.68531468531468,
+              "hot_cold": 50,
+              "period": 16.648167407794524,
+              "consecutive": 100,
+              "eight_zodiac": 2
+            },
+            "\u9E21": {
+              "frequency": 95.14695830485304,
+              "trend": 21.6,
+              "omission": 44.81223922114047,
+              "hot_cold": 39.23076923076923,
+              "period": 3.2520568702541053,
+              "consecutive": 100,
+              "eight_zodiac": 2
+            }
+          },
+          "final_ranking_json": "[\u0022\\u7334\u0022,\u0022\\u864E\u0022,\u0022\\u9A6C\u0022,\u0022\\u732A\u0022,\u0022\\u7F8A\u0022,\u0022\\u725B\u0022,\u0022\\u5154\u0022,\u0022\\u9F20\u0022,\u0022\\u86C7\u0022,\u0022\\u72D7\u0022,\u0022\\u9F99\u0022,\u0022\\u9E21\u0022]",
+          "base_model_scores_json": "{\u0022\\u7334\u0022:55.35895728425657,\u0022\\u864E\u0022:49.754524395529145,\u0022\\u9A6C\u0022:49.24018670481752,\u0022\\u732A\u0022:48.18978259744057,\u0022\\u7F8A\u0022:47.10770962588108,\u0022\\u725B\u0022:46.98021239906657,\u0022\\u5154\u0022:45.91010289347835,\u0022\\u9F20\u0022:45.69214752480126,\u0022\\u86C7\u0022:43.286725919819624,\u0022\\u72D7\u0022:43.24412357651272,\u0022\\u9F99\u0022:41.32404339385132,\u0022\\u9E21\u0022:35.23278061660575}",
+          "feature_snapshot_json": "[{\u0022Zodiac\u0022:\u0022\\u7334\u0022,\u0022TotalScore\u0022:55.35895728425657,\u0022FrequencyScore\u0022:100,\u0022RecentTrendScore\u0022:100,\u0022OmissionScore\u0022:46.134453781512605,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:9.911855383182655,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:2,\u0022TotalAppear\u0022:123,\u0022Appear5\u0022:0,\u0022Appear10\u0022:1,\u0022Appear30\u0022:2,\u0022Appear50\u0022:4,\u0022Appear100\u0022:9,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:9,\u0022MaxOmission\u0022:65,\u0022AvgOmission\u0022:11.704918032786885,\u0022OmissionPosition\u0022:0.7689075630252101,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u864E\u0022,\u0022TotalScore\u0022:49.754524395529145,\u0022FrequencyScore\u0022:100,\u0022RecentTrendScore\u0022:100,\u0022OmissionScore\u0022:10.186335403726709,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:9.44701173022625,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:2,\u0022TotalAppear\u0022:124,\u0022Appear5\u0022:0,\u0022Appear10\u0022:2,\u0022Appear30\u0022:3,\u0022Appear50\u0022:5,\u0022Appear100\u0022:11,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:2,\u0022MaxOmission\u0022:71,\u0022AvgOmission\u0022:11.78048780487805,\u0022OmissionPosition\u0022:0.16977225672877846,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u9A6C\u0022,\u0022TotalScore\u0022:49.24018670481752,\u0022FrequencyScore\u0022:99.24812030075188,\u0022RecentTrendScore\u0022:100,\u0022OmissionScore\u0022:24.84472049689441,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:7.680186679480528,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:0,\u0022TotalAppear\u0022:121,\u0022Appear5\u0022:0,\u0022Appear10\u0022:1,\u0022Appear30\u0022:3,\u0022Appear50\u0022:5,\u0022Appear100\u0022:9,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:5,\u0022MaxOmission\u0022:61,\u0022AvgOmission\u0022:12.075,\u0022OmissionPosition\u0022:0.4140786749482402,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u732A\u0022,\u0022TotalScore\u0022:48.18978259744057,\u0022FrequencyScore\u0022:87.76486671223513,\u0022RecentTrendScore\u0022:86.4,\u0022OmissionScore\u0022:35.23545706371191,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:13.698573304250406,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:0,\u0022TotalAppear\u0022:107,\u0022Appear5\u0022:0,\u0022Appear10\u0022:1,\u0022Appear30\u0022:1,\u0022Appear50\u0022:3,\u0022Appear100\u0022:6,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:8,\u0022MaxOmission\u0022:58,\u0022AvgOmission\u0022:13.622641509433961,\u0022OmissionPosition\u0022:0.5872576177285319,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u7F8A\u0022,\u0022TotalScore\u0022:47.10770962588108,\u0022FrequencyScore\u0022:100,\u0022RecentTrendScore\u0022:55.2,\u0022OmissionScore\u0022:56.6735679779158,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:5.1495421424988645,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:2,\u0022TotalAppear\u0022:131,\u0022Appear5\u0022:0,\u0022Appear10\u0022:0,\u0022Appear30\u0022:3,\u0022Appear50\u0022:4,\u0022Appear100\u0022:7,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:13,\u0022MaxOmission\u0022:74,\u0022AvgOmission\u0022:11.146153846153846,\u0022OmissionPosition\u0022:1.16632160110421,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u725B\u0022,\u0022TotalScore\u0022:46.98021239906657,\u0022FrequencyScore\u0022:95.14695830485304,\u0022RecentTrendScore\u0022:100,\u0022OmissionScore\u0022:14.246386785960084,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:2.079760534368569,\u0022ConsecutiveScore\u0022:85,\u0022EightZodiacScore\u0022:2,\u0022TotalAppear\u0022:116,\u0022Appear5\u0022:0,\u0022Appear10\u0022:2,\u0022Appear30\u0022:6,\u0022Appear50\u0022:7,\u0022Appear100\u0022:9,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:3,\u0022MaxOmission\u0022:77,\u0022AvgOmission\u0022:12.634782608695652,\u0022OmissionPosition\u0022:0.2374397797660014,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u5154\u0022,\u0022TotalScore\u0022:45.91010289347835,\u0022FrequencyScore\u0022:100,\u0022RecentTrendScore\u0022:50.4,\u0022OmissionScore\u0022:59.79123173277662,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:8.751866613997771,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:0,\u0022TotalAppear\u0022:133,\u0022Appear5\u0022:0,\u0022Appear10\u0022:0,\u0022Appear30\u0022:3,\u0022Appear50\u0022:3,\u0022Appear100\u0022:6,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:11,\u0022MaxOmission\u0022:59,\u0022AvgOmission\u0022:10.886363636363637,\u0022OmissionPosition\u0022:1.010438413361169,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u9F20\u0022,\u0022TotalScore\u0022:45.69214752480126,\u0022FrequencyScore\u0022:100,\u0022RecentTrendScore\u0022:100,\u0022OmissionScore\u0022:0,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:7.907051198999914,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:0,\u0022TotalAppear\u0022:129,\u0022Appear5\u0022:0,\u0022Appear10\u0022:3,\u0022Appear30\u0022:3,\u0022Appear50\u0022:6,\u0022Appear100\u0022:10,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:0,\u0022MaxOmission\u0022:56,\u0022AvgOmission\u0022:11.4140625,\u0022OmissionPosition\u0022:0,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u86C7\u0022,\u0022TotalScore\u0022:43.286725919819624,\u0022FrequencyScore\u0022:100,\u0022RecentTrendScore\u0022:52.800000000000004,\u0022OmissionScore\u0022:45.81920903954803,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:0,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:2,\u0022TotalAppear\u0022:122,\u0022Appear5\u0022:0,\u0022Appear10\u0022:0,\u0022Appear30\u0022:2,\u0022Appear50\u0022:6,\u0022Appear100\u0022:14,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:20,\u0022MaxOmission\u0022:61,\u0022AvgOmission\u0022:11.702479338842975,\u0022OmissionPosition\u0022:1.7090395480225988,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u72D7\u0022,\u0022TotalScore\u0022:43.24412357651272,\u0022FrequencyScore\u0022:98.4278879015721,\u0022RecentTrendScore\u0022:38.4,\u0022OmissionScore\u0022:49.309392265193374,\u0022HotColdScore\u0022:39.55223880597015,\u0022PeriodPatternScore\u0022:13.804352509968965,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:2,\u0022TotalAppear\u0022:120,\u0022Appear5\u0022:0,\u0022Appear10\u0022:0,\u0022Appear30\u0022:2,\u0022Appear50\u0022:3,\u0022Appear100\u0022:6,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:10,\u0022MaxOmission\u0022:53,\u0022AvgOmission\u0022:12.168067226890756,\u0022OmissionPosition\u0022:0.8218232044198895,\u0022HotColdTrend\u0022:\u0022\\u4E0B\\u964D\u0022},{\u0022Zodiac\u0022:\u0022\\u9F99\u0022,\u0022TotalScore\u0022:41.32404339385132,\u0022FrequencyScore\u0022:99.24812030075188,\u0022RecentTrendScore\u0022:21.6,\u0022OmissionScore\u0022:34.68531468531468,\u0022HotColdScore\u0022:50,\u0022PeriodPatternScore\u0022:16.648167407794524,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:2,\u0022TotalAppear\u0022:121,\u0022Appear5\u0022:0,\u0022Appear10\u0022:0,\u0022Appear30\u0022:1,\u0022Appear50\u0022:2,\u0022Appear100\u0022:5,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:27,\u0022MaxOmission\u0022:54,\u0022AvgOmission\u0022:11.916666666666666,\u0022OmissionPosition\u0022:2.265734265734266,\u0022HotColdTrend\u0022:\u0022\\u5E73\\u7A33\u0022},{\u0022Zodiac\u0022:\u0022\\u9E21\u0022,\u0022TotalScore\u0022:35.23278061660575,\u0022FrequencyScore\u0022:95.14695830485304,\u0022RecentTrendScore\u0022:21.6,\u0022OmissionScore\u0022:44.81223922114047,\u0022HotColdScore\u0022:39.23076923076923,\u0022PeriodPatternScore\u0022:3.2520568702541053,\u0022ConsecutiveScore\u0022:100,\u0022EightZodiacScore\u0022:2,\u0022TotalAppear\u0022:116,\u0022Appear5\u0022:0,\u0022Appear10\u0022:0,\u0022Appear30\u0022:1,\u0022Appear50\u0022:2,\u0022Appear100\u0022:8,\u0022Appear200\u0022:0,\u0022CurrentOmission\u0022:22,\u0022MaxOmission\u0022:68,\u0022AvgOmission\u0022:12.504347826086956,\u0022OmissionPosition\u0022:1.7593880389429764,\u0022HotColdTrend\u0022:\u0022\\u4E0B\\u964D\u0022}]",
+          "weight_snapshot_json": "{\u0022AnalysisPeriods\u0022:1463,\u0022Model\u0022:\u0022V65RuleScoringEngine\u0022}"
+        }
+      },
+      "comprehensive_score": [
+        {
+          "zodiac": "\u5154",
+          "numbers": "",
+          "total_score": 76,
+          "confidence": "\u9AD8",
+          "reason": "\u9891\u73879.1% | \u8D8B\u52BF:\u2191 \u4E0A\u5347 | \u9057\u6F0F11\u671F(\u574711.0) | \u8FD110\u671F0\u6B21"
+        },
+        {
+          "zodiac": "\u7F8A",
+          "numbers": "",
+          "total_score": 70,
+          "confidence": "\u9AD8",
+          "reason": "\u9891\u73879.0% | \u8D8B\u52BF:\u2192 \u5E73\u7A33 | \u9057\u6F0F13\u671F(\u574711.2) | \u8FD110\u671F0\u6B21"
+        },
+        {
+          "zodiac": "\u72D7",
+          "numbers": "",
+          "total_score": 66,
+          "confidence": "\u4E2D",
+          "reason": "\u9891\u73878.2% | \u8D8B\u52BF:\u2192 \u5E73\u7A33 | \u9057\u6F0F10\u671F(\u574712.0) | \u8FD110\u671F0\u6B21"
+        },
+        {
+          "zodiac": "\u7334",
+          "numbers": "",
+          "total_score": 63,
+          "confidence": "\u4E2D",
+          "reason": "\u9891\u73878.4% | \u8D8B\u52BF:\u2192 \u5E73\u7A33 | \u9057\u6F0F9\u671F(\u574711.6) | \u8FD110\u671F1\u6B21"
+        },
+        {
+          "zodiac": "\u86C7",
+          "numbers": "",
+          "total_score": 57,
+          "confidence": "\u4E2D",
+          "reason": "\u9891\u73878.3% | \u8D8B\u52BF:\u2193 \u4E0B\u964D | \u9057\u6F0F20\u671F(\u574711.9) | \u8FD110\u671F0\u6B21"
+        },
+        {
+          "zodiac": "\u732A",
+          "numbers": "",
+          "total_score": 56,
+          "confidence": "\u4E2D",
+          "reason": "\u9891\u73877.3% | \u8D8B\u52BF:\u2192 \u5E73\u7A33 | \u9057\u6F0F8\u671F(\u574713.7) | \u8FD110\u671F1\u6B21"
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "warnings": []
+      },
+      "verification": {
+        "status": "pending",
+        "actual_number": null,
+        "actual_zodiac": null,
+        "message": "\u7B49\u5F85\u5F00\u5956"
       }
     }
   ]
