@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027002",
+  "state": "collecting_effectively",
+  "run_id": "53294385656",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385656",
+  "updated_at": "2027-01-02T12:15:08.592143+00:00",
+  "error": null,
+  "valid_materials": 140,
+  "valid_authors": 140,
+  "successful_post_opens": 641,
+  "article_details": {
+    "featured": {
+      "queued": 163,
+      "attempted": 163,
+      "opened": 163,
+      "extracted": 163,
+      "completed": 163
+    },
+    "ordinary": {
+      "queued": 802,
+      "attempted": 479,
+      "opened": 478,
+      "extracted": 478,
+      "completed": 478
+    }
+  },
+  "article_texts_extracted": 641,
+  "article_details_completed": 641,
+  "last_verified_post": {
+    "author": "祖师爺",
+    "url": "https://49217.com/#/corpusdetail?id=43339083&type=3",
+    "verified_at": "2027-01-02T12:15:07.843414+00:00",
+    "text_length": 264,
+    "text_sha256": "ef8f33e70a776ce7a84b4fd163b2c618afba90593a9734b95a47662067c7e832"
+  },
+  "last_attempted_post": {
+    "author": "旺仔小石头",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43340226&type=3",
+    "attempt_index": 642
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-02T12:08:14.581462+00:00",
+      "featured_queued": 163,
+      "featured_attempted": 163,
+      "featured_completed": 163
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 641,
+  "stage": "detail: 旺仔小石头 推荐【七肖竞选三肖】真的顶配",
+  "progress_updated_at": "2027-01-02T12:15:08.350229+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
