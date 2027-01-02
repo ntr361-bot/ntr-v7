@@ -1,44 +1,8 @@
 {
   "schema_version": 1,
-  "issue": "2027001",
-  "updated_at": "2027-01-01T21:26:44.418155+00:00",
+  "issue": "2027002",
+  "updated_at": "2027-01-02T19:37:29.440861+00:00",
   "issues": {
-    "2026360": {
-      "beijing_date": "2026-12-26",
-      "models": {
-        "118": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            51944674371
-          ],
-          "verified_runs": [
-            51944674371
-          ],
-          "failures": [],
-          "manual_requests": 1
-        },
-        "49": {
-          "started": true,
-          "collected": true,
-          "draft_saved": true,
-          "settled": true,
-          "synced": true,
-          "started_runs": [
-            51944673760
-          ],
-          "verified_runs": [
-            51944673760
-          ],
-          "failures": [],
-          "manual_requests": 1
-        }
-      },
-      "recovery_dispatches": []
-    },
     "2026361": {
       "beijing_date": "2026-12-27",
       "models": {
@@ -280,6 +244,52 @@
       "recovery_dispatches": [
         "unified_settlement"
       ]
+    },
+    "2027002": {
+      "beijing_date": "2027-01-02",
+      "models": {
+        "118": {
+          "started": true,
+          "collected": false,
+          "draft_saved": false,
+          "settled": false,
+          "synced": false,
+          "started_runs": [
+            53300172541,
+            53294385596
+          ],
+          "verified_runs": [],
+          "failures": [
+            {
+              "id": 53300172541,
+              "reason": "collection_quality_failed: detail_errors=48; coverage_truncated=true; no_target_article_records"
+            },
+            {
+              "id": 53294385596,
+              "reason": "collection_quality_failed: detail_errors=48; coverage_truncated=true; no_target_article_records"
+            }
+          ],
+          "manual_requests": 2
+        },
+        "49": {
+          "started": true,
+          "collected": true,
+          "draft_saved": true,
+          "settled": true,
+          "synced": true,
+          "started_runs": [
+            53294385656
+          ],
+          "verified_runs": [
+            53294385656
+          ],
+          "failures": [],
+          "manual_requests": 1
+        }
+      },
+      "recovery_dispatches": [
+        "unified_settlement"
+      ]
     }
   },
   "models": {
@@ -287,19 +297,19 @@
       "observed_issues": 7,
       "milestones": {
         "started": 7,
-        "collected": 6,
-        "draft_saved": 6,
-        "settled": 6,
-        "synced": 6
+        "collected": 5,
+        "draft_saved": 5,
+        "settled": 5,
+        "synced": 5
       },
       "rates_pct": {
         "started": 100.0,
-        "collected": 85.7,
-        "draft_saved": 85.7,
-        "settled": 85.7,
-        "synced": 85.7
+        "collected": 71.4,
+        "draft_saved": 71.4,
+        "settled": 71.4,
+        "synced": 71.4
       },
-      "manual_requests": 11
+      "manual_requests": 12
     },
     "49": {
       "observed_issues": 7,
@@ -321,14 +331,14 @@
     }
   },
   "expected_beijing_dates": [
-    "2026-12-26",
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
-  "recovery_dispatches": 1,
+  "recovery_dispatches": 2,
   "passed": false
 }
