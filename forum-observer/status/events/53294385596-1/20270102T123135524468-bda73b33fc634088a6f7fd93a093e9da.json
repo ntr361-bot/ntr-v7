@@ -1,0 +1,57 @@
+{
+  "schema_version": 2,
+  "issue": "2027002",
+  "state": "failed",
+  "run_id": "53294385596",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "118",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385596",
+  "updated_at": "2027-01-02T12:31:35.524468+00:00",
+  "error": "collection_quality_failed: detail_errors=48; coverage_truncated=true; no_target_article_records",
+  "valid_materials": 0,
+  "valid_authors": 0,
+  "successful_post_opens": 0,
+  "article_details": {
+    "featured": {
+      "queued": 68,
+      "attempted": 47,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 47
+    },
+    "ordinary": {
+      "queued": 448,
+      "attempted": 0,
+      "opened": 0,
+      "extracted": 0,
+      "completed": 0
+    }
+  },
+  "article_texts_extracted": 0,
+  "article_details_completed": 47,
+  "last_verified_post": null,
+  "last_attempted_post": {
+    "author": "非凡天神",
+    "is_featured": true,
+    "url": null,
+    "attempt_index": 47
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": null,
+    "violation_count": 0,
+    "state": "ordinary_not_started"
+  },
+  "raw_count": 0,
+  "stage": "browser_closing",
+  "progress_updated_at": "2027-01-02T12:31:27.693057+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 48,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
