@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027002",
+  "state": "collected",
+  "run_id": "53294385656",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385656",
+  "updated_at": "2027-01-02T12:21:25.244456+00:00",
+  "error": null,
+  "valid_materials": 192,
+  "valid_authors": 192,
+  "successful_post_opens": 965,
+  "article_details": {
+    "featured": {
+      "queued": 163,
+      "attempted": 163,
+      "opened": 163,
+      "extracted": 163,
+      "completed": 163
+    },
+    "ordinary": {
+      "queued": 802,
+      "attempted": 802,
+      "opened": 802,
+      "extracted": 802,
+      "completed": 802
+    }
+  },
+  "article_texts_extracted": 965,
+  "article_details_completed": 965,
+  "last_verified_post": {
+    "author": "比天还高",
+    "url": "https://49217.com/#/corpusdetail?id=43337584&type=3",
+    "verified_at": "2027-01-02T12:21:22.762540+00:00",
+    "text_length": 44,
+    "text_sha256": "24bfed033f1a4324236e1fe23cb531ea5b636691b821575a22b20f01355cd753"
+  },
+  "last_attempted_post": {
+    "author": "比天还高",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43337584&type=3",
+    "attempt_index": 965
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-02T12:08:14.581462+00:00",
+      "featured_queued": 163,
+      "featured_attempted": 163,
+      "featured_completed": 163
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 965,
+  "stage": "browser_closing",
+  "progress_updated_at": "2027-01-02T12:21:23.978688+00:00",
+  "collection_status": "ready_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": true,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": "部分覆盖：超时或未完成"
+}
