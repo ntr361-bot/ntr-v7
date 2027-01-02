@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "issue": "2027002",
-  "attempts": 3,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53308596544",
-  "checked_at": "2027-01-02T14:12:32.742420+00:00",
+  "attempts": 4,
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53314342741",
+  "checked_at": "2027-01-02T15:02:27.665589+00:00",
   "last_settlement_at": "2027-01-02T13:42:48.339649+00:00",
   "draw_confirmed": true,
   "expected_count": 9,
@@ -164,18 +164,6 @@
     }
   },
   "ledger_sync": {
-    "state": "partial",
-    "verified_models": [
-      "forum49",
-      "v65-all",
-      "v7",
-      "v7-auto",
-      "comprehensive",
-      "meta-combined",
-      "meta-model",
-      "nine-zodiac"
-    ],
-    "checked_at": "2027-01-02T14:12:38.263534+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }
