@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027002",
+  "state": "collecting_effectively",
+  "run_id": "53294385656",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385656",
+  "updated_at": "2027-01-02T12:08:44.369933+00:00",
+  "error": null,
+  "valid_materials": 55,
+  "valid_authors": 55,
+  "successful_post_opens": 204,
+  "article_details": {
+    "featured": {
+      "queued": 163,
+      "attempted": 163,
+      "opened": 163,
+      "extracted": 163,
+      "completed": 163
+    },
+    "ordinary": {
+      "queued": 802,
+      "attempted": 42,
+      "opened": 41,
+      "extracted": 41,
+      "completed": 41
+    }
+  },
+  "article_texts_extracted": 204,
+  "article_details_completed": 204,
+  "last_verified_post": {
+    "author": "神算大神",
+    "url": "https://49217.com/#/corpusdetail?id=43342967&type=3",
+    "verified_at": "2027-01-02T12:08:43.610696+00:00",
+    "text_length": 93,
+    "text_sha256": "392fcf5390dcfd552f3ff13b887ef524bb694a004d499a098c66cc779fe0e626"
+  },
+  "last_attempted_post": {
+    "author": "招财煲",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43342975&type=3",
+    "attempt_index": 205
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-02T12:08:14.581462+00:00",
+      "featured_queued": 163,
+      "featured_attempted": 163,
+      "featured_completed": 163
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 204,
+  "stage": "detail: 招财煲 浅中求富贵",
+  "progress_updated_at": "2027-01-02T12:08:43.835790+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
