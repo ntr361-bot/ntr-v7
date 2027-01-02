@@ -1,37 +1,41 @@
 {
   "schema_version": 1,
-  "issue": "2027001",
-  "attempts": 6,
-  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53242552502",
-  "checked_at": "2027-01-02T03:34:12.742465+00:00",
-  "last_settlement_at": "2027-01-01T14:12:37.243789+00:00",
+  "issue": "2027002",
+  "attempts": 1,
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53305272606",
+  "checked_at": "2027-01-02T13:42:48.339649+00:00",
+  "last_settlement_at": "2027-01-02T13:42:48.339649+00:00",
   "draw_confirmed": true,
   "expected_count": 9,
-  "settled_count": 1,
+  "settled_count": 8,
   "models": [
     {
       "id": "v65-all",
       "label": "全部历史",
-      "state": "failed",
-      "reason": "formal_snapshot_missing_or_ambiguous"
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "19"
     },
     {
       "id": "v7",
       "label": "整合V7",
-      "state": "failed",
-      "reason": "formal_snapshot_missing_or_ambiguous"
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "19"
     },
     {
       "id": "v7-auto",
       "label": "自动学习V7",
-      "state": "failed",
-      "reason": "formal_snapshot_missing_or_ambiguous"
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "19"
     },
     {
       "id": "comprehensive",
       "label": "综合评分",
-      "state": "failed",
-      "reason": "formal_snapshot_missing_or_ambiguous"
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "19"
     },
     {
       "id": "forum-observer",
@@ -43,34 +47,50 @@
       "id": "forum49",
       "label": "49论坛模型",
       "state": "settled",
-      "digest": "347e6d4d32d2356cd6bb107a57685f5ff9ba97abe8cbf35e645f580a07e2f55d",
+      "digest": "d78902bb92bd8c234950b95c6008f71d0692819732112b882f9156f0c0cdac96",
       "actual": "鼠",
-      "rank": 6,
-      "top6_hit": true,
+      "rank": 12,
+      "top6_hit": false,
       "author_statistics": "settled"
     },
     {
       "id": "meta-model",
       "label": "META A组",
-      "state": "failed",
-      "reason": "meta_prediction_missing"
+      "state": "settled",
+      "actual": "鼠",
+      "top6_hit": false
     },
     {
       "id": "meta-combined",
       "label": "META B组",
-      "state": "failed",
-      "reason": "meta_prediction_missing"
+      "state": "settled",
+      "actual": "鼠",
+      "top6_hit": true
     },
     {
       "id": "nine-zodiac",
       "label": "固定9肖",
-      "state": "failed",
-      "reason": "nine_prediction_missing"
+      "state": "settled",
+      "actual": "鼠",
+      "special_number": "19",
+      "picks": [
+        "鼠",
+        "牛",
+        "虎",
+        "龙",
+        "蛇",
+        "马",
+        "猴",
+        "鸡",
+        "狗"
+      ],
+      "top9_hit": true,
+      "rule_version": "nine-v1-zodiac-year-20261227"
     }
   ],
   "new_forum_settlements": {
     "forum-observer": 0,
-    "forum49": 0
+    "forum49": 1
   },
   "historical_findings": {
     "v65-all": {
@@ -128,7 +148,8 @@
       "2026327": "snapshot_missing",
       "2026331": "snapshot_missing",
       "2026335": "valid_pre_draw_collection_missing",
-      "2027001": "valid_pre_draw_collection_missing"
+      "2027001": "valid_pre_draw_collection_missing",
+      "2027002": "valid_pre_draw_collection_missing"
     },
     "forum49": {
       "2026316": "snapshot_missing",
@@ -140,20 +161,9 @@
       "2026329": "snapshot_missing",
       "2026331": "snapshot_missing",
       "2026335": "valid_pre_draw_collection_missing"
-    },
-    "meta-model": {
-      "2027001": "meta_prediction_missing"
-    },
-    "meta-combined": {
-      "2027001": "meta_prediction_missing"
     }
   },
   "ledger_sync": {
-    "state": "partial",
-    "verified_models": [
-      "forum49"
-    ],
-    "checked_at": "2027-01-02T03:34:15.645540+00:00",
-    "errors": {}
+    "state": "pending"
   }
 }

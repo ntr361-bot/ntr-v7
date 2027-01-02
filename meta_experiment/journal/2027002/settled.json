@@ -1,0 +1,172 @@
+{
+  "issue": 2027002,
+  "actual": "鼠",
+  "hit": 1,
+  "reverse_hit": 0,
+  "hit_run": 1,
+  "miss_run": 0,
+  "settled_at": "2027-01-02T21:42:48.036273+08:00",
+  "version": "meta-2-dual-2040",
+  "statistics": {
+    "5": {
+      "n": 5,
+      "hits": 3,
+      "positive": 0.6,
+      "reverse": 0.4
+    },
+    "10": {
+      "n": 10,
+      "hits": 4,
+      "positive": 0.4,
+      "reverse": 0.6
+    },
+    "20": {
+      "n": 20,
+      "hits": 8,
+      "positive": 0.4,
+      "reverse": 0.6
+    },
+    "30": {
+      "n": 30,
+      "hits": 15,
+      "positive": 0.5,
+      "reverse": 0.5
+    },
+    "50": {
+      "n": 32,
+      "hits": 16,
+      "positive": 0.5,
+      "reverse": 0.5
+    },
+    "100": {
+      "n": 32,
+      "hits": 16,
+      "positive": 0.5,
+      "reverse": 0.5
+    },
+    "all": {
+      "n": 32,
+      "hits": 16,
+      "positive": 0.5,
+      "reverse": 0.5
+    },
+    "current_run": [
+      1,
+      1
+    ],
+    "max_misses": 5,
+    "trend10": 0.0
+  },
+  "tracks": {
+    "model": {
+      "hit": 0,
+      "statistics": {
+        "5": {
+          "n": 5,
+          "hits": 2,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "10": {
+          "n": 10,
+          "hits": 5,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "20": {
+          "n": 20,
+          "hits": 12,
+          "positive": 0.6,
+          "reverse": 0.4
+        },
+        "30": {
+          "n": 30,
+          "hits": 16,
+          "positive": 0.5333333333333333,
+          "reverse": 0.4666666666666667
+        },
+        "50": {
+          "n": 32,
+          "hits": 16,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "100": {
+          "n": 32,
+          "hits": 16,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "all": {
+          "n": 32,
+          "hits": 16,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "current_run": [
+          0,
+          2
+        ],
+        "max_misses": 5,
+        "trend10": -0.19999999999999996,
+        "max_hits": 4,
+        "mean_hit_interval": 1.8
+      }
+    },
+    "meta": {
+      "hit": 1,
+      "statistics": {
+        "5": {
+          "n": 5,
+          "hits": 3,
+          "positive": 0.6,
+          "reverse": 0.4
+        },
+        "10": {
+          "n": 10,
+          "hits": 4,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "20": {
+          "n": 20,
+          "hits": 8,
+          "positive": 0.4,
+          "reverse": 0.6
+        },
+        "30": {
+          "n": 30,
+          "hits": 15,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "50": {
+          "n": 32,
+          "hits": 16,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "100": {
+          "n": 32,
+          "hits": 16,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "all": {
+          "n": 32,
+          "hits": 16,
+          "positive": 0.5,
+          "reverse": 0.5
+        },
+        "current_run": [
+          1,
+          1
+        ],
+        "max_misses": 5,
+        "trend10": 0.0,
+        "max_hits": 3,
+        "mean_hit_interval": 2.0
+      }
+    }
+  }
+}
