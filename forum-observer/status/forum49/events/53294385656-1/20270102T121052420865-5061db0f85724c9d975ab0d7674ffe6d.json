@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027002",
+  "state": "collecting_effectively",
+  "run_id": "53294385656",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385656",
+  "updated_at": "2027-01-02T12:10:52.420865+00:00",
+  "error": null,
+  "valid_materials": 80,
+  "valid_authors": 80,
+  "successful_post_opens": 368,
+  "article_details": {
+    "featured": {
+      "queued": 163,
+      "attempted": 163,
+      "opened": 163,
+      "extracted": 163,
+      "completed": 163
+    },
+    "ordinary": {
+      "queued": 802,
+      "attempted": 206,
+      "opened": 205,
+      "extracted": 205,
+      "completed": 205
+    }
+  },
+  "article_texts_extracted": 368,
+  "article_details_completed": 368,
+  "last_verified_post": {
+    "author": "请叫我少爷",
+    "url": "https://49217.com/#/corpusdetail?id=43342767&type=3",
+    "verified_at": "2027-01-02T12:10:51.972670+00:00",
+    "text_length": 75,
+    "text_sha256": "25632df0a9a5df2a7b1d92bf30e0e416da012484b02f7d9d3a37906db949694c"
+  },
+  "last_attempted_post": {
+    "author": "鸿运加满",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43342768&type=3",
+    "attempt_index": 369
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-02T12:08:14.581462+00:00",
+      "featured_queued": 163,
+      "featured_attempted": 163,
+      "featured_completed": 163
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 368,
+  "stage": "detail: 鸿运加满 记录贴，不建议跟",
+  "progress_updated_at": "2027-01-02T12:10:52.308831+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
