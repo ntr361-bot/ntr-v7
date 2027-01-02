@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027002",
+  "state": "collecting_effectively",
+  "run_id": "53294385656",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385656",
+  "updated_at": "2027-01-02T12:18:20.948337+00:00",
+  "error": null,
+  "valid_materials": 171,
+  "valid_authors": 171,
+  "successful_post_opens": 815,
+  "article_details": {
+    "featured": {
+      "queued": 163,
+      "attempted": 163,
+      "opened": 163,
+      "extracted": 163,
+      "completed": 163
+    },
+    "ordinary": {
+      "queued": 802,
+      "attempted": 652,
+      "opened": 652,
+      "extracted": 652,
+      "completed": 652
+    }
+  },
+  "article_texts_extracted": 815,
+  "article_details_completed": 815,
+  "last_verified_post": {
+    "author": "久爱不腻",
+    "url": "https://49217.com/#/corpusdetail?id=43339004&type=3",
+    "verified_at": "2027-01-02T12:18:20.518848+00:00",
+    "text_length": 34,
+    "text_sha256": "1aa2a2b5d3a1fc8deed88eddddd9fad7121700b7b28ada5a2bba587e0773c0c2"
+  },
+  "last_attempted_post": {
+    "author": "久爱不腻",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43339004&type=3",
+    "attempt_index": 815
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-02T12:08:14.581462+00:00",
+      "featured_queued": 163,
+      "featured_attempted": 163,
+      "featured_completed": 163
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 815,
+  "stage": "detail_complete",
+  "progress_updated_at": "2027-01-02T12:18:20.835045+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
