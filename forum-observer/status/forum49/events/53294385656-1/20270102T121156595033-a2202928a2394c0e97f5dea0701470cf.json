@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "issue": "2027002",
+  "state": "collecting_effectively",
+  "run_id": "53294385656",
+  "attempt": 1,
+  "event": "workflow_dispatch",
+  "test_only": false,
+  "model": "49",
+  "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385656",
+  "updated_at": "2027-01-02T12:11:56.595033+00:00",
+  "error": null,
+  "valid_materials": 101,
+  "valid_authors": 101,
+  "successful_post_opens": 442,
+  "article_details": {
+    "featured": {
+      "queued": 163,
+      "attempted": 163,
+      "opened": 163,
+      "extracted": 163,
+      "completed": 163
+    },
+    "ordinary": {
+      "queued": 802,
+      "attempted": 279,
+      "opened": 279,
+      "extracted": 279,
+      "completed": 279
+    }
+  },
+  "article_texts_extracted": 442,
+  "article_details_completed": 442,
+  "last_verified_post": {
+    "author": "努力研究平特一肖",
+    "url": "https://49217.com/#/corpusdetail?id=43342081&type=3",
+    "verified_at": "2027-01-02T12:11:56.351532+00:00",
+    "text_length": 41,
+    "text_sha256": "50b9ce741ed7fded19a82342ccbf65fb6b7932aba6ef74d28d87ca37d990da95"
+  },
+  "last_attempted_post": {
+    "author": "努力研究平特一肖",
+    "is_featured": false,
+    "url": "https://49217.com/#/corpusdetail?id=43342081&type=3",
+    "attempt_index": 442
+  },
+  "priority_audit": {
+    "policy": "featured_article_before_ordinary",
+    "first_ordinary_attempt": {
+      "at": "2027-01-02T12:08:14.581462+00:00",
+      "featured_queued": 163,
+      "featured_attempted": 163,
+      "featured_completed": 163
+    },
+    "violation_count": 0,
+    "state": "verified"
+  },
+  "raw_count": 442,
+  "stage": "detail_complete",
+  "progress_updated_at": "2027-01-02T12:11:56.538680+00:00",
+  "collection_status": "incomplete_observation",
+  "quality_summary": {
+    "detail_errors": 0,
+    "truncated": null,
+    "unextracted_current_posts": 0
+  },
+  "coverage_label": null
+}
