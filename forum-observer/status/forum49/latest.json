@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "issue": "2027002",
-  "state": "collecting_effectively",
+  "state": "collected",
   "run_id": "53294385656",
   "attempt": 1,
   "event": "workflow_dispatch",
   "test_only": false,
   "model": "49",
   "run_url": "https://github.com/ntr361-bot/ntr-v7/actions/runs/53294385656",
-  "updated_at": "2027-01-02T12:20:28.904469+00:00",
+  "updated_at": "2027-01-02T12:21:25.244456+00:00",
   "error": null,
-  "valid_materials": 189,
-  "valid_authors": 189,
-  "successful_post_opens": 921,
+  "valid_materials": 192,
+  "valid_authors": 192,
+  "successful_post_opens": 965,
   "article_details": {
     "featured": {
       "queued": 163,
@@ -23,26 +23,26 @@
     },
     "ordinary": {
       "queued": 802,
-      "attempted": 759,
-      "opened": 758,
-      "extracted": 758,
-      "completed": 758
+      "attempted": 802,
+      "opened": 802,
+      "extracted": 802,
+      "completed": 802
     }
   },
-  "article_texts_extracted": 921,
-  "article_details_completed": 921,
+  "article_texts_extracted": 965,
+  "article_details_completed": 965,
   "last_verified_post": {
-    "author": "醉梦人生",
-    "url": "https://49217.com/#/corpusdetail?id=43337635&type=3",
-    "verified_at": "2027-01-02T12:20:28.095807+00:00",
-    "text_length": 46,
-    "text_sha256": "fda43526d4f5acbfc2bb960ecd047b35a45bc57f9f9002cd4f6d4317c4634306"
+    "author": "比天还高",
+    "url": "https://49217.com/#/corpusdetail?id=43337584&type=3",
+    "verified_at": "2027-01-02T12:21:22.762540+00:00",
+    "text_length": 44,
+    "text_sha256": "24bfed033f1a4324236e1fe23cb531ea5b636691b821575a22b20f01355cd753"
   },
   "last_attempted_post": {
-    "author": "无敌鷄佬",
+    "author": "比天还高",
     "is_featured": false,
-    "url": "https://49217.com/#/corpusdetail?id=43337604&type=3",
-    "attempt_index": 922
+    "url": "https://49217.com/#/corpusdetail?id=43337584&type=3",
+    "attempt_index": 965
   },
   "priority_audit": {
     "policy": "featured_article_before_ordinary",
@@ -55,14 +55,14 @@
     "violation_count": 0,
     "state": "verified"
   },
-  "raw_count": 921,
-  "stage": "detail: 无敌鷄佬 特杀一肖",
-  "progress_updated_at": "2027-01-02T12:20:28.814479+00:00",
-  "collection_status": "incomplete_observation",
+  "raw_count": 965,
+  "stage": "browser_closing",
+  "progress_updated_at": "2027-01-02T12:21:23.978688+00:00",
+  "collection_status": "ready_observation",
   "quality_summary": {
     "detail_errors": 0,
-    "truncated": null,
+    "truncated": true,
     "unextracted_current_posts": 0
   },
-  "coverage_label": null
+  "coverage_label": "部分覆盖：超时或未完成"
 }
